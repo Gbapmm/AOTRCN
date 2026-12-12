@@ -1,0 +1,38 @@
+<?xml version="1.0" ?>
+
+<Story_Mode_Plots>
+	<!--
+	This is the plot file for the Awakening of the Rebellion campaign
+	Player faction is the Rebellion
+	-->
+	<Lua_Script>Story_Sandbox_Random_Big_Starting_Forces</Lua_Script>
+	<Active_Plot>Conquests\Random\Story\STORY_RANDOM_BIG_FULL_REBEL_PLAYER.XML</Active_Plot>
+
+    <Active_Plot>AotR_Guides.XML</Active_Plot>
+    <!--
+	DOCUMENTATION:
+	Active Plots are always a part of the story
+	These missions will remain active for the entire duration of the campaign
+	Please take care to not have too many story missions in here,
+	as all the info will be loaded into memory throughout the entire existance of the campaign
+	-->
+    <Lua_Script>Global_Tech_Rebel</Lua_Script>
+    <Active_Plot>GLOBAL_SPACE_TECH_REBEL.XML</Active_Plot>
+
+    <Lua_Script>Story_Unit_Filter</Lua_Script>
+    <Active_Plot>Story_Unit_Filter.XML</Active_Plot>
+
+    <Lua_Script>Story_Unit_Unlock_AI</Lua_Script>
+    <Active_Plot>Story_Unit_Unlock_AI.XML</Active_Plot>
+
+    <Lua_Script>Story_Rescue_Rebel</Lua_Script>
+    <Active_Plot>Story_Rescue_Rebel.XML</Active_Plot>
+	
+	<!-- <Lua_Script>Setup_Story_Rebel</Lua_Script> -->
+    <!-- <Active_Plot>Story_Missions_Rebel\Story_Mission_Rebel_NR.XML</Active_Plot> -->
+
+	
+	<!-- Intervention missions -->
+    <Lua_Script>Interventions_Rebel_Master</Lua_Script>
+    <Active_Plot>Interventions_Rebel_Master.XML</Active_Plot>
+</Story_Mode_Plots>

@@ -1,0 +1,386 @@
+<?xml version="1.0"?>
+<HeroUnits>
+    <UniqueUnit Name="Captain_Piett_Executor_Story">
+        <Variant_Of_Existing_Type>Captain_Piett_Executor</Variant_Of_Existing_Type>
+        <Tech_Level>99</Tech_Level>
+        <Affiliation>Empire</Affiliation>
+        <Space_Override_Population_Value>0</Space_Override_Population_Value>
+        <Abilities SubObjectList="Yes">
+            <Force_Healing_Ability Name="Repair_Dreadnought_Heavy">
+                <Activation_Style>Space_Automatic</Activation_Style>
+                <Heal_Range>0.0</Heal_Range>
+                <Heal_Percent>0.005</Heal_Percent>
+                <Heal_Amount>0.0</Heal_Amount>
+                <Heal_Interval_In_Secs>12.0</Heal_Interval_In_Secs>
+                <Single_Target_Heal>No</Single_Target_Heal>
+                <Applicable_Unit_Categories/>
+                <Applicable_Unit_Types/>
+                <SFXEvent_Target_Affected/>
+                <Owner_Particle_Bone_Name>ROOT</Owner_Particle_Bone_Name>
+                <Owner_Light_Effect_Type/>
+                <Owner_Light_Effect_Color/>
+                <Owner_Light_Effect_Color2/>
+                <Owner_Light_Effect_Duration/>
+                <Owner_Light_Effect_Pulse_Count/>
+            </Force_Healing_Ability>
+            <Combat_Bonus_Ability Name="Admiral_L1_Bonus">
+                <Activation_Style>Space_Automatic</Activation_Style>
+                <Unit_Strength_Category>SpaceUnit</Unit_Strength_Category>
+                <Applicable_Unit_Categories>SpaceUnit</Applicable_Unit_Categories>
+                <Applicable_Unit_Types />
+                <Health_Bonus_Percentage>0.05</Health_Bonus_Percentage>
+                <Damage_Bonus_Percentage>0.05</Damage_Bonus_Percentage>
+                <Energy_Pool_Bonus_Percentage>0.05</Energy_Pool_Bonus_Percentage>
+                <Shield_Bonus_Percentage>0.05</Shield_Bonus_Percentage>
+                <Defense_Bonus_Percentage>0.05</Defense_Bonus_Percentage>
+                <Movement_Speed_Bonus_Percentage>0.05</Movement_Speed_Bonus_Percentage>
+                <Stacking_Category>0</Stacking_Category>
+            </Combat_Bonus_Ability>
+        </Abilities>
+    </UniqueUnit>
+
+    <SpaceUnit Name="E_Imperial_Star_Destroyer_1_Death_Squadron">
+        <Variant_Of_Existing_Type>T_Imperial_Star_Destroyer_1</Variant_Of_Existing_Type>
+        <Icon_Name>I_BUTTON_ISD_STORY.TGA</Icon_Name>
+        <Text_ID>AOTR_TEXT_UNIT_ISD_STORY</Text_ID>
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_CAPITAL
+            AOTR_SPACE_ROLE_SHIP_OF_THE_LINE
+            AOTR_MANUFACTURER_KDY
+            AOTR_TEXT_EMPTY
+            AOTR_TEXT_TOOLTIP_ISD1
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_BALANCED_SLOW_16000
+            AOTR_SPACE_HULL_HEAVY_20000
+            AOTR_SPACE_MOVEMENT_LOW_ACC_VLOW_TURN_250
+            AOTR_SPACE_SENSOR_5000
+            AOTR_SPACE_RANGE_4000_2500
+            AOTR_SPACE_WEAPONS_ISD1
+            AOTR_COMPLEMENT_ISD1_STORY
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_TURBO_TRACTOR_BEAM
+        </Encyclopedia_Text>
+        <Tech_Level>99</Tech_Level>
+        <Affiliation>Empire</Affiliation>
+        <Starting_Spawned_Units_Tech_0>E_TIE_Fighter_S, 1</Starting_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>E_TIE_Interceptor_S, 1</Starting_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>E_TIE_Bomber_S, 1</Starting_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>E_TIE_Fighter_S, 1</Reserve_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>E_TIE_Bomber_S, 1</Reserve_Spawned_Units_Tech_0>
+        <Tactical_Build_Cost_Multiplayer>13000</Tactical_Build_Cost_Multiplayer>
+        <Tactical_Build_Time_Seconds>86</Tactical_Build_Time_Seconds>
+        <Tactical_Build_Prerequisites/>
+        <Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+        <Space_Override_Population_Value>10</Space_Override_Population_Value>
+    </SpaceUnit>
+    <UniqueUnit Name="Home_One_story">
+        <Variant_Of_Existing_Type>Home_One</Variant_Of_Existing_Type>
+        <Tech_Level>99</Tech_Level>
+        <Affiliation>Neutral</Affiliation>
+    </UniqueUnit>
+
+    <UniqueUnit Name="Home_One_Story_Empire">
+        <Variant_Of_Existing_Type>Home_One</Variant_Of_Existing_Type>
+        <Tech_Level>99</Tech_Level>
+        <Is_Super_Weapon_Killer>Yes</Is_Super_Weapon_Killer>
+        <Unit_Abilities_Data SubObjectList="Yes">
+
+            <!-- Primary ability -->
+            <Unit_Ability>
+                <Type>CONCENTRATE_FIRE</Type>
+                <Effective_Radius>6000</Effective_Radius>
+                <Recharge_Seconds>40</Recharge_Seconds>
+                <Expiration_Seconds>15</Expiration_Seconds>
+                <Particle_Effect>Home_One_Target_Particles</Particle_Effect>
+                <GUI_Activated_Ability_Name>Akbar_Home_One_Ability</GUI_Activated_Ability_Name>
+                <SFXEvent_Target_Ability>Unit_Barrage_Ackbar</SFXEvent_Target_Ability>
+            </Unit_Ability>
+
+            <!-- Secondary ability -->
+            <Unit_Ability>
+                <Type>DEFEND</Type>
+                <Mod_Multiplier>WEAPON_DELAY_MULTIPLIER, 2.0f</Mod_Multiplier>
+                <Mod_Multiplier>SHIELD_REGEN_MULTIPLIER, 3.0f</Mod_Multiplier>
+                <Mod_Multiplier>SHIELD_REGEN_INTERVAL_MULTIPLIER, 0.5f</Mod_Multiplier>
+                <!-- make it faster to recharge -->
+                <Mod_Multiplier>ENERGY_REGEN_INTERVAL_MULTIPLIER, 0.5f</Mod_Multiplier>
+                <!-- make it faster to recharge -->
+                <Mod_Multiplier>ENERGY_REGEN_MULTIPLIER, 2.0f</Mod_Multiplier>
+                <Mod_Multiplier>SPEED_MULTIPLIER, 0.8f</Mod_Multiplier>
+                <Recharge_Seconds>60</Recharge_Seconds>
+                <Expiration_Seconds>10</Expiration_Seconds>
+                <SFXEvent_GUI_Unit_Ability_Activated>Unit_Defend_Ackbar</SFXEvent_GUI_Unit_Ability_Activated>
+                <SFXEvent_GUI_Unit_Ability_Deactivated>Unit_Defend_deactivated_Ackbar
+                </SFXEvent_GUI_Unit_Ability_Deactivated>
+                <Supports_Autofire>True</Supports_Autofire>
+            </Unit_Ability>
+        </Unit_Abilities_Data>
+
+        <Abilities SubObjectList="Yes">
+            <Concentrate_Fire_Attack_Ability Name="Akbar_Home_One_Ability">
+                <Activation_Style>User_Input</Activation_Style>
+                <Applicable_Unit_Categories>Corvette | Frigate | Cruiser | Capital | SpaceStructure
+                </Applicable_Unit_Categories>
+                <Applicable_Unit_Types/>
+
+                <!-- Modifiers. If 0 - no modifier is applied, 1 - "100% increase or decrease" -->
+                <Target_Damage_Increase_Percent>0.5</Target_Damage_Increase_Percent>
+                <Stacking_Category>0</Stacking_Category>
+            </Concentrate_Fire_Attack_Ability>
+
+            <Combat_Bonus_Ability Name="Admiral_L3_Bonus">
+                <Activation_Style>Space_Automatic</Activation_Style>
+                <Unit_Strength_Category>SpaceUnit</Unit_Strength_Category>
+                <Applicable_Unit_Categories>SpaceUnit</Applicable_Unit_Categories>
+                <Health_Bonus_Percentage>0.15</Health_Bonus_Percentage>
+                <Damage_Bonus_Percentage>0.15</Damage_Bonus_Percentage>
+                <Energy_Pool_Bonus_Percentage>0.15</Energy_Pool_Bonus_Percentage>
+                <Shield_Bonus_Percentage>0.15</Shield_Bonus_Percentage>
+                <Defense_Bonus_Percentage>0.15</Defense_Bonus_Percentage>
+                <Movement_Speed_Bonus_Percentage>0.15</Movement_Speed_Bonus_Percentage>
+                <Stacking_Category>0</Stacking_Category>
+            </Combat_Bonus_Ability>
+
+            <Combat_Bonus_Ability Name="Endor_Medium_Difficulty_Buff">
+                <Activation_Style>Space_Automatic</Activation_Style>
+                <Unit_Strength_Category>SpaceUnit</Unit_Strength_Category>
+                <Applicable_Unit_Categories>SpaceUnit</Applicable_Unit_Categories>
+                <Health_Bonus_Percentage>0.25</Health_Bonus_Percentage>
+                <Damage_Bonus_Percentage>0.25</Damage_Bonus_Percentage>
+                <Energy_Pool_Bonus_Percentage>0.25</Energy_Pool_Bonus_Percentage>
+                <Shield_Bonus_Percentage>0.25</Shield_Bonus_Percentage>
+                <Defense_Bonus_Percentage>0.25</Defense_Bonus_Percentage>
+                <Stacking_Category>100</Stacking_Category>
+                <Initially_Enabled>No</Initially_Enabled>
+            </Combat_Bonus_Ability>
+
+            <Combat_Bonus_Ability Name="Endor_Hard_Difficulty_Buff">
+                <Activation_Style>Space_Automatic</Activation_Style>
+                <Unit_Strength_Category>SpaceUnit</Unit_Strength_Category>
+                <Applicable_Unit_Categories>SpaceUnit</Applicable_Unit_Categories>
+                <Health_Bonus_Percentage>0.15</Health_Bonus_Percentage>
+                <Damage_Bonus_Percentage>0.15</Damage_Bonus_Percentage>
+                <Energy_Pool_Bonus_Percentage>0.15</Energy_Pool_Bonus_Percentage>
+                <Shield_Bonus_Percentage>0.15</Shield_Bonus_Percentage>
+                <Defense_Bonus_Percentage>0.15</Defense_Bonus_Percentage>
+                <Stacking_Category>101</Stacking_Category>
+                <Initially_Enabled>No</Initially_Enabled>
+            </Combat_Bonus_Ability>
+
+            <Reduce_Production_Price_Ability Name="Akbar_Reduce_Production_Price">
+                <Unit_Strength_Category/>
+                <Applicable_Unit_Categories>Capital</Applicable_Unit_Categories>
+                <Applicable_Unit_Types/>
+                <Price_Reduction_Percentage>0.1</Price_Reduction_Percentage>
+                <Stacking_Category>2</Stacking_Category>
+            </Reduce_Production_Price_Ability>
+
+            <Reduce_Production_Price_Ability Name="Akbar_Reduce_Bwing_Production_Price">
+                <Unit_Strength_Category/>
+                <Applicable_Unit_Categories/>
+                <Applicable_Unit_Types>R_B_Wing_S</Applicable_Unit_Types>
+                <Price_Reduction_Percentage>0.5</Price_Reduction_Percentage>
+                <Stacking_Category>2</Stacking_Category>
+            </Reduce_Production_Price_Ability>
+
+            <Force_Healing_Ability Name="Repair_Dreadnought_Medium">
+                <Activation_Style>Space_Automatic</Activation_Style>
+                <Heal_Range>0.0</Heal_Range>
+                <Heal_Percent>0.0075</Heal_Percent>
+                <Heal_Amount>0.0</Heal_Amount>
+                <Heal_Interval_In_Secs>12.0</Heal_Interval_In_Secs>
+                <Single_Target_Heal>No</Single_Target_Heal>
+                <Applicable_Unit_Categories/>
+                <Applicable_Unit_Types/>
+                <SFXEvent_Target_Affected/>
+                <Owner_Particle_Bone_Name>ROOT</Owner_Particle_Bone_Name>
+                <Owner_Light_Effect_Type/>
+                <Owner_Light_Effect_Color/>
+                <Owner_Light_Effect_Color2/>
+                <Owner_Light_Effect_Duration/>
+                <Owner_Light_Effect_Pulse_Count/>
+            </Force_Healing_Ability>
+        </Abilities>
+    </UniqueUnit>
+
+    <!-- Used for Zaarin Story -->
+    <SpaceUnit Name="Warlord_Zaarin">
+        <Variant_Of_Existing_Type>T_Imperial_Star_Destroyer_1</Variant_Of_Existing_Type>
+        <Affiliation>Empire</Affiliation>
+        <HardPoints>
+            HP_ISD2_Weapon_01,
+            HP_ISD2_Weapon_02,
+            HP_ISD2_Weapon_03,
+            HP_ISD2_Weapon_04,
+            <!--            HP_ISD2_Weapon_05,-->
+            <!--            HP_ISD2_Weapon_06,-->
+            HP_ISD2_Weapon_07,
+            HP_ISD2_Weapon_08,
+            HP_ISD2_Weapon_09,
+            HP_ISD2_Weapon_10,
+            HP_ISD2_Weapon_11,
+            HP_ISD2_Weapon_12,
+            HP_ISD1_Weapon_Turret_01,
+            HP_ISD1_Weapon_Turret_02,
+            HP_ISD1_Weapon_Turret_03,
+            HP_ISD1_Weapon_Turret_04,
+            HP_ISD1_Weapon_Turret_05,
+            HP_ISD1_Weapon_Turret_06,
+            HP_ISD1_Weapon_Turret_07,
+            HP_ISD1_Weapon_Turret_08,
+            HP_ISD_Triple_Turret_01,
+            HP_ISD_Triple_Turret_02,
+            HP_ISD_Triple_Turret_03,
+            HP_ISD_Triple_Turret_04,
+            HP_ISD_Triple_Turret_05,
+            HP_ISD_Triple_Turret_06,
+            HP_ISD_Triple_Turret_07,
+            <!--            HP_ISD_Triple_Turret_08,-->
+            <!--            HP_ISD_Triple_Turret_09,-->
+            HP_ISD_Side_Turret_01,
+            HP_ISD_Side_Turret_02,
+            HP_ISD1_Shields_01,
+            HP_ISD1_Shields_02,
+            HP_ISD1_Engines_01,
+            HP_ISD1_Engines_02,
+            HP_ISD1_Engines_03,
+            HP_ISD1_Tractor_Beam,
+			HP_ISD1_Fighter_Bay,
+            DUMMY_FACING_ISD,
+            HP_Tector_Parts,
+            HP_ISD1_Parts,
+			HP_ISD_12T_SS,
+            HP_Tector_Hull_Dummy,
+            HP_Tector_Hull,
+        </HardPoints>
+
+        <Starting_Spawned_Units_Tech_0>E_TIE_Exp_M1_S, 1</Starting_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>E_TIE_Exp_M2_S, 1</Starting_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>E_TIE_Exp_M3_S, 1</Starting_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>E_TIE_Exp_M4_S, 1</Starting_Spawned_Units_Tech_0>
+        <Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
+        <Reserve_Spawned_Units_Tech_0>E_TIE_Exp_M1_S, 1</Reserve_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>E_TIE_Exp_M2_S, 1</Reserve_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>E_TIE_Exp_M3_S, 1</Reserve_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>E_TIE_Exp_M4_S, 1</Reserve_Spawned_Units_Tech_0>
+        <Is_Named_Hero>Yes</Is_Named_Hero>
+        <Text_ID>TEXT_AOTR_WARLORD_ZAARIN_UNIT_ID</Text_ID>
+        <Encyclopedia_Text>
+			AOTR_COMMANDS_GLORY
+			AOTR_TEXT_EMPTY
+			AOTR_SPACE_CLASS_CAPITAL
+            AOTR_SPACE_ROLE_BATTLESHIP
+            AOTR_MANUFACTURER_KDY
+            AOTR_TEXT_EMPTY
+            AOTR_WARLORD_ZAARIN_ENC
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_ANTITURBO_SLOW_12000
+            AOTR_SPACE_HULL_HEAVY_22000
+            AOTR_SPACE_MOVEMENT_LOW_ACC_VLOW_TURN_225
+            AOTR_SPACE_SENSOR_5000
+            AOTR_SPACE_RANGE_4000_3250
+            AOTR_SPACE_WEAPONS_TECTOR
+			AOTR_COMPLEMENT_ZAARIN
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_POWER_TO_WEAPONS_TRACTOR_BEAM
+            AOTR_SPACE_CAPABILITIES_BOMBARDMENT
+            AOTR_TEXT_EMPTY
+            AOTR_TECH_LEVEL1
+        </Encyclopedia_Text>
+        <Encyclopedia_Unit_Class> AOTR_SPACE_CLASS_WARLORD </Encyclopedia_Unit_Class>
+        <Icon_Name>ZAARIN.TGA</Icon_Name>
+        <Tech_Level>99</Tech_Level>
+        <Build_Initially_Locked>Yes</Build_Initially_Locked>
+        <Tactical_Build_Cost_Multiplayer>13000</Tactical_Build_Cost_Multiplayer>
+        <Tactical_Build_Time_Seconds>86</Tactical_Build_Time_Seconds>
+        <Tactical_Build_Prerequisites/>
+        <Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+    </SpaceUnit>
+    <SpaceUnit Name="Captain_Coran">
+        <Variant_Of_Existing_Type>T_Victory_Star_Destroyer_2</Variant_Of_Existing_Type>
+        <Affiliation>Empire</Affiliation>
+        <Starting_Spawned_Units_Tech_0>E_TIE_Exp_M1_S, 1</Starting_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>E_TIE_Exp_M3_S, 1</Starting_Spawned_Units_Tech_0>
+        <Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
+        <Reserve_Spawned_Units_Tech_0>E_TIE_Exp_M1_S, 1</Reserve_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>E_TIE_Exp_M3_S, 1</Reserve_Spawned_Units_Tech_0>
+        <Is_Named_Hero>Yes</Is_Named_Hero>
+        <Text_ID>TEXT_AOTR_WARLORD_CORAN_UNIT_ID</Text_ID>
+        <Encyclopedia_Text>
+			AOTR_COMMANDS_NEMESIS
+			AOTR_COMMANDER_CRUISER_L1_TOOL
+			AOTR_TEXT_EMPTY
+			AOTR_SPACE_ROLE_SHIP_OF_THE_LINE
+            AOTR_SPACE_CLASS_CRUISER
+            AOTR_SPACE_ROLE_ION_BOAT
+            AOTR_MANUFACTURER_RENDILI
+            AOTR_TEXT_EMPTY
+            AOTR_WARLORD_CORAN_ENC
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_ANTIMEDIUM_SLOW_10000
+            AOTR_SPACE_HULL_HEAVY_14000
+            AOTR_SPACE_MOVEMENT_REG_ACC_LOW_TURN_200
+            AOTR_SPACE_SENSOR_3500
+            AOTR_SPACE_RANGE_3250_3250
+            AOTR_SPACE_WEAPONS_VSD2
+            AOTR_COMPLEMENT_WARLORD_CORAN
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_POWER_TO_WEAPONS_TRACTOR_BEAM
+            AOTR_SPACE_CAPABILITIES_BOMBARDMENT
+        </Encyclopedia_Text>
+        <Encyclopedia_Unit_Class> AOTR_SPACE_CLASS_WARLORD </Encyclopedia_Unit_Class>
+        <Icon_Name>CORAN.TGA</Icon_Name>
+        <Tech_Level>99</Tech_Level>
+        <Build_Initially_Locked>Yes</Build_Initially_Locked>
+        <Tactical_Build_Cost_Multiplayer>13000</Tactical_Build_Cost_Multiplayer>
+        <Tactical_Build_Time_Seconds>86</Tactical_Build_Time_Seconds>
+        <Tactical_Build_Prerequisites/>
+        <Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+
+        <Abilities SubObjectList="Yes">
+            <Tractor_Beam_Attack_Ability Name="Frigate_Tractor_Beam">
+                <Activation_Style>User_Input</Activation_Style>
+                <Applicable_Unit_Categories>Transport | Corvette | Frigate | Gunship</Applicable_Unit_Categories>
+                <Applicable_Unit_Types>Millennium_Falcon, IG-2000, Slave_I, Houndstooth, Ravens_Claw, R_Dornean_Gunship,
+                     U_CROC_Gozanti_Cruiser</Applicable_Unit_Types>
+                <Activation_Min_Range>0</Activation_Min_Range>
+                <Activation_Max_Range>1500</Activation_Max_Range>
+                <!-- Modifiers. If 0 - no modifier is applied, 1 - "100% increase or decrease" -->
+                <Target_Speed_Decrease_Percent>0.45</Target_Speed_Decrease_Percent>
+                <Stacking_Category>2</Stacking_Category>
+            </Tractor_Beam_Attack_Ability>
+            <Combat_Bonus_Ability Name="Commander_Cruiser_L1_Bonus">
+                <Activation_Style>Space_Automatic</Activation_Style>
+                <Unit_Strength_Category>Cruiser</Unit_Strength_Category>
+                <Applicable_Unit_Categories>Cruiser</Applicable_Unit_Categories>
+                <Applicable_Unit_Types />
+                <Health_Bonus_Percentage>0.1</Health_Bonus_Percentage>
+                <Damage_Bonus_Percentage>0.1</Damage_Bonus_Percentage>
+                <Energy_Pool_Bonus_Percentage>0.1</Energy_Pool_Bonus_Percentage>
+                <Shield_Bonus_Percentage>0.1</Shield_Bonus_Percentage>
+                <Defense_Bonus_Percentage>0.1</Defense_Bonus_Percentage>
+                <Movement_Speed_Bonus_Percentage>0.1</Movement_Speed_Bonus_Percentage>
+                <Stacking_Category>1</Stacking_Category>
+            </Combat_Bonus_Ability>
+            <Force_Healing_Ability Name="E_Mineral_Extractor_Self_Repair">
+                <Activation_Style>Space_Automatic</Activation_Style>
+                <Heal_Range>0.0</Heal_Range>
+                <Heal_Percent>0.01</Heal_Percent>
+                <Heal_Amount>0.0</Heal_Amount>
+                <Heal_Interval_In_Secs>4.5</Heal_Interval_In_Secs>
+                <Single_Target_Heal>No</Single_Target_Heal>
+                <Applicable_Unit_Categories />
+                <Applicable_Unit_Types />
+                <SFXEvent_Target_Affected />
+                <Owner_Particle_Bone_Name>ROOT</Owner_Particle_Bone_Name>
+                <Owner_Light_Effect_Type />
+                <Owner_Light_Effect_Color />
+                <Owner_Light_Effect_Color2 />
+                <Owner_Light_Effect_Duration />
+                <Owner_Light_Effect_Pulse_Count />
+            </Force_Healing_Ability>
+        </Abilities>
+
+    </SpaceUnit>
+
+</HeroUnits>

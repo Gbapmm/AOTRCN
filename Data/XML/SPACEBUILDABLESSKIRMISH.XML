@@ -1,0 +1,2333 @@
+<?xml version="1.0"?>
+<!-- Mit XMLSpy v2007 sp2 (http://www.altova.com) von Heiko (Lu Inc) bearbeitet -->
+<SpaceBuildables>
+	<!--
+		ATTENTION DESIGNERS: Use this laser pad ONLY on maps unless you
+		are making something specific to a scripted mission.
+	-->
+	<SpaceBuildable Name="Defense_Satellite_Laser_Pad">
+		<Behavior> SPACE_OBSTACLE, TACTICAL_BUILD_OBJECTS, REVEAL, HIDE_WHEN_FOGGED, CAPTURE_POINT </Behavior>
+		<Tactical_Buildable_Objects_Multiplayer> 
+			Empire, 
+				UC_Empire_Defense_Satellite_Laser,
+				UC_Empire_Defense_Satellite_TL,
+				UC_Empire_Defense_Satellite_Missile,
+				<!-- UC_Empire_Defense_Satellite_Repair, -->
+				<!-- UC_Empire_Defense_Satellite_XQ, -->
+				<!-- UC_Empire_Defense_Satellite_Tibana, -->
+				<!-- UC_Empire_Defense_Satellite_XQ_Armored, -->
+			Rebel,
+				UC_Rebel_Defense_Satellite_Laser,
+				UC_Rebel_Defense_Satellite_TL,
+				UC_Rebel_Defense_Satellite_ION,
+				<!-- UC_Rebel_Defense_Satellite_Repair, -->
+				<!-- UC_Rebel_Defense_Satellite_XQ, -->
+				<!-- UC_Rebel_Defense_Satellite_Tibana, -->
+				<!-- UC_Rebel_Defense_Satellite_XQ_Armored, -->
+			Underworld,
+				UC_Underworld_Defense_Satellite_Laser,
+				UC_Underworld_Defense_Satellite_TL,
+				UC_Underworld_Defense_Satellite_MassD,
+				<!-- UC_Underworld_Defense_Satellite_Sensor -->
+				<!-- UC_Underworld_Defense_Satellite_XQ, -->
+				<!-- UC_Underworld_Defense_Satellite_Tibana, -->
+				<!-- UC_Underworld_Defense_Satellite_XQ_Armored -->
+		</Tactical_Buildable_Objects_Multiplayer>
+		<Tactical_Buildable_Objects_Campaign> 
+			Empire,
+				UC_Empire_Defense_Satellite_Laser,
+				UC_Empire_Defense_Satellite_TL,
+				UC_Empire_Defense_Satellite_Missile,
+			Rebel,
+				UC_Rebel_Defense_Satellite_Laser,
+				UC_Rebel_Defense_Satellite_TL,
+				UC_Rebel_Defense_Satellite_ION,
+			Underworld,
+				UC_Underworld_Defense_Satellite_Laser,
+				UC_Underworld_Defense_Satellite_TL,
+				UC_Underworld_Defense_Satellite_MassD,
+            CSA,
+                UC_CSA_Defense_Satellite_Laser,
+                UC_CSA_Defense_Satellite_TL,
+                UC_Empire_Defense_Satellite_Missile,
+            Hapans,
+                UC_Hapans_Defense_Satellite_Laser,
+                UC_Hapans_Defense_Satellite_TL,
+                UC_Rebel_Defense_Satellite_ION,
+            Hutts,
+                UC_Empire_Defense_Satellite_Laser,
+                UC_Empire_Defense_Satellite_TL,
+                UC_Underworld_Defense_Satellite_MassD,
+            Pirates,
+                UC_Empire_Defense_Satellite_Laser,
+                UC_Empire_Defense_Satellite_TL,
+                UC_Empire_Defense_Satellite_Missile,
+			Independent,
+				UC_Empire_Defense_Satellite_Laser,
+				UC_Empire_Defense_Satellite_TL,
+				UC_Empire_Defense_Satellite_Missile,
+            Hostile,
+                UC_Empire_Defense_Satellite_Laser,
+                UC_Empire_Defense_Satellite_TL,
+                UC_Empire_Defense_Satellite_Missile,
+		</Tactical_Buildable_Objects_Campaign>
+		<Text_ID> TEXT_ORBITAL_DEFENSE_SATELLITE </Text_ID>
+		<!--		OLD Satellite Buildpad model-->
+		<!--		<Space_Model_Name>NV_LDS_pad.ALO</Space_Model_Name> -->
+		<Space_Model_Name>Turret_Space_Buildpad.ALO</Space_Model_Name>
+		<Icon_Name>i_button_lds.tga</Icon_Name>
+		<GUI_Row> 0 </GUI_Row>
+		<Is_Dummy>Yes</Is_Dummy>
+		<Select_Box_Scale>330</Select_Box_Scale>
+		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
+		<Affiliation>Neutral, Rebel, Empire, Underworld, Hutts, Hapans, CSA, Pirates, Independent, Hostile</Affiliation>
+		<Size_Value>30</Size_Value>
+		<Tactical_Health>1200</Tactical_Health>
+		<Space_FOW_Reveal_Range>500.0</Space_FOW_Reveal_Range>
+		<GUI_Model_Name>Turret_Space_Buildpad.ALO</GUI_Model_Name>
+		<GUI_Distance>1000</GUI_Distance>
+		<GUI_Offset>0 0 0</GUI_Offset>
+		<GUI_Velocity>45</GUI_Velocity>
+		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
+		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
+		<Death_SFXEvent_Start_Die>Unit_Generic_Building_Death_SFX</Death_SFXEvent_Start_Die>
+		<CategoryMask> SpaceStructure </CategoryMask>
+		<Armor_Type> Armor_Space_Medium </Armor_Type>
+		<GUI_Bracket_Size>2</GUI_Bracket_Size>
+		<Capture_Point_Radius>350</Capture_Point_Radius>
+		<Influences_Capture_Point>False</Influences_Capture_Point>
+		<Capture_Point_Transition_Time_Seconds>8.0</Capture_Point_Transition_Time_Seconds>
+		<Visible_To_Enemies_When_Empty>True</Visible_To_Enemies_When_Empty>
+		<Hides_When_Built_On>True</Hides_When_Built_On>
+		<Destroy_When_Child_Dies>True</Destroy_When_Child_Dies>
+		<Loop_Idle_Anim_00> No </Loop_Idle_Anim_00>
+		<Collidable_By_Projectile_Living> No </Collidable_By_Projectile_Living>
+		<Is_Visible_On_Radar>True</Is_Visible_On_Radar>
+        <Radar_Icon_Size>0.04  0.04</Radar_Icon_Size>
+		<Select_Box_Scale> 50 </Select_Box_Scale>
+		<Scale_Factor> 1.0 </Scale_Factor>
+		<Victory_Relevant> No </Victory_Relevant>
+		<Custom_Soft_Footprint_Radius> 100 </Custom_Soft_Footprint_Radius>
+		<Space_Obstacle_Offset> 0 0 0 </Space_Obstacle_Offset>
+		<Space_Layer> StaticObject </Space_Layer>
+		<Has_Space_Evaluator>True</Has_Space_Evaluator>
+		<Tactical_Respawn_Time_In_Secs>45</Tactical_Respawn_Time_In_Secs>
+		<Encyclopedia_Text>
+            AOTR_SPACE_CLASS_STRUCTURE
+            AOTR_SPACE_ROLE_TURRET
+            AOTR_TEXT_EMPTY
+            MP_TEXT_ENCYCLOPEDIA_DEFENSE_SAT_PAD_EMPTY_00
+			AOTR_TEXT_EMPTY
+			AOTR_SPACE_HULL_LIGHT_1200
+			AOTR_SPACE_SENSOR_500
+			AOTR_TEXT_EMPTY
+			TEXT_TOOLTIP_CAPTUREABLE_STRUCTURE_SPACE
+        </Encyclopedia_Text>
+		<MP_Encyclopedia_Text> MP_TEXT_ENCYCLOPEDIA_DEFENSE_SAT_PAD_EMPTY_00 TEXT_TOOLTIP_UNIT_CAPTUREABLE_STRUCTURE </MP_Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
+		<Last_State_Visible_Under_FOW> True </Last_State_Visible_Under_FOW>
+		<Initial_State_Visible_Under_FOW>False</Initial_State_Visible_Under_FOW>
+		<Victory_Relevant>No</Victory_Relevant>
+		<Property_Flags>NotOpportunityTarget | Turret</Property_Flags>
+		<Lua_Script>ObjectScript_DefenseSatellite</Lua_Script>
+	</SpaceBuildable>
+	<SpaceBuildable Name="Defense_Satellite_Missile_Pad">
+		<Variant_Of_Existing_Type>Defense_Satellite_Laser_Pad</Variant_Of_Existing_Type>
+		<Tactical_Buildable_Objects_Multiplayer>
+			Empire,
+				UC_Empire_Defense_Satellite_Missile,
+			Rebel,
+				UC_Rebel_Defense_Satellite_Missile,
+		</Tactical_Buildable_Objects_Multiplayer>
+		<Space_Model_Name>NV_LDS_Pad.ALO</Space_Model_Name>
+		<Encyclopedia_Text> MP_TEXT_ENCYCLOPEDIA_DEFENSE_SAT_MISSILE_00 </Encyclopedia_Text>
+		<MP_Encyclopedia_Text> MP_TEXT_ENCYCLOPEDIA_DEFENSE_SAT_MISSILE_00 </MP_Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
+		<Victory_Relevant>No</Victory_Relevant>
+	</SpaceBuildable>
+
+	<SpaceBuildable Name="Rebel_Defense_Satellite_Laser_Pad">
+		<Variant_Of_Existing_Type>Defense_Satellite_Laser_Pad</Variant_Of_Existing_Type>
+		<Tactical_Buildable_Objects_Multiplayer> 
+			Rebel,
+				UC_Rebel_Defense_Satellite_Laser,
+		</Tactical_Buildable_Objects_Multiplayer>
+		<Tactical_Buildable_Objects_Campaign> 
+			Rebel,
+				UC_Rebel_Defense_Satellite_Laser,
+		</Tactical_Buildable_Objects_Campaign>
+		<Victory_Relevant>No</Victory_Relevant>
+        <Tactical_Respawn_Time_In_Secs>-1</Tactical_Respawn_Time_In_Secs>
+        <Lua_Script>ObjectScript_Deployable_Turret</Lua_Script>
+		<Death_Explosions>Fighter_Explosion_Space</Death_Explosions>
+	</SpaceBuildable>
+	<!--  ***************************************** -->
+	<!--  ***** UC VERSIONS OF ALL SATELLITES ***** -->
+	<!--  ***************************************** -->
+	<SpaceBuildable Name="UC_Empire_Defense_Satellite_Laser">
+		<Text_ID>TEXT_ORBITAL_DEFENSE_SATELLITE_LASER</Text_ID>
+		<Encyclopedia_Text>
+			AOTR_SPACE_CLASS_STRUCTURE
+			AOTR_SPACE_ROLE_TURRET
+			AOTR_TEXT_EMPTY
+			MP_TEXT_ENCYCLOPEDIA_DEFENSE_SAT_PAD_EMPTY_00
+			AOTR_TEXT_EMPTY
+			AOTR_SPACE_HULL_LIGHT_1500
+			AOTR_SPACE_SENSOR_500
+		</Encyclopedia_Text>
+		<MP_Encyclopedia_Text>
+			AOTR_SPACE_CLASS_STRUCTURE
+			AOTR_SPACE_ROLE_TURRET
+			AOTR_TEXT_EMPTY
+			MP_TEXT_ENCYCLOPEDIA_DEFENSE_SAT_PAD_EMPTY_00
+			AOTR_TEXT_EMPTY
+			AOTR_SPACE_HULL_LIGHT_1500
+			AOTR_SPACE_SENSOR_500
+		</MP_Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
+		<Behavior>SPACE_OBSTACLE, TACTICAL_UNDER_CONSTRUCTION, SELECTABLE, REVEAL, HIDE_WHEN_FOGGED</Behavior>
+		<Tactical_Buildable_Constructed> Empire_Defense_Satellite_Laser </Tactical_Buildable_Constructed>
+		<Tactical_Build_Cost_Multiplayer> 300 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Campaign>300</Tactical_Build_Cost_Campaign>
+		<Tactical_Build_Time_Seconds> 25 </Tactical_Build_Time_Seconds>
+		<Tactical_Build_Start_Lower_Z> 0.0 </Tactical_Build_Start_Lower_Z>
+		<Victory_Relevant>No</Victory_Relevant>
+		<GUI_Row> 0 </GUI_Row>
+		<Is_Dummy>Yes</Is_Dummy>
+		<Space_Model_Name>Turret_Space_QL_UC.ALO</Space_Model_Name>
+		<Icon_Name>I_BUTTON_E_DEFENSE_SATELLITE_LASER.TGA</Icon_Name>
+		<Select_Box_Scale>330</Select_Box_Scale>
+		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
+		<Affiliation>Empire, Pirates, Hostile, Hutts, Independent</Affiliation>
+		<Size_Value>30</Size_Value>
+		<Tactical_Health>1200</Tactical_Health>
+		<AI_Combat_Power>1700</AI_Combat_Power>
+		<Space_FOW_Reveal_Range>500.0</Space_FOW_Reveal_Range>
+		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+		<Death_Explosions>Small_Explosion_Space</Death_Explosions>
+		<SFXEvent_Fire>Unit_A_Wing_Fire</SFXEvent_Fire>
+		<GUI_Model_Name>NV_LDS_build.ALO</GUI_Model_Name>
+		<GUI_Distance>1000</GUI_Distance>
+		<GUI_Offset>0 0 0</GUI_Offset>
+		<GUI_Velocity>45</GUI_Velocity>
+		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
+		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
+		<SFXEvent_Build_Started>EHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>EHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>EHD_Construction_Complete</SFXEvent_Build_Complete>
+		<Death_SFXEvent_Start_Die>Unit_Generic_Building_Death_SFX</Death_SFXEvent_Start_Die>
+		<CategoryMask> SpaceStructure </CategoryMask>
+		<Property_Flags>Turret</Property_Flags>
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+        <Radar_Icon_Size>0.04  0.04</Radar_Icon_Size>
+		<Armor_Type> Armor_Space_Light</Armor_Type>
+		<GUI_Bracket_Size>2</GUI_Bracket_Size>
+		<Custom_Soft_Footprint_Radius> 100 </Custom_Soft_Footprint_Radius>
+		<Space_Obstacle_Offset> 0 0 0 </Space_Obstacle_Offset>
+		<Space_Layer> StaticObject </Space_Layer>
+		<Has_Space_Evaluator>True</Has_Space_Evaluator>
+		<Last_State_Visible_Under_FOW> True </Last_State_Visible_Under_FOW>
+		<Initial_State_Visible_Under_FOW>False</Initial_State_Visible_Under_FOW>
+		<Influences_Capture_Point> False </Influences_Capture_Point>
+		<Victory_Relevant>No</Victory_Relevant>
+
+		<Override_Bounty_SP>25</Override_Bounty_SP>
+		<Override_Bounty_MP>25</Override_Bounty_MP>
+	</SpaceBuildable>
+	<SpaceBuildable Name="UC_Rebel_Defense_Satellite_Laser">
+		<Variant_Of_Existing_Type>UC_Empire_Defense_Satellite_Laser</Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Rebel_Defense_Satellite_Laser </Tactical_Buildable_Constructed>
+		<Affiliation>Rebel</Affiliation>
+		<SFXEvent_Build_Started>RHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>RHD_Construction_Complete</SFXEvent_Build_Complete>
+	</SpaceBuildable>
+	<SpaceBuildable Name="UC_Underworld_Defense_Satellite_Laser">
+		<Variant_Of_Existing_Type>UC_Empire_Defense_Satellite_Laser</Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Underworld_Defense_Satellite_Laser </Tactical_Buildable_Constructed>
+		<Affiliation>Underworld</Affiliation>
+		<SFXEvent_Build_Started>UHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>UHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>UHD_Construction_Complete</SFXEvent_Build_Complete>
+	</SpaceBuildable>
+	<SpaceBuildable Name="UC_CSA_Defense_Satellite_Laser">
+		<Variant_Of_Existing_Type>UC_Empire_Defense_Satellite_Laser</Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> CSA_Defense_Satellite_Laser </Tactical_Buildable_Constructed>
+		<Affiliation>CSA</Affiliation>
+		<SFXEvent_Build_Started>EHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>EHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>EHD_Construction_Complete</SFXEvent_Build_Complete>
+	</SpaceBuildable>
+	<SpaceBuildable Name="UC_Hapans_Defense_Satellite_Laser">
+		<Variant_Of_Existing_Type>UC_Empire_Defense_Satellite_Laser</Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Hapans_Defense_Satellite_Laser </Tactical_Buildable_Constructed>
+		<Affiliation>Hapans</Affiliation>
+		<SFXEvent_Build_Started>RHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>RHD_Construction_Complete</SFXEvent_Build_Complete>
+	</SpaceBuildable>
+
+	<SpaceBuildable Name="UC_Empire_Defense_Satellite_TL">
+		<Variant_Of_Existing_Type>UC_Empire_Defense_Satellite_Laser</Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Empire_Defense_Satellite_TL </Tactical_Buildable_Constructed>
+		<Tactical_Build_Cost_Multiplayer> 400 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Campaign>400</Tactical_Build_Cost_Campaign>
+		<Tactical_Build_Time_Seconds> 25 </Tactical_Build_Time_Seconds>
+		<Text_ID>TEXT_ORBITAL_DEFENSE_SATELLITE_TURBOLASER</Text_ID>
+		<Space_Model_Name>Turret_Space_TL_UC.ALO</Space_Model_Name>
+		<Icon_Name>I_BUTTON_E_DEFENSE_SATELLITE_TL.TGA</Icon_Name>
+        <Affiliation>Empire, Pirates, Hostile, Hutts, Independent</Affiliation>
+		<SFXEvent_Build_Started>EHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>EHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>EHD_Construction_Complete</SFXEvent_Build_Complete>
+	</SpaceBuildable>
+	<SpaceBuildable Name="UC_Rebel_Defense_Satellite_TL">
+		<Variant_Of_Existing_Type>UC_Empire_Defense_Satellite_TL</Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Rebel_Defense_Satellite_TL </Tactical_Buildable_Constructed>
+		<Affiliation>Rebel</Affiliation>
+		<SFXEvent_Build_Started>RHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>RHD_Construction_Complete</SFXEvent_Build_Complete>
+	</SpaceBuildable>
+	<SpaceBuildable Name="UC_Underworld_Defense_Satellite_TL">
+		<Variant_Of_Existing_Type>UC_Empire_Defense_Satellite_TL</Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Underworld_Defense_Satellite_TL </Tactical_Buildable_Constructed>
+		<Affiliation>Underworld, Hutts</Affiliation>
+		<SFXEvent_Build_Started>UHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>UHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>UHD_Construction_Complete</SFXEvent_Build_Complete>
+	</SpaceBuildable>
+	<SpaceBuildable Name="UC_CSA_Defense_Satellite_TL">
+		<Variant_Of_Existing_Type>UC_Empire_Defense_Satellite_TL</Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> CSA_Defense_Satellite_TL </Tactical_Buildable_Constructed>
+		<Affiliation>CSA</Affiliation>
+		<SFXEvent_Build_Started>UHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>UHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>UHD_Construction_Complete</SFXEvent_Build_Complete>
+	</SpaceBuildable>
+	<SpaceBuildable Name="UC_Hapans_Defense_Satellite_TL">
+		<Variant_Of_Existing_Type>UC_Empire_Defense_Satellite_TL</Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Hapans_Defense_Satellite_TL </Tactical_Buildable_Constructed>
+		<Affiliation>Hapans</Affiliation>
+		<SFXEvent_Build_Started>UHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>UHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>UHD_Construction_Complete</SFXEvent_Build_Complete>
+	</SpaceBuildable>
+
+	<SpaceBuildable Name="UC_Rebel_Defense_Satellite_ION">
+		<Variant_Of_Existing_Type>UC_Empire_Defense_Satellite_Laser</Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Rebel_Defense_Satellite_ION </Tactical_Buildable_Constructed>
+		<Tactical_Build_Cost_Multiplayer> 750 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Campaign>750</Tactical_Build_Cost_Campaign>
+		<Tactical_Build_Time_Seconds> 25 </Tactical_Build_Time_Seconds>
+		<Affiliation>Rebel, Hapans</Affiliation>
+		<Space_Model_Name>Turret_Space_Ion_UC.ALO</Space_Model_Name>
+		<Icon_Name>I_BUTTON_R_DEFENSE_SATELLITE_ION.TGA</Icon_Name>
+		<Text_ID>TEXT_ORBITAL_DEFENSE_SATELLITE_ION</Text_ID>
+		<SFXEvent_Build_Started>RHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>RHD_Construction_Complete</SFXEvent_Build_Complete>
+	</SpaceBuildable>
+	<SpaceBuildable Name="UC_Underworld_Defense_Satellite_MassD">
+		<Variant_Of_Existing_Type>UC_Empire_Defense_Satellite_Laser</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_ORBITAL_DEFENSE_SATELLITE_MASSDRIVER</Text_ID>
+		<Space_Model_Name>Turret_Space_Massdriver_UC.ALO</Space_Model_Name>
+		<Icon_Name>I_BUTTON_U_DEFENSE_SATELLITE_MASSD.TGA</Icon_Name>
+		<Tactical_Buildable_Constructed> Underworld_Defense_Satellite_MassD </Tactical_Buildable_Constructed>
+		<Tactical_Build_Cost_Multiplayer> 750 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Campaign>750</Tactical_Build_Cost_Campaign>
+		<Tactical_Build_Time_Seconds> 25 </Tactical_Build_Time_Seconds>
+		<Affiliation>Underworld, Hutts</Affiliation>
+		<SFXEvent_Build_Started>UHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>UHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>UHD_Construction_Complete</SFXEvent_Build_Complete>
+	</SpaceBuildable>
+	<SpaceBuildable Name="UC_Empire_Defense_Satellite_Missile">
+		<Variant_Of_Existing_Type>UC_Empire_Defense_Satellite_Laser</Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Empire_Defense_Satellite_Missile </Tactical_Buildable_Constructed>
+		<Tactical_Build_Cost_Multiplayer> 750 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Campaign>750</Tactical_Build_Cost_Campaign>
+		<Tactical_Build_Time_Seconds> 25 </Tactical_Build_Time_Seconds>
+		<Text_ID>TEXT_ORBITAL_DEFENSE_SATELLITE_MISSILE</Text_ID>
+		<Space_Model_Name>Turret_Space_Missile_UC.ALO</Space_Model_Name>
+		<Icon_Name>I_BUTTON_E_DEFENSE_SATELLITE_MISSILE.TGA</Icon_Name>
+        <Affiliation>Empire, CSA, Pirates, Hostile, Independent</Affiliation>
+		<SFXEvent_Build_Started>EHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>EHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>EHD_Construction_Complete</SFXEvent_Build_Complete>
+	</SpaceBuildable>
+	<SpaceBuildable Name="UC_Rebel_Defense_Satellite_Missile">
+		<Variant_Of_Existing_Type>UC_Empire_Defense_Satellite_Missile</Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Rebel_Defense_Satellite_Missile </Tactical_Buildable_Constructed>
+		<Affiliation>Rebel</Affiliation>
+		<SFXEvent_Build_Started>RHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>RHD_Construction_Complete</SFXEvent_Build_Complete>
+	</SpaceBuildable>
+	<SpaceBuildable Name="UC_Underworld_Defense_Satellite_Missile">
+		<Variant_Of_Existing_Type>UC_Empire_Defense_Satellite_Missile</Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Underworld_Defense_Satellite_Missile </Tactical_Buildable_Constructed>
+		<Affiliation>Underworld</Affiliation>
+		<SFXEvent_Build_Started>UHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>UHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>UHD_Construction_Complete</SFXEvent_Build_Complete>
+	</SpaceBuildable>
+
+	<SpaceBuildable Name="UC_Underworld_Defense_Satellite_Sensor">
+		<Text_ID>TEXT_STRUCTURE_SENSOR_SCRAMBLER</Text_ID>
+		<Encyclopedia_Text>TEXT_TOOLTIP_SENSOR_SCRAMBLER</Encyclopedia_Text>
+		<MP_Encyclopedia_Text>TEXT_TOOLTIP_SENSOR_SCRAMBLER</MP_Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
+		<Space_Model_Name>NV_LRS_build.alo</Space_Model_Name>
+		<Icon_Name>i_button_lrs.tga</Icon_Name>
+		<Select_Box_Scale>330</Select_Box_Scale>
+		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
+        <Radar_Icon_Size>0.04  0.04</Radar_Icon_Size>
+		<GUI_Bracket_Size>2</GUI_Bracket_Size>
+		<Behavior>SPACE_OBSTACLE, TACTICAL_UNDER_CONSTRUCTION, SELECTABLE, REVEAL, HIDE_WHEN_FOGGED</Behavior>
+		<Tactical_Buildable_Constructed> Underworld_Defense_Satellite_Sensor </Tactical_Buildable_Constructed>
+		<Tactical_Build_Cost_Multiplayer> 875 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Campaign>700</Tactical_Build_Cost_Campaign>
+		<Tactical_Build_Time_Seconds> 18 </Tactical_Build_Time_Seconds>
+		<Tactical_Build_Start_Lower_Z> 0.0 </Tactical_Build_Start_Lower_Z>
+		<Affiliation>Underworld</Affiliation>
+		<Victory_Relevant>No</Victory_Relevant>
+		<Size_Value>30</Size_Value>
+		<GUI_Row> 0 </GUI_Row>
+		<Is_Dummy>Yes</Is_Dummy>
+		<Armor_Type> Armor_Space_Medium </Armor_Type>
+		<Tactical_Health>1200</Tactical_Health>
+		<Space_FOW_Reveal_Range>250.0</Space_FOW_Reveal_Range>
+		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+		<Death_Explosions>Small_Explosion_Space</Death_Explosions>
+		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
+		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
+		<SFXEvent_Fire>Unit_A_Wing_Fire</SFXEvent_Fire>
+		<SFXEvent_Build_Started>UHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>UHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>UHD_Construction_Complete</SFXEvent_Build_Complete>
+		<Death_SFXEvent_Start_Die>Unit_Generic_Building_Death_SFX</Death_SFXEvent_Start_Die>
+		<CategoryMask> SpaceStructure </CategoryMask>
+		<Property_Flags>Turret</Property_Flags>
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+		<Custom_Soft_Footprint_Radius> 100 </Custom_Soft_Footprint_Radius>
+		<Space_Obstacle_Offset> 0 0 0 </Space_Obstacle_Offset>
+		<Space_Layer> StaticObject </Space_Layer>
+		<Has_Space_Evaluator>True</Has_Space_Evaluator>
+		<Last_State_Visible_Under_FOW> True </Last_State_Visible_Under_FOW>
+		<Initial_State_Visible_Under_FOW>False</Initial_State_Visible_Under_FOW>
+		<Influences_Capture_Point> False </Influences_Capture_Point>
+	</SpaceBuildable>
+	<SpaceBuildable Name="UC_Empire_Defense_Satellite_Tractor">
+		<Text_ID>TEXT_ORBITAL_DEFENSE_SATELLITE_TRACTOR</Text_ID>
+		<Encyclopedia_Text>TEXT_TOOLTIP_DEFENSE_SATELLITE_TRACTOR</Encyclopedia_Text>
+		<MP_Encyclopedia_Text>TEXT_TOOLTIP_DEFENSE_SATELLITE_TRACTOR</MP_Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
+		<Space_Model_Name>EV_Satallite_TB.alo</Space_Model_Name>
+		<Icon_Name>i_button_tractor_beam.tga</Icon_Name>
+		<Select_Box_Scale>330</Select_Box_Scale>
+		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
+        <Radar_Icon_Size>0.04  0.04</Radar_Icon_Size>
+		<GUI_Bracket_Size>2</GUI_Bracket_Size>
+		<Behavior>SPACE_OBSTACLE, TACTICAL_UNDER_CONSTRUCTION, SELECTABLE, REVEAL, HIDE_WHEN_FOGGED</Behavior>
+		<Tactical_Buildable_Constructed> Empire_Defense_Satellite_Tractor </Tactical_Buildable_Constructed>
+		<Tactical_Build_Cost_Multiplayer> 800 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Campaign>600</Tactical_Build_Cost_Campaign>
+		<Tactical_Build_Time_Seconds> 28 </Tactical_Build_Time_Seconds>
+		<Tactical_Build_Start_Lower_Z> 0.0 </Tactical_Build_Start_Lower_Z>
+		<Affiliation>Empire</Affiliation>
+		<Victory_Relevant>No</Victory_Relevant>
+		<Size_Value>30</Size_Value>
+		<GUI_Row> 0 </GUI_Row>
+		<Is_Dummy>Yes</Is_Dummy>
+		<Armor_Type> Armor_Space_Medium </Armor_Type>
+		<Tactical_Health>1200</Tactical_Health>
+		<Space_FOW_Reveal_Range>200.0</Space_FOW_Reveal_Range>
+		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+		<Death_Explosions>Small_Explosion_Space</Death_Explosions>
+		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
+		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
+		<SFXEvent_Fire>Unit_A_Wing_Fire</SFXEvent_Fire>
+		<SFXEvent_Build_Started>EHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>EHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>EHD_Construction_Complete</SFXEvent_Build_Complete>
+		<Death_SFXEvent_Start_Die>Unit_Generic_Building_Death_SFX</Death_SFXEvent_Start_Die>
+		<CategoryMask> SpaceStructure </CategoryMask>
+		<Property_Flags>Turret</Property_Flags>
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+		<Custom_Soft_Footprint_Radius> 100 </Custom_Soft_Footprint_Radius>
+		<Space_Obstacle_Offset> 0 0 0 </Space_Obstacle_Offset>
+		<Space_Layer> StaticObject </Space_Layer>
+		<Has_Space_Evaluator>True</Has_Space_Evaluator>
+		<Last_State_Visible_Under_FOW> True </Last_State_Visible_Under_FOW>
+		<Initial_State_Visible_Under_FOW>False</Initial_State_Visible_Under_FOW>
+		<Influences_Capture_Point> False </Influences_Capture_Point>
+	</SpaceBuildable>
+	<SpaceBuildable Name="UC_Rebel_Defense_Satellite_Repair">
+		<Text_ID>TEXT_ORBITAL_DEFENSE_SATELLITE_REPAIR</Text_ID>
+		<Encyclopedia_Text>TEXT_TOOLTIP_REP_TURRET_SPACE</Encyclopedia_Text>
+		<MP_Encyclopedia_Text>TEXT_TOOLTIP_REP_TURRET_SPACE</MP_Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
+		<Space_Model_Name>RV_SATALLITE_REPAIR.ALO</Space_Model_Name>
+		<Icon_Name>i_button_repair.tga</Icon_Name>
+		<Select_Box_Scale>330</Select_Box_Scale>
+		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
+        <Radar_Icon_Size>0.04  0.04</Radar_Icon_Size>
+		<GUI_Bracket_Size>2</GUI_Bracket_Size>
+		<Behavior>SPACE_OBSTACLE, TACTICAL_UNDER_CONSTRUCTION, SELECTABLE, REVEAL, HIDE_WHEN_FOGGED</Behavior>
+		<Tactical_Buildable_Constructed> Rebel_Defense_Satellite_Repair </Tactical_Buildable_Constructed>
+		<Tactical_Build_Cost_Multiplayer> 750 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Campaign>500</Tactical_Build_Cost_Campaign>
+		<Tactical_Build_Time_Seconds> 28 </Tactical_Build_Time_Seconds>
+		<Tactical_Build_Start_Lower_Z> 0.0 </Tactical_Build_Start_Lower_Z>
+		<Affiliation>Rebel</Affiliation>
+		<Victory_Relevant>No</Victory_Relevant>
+		<Size_Value>30</Size_Value>
+		<GUI_Row> 0 </GUI_Row>
+		<Is_Dummy>Yes</Is_Dummy>
+		<Armor_Type> Armor_Space_Medium </Armor_Type>
+		<Tactical_Health>1200</Tactical_Health>
+		<Space_FOW_Reveal_Range>200.0</Space_FOW_Reveal_Range>
+		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+		<Death_Explosions>Small_Explosion_Space</Death_Explosions>
+		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
+		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
+		<SFXEvent_Fire>Unit_A_Wing_Fire</SFXEvent_Fire>
+		<SFXEvent_Build_Started>EHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>EHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>EHD_Construction_Complete</SFXEvent_Build_Complete>
+		<Death_SFXEvent_Start_Die>Unit_Generic_Building_Death_SFX</Death_SFXEvent_Start_Die>
+		<CategoryMask> SpaceStructure </CategoryMask>
+		<Property_Flags>Turret</Property_Flags>
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+		<Custom_Soft_Footprint_Radius> 100 </Custom_Soft_Footprint_Radius>
+		<Space_Obstacle_Offset> 0 0 0 </Space_Obstacle_Offset>
+		<Space_Layer> StaticObject </Space_Layer>
+		<Has_Space_Evaluator>True</Has_Space_Evaluator>
+		<Last_State_Visible_Under_FOW> True </Last_State_Visible_Under_FOW>
+		<Initial_State_Visible_Under_FOW>False</Initial_State_Visible_Under_FOW>
+		<Influences_Capture_Point> False </Influences_Capture_Point>
+	</SpaceBuildable>
+	<SpaceBuildable Name="UC_Empire_Defense_Satellite_Repair">
+		<Variant_Of_Existing_Type>UC_Rebel_Defense_Satellite_Repair</Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Empire_Defense_Satellite_Repair </Tactical_Buildable_Constructed>
+		<Tactical_Build_Cost_Multiplayer> 750 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Campaign>500</Tactical_Build_Cost_Campaign>
+		<Tactical_Build_Time_Seconds> 28 </Tactical_Build_Time_Seconds>
+		<Tactical_Build_Start_Lower_Z> 0.0 </Tactical_Build_Start_Lower_Z>
+		<Affiliation>Empire</Affiliation>
+		<SFXEvent_Build_Started>EHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>EHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>EHD_Construction_Complete</SFXEvent_Build_Complete>
+	</SpaceBuildable>
+
+	<SpaceBuildable Name="UC_Empire_Defense_Satellite_XQ">
+		<Behavior>SPACE_OBSTACLE, TACTICAL_UNDER_CONSTRUCTION, SELECTABLE, REVEAL, HIDE_WHEN_FOGGED</Behavior>
+		<Tactical_Buildable_Constructed> Empire_Defense_Satellite_XQ </Tactical_Buildable_Constructed>
+		<Tactical_Build_Cost_Multiplayer> 2000 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Campaign>400</Tactical_Build_Cost_Campaign>
+		<Tactical_Build_Time_Seconds> 45 </Tactical_Build_Time_Seconds>
+		<Tactical_Build_Start_Lower_Z> 0.0 </Tactical_Build_Start_Lower_Z>
+		<Victory_Relevant>No</Victory_Relevant>
+		
+		<Text_ID>AOTR_TEXT_UNIT_CUSTOMS_REPAIR_SKIRMISH</Text_ID>
+        <Icon_Name>I_BUTTON_E_CUSTOMS1.TGA</Icon_Name>
+        <Encyclopedia_Text>
+			MP_TEXT_ENCYCLOPEDIA_DEFENSE_XQ_SMALL_00
+			AOTR_TEXT_EMPTY
+            AOTR_SPACE_CLASS_NONCOMBAT_STATION
+            AOTR_SPACE_ROLE_REPAIR_SUPPORT
+            AOTR_TEXT_EMPTY
+            AOTR_TEXT_TOOLTIP_CUSTOMS_REPAIR_SKIRMISH
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_BALANCED_REG_4000
+            AOTR_SPACE_HULL_LIGHT_4400
+            AOTR_SPACE_SENSOR_2000
+            AOTR_SPACE_RANGE_2700_2400
+            AOTR_SPACE_WEAPONS_XQ_CUSTOMS
+        </Encyclopedia_Text>
+
+		<GUI_Row> 0 </GUI_Row>
+		<Is_Dummy>Yes</Is_Dummy>
+		<Space_Model_Name>NV_LDS_build.ALO</Space_Model_Name>
+		<Select_Box_Scale>330</Select_Box_Scale>
+		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
+		<Affiliation>Empire</Affiliation>
+		<Size_Value>30</Size_Value>
+		<Tactical_Health>2000</Tactical_Health>
+		<AI_Combat_Power>2100</AI_Combat_Power>
+		<Space_FOW_Reveal_Range>200.0</Space_FOW_Reveal_Range>
+		<Reinforcement_Prevention_Radius> 3000 </Reinforcement_Prevention_Radius>
+		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+		<Death_Explosions>Large_Explosion_Space</Death_Explosions>
+		<SFXEvent_Fire>Unit_A_Wing_Fire</SFXEvent_Fire>
+		<GUI_Model_Name>NV_LDS_build.ALO</GUI_Model_Name>
+		<GUI_Distance>1000</GUI_Distance>
+		<GUI_Offset>0 0 0</GUI_Offset>
+		<GUI_Velocity>45</GUI_Velocity>
+		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
+		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
+		<SFXEvent_Build_Started>EHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>EHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>EHD_Construction_Complete</SFXEvent_Build_Complete>
+		<Death_SFXEvent_Start_Die>Unit_Generic_Building_Death_SFX</Death_SFXEvent_Start_Die>
+		<CategoryMask> SpaceStructure </CategoryMask>
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+        <Radar_Icon_Size>0.04  0.04</Radar_Icon_Size>
+		<Armor_Type> Armor_Space_Medium </Armor_Type>
+		<GUI_Bracket_Size>2</GUI_Bracket_Size>
+		<Custom_Soft_Footprint_Radius> 100 </Custom_Soft_Footprint_Radius>
+		<Space_Obstacle_Offset> 0 0 0 </Space_Obstacle_Offset>
+		<Space_Layer> StaticObject </Space_Layer>
+		<Has_Space_Evaluator>True</Has_Space_Evaluator>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
+		<Last_State_Visible_Under_FOW> True </Last_State_Visible_Under_FOW>
+		<Initial_State_Visible_Under_FOW>False</Initial_State_Visible_Under_FOW>
+		<Influences_Capture_Point> False </Influences_Capture_Point>
+		<Victory_Relevant>No</Victory_Relevant>
+	</SpaceBuildable>
+	<SpaceBuildable Name="UC_Rebel_Defense_Satellite_XQ">
+		<Variant_Of_Existing_Type>UC_Empire_Defense_Satellite_XQ</Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Rebel_Defense_Satellite_XQ </Tactical_Buildable_Constructed>
+		<Affiliation>Rebel</Affiliation>
+		<SFXEvent_Build_Started>RHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>RHD_Construction_Complete</SFXEvent_Build_Complete>
+	</SpaceBuildable>
+	<SpaceBuildable Name="UC_Underworld_Defense_Satellite_XQ">
+		<Variant_Of_Existing_Type>UC_Empire_Defense_Satellite_XQ</Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Underworld_Defense_Satellite_XQ </Tactical_Buildable_Constructed>
+		<Affiliation>Underworld</Affiliation>
+		<SFXEvent_Build_Started>UHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>UHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>UHD_Construction_Complete</SFXEvent_Build_Complete>
+	</SpaceBuildable>
+
+	<SpaceBuildable Name="UC_Empire_Defense_Satellite_Tibana">
+		<Behavior>SPACE_OBSTACLE, TACTICAL_UNDER_CONSTRUCTION, SELECTABLE, REVEAL, HIDE_WHEN_FOGGED</Behavior>
+		<Tactical_Buildable_Constructed> Empire_Defense_Satellite_Tibana </Tactical_Buildable_Constructed>
+		<Tactical_Build_Cost_Multiplayer> 1000 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Campaign>400</Tactical_Build_Cost_Campaign>
+		<Tactical_Build_Time_Seconds> 30 </Tactical_Build_Time_Seconds>
+		<Tactical_Build_Start_Lower_Z> 0.0 </Tactical_Build_Start_Lower_Z>
+		<Victory_Relevant>No</Victory_Relevant>
+		<Text_ID>AOTR_TEXT_TIBANNA_GAS_STATION</Text_ID>
+		<GUI_Row> 0 </GUI_Row>
+		<Is_Dummy>Yes</Is_Dummy>
+		<Space_Model_Name>NV_LDS_build.ALO</Space_Model_Name>
+		<Icon_Name>I_BUTTON_TIBANNA.tga</Icon_Name>
+		<Select_Box_Scale>330</Select_Box_Scale>
+		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
+		<Affiliation>Empire</Affiliation>
+		<Size_Value>30</Size_Value>
+		<Tactical_Health>1850</Tactical_Health>
+		<AI_Combat_Power>2000</AI_Combat_Power>
+		<Space_FOW_Reveal_Range>200.0</Space_FOW_Reveal_Range>
+		<Reinforcement_Prevention_Radius> 3000 </Reinforcement_Prevention_Radius>
+		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+		<Death_Explosions>Large_Explosion_Space</Death_Explosions>
+		<SFXEvent_Fire>Unit_A_Wing_Fire</SFXEvent_Fire>
+		<GUI_Model_Name>NV_LDS_build.ALO</GUI_Model_Name>
+		<GUI_Distance>1000</GUI_Distance>
+		<GUI_Offset>0 0 0</GUI_Offset>
+		<GUI_Velocity>45</GUI_Velocity>
+		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
+		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
+		<SFXEvent_Build_Started>EHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>EHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>EHD_Construction_Complete</SFXEvent_Build_Complete>
+		<Death_SFXEvent_Start_Die>Unit_Generic_Building_Death_SFX</Death_SFXEvent_Start_Die>
+		<CategoryMask> SpaceStructure </CategoryMask>
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+        <Radar_Icon_Size>0.04  0.04</Radar_Icon_Size>
+		<Armor_Type> Armor_Space_Medium </Armor_Type>
+		<GUI_Bracket_Size>2</GUI_Bracket_Size>
+		<Custom_Soft_Footprint_Radius> 100 </Custom_Soft_Footprint_Radius>
+		<Space_Obstacle_Offset> 0 0 0 </Space_Obstacle_Offset>
+		<Space_Layer> StaticObject </Space_Layer>
+		<Has_Space_Evaluator>True</Has_Space_Evaluator>
+		<Encyclopedia_Text> 
+			MP_TEXT_ENCYCLOPEDIA_TIBANNA_GAS_PAD_00
+			AOTR_SPACE_CLASS_NONCOMBAT_STATION
+            AOTR_SPACE_ROLE_REPAIR_SUPPORT
+            AOTR_TEXT_EMPTY
+            AOTR_TEXT_TOOLTIP_TIBANNA_SKIRMISH
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_BALANCED_REG_3000
+            AOTR_SPACE_HULL_LIGHT_2800
+            AOTR_SPACE_SENSOR_1000
+            AOTR_SPACE_RANGE_2700_2700
+            AOTR_SPACE_WEAPONS_TIBANNA
+		 </Encyclopedia_Text>
+		<MP_Encyclopedia_Text> 
+			MP_TEXT_ENCYCLOPEDIA_TIBANNA_GAS_PAD_00
+			AOTR_SPACE_CLASS_NONCOMBAT_STATION
+            AOTR_SPACE_ROLE_REPAIR_SUPPORT
+            AOTR_TEXT_EMPTY
+            AOTR_TEXT_TOOLTIP_TIBANNA_SKIRMISH
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_BALANCED_REG_3000
+            AOTR_SPACE_HULL_LIGHT_2800
+            AOTR_SPACE_SENSOR_1000
+            AOTR_SPACE_RANGE_2700_2700
+            AOTR_SPACE_WEAPONS_TIBANNA 
+		</MP_Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
+		<Last_State_Visible_Under_FOW> True </Last_State_Visible_Under_FOW>
+		<Initial_State_Visible_Under_FOW>False</Initial_State_Visible_Under_FOW>
+		<Influences_Capture_Point> False </Influences_Capture_Point>
+		<Victory_Relevant>No</Victory_Relevant>
+	</SpaceBuildable>
+	<SpaceBuildable Name="UC_Rebel_Defense_Satellite_Tibana">
+		<Variant_Of_Existing_Type>UC_Empire_Defense_Satellite_Tibana</Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Rebel_Defense_Satellite_Tibana </Tactical_Buildable_Constructed>
+		<Affiliation>Rebel</Affiliation>
+		<SFXEvent_Build_Started>RHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>RHD_Construction_Complete</SFXEvent_Build_Complete>
+	</SpaceBuildable>
+	<SpaceBuildable Name="UC_Underworld_Defense_Satellite_Tibana">
+		<Variant_Of_Existing_Type>UC_Empire_Defense_Satellite_Tibana</Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Underworld_Defense_Satellite_Tibana </Tactical_Buildable_Constructed>
+		<Affiliation>Underworld</Affiliation>
+		<SFXEvent_Build_Started>UHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>UHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>UHD_Construction_Complete</SFXEvent_Build_Complete>
+	</SpaceBuildable>
+	<SpaceBuildable Name="UC_Empire_Defense_Satellite_XQ_Armored">
+		<Behavior>SPACE_OBSTACLE, TACTICAL_UNDER_CONSTRUCTION, SELECTABLE, REVEAL, HIDE_WHEN_FOGGED</Behavior>
+		<Tactical_Buildable_Constructed> Empire_Defense_Satellite_XQ_Armored </Tactical_Buildable_Constructed>
+		<Tactical_Build_Cost_Multiplayer> 3000 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Campaign>400</Tactical_Build_Cost_Campaign>
+		<Tactical_Build_Time_Seconds> 60 </Tactical_Build_Time_Seconds>
+		<Tactical_Build_Start_Lower_Z> 0.0 </Tactical_Build_Start_Lower_Z>
+		<Victory_Relevant>No</Victory_Relevant>
+		<Text_ID>TEXT_ORBITAL_DEFENSE_SATELLITE_XQ_LARGE</Text_ID>
+		<GUI_Row> 0 </GUI_Row>
+		<Is_Dummy>Yes</Is_Dummy>
+		<Space_Model_Name>NV_LDS_build.ALO</Space_Model_Name>
+		<Icon_Name>I_BUTTON_SB_XQ1.TGA</Icon_Name>
+		<Select_Box_Scale>330</Select_Box_Scale>
+		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
+		<Affiliation>Empire</Affiliation>
+		<Size_Value>30</Size_Value>
+		<Tactical_Health>2500</Tactical_Health>
+		<AI_Combat_Power>2500</AI_Combat_Power>
+		<Space_FOW_Reveal_Range>200.0</Space_FOW_Reveal_Range>
+		<Reinforcement_Prevention_Radius> 3000 </Reinforcement_Prevention_Radius>
+		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+		<Death_Explosions>Large_Explosion_Space</Death_Explosions>
+		<SFXEvent_Fire>Unit_A_Wing_Fire</SFXEvent_Fire>
+		<GUI_Model_Name>NV_LDS_build.ALO</GUI_Model_Name>
+		<GUI_Distance>1000</GUI_Distance>
+		<GUI_Offset>0 0 0</GUI_Offset>
+		<GUI_Velocity>45</GUI_Velocity>
+		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
+		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
+		<SFXEvent_Build_Started>EHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>EHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>EHD_Construction_Complete</SFXEvent_Build_Complete>
+		<Death_SFXEvent_Start_Die>Unit_Generic_Building_Death_SFX</Death_SFXEvent_Start_Die>
+		<CategoryMask> SpaceStructure </CategoryMask>
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+        <Radar_Icon_Size>0.04  0.04</Radar_Icon_Size>
+		<Armor_Type> Armor_Space_Medium </Armor_Type>
+		<GUI_Bracket_Size>2</GUI_Bracket_Size>
+		<Custom_Soft_Footprint_Radius> 100 </Custom_Soft_Footprint_Radius>
+		<Space_Obstacle_Offset> 0 0 0 </Space_Obstacle_Offset>
+		<Space_Layer> StaticObject </Space_Layer>
+		<Has_Space_Evaluator>True</Has_Space_Evaluator>
+		<Encyclopedia_Text> MP_TEXT_ENCYCLOPEDIA_DEFENSE_XQ_ARMORED_00 </Encyclopedia_Text>
+		<MP_Encyclopedia_Text> MP_TEXT_ENCYCLOPEDIA_DEFENSE_XQ_ARMORED_00 </MP_Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
+		<Last_State_Visible_Under_FOW> True </Last_State_Visible_Under_FOW>
+		<Initial_State_Visible_Under_FOW>False</Initial_State_Visible_Under_FOW>
+		<Influences_Capture_Point> False </Influences_Capture_Point>
+		<Victory_Relevant>No</Victory_Relevant>
+	</SpaceBuildable>
+	<SpaceBuildable Name="UC_Rebel_Defense_Satellite_XQ_Armored">
+		<Variant_Of_Existing_Type>UC_Empire_Defense_Satellite_XQ_Armored</Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Rebel_Defense_Satellite_XQ_Armored </Tactical_Buildable_Constructed>
+		<Affiliation>Rebel</Affiliation>
+		<SFXEvent_Build_Started>RHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>RHD_Construction_Complete</SFXEvent_Build_Complete>
+	</SpaceBuildable>
+	<SpaceBuildable Name="UC_Underworld_Defense_Satellite_XQ_Armored">
+		<Variant_Of_Existing_Type>UC_Empire_Defense_Satellite_XQ_Armored</Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Underworld_Defense_Satellite_XQ_Armored </Tactical_Buildable_Constructed>
+		<Affiliation>Underworld</Affiliation>
+		<SFXEvent_Build_Started>UHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>UHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>UHD_Construction_Complete</SFXEvent_Build_Complete>
+	</SpaceBuildable>
+
+	<!--  ************************************************************ -->
+	<!--  ***** CONSTRUCTION COMPLETE VERSIONS OF ALL SATELLITES ***** -->
+	<!--  ************************************************************ -->
+    <Template Name="Template_Defense_Satellite">
+        <Scale_Factor> 1.0 </Scale_Factor>
+        <SpaceBehavior> SPACE_OBSTACLE, DUMMY_ORBITAL_STRUCTURE, SELECTABLE, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, TARGETING, WEAPON, POWERED, SHIELDED, DAMAGE_TRACKING, ION_STUN_EFFECT, TACTICAL_SELL </SpaceBehavior>
+
+        <Text_ID>TEXT_ORBITAL_DEFENSE_SATELLITE_LASER</Text_ID>
+        <GUI_Row> 0 </GUI_Row>
+        <Is_Dummy>Yes</Is_Dummy>
+        <Space_Model_Name>Turret_Space_Base.alo</Space_Model_Name>
+        <Select_Box_Scale>330</Select_Box_Scale>
+        <Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
+
+        <Size_Value>30</Size_Value>
+        <Shield_Points>1000</Shield_Points>
+        <Tactical_Health>1500</Tactical_Health>
+        <Shield_Refresh_Rate>6.66</Shield_Refresh_Rate>
+        <Energy_Capacity>10000</Energy_Capacity>
+        <Energy_Refresh_Rate>6.66</Energy_Refresh_Rate>
+        <Damage>12</Damage>
+        <Space_FOW_Reveal_Range>1500.0</Space_FOW_Reveal_Range>
+        <Targeting_Max_Attack_Distance>1500.0</Targeting_Max_Attack_Distance>
+        <Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+        <Death_Explosions>Small_Explosion_Space</Death_Explosions>
+        <SFXEvent_Fire>Unit_Turret_Fire</SFXEvent_Fire>
+        <Victory_Relevant>yes</Victory_Relevant>
+        <GUI_Model_Name>NV_LDS.ALO</GUI_Model_Name>
+        <GUI_Distance>1000</GUI_Distance>
+        <GUI_Offset>0 0 0</GUI_Offset>
+        <GUI_Velocity>45</GUI_Velocity>
+        <No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
+        <No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
+        <SFXEvent_Build_Started>EHD_Build_Structure</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>EHD_Building_Canceled</SFXEvent_Build_Cancelled>
+        <SFXEvent_Build_Complete>EHD_Construction_Complete</SFXEvent_Build_Complete>
+        <Death_SFXEvent_Start_Die>Unit_Generic_Building_Death_SFX</Death_SFXEvent_Start_Die>
+
+        <Remove_Upon_Death>true</Remove_Upon_Death>
+        <CategoryMask> SpaceStructure </CategoryMask>
+        <Property_Flags>Turret</Property_Flags>
+        <Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+        <Radar_Icon_Size>0.04  0.04</Radar_Icon_Size>
+        <Armor_Type> Armor_Space_Light </Armor_Type>
+        <GUI_Bracket_Size>1</GUI_Bracket_Size>
+        <Encyclopedia_Text> MP_TEXT_ENCYCLOPEDIA_DEFENSE_SAT_LASER_00 </Encyclopedia_Text>
+        <MP_Encyclopedia_Text> MP_TEXT_ENCYCLOPEDIA_DEFENSE_SAT_LASER_00 </MP_Encyclopedia_Text>
+        <Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
+        <Score_Cost_Credits> 25000 </Score_Cost_Credits>
+        <Custom_Soft_Footprint_Radius> 100 </Custom_Soft_Footprint_Radius>
+        <Reinforcement_Prevention_Radius> 500 </Reinforcement_Prevention_Radius>
+        <Space_Obstacle_Offset> 0 0 0 </Space_Obstacle_Offset>
+        <Space_Layer> StaticObject </Space_Layer>
+        <Has_Space_Evaluator>True</Has_Space_Evaluator>
+        <Last_State_Visible_Under_FOW> True </Last_State_Visible_Under_FOW>
+        <Initial_State_Visible_Under_FOW>False</Initial_State_Visible_Under_FOW>
+        <Influences_Capture_Point> False </Influences_Capture_Point>
+        <Victory_Relevant>No</Victory_Relevant>
+
+		<Override_Bounty_SP>25</Override_Bounty_SP>
+		<Override_Bounty_MP>25</Override_Bounty_MP>
+
+        <Abilities SubObjectList="Yes">
+            <Force_Healing_Ability Name="Orbital_Structure_Self_Repair">
+                <Activation_Style>Space_Automatic</Activation_Style>
+                <Heal_Range>0.0</Heal_Range>
+                <Heal_Percent>0.01</Heal_Percent>
+                <Heal_Amount>0.0</Heal_Amount>
+                <Heal_Interval_In_Secs>8.0</Heal_Interval_In_Secs>
+                <Single_Target_Heal>No</Single_Target_Heal>
+                <Applicable_Unit_Categories/>
+                <Applicable_Unit_Types/>
+                <SFXEvent_Target_Affected/>
+                <Owner_Particle_Bone_Name>ROOT</Owner_Particle_Bone_Name>
+                <Owner_Light_Effect_Type/>
+                <Owner_Light_Effect_Color/>
+                <Owner_Light_Effect_Color2/>
+                <Owner_Light_Effect_Duration/>
+                <Owner_Light_Effect_Pulse_Count/>
+            </Force_Healing_Ability>
+        </Abilities>
+    </Template>
+
+	<SpaceBuildable Name="Empire_Defense_Satellite_Laser">
+        <Variant_Of_Existing_Type>Template_Defense_Satellite</Variant_Of_Existing_Type>
+		<HardPoints>
+			HP_DefSat_Quad_Turret_Green_00,
+			HP_DefSat_Quad_Turret_Green_01,
+			HP_DefSat_Quad_Turret_Green_02,
+			HP_DefSat_Quad_Turret_Green_03,
+			HP_DefSat_Quad_Turret_Green_04,
+			HP_DefSat_Quad_Turret_Green_05,
+		</HardPoints>
+
+		<Text_ID>TEXT_ORBITAL_DEFENSE_SATELLITE_LASER</Text_ID>
+		<Encyclopedia_Text>
+			AOTR_SPACE_CLASS_STRUCTURE
+			AOTR_SPACE_ROLE_TURRET
+			AOTR_TEXT_EMPTY
+			MP_TEXT_ENCYCLOPEDIA_DEFENSE_SAT_PAD_EMPTY_00
+			AOTR_TEXT_EMPTY
+			AOTR_SPACE_HULL_LIGHT_1500
+			AOTR_SPACE_SENSOR_1500
+			AOTR_SPACE_RANGE_2100_2100
+			AOTR_SPACE_WEAPONS_DEF_SAT_LASER
+		</Encyclopedia_Text>
+		<MP_Encyclopedia_Text>
+			AOTR_SPACE_CLASS_STRUCTURE
+			AOTR_SPACE_ROLE_TURRET
+			AOTR_TEXT_EMPTY
+			MP_TEXT_ENCYCLOPEDIA_DEFENSE_SAT_PAD_EMPTY_00
+			AOTR_TEXT_EMPTY
+			AOTR_SPACE_HULL_LIGHT_1500
+			AOTR_SPACE_SENSOR_1500
+			AOTR_SPACE_RANGE_2100_2100
+			AOTR_SPACE_WEAPONS_DEF_SAT_LASER
+		</MP_Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_E_DEFENSE_SATELLITE_LASER.TGA</Icon_Name>
+        <Affiliation>Empire, Pirates, Hostile, Hutts, Independent</Affiliation>
+
+		<Encyclopedia_Text> MP_TEXT_ENCYCLOPEDIA_DEFENSE_SAT_LASER_00 </Encyclopedia_Text>
+		<MP_Encyclopedia_Text> MP_TEXT_ENCYCLOPEDIA_DEFENSE_SAT_LASER_00 </MP_Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
+
+		<Targeting_Priority_Set>Space_Corvette</Targeting_Priority_Set>
+	</SpaceBuildable>
+	<SpaceBuildable Name="Rebel_Defense_Satellite_Laser">
+		<Variant_Of_Existing_Type>Empire_Defense_Satellite_Laser</Variant_Of_Existing_Type>
+		<Affiliation>Rebel</Affiliation>
+
+		<HardPoints>
+			HP_DefSat_Quad_Turret_Red_00,
+			HP_DefSat_Quad_Turret_Red_01,
+			HP_DefSat_Quad_Turret_Red_02,
+			HP_DefSat_Quad_Turret_Red_03,
+			HP_DefSat_Quad_Turret_Red_04,
+			HP_DefSat_Quad_Turret_Red_05,
+		</HardPoints>
+	</SpaceBuildable>
+	<SpaceBuildable Name="Underworld_Defense_Satellite_Laser">
+		<Variant_Of_Existing_Type>Empire_Defense_Satellite_Laser</Variant_Of_Existing_Type>
+		<Affiliation>Underworld</Affiliation>
+
+		<HardPoints>
+			HP_DefSat_Quad_Turret_Red_00,
+			HP_DefSat_Quad_Turret_Red_01,
+			HP_DefSat_Quad_Turret_Red_02,
+			HP_DefSat_Quad_Turret_Red_03,
+			HP_DefSat_Quad_Turret_Red_04,
+			HP_DefSat_Quad_Turret_Red_05,
+		</HardPoints>
+	</SpaceBuildable>
+	<SpaceBuildable Name="CSA_Defense_Satellite_Laser">
+		<Variant_Of_Existing_Type>Empire_Defense_Satellite_Laser</Variant_Of_Existing_Type>
+		<Affiliation>CSA</Affiliation>
+
+		<HardPoints>
+			HP_DefSat_Quad_Turret_Blue_00,
+			HP_DefSat_Quad_Turret_Blue_01,
+			HP_DefSat_Quad_Turret_Blue_02,
+			HP_DefSat_Quad_Turret_Blue_03,
+			HP_DefSat_Quad_Turret_Blue_04,
+			HP_DefSat_Quad_Turret_Blue_05,
+		</HardPoints>
+	</SpaceBuildable>
+	<SpaceBuildable Name="Hapans_Defense_Satellite_Laser">
+		<Variant_Of_Existing_Type>Empire_Defense_Satellite_Laser</Variant_Of_Existing_Type>
+		<Affiliation>Hapans</Affiliation>
+
+		<HardPoints>
+			HP_DefSat_Quad_Turret_Purple_00,
+			HP_DefSat_Quad_Turret_Purple_01,
+			HP_DefSat_Quad_Turret_Purple_02,
+			HP_DefSat_Quad_Turret_Purple_03,
+			HP_DefSat_Quad_Turret_Purple_04,
+			HP_DefSat_Quad_Turret_Purple_05,
+		</HardPoints>
+	</SpaceBuildable>
+
+	<SpaceBuildable Name="Empire_Defense_Satellite_TL">
+        <Variant_Of_Existing_Type>Template_Defense_Satellite</Variant_Of_Existing_Type>
+		<HardPoints>
+			HP_DefSat_TL_Turret_Green_00,
+			HP_DefSat_TL_Turret_Green_01,
+			HP_DefSat_TL_Turret_Green_02,
+			HP_DefSat_TL_Turret_Green_03,
+			HP_DefSat_TL_Turret_Green_04,
+			HP_DefSat_TL_Turret_Green_05
+		</HardPoints>
+
+		<Text_ID>TEXT_ORBITAL_DEFENSE_SATELLITE_TURBOLASER</Text_ID>
+		<Encyclopedia_Text>
+			AOTR_SPACE_CLASS_STRUCTURE
+			AOTR_SPACE_ROLE_TURRET
+			AOTR_TEXT_EMPTY
+			MP_TEXT_ENCYCLOPEDIA_DEFENSE_SAT_PAD_EMPTY_00
+			AOTR_TEXT_EMPTY
+			AOTR_SPACE_HULL_LIGHT_1500
+			AOTR_SPACE_SENSOR_1500
+			AOTR_SPACE_RANGE_3750_3750
+			AOTR_SPACE_WEAPONS_DEF_SAT_TL
+		</Encyclopedia_Text>
+		<MP_Encyclopedia_Text>
+			AOTR_SPACE_CLASS_STRUCTURE
+			AOTR_SPACE_ROLE_TURRET
+			AOTR_TEXT_EMPTY
+			MP_TEXT_ENCYCLOPEDIA_DEFENSE_SAT_PAD_EMPTY_00
+			AOTR_TEXT_EMPTY
+			AOTR_SPACE_HULL_LIGHT_1500
+			AOTR_SPACE_SENSOR_1500
+			AOTR_SPACE_RANGE_3750_3750
+			AOTR_SPACE_WEAPONS_DEF_SAT_TL
+		</MP_Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_E_DEFENSE_SATELLITE_TL.TGA</Icon_Name>
+        <Affiliation>Empire, Hutts, Pirates, Hostile, Independent</Affiliation>
+
+		<Encyclopedia_Text> MP_TEXT_ENCYCLOPEDIA_DEFENSE_SAT_TL_00 </Encyclopedia_Text>
+		<MP_Encyclopedia_Text> MP_TEXT_ENCYCLOPEDIA_DEFENSE_SAT_TL_00 </MP_Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
+
+		<Targeting_Priority_Set>Space_Corvette</Targeting_Priority_Set>
+	</SpaceBuildable>
+	<SpaceBuildable Name="Rebel_Defense_Satellite_TL">
+		<Variant_Of_Existing_Type>Empire_Defense_Satellite_TL</Variant_Of_Existing_Type>
+		<Affiliation>Rebel</Affiliation>
+
+		<HardPoints>
+			HP_DefSat_TL_Turret_Red_00,
+			HP_DefSat_TL_Turret_Red_01,
+			HP_DefSat_TL_Turret_Red_02,
+			HP_DefSat_TL_Turret_Red_03,
+			HP_DefSat_TL_Turret_Red_04,
+			HP_DefSat_TL_Turret_Red_05
+		</HardPoints>
+	</SpaceBuildable>
+	<SpaceBuildable Name="Underworld_Defense_Satellite_TL">
+		<Variant_Of_Existing_Type>Empire_Defense_Satellite_TL</Variant_Of_Existing_Type>
+		<Affiliation>Underworld, Hutts</Affiliation>
+
+		<HardPoints>
+			HP_DefSat_TL_Turret_Red_00,
+			HP_DefSat_TL_Turret_Red_01,
+			HP_DefSat_TL_Turret_Red_02,
+			HP_DefSat_TL_Turret_Red_03,
+			HP_DefSat_TL_Turret_Red_04,
+			HP_DefSat_TL_Turret_Red_05
+		</HardPoints>
+	</SpaceBuildable>
+	<SpaceBuildable Name="CSA_Defense_Satellite_TL">
+		<Variant_Of_Existing_Type>Empire_Defense_Satellite_TL</Variant_Of_Existing_Type>
+		<Affiliation>CSA</Affiliation>
+
+		<HardPoints>
+			HP_DefSat_TL_Turret_Blue_00,
+			HP_DefSat_TL_Turret_Blue_01,
+			HP_DefSat_TL_Turret_Blue_02,
+			HP_DefSat_TL_Turret_Blue_03,
+			HP_DefSat_TL_Turret_Blue_04,
+			HP_DefSat_TL_Turret_Blue_05
+		</HardPoints>
+	</SpaceBuildable>
+	<SpaceBuildable Name="Hapans_Defense_Satellite_TL">
+		<Variant_Of_Existing_Type>Empire_Defense_Satellite_TL</Variant_Of_Existing_Type>
+		<Affiliation>Hapans</Affiliation>
+
+		<HardPoints>
+			HP_DefSat_TL_Turret_Purple_00,
+			HP_DefSat_TL_Turret_Purple_01,
+			HP_DefSat_TL_Turret_Purple_02,
+			HP_DefSat_TL_Turret_Purple_03,
+			HP_DefSat_TL_Turret_Purple_04,
+			HP_DefSat_TL_Turret_Purple_05
+		</HardPoints>
+	</SpaceBuildable>
+
+	<SpaceBuildable Name="Rebel_Defense_Satellite_ION">
+		<Variant_Of_Existing_Type>Template_Defense_Satellite</Variant_Of_Existing_Type>
+		<HardPoints>
+			HP_DefSat_ION_Turret_00,
+			HP_DefSat_ION_Turret_01,
+			HP_DefSat_ION_Turret_02,
+			HP_DefSat_ION_Turret_03,
+			HP_DefSat_ION_Turret_04,
+			HP_DefSat_ION_Turret_05
+		</HardPoints>
+
+		<Text_ID>TEXT_ORBITAL_DEFENSE_SATELLITE_ION</Text_ID>
+		<Encyclopedia_Text>
+			AOTR_SPACE_CLASS_STRUCTURE
+			AOTR_SPACE_ROLE_TURRET
+			AOTR_TEXT_EMPTY
+			MP_TEXT_ENCYCLOPEDIA_DEFENSE_SAT_PAD_EMPTY_00
+			AOTR_TEXT_EMPTY
+			AOTR_SPACE_HULL_LIGHT_1500
+			AOTR_SPACE_SENSOR_1500
+			AOTR_SPACE_RANGE_3750_3750
+			AOTR_SPACE_WEAPONS_DEF_SAT_ION
+		</Encyclopedia_Text>
+		<MP_Encyclopedia_Text>
+			AOTR_SPACE_CLASS_STRUCTURE
+			AOTR_SPACE_ROLE_TURRET
+			AOTR_TEXT_EMPTY
+			MP_TEXT_ENCYCLOPEDIA_DEFENSE_SAT_PAD_EMPTY_00
+			AOTR_TEXT_EMPTY
+			AOTR_SPACE_HULL_LIGHT_1500
+			AOTR_SPACE_SENSOR_1500
+			AOTR_SPACE_RANGE_3750_3750
+			AOTR_SPACE_WEAPONS_DEF_SAT_ION
+		</MP_Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_R_DEFENSE_SATELLITE_ION.TGA</Icon_Name>
+		<Affiliation>Rebel, Hapans</Affiliation>
+
+		<Encyclopedia_Text> MP_TEXT_ENCYCLOPEDIA_DEFENSE_SAT_ION_00 </Encyclopedia_Text>
+		<MP_Encyclopedia_Text> MP_TEXT_ENCYCLOPEDIA_DEFENSE_SAT_ION_00 </MP_Encyclopedia_Text>
+
+		<Targeting_Priority_Set>Space_Corvette</Targeting_Priority_Set>
+	</SpaceBuildable>
+	<SpaceBuildable Name="Underworld_Defense_Satellite_MassD">
+		<Variant_Of_Existing_Type>Template_Defense_Satellite</Variant_Of_Existing_Type>
+		<HardPoints>
+			HP_DefSat_MassD_Turret_00,
+			HP_DefSat_MassD_Turret_01,
+			HP_DefSat_MassD_Turret_02,
+			HP_DefSat_MassD_Turret_03,
+			HP_DefSat_MassD_Turret_04,
+			HP_DefSat_MassD_Turret_05
+		</HardPoints>
+
+		<Encyclopedia_Text>
+			AOTR_SPACE_CLASS_STRUCTURE
+			AOTR_SPACE_ROLE_TURRET
+			AOTR_TEXT_EMPTY
+			MP_TEXT_ENCYCLOPEDIA_DEFENSE_SAT_PAD_EMPTY_00
+			AOTR_TEXT_EMPTY
+			AOTR_SPACE_HULL_LIGHT_1500
+			AOTR_SPACE_SENSOR_1500
+			AOTR_SPACE_RANGE_4125_4125
+			AOTR_SPACE_WEAPONS_DEF_SAT_MASSD
+		</Encyclopedia_Text>
+		<MP_Encyclopedia_Text>
+			AOTR_SPACE_CLASS_STRUCTURE
+			AOTR_SPACE_ROLE_TURRET
+			AOTR_TEXT_EMPTY
+			MP_TEXT_ENCYCLOPEDIA_DEFENSE_SAT_PAD_EMPTY_00
+			AOTR_TEXT_EMPTY
+			AOTR_SPACE_HULL_LIGHT_1500
+			AOTR_SPACE_SENSOR_1500
+			AOTR_SPACE_RANGE_4125_4125
+			AOTR_SPACE_WEAPONS_DEF_SAT_MASSD
+		</MP_Encyclopedia_Text>
+
+		<Text_ID>TEXT_ORBITAL_DEFENSE_SATELLITE_MASSDRIVER</Text_ID>
+		<Icon_Name>I_BUTTON_U_DEFENSE_SATELLITE_MASSD.TGA</Icon_Name>
+
+		<Affiliation>Underworld, Hutts</Affiliation>
+
+		<Encyclopedia_Text> MP_TEXT_ENCYCLOPEDIA_DEFENSE_SAT_MD_00 </Encyclopedia_Text>
+		<MP_Encyclopedia_Text> MP_TEXT_ENCYCLOPEDIA_DEFENSE_SAT_MD_00 </MP_Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
+
+		<Targeting_Priority_Set>Space_Corvette</Targeting_Priority_Set>
+	</SpaceBuildable>
+	<SpaceBuildable Name="Empire_Defense_Satellite_Missile">
+		<Variant_Of_Existing_Type>Template_Defense_Satellite</Variant_Of_Existing_Type>
+		<HardPoints>
+			HP_DefSat_Missile_Turret_00,
+			HP_DefSat_Missile_Turret_01,
+			HP_DefSat_Missile_Turret_02,
+			HP_DefSat_Missile_Turret_03,
+			HP_DefSat_Missile_Turret_04,
+			HP_DefSat_Missile_Turret_05
+		</HardPoints>
+
+		<Text_ID>TEXT_ORBITAL_DEFENSE_SATELLITE_MISSILE</Text_ID>
+		<Encyclopedia_Text>
+			AOTR_SPACE_CLASS_STRUCTURE
+			AOTR_SPACE_ROLE_TURRET
+			AOTR_TEXT_EMPTY
+			MP_TEXT_ENCYCLOPEDIA_DEFENSE_SAT_PAD_EMPTY_00
+			AOTR_TEXT_EMPTY
+			AOTR_SPACE_HULL_LIGHT_1500
+			AOTR_SPACE_SENSOR_1500
+			AOTR_SPACE_RANGE_3750_3750
+			AOTR_SPACE_WEAPONS_DEF_SAT_MISSILE
+		</Encyclopedia_Text>
+		<MP_Encyclopedia_Text>
+			AOTR_SPACE_CLASS_STRUCTURE
+			AOTR_SPACE_ROLE_TURRET
+			AOTR_TEXT_EMPTY
+			MP_TEXT_ENCYCLOPEDIA_DEFENSE_SAT_PAD_EMPTY_00
+			AOTR_TEXT_EMPTY
+			AOTR_SPACE_HULL_LIGHT_1500
+			AOTR_SPACE_SENSOR_1500
+			AOTR_SPACE_RANGE_3750_3750
+			AOTR_SPACE_WEAPONS_DEF_SAT_MISSILE
+		</MP_Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_E_DEFENSE_SATELLITE_MISSILE.TGA</Icon_Name>
+
+        <Affiliation>Empire, CSA, Pirates, Hostile, Independent</Affiliation>
+
+		<Encyclopedia_Text> MP_TEXT_ENCYCLOPEDIA_DEFENSE_SAT_MISSILE_00 </Encyclopedia_Text>
+		<MP_Encyclopedia_Text> MP_TEXT_ENCYCLOPEDIA_DEFENSE_SAT_MISSILE_00 </MP_Encyclopedia_Text>
+	</SpaceBuildable>
+	<SpaceBuildable Name="Rebel_Defense_Satellite_Missile">
+		<Variant_Of_Existing_Type>Empire_Defense_Satellite_Missile</Variant_Of_Existing_Type>
+		<Affiliation>Rebel</Affiliation>
+	</SpaceBuildable>
+	<SpaceBuildable Name="Underworld_Defense_Satellite_Missile">
+		<Variant_Of_Existing_Type>Empire_Defense_Satellite_Missile</Variant_Of_Existing_Type>
+		<Affiliation>Underworld</Affiliation>
+	</SpaceBuildable>
+
+	<SpaceBuildable Name="Underworld_Defense_Satellite_Sensor">
+		<Text_ID>TEXT_STRUCTURE_SENSOR_SCRAMBLER</Text_ID>
+		<Encyclopedia_Text>TEXT_TOOLTIP_SENSOR_SCRAMBLER</Encyclopedia_Text>
+		<MP_Encyclopedia_Text>TEXT_TOOLTIP_SENSOR_SCRAMBLER</MP_Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
+		<Space_Model_Name>NV_LRS.alo</Space_Model_Name>
+		<Icon_Name>i_button_lrs.tga</Icon_Name>
+		<Select_Box_Scale>330</Select_Box_Scale>
+		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
+		<Is_Dummy>Yes</Is_Dummy>
+        <Radar_Icon_Size>0.04  0.04</Radar_Icon_Size>
+		<GUI_Bracket_Size>1</GUI_Bracket_Size>
+		<GUI_Row> 0 </GUI_Row>
+		<Space_FOW_Reveal_Range>1200.0</Space_FOW_Reveal_Range>
+		<SpaceBehavior> TACTICAL_SELL, SPACE_OBSTACLE, DUMMY_ORBITAL_STRUCTURE, SELECTABLE, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, SHIELDED, DAMAGE_TRACKING, TACTICAL_SELL </SpaceBehavior>
+		<Affiliation>Underworld</Affiliation>
+		<Size_Value>30</Size_Value>
+		<Armor_Type> Armor_Space_Medium </Armor_Type>
+		<Shield_Points>800</Shield_Points>
+		<Shield_Refresh_Rate>20</Shield_Refresh_Rate>
+		<Tactical_Health>1000</Tactical_Health>
+		<Energy_Capacity>10000</Energy_Capacity>
+		<Energy_Refresh_Rate>20</Energy_Refresh_Rate>
+		<Damage>12</Damage>
+		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+		<Death_Explosions>Small_Explosion_Space</Death_Explosions>
+		<SFXEvent_Build_Started>UHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>UHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>UHD_Construction_Complete</SFXEvent_Build_Complete>
+		<Death_SFXEvent_Start_Die>Unit_Generic_Building_Death_SFX</Death_SFXEvent_Start_Die>
+
+		<Remove_Upon_Death>true</Remove_Upon_Death>
+		<CategoryMask> SpaceStructure </CategoryMask>
+		<Property_Flags>Turret</Property_Flags>
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+		<Score_Cost_Credits> 25000 </Score_Cost_Credits>
+		<Reinforcement_Prevention_Radius> 500 </Reinforcement_Prevention_Radius>
+		<Custom_Soft_Footprint_Radius> 100 </Custom_Soft_Footprint_Radius>
+		<Space_Obstacle_Offset> 0 0 0 </Space_Obstacle_Offset>
+		<Space_Layer> StaticObject </Space_Layer>
+		<Has_Space_Evaluator>True</Has_Space_Evaluator>
+		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
+		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
+		<Last_State_Visible_Under_FOW> True </Last_State_Visible_Under_FOW>
+		<Initial_State_Visible_Under_FOW>False</Initial_State_Visible_Under_FOW>
+		<Influences_Capture_Point> False </Influences_Capture_Point>
+		<Victory_Relevant>No</Victory_Relevant>
+		<Target_Stealth_Units>Yes</Target_Stealth_Units>
+		<Passive_Missile_Shield_Radius> 1000.0 </Passive_Missile_Shield_Radius>
+		<Abilities SubObjectList="Yes">
+			<Sensor_Jamming_Ability Name="UMDU_Sensor_Jamming">
+				<Activation_Style> COMBAT_AUTOMATIC </Activation_Style>
+				<Duration_In_Secs>60.0</Duration_In_Secs>
+				<Blob_Color>200, 50, 200, 128</Blob_Color>
+				<Blob_Material_Name>Sensor_Jamming_Blob</Blob_Material_Name>
+			</Sensor_Jamming_Ability>
+		</Abilities>
+	</SpaceBuildable>
+	<SpaceBuildable Name="Empire_Defense_Satellite_Tractor">
+		<Text_ID>TEXT_ORBITAL_DEFENSE_SATELLITE_TRACTOR</Text_ID>
+		<Encyclopedia_Text>TEXT_TOOLTIP_DEFENSE_SATELLITE_TRACTOR</Encyclopedia_Text>
+		<MP_Encyclopedia_Text>TEXT_TOOLTIP_DEFENSE_SATELLITE_TRACTOR</MP_Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
+		<Space_Model_Name>EV_Satallite_TB.alo</Space_Model_Name>
+		<Icon_Name>i_button_tractor_beam.tga</Icon_Name>
+		<Select_Box_Scale>330</Select_Box_Scale>
+		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
+		<Is_Dummy>Yes</Is_Dummy>
+        <Radar_Icon_Size>0.04  0.04</Radar_Icon_Size>
+		<GUI_Bracket_Size>1</GUI_Bracket_Size>
+		<GUI_Row> 0 </GUI_Row>
+		<SpaceBehavior> TACTICAL_SELL, SPACE_OBSTACLE, DUMMY_ORBITAL_STRUCTURE, SELECTABLE, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, SHIELDED, POWERED, DAMAGE_TRACKING, TACTICAL_SELL, TARGETING, ABILITY_COUNTDOWN </SpaceBehavior>
+		<Affiliation>Empire</Affiliation>
+		<Size_Value>30</Size_Value>
+		<Armor_Type> Armor_Space_Medium </Armor_Type>
+		<Shield_Points>800</Shield_Points>
+		<Shield_Refresh_Rate>20</Shield_Refresh_Rate>
+		<Tactical_Health>1400</Tactical_Health>
+		<Energy_Capacity>10000</Energy_Capacity>
+		<Energy_Refresh_Rate>20</Energy_Refresh_Rate>
+		<Damage>12</Damage>
+		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+		<Death_Explosions>Small_Explosion_Space</Death_Explosions>
+		<SFXEvent_Build_Started>EHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>EHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>EHD_Construction_Complete</SFXEvent_Build_Complete>
+		<Death_SFXEvent_Start_Die>Unit_Generic_Building_Death_SFX</Death_SFXEvent_Start_Die>
+
+		<Remove_Upon_Death>true</Remove_Upon_Death>
+		<CategoryMask> SpaceStructure </CategoryMask>
+		<Property_Flags>Turret</Property_Flags>
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+		<Score_Cost_Credits> 25000 </Score_Cost_Credits>
+		<Custom_Soft_Footprint_Radius> 100 </Custom_Soft_Footprint_Radius>
+		<Space_Obstacle_Offset> 0 0 0 </Space_Obstacle_Offset>
+		<Space_Layer> StaticObject </Space_Layer>
+		<Has_Space_Evaluator>True</Has_Space_Evaluator>
+		<Space_FOW_Reveal_Range>1200.0</Space_FOW_Reveal_Range>
+		<Reinforcement_Prevention_Radius> 500 </Reinforcement_Prevention_Radius>
+		<Targeting_Max_Attack_Distance>12000</Targeting_Max_Attack_Distance>
+		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
+		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
+		<Last_State_Visible_Under_FOW> True </Last_State_Visible_Under_FOW>
+		<Initial_State_Visible_Under_FOW>False</Initial_State_Visible_Under_FOW>
+		<Influences_Capture_Point> False </Influences_Capture_Point>
+		<Victory_Relevant>No</Victory_Relevant>
+		<Unit_Abilities_Data SubObjectList="Yes">
+			<Unit_Ability>
+				<Type>TRACTOR_BEAM</Type>
+				<Mod_Multiplier>SPEED_MULTIPLIER, 0.6f</Mod_Multiplier>
+				<GUI_Activated_Ability_Name>Capital_Tractor_Beam</GUI_Activated_Ability_Name>
+				<Recharge_Seconds>5</Recharge_Seconds>
+				<SFXEvent_Target_Ability>Unit_Tractor_Beam_Star_Destroyer</SFXEvent_Target_Ability>
+				<SFXEvent_Special_Ability_Loop> Unit_Star_Destroyer_Tractor_Beam </SFXEvent_Special_Ability_Loop>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+		<Abilities SubObjectList="Yes">
+            <Tractor_Beam_Attack_Ability Name="Capital_Tractor_Beam">
+                <Activation_Style>User_Input</Activation_Style>
+				<Applicable_Unit_Categories>Transport | Corvette | Frigate | Cruiser | Capital | Gunship</Applicable_Unit_Categories>
+                <Applicable_Unit_Types>Millennium_Falcon, IG-2000, Slave_I, Houndstooth, Ravens_Claw, R_Dornean_Gunship,
+                     U_CROC_Gozanti_Cruiser</Applicable_Unit_Types>
+                <Activation_Min_Range>0</Activation_Min_Range>
+                <Activation_Max_Range>2500</Activation_Max_Range>
+                <!-- Modifiers. If 0 - no modifier is applied, 1 - "100% increase or decrease" -->
+                <Target_Speed_Decrease_Percent>0.45</Target_Speed_Decrease_Percent>
+                <Stacking_Category>2</Stacking_Category>
+            </Tractor_Beam_Attack_Ability>
+		</Abilities>
+	</SpaceBuildable>
+	<SpaceBuildable Name="Rebel_Defense_Satellite_Repair">
+		<Text_ID>TEXT_ORBITAL_DEFENSE_SATELLITE_REPAIR</Text_ID>
+		<Encyclopedia_Text>TEXT_TOOLTIP_REP_TURRET_SPACE</Encyclopedia_Text>
+		<MP_Encyclopedia_Text>TEXT_TOOLTIP_REP_TURRET_SPACE</MP_Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
+		<Space_Model_Name>RV_SATALLITE_REPAIR.ALO</Space_Model_Name>
+		<Icon_Name>i_button_repair.tga</Icon_Name>
+		<Select_Box_Scale>330</Select_Box_Scale>
+		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
+		<Is_Dummy>Yes</Is_Dummy>
+        <Radar_Icon_Size>0.04  0.04</Radar_Icon_Size>
+		<GUI_Bracket_Size>1</GUI_Bracket_Size>
+		<GUI_Row> 0 </GUI_Row>
+		<SpaceBehavior> TACTICAL_SELL, SPACE_OBSTACLE, DUMMY_ORBITAL_STRUCTURE, SELECTABLE, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, SHIELDED, DAMAGE_TRACKING, TACTICAL_SELL </SpaceBehavior>
+		<Affiliation>Rebel</Affiliation>
+		<Size_Value>30</Size_Value>
+		<Armor_Type> Armor_Space_Medium </Armor_Type>
+		<Shield_Points>700</Shield_Points>
+		<Shield_Refresh_Rate>25</Shield_Refresh_Rate>
+		<Tactical_Health>1100</Tactical_Health>
+		<Energy_Capacity>10000</Energy_Capacity>
+		<Energy_Refresh_Rate>20</Energy_Refresh_Rate>
+		<Damage>12</Damage>
+		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+		<Death_Explosions>Small_Explosion_Space</Death_Explosions>
+		<SFXEvent_Build_Started>RHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>RHD_Construction_Complete</SFXEvent_Build_Complete>
+		<Death_SFXEvent_Start_Die>Unit_Generic_Building_Death_SFX</Death_SFXEvent_Start_Die>
+
+		<Remove_Upon_Death>true</Remove_Upon_Death>
+		<CategoryMask> SpaceStructure </CategoryMask>
+		<Property_Flags>Turret</Property_Flags>
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+		<Score_Cost_Credits> 25000 </Score_Cost_Credits>
+		<Custom_Soft_Footprint_Radius> 100 </Custom_Soft_Footprint_Radius>
+		<Space_Obstacle_Offset> 0 0 0 </Space_Obstacle_Offset>
+		<Space_Layer> StaticObject </Space_Layer>
+		<Has_Space_Evaluator>True</Has_Space_Evaluator>
+		<Reinforcement_Prevention_Radius> 500 </Reinforcement_Prevention_Radius>
+		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
+		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
+		<Last_State_Visible_Under_FOW> True </Last_State_Visible_Under_FOW>
+		<Initial_State_Visible_Under_FOW>False</Initial_State_Visible_Under_FOW>
+		<Influences_Capture_Point> False </Influences_Capture_Point>
+		<Victory_Relevant>No</Victory_Relevant>
+		<Abilities SubObjectList="Yes">
+			<Force_Healing_Ability Name="Repair_Facility_Healing">
+				<Activation_Style>Space_Automatic</Activation_Style>
+				<Heal_Range>950.0</Heal_Range>
+				<Heal_Percent> 0.10 </Heal_Percent>
+				<Blob_Color>0, 255, 0, 255</Blob_Color>
+				<Heal_Interval_In_Secs>2.0</Heal_Interval_In_Secs>
+				<Single_Target_Heal>No</Single_Target_Heal>
+				<Heal_Range_Blob_Material>Reinforcement_Point_Radius_Overlay</Heal_Range_Blob_Material>
+				<!-- We can heal the following unit types: -->
+				<Applicable_Unit_Categories>Fighter | Transport | Bomber | Corvette | Frigate | Capital | SpaceHero | SpaceStructure </Applicable_Unit_Categories>
+				<Applicable_Unit_Types/>
+				<SFXEvent_Target_Affected>Unit_Force_Healing_Pulse</SFXEvent_Target_Affected>
+				<Target_Particle_Effect>Shield_Sparks_Medium</Target_Particle_Effect>
+				<Target_Particle_Bone_Name>B_TURRET, TURRET_00, B_TURRET_BASE</Target_Particle_Bone_Name>
+				<Target_Light_Effect_Type>Color_Flash</Target_Light_Effect_Type>
+				<Target_Light_Effect_Color>1.2, 1.2, 2.0</Target_Light_Effect_Color>
+				<Target_Light_Effect_Color2/>
+				<Target_Light_Effect_Duration>0.6</Target_Light_Effect_Duration>
+				<Target_Light_Effect_Pulse_Count>1</Target_Light_Effect_Pulse_Count>
+				<Owner_Particle_Bone_Name>ROOT</Owner_Particle_Bone_Name>
+				<Owner_Light_Effect_Type>Color_Flash</Owner_Light_Effect_Type>
+				<Owner_Light_Effect_Color>1.2, 1.2, 2.0</Owner_Light_Effect_Color>
+				<Owner_Light_Effect_Color2/>
+				<Owner_Light_Effect_Duration>0.6</Owner_Light_Effect_Duration>
+				<Owner_Light_Effect_Pulse_Count>1</Owner_Light_Effect_Pulse_Count>
+			</Force_Healing_Ability>
+		</Abilities>
+	</SpaceBuildable>
+	<SpaceBuildable Name="Empire_Defense_Satellite_Repair">
+		<Variant_Of_Existing_Type>Rebel_Defense_Satellite_Repair</Variant_Of_Existing_Type>
+		<Affiliation>Empire</Affiliation>
+		<SFXEvent_Build_Started>EHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>EHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>EHD_Construction_Complete</SFXEvent_Build_Complete>
+	</SpaceBuildable>
+
+	<SpaceBuildable Name="Empire_Defense_Satellite_XQ">
+		<Variant_Of_Existing_Type>T_XQ_Customs</Variant_Of_Existing_Type>
+		<SpaceBehavior> SPACE_OBSTACLE, DUMMY_ORBITAL_STRUCTURE, SELECTABLE, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, TARGETING, WEAPON, POWERED, SHIELDED, DAMAGE_TRACKING, TURRET, ION_STUN_EFFECT, TACTICAL_SELL </SpaceBehavior>
+		<SFXEvent_Unit_Under_Attack> EHD_Space_Station_Under_Attack </SFXEvent_Unit_Under_Attack>
+		<Property_Flags>HealsFighters | HealsCorvettes | HealsFrigates | HealsCapitals</Property_Flags>
+
+		<Text_ID>AOTR_TEXT_UNIT_CUSTOMS_REPAIR_SKIRMISH</Text_ID>
+        <Icon_Name>I_BUTTON_E_CUSTOMS1.TGA</Icon_Name>
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_NONCOMBAT_STATION
+            AOTR_SPACE_ROLE_REPAIR_SUPPORT
+            AOTR_TEXT_EMPTY
+            AOTR_TEXT_TOOLTIP_CUSTOMS_REPAIR_SKIRMISH
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_BALANCED_REG_4000
+            AOTR_SPACE_HULL_LIGHT_4400
+            AOTR_SPACE_SENSOR_2000
+            AOTR_SPACE_RANGE_2700_2400
+            AOTR_SPACE_WEAPONS_XQ_CUSTOMS
+        </Encyclopedia_Text>
+
+		<HardPoints>
+			HP_XQ_LC_06_SKIR,
+			HP_XQ_LC_07_SKIR,
+			HP_XQ_LC_08_SKIR,
+			HP_XQ_LC_09_SKIR,
+			HP_XQ_LC_10_SKIR,
+			HP_XQ_LC_11_SKIR,
+			HP_XQ_FLAK_00_SKIR,
+			HP_XQ_FLAK_01_SKIR,
+			HP_XQ_FLAK_02_SKIR,
+			HP_XQ_FLAK_03_SKIR,
+			HP_XQ_FLAK_04_SKIR,
+			HP_XQ_FLAK_05_SKIR,
+			HP_XQ3_Fighter_Bay_01,
+			HP_XQ3_Fighter_Bay_02,
+			HP_XQ3_Fighter_Bay_03,
+			HP_XQ3_DefenseLaser_00_SKIR,
+			HP_XQ3_DefenseLaser_01_SKIR,
+			HP_XQ3_DefenseLaser_02_SKIR,
+			HP_XQ3_Shield_00,
+			HP_XQ3_Shield_01,
+			HP_XQ3_Hull_Dummy,
+			HP_XQ3_Hull
+
+		</HardPoints>
+
+
+		<Abilities SubObjectList="Yes">
+			<Force_Healing_Ability Name="Repair_Facility_Healing">
+				<Activation_Style>Space_Automatic</Activation_Style>
+				<Heal_Range>2000.0</Heal_Range>
+				<Heal_Percent> 0.10 </Heal_Percent>
+				<Blob_Color>0, 255, 0, 255</Blob_Color>
+				<Heal_Interval_In_Secs>2.0</Heal_Interval_In_Secs>
+				<Single_Target_Heal>No</Single_Target_Heal>
+				<Heal_Range_Blob_Material>Repair_Shadow_Blob</Heal_Range_Blob_Material>
+				<!-- We can heal the following unit types: -->
+                <Applicable_Unit_Categories>Fighter, Transport, Bomber, Gunship, Corvette, Frigate, Cruiser, Capital, SpaceStructure</Applicable_Unit_Categories>
+				<Applicable_Unit_Types/>
+				<SFXEvent_Target_Affected>Unit_Force_Healing_Pulse</SFXEvent_Target_Affected>
+				<Target_Particle_Effect>Shield_Sparks_Medium</Target_Particle_Effect>
+				<Target_Particle_Bone_Name>B_TURRET, TURRET_00, B_TURRET_BASE</Target_Particle_Bone_Name>
+				<Target_Light_Effect_Type>Color_Flash</Target_Light_Effect_Type>
+				<Target_Light_Effect_Color>1.2, 1.2, 2.0</Target_Light_Effect_Color>
+				<Target_Light_Effect_Color2/>
+				<Target_Light_Effect_Duration>0.6</Target_Light_Effect_Duration>
+				<Target_Light_Effect_Pulse_Count>1</Target_Light_Effect_Pulse_Count>
+				<Owner_Particle_Bone_Name>ROOT</Owner_Particle_Bone_Name>
+				<Owner_Light_Effect_Type>Color_Flash</Owner_Light_Effect_Type>
+				<Owner_Light_Effect_Color>1.2, 1.2, 2.0</Owner_Light_Effect_Color>
+				<Owner_Light_Effect_Color2/>
+				<Owner_Light_Effect_Duration>0.6</Owner_Light_Effect_Duration>
+				<Owner_Light_Effect_Pulse_Count>1</Owner_Light_Effect_Pulse_Count>
+			</Force_Healing_Ability>
+		</Abilities>
+	</SpaceBuildable>
+	<SpaceBuildable Name="Rebel_Defense_Satellite_XQ">
+		<Variant_Of_Existing_Type>Empire_Defense_Satellite_XQ</Variant_Of_Existing_Type>
+		<Affiliation>Rebel</Affiliation>
+		<SFXEvent_Unit_Under_Attack> RHD_Space_Station_Under_Attack </SFXEvent_Unit_Under_Attack>
+	</SpaceBuildable>
+	<SpaceBuildable Name="Underworld_Defense_Satellite_XQ">
+		<Variant_Of_Existing_Type>Empire_Defense_Satellite_XQ</Variant_Of_Existing_Type>
+		<Affiliation>Underworld</Affiliation>
+		<SFXEvent_Unit_Under_Attack> UHD_Space_Station_Under_Attack </SFXEvent_Unit_Under_Attack>
+	</SpaceBuildable>
+
+	<SpaceBuildable Name="Empire_Defense_Satellite_Tibana">
+		<Variant_Of_Existing_Type>Tibanna_Gas_Station</Variant_Of_Existing_Type>
+		<SpaceBehavior> SPACE_OBSTACLE, DUMMY_ORBITAL_STRUCTURE, SELECTABLE, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, TARGETING, POWERED, SHIELDED, DAMAGE_TRACKING, ION_STUN_EFFECT </SpaceBehavior>
+		
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_NONCOMBAT_STATION
+            AOTR_SPACE_ROLE_ECONOMIC_STATION
+            AOTR_TEXT_EMPTY
+            AOTR_TEXT_TOOLTIP_TIBANNA_SKIRMISH
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_BALANCED_REG_3000
+            AOTR_SPACE_HULL_LIGHT_2800
+            AOTR_SPACE_SENSOR_1000
+            AOTR_SPACE_RANGE_2700_2700
+            AOTR_SPACE_WEAPONS_TIBANNA
+        </Encyclopedia_Text>
+
+		<Tactical_Buildable_Objects_Multiplayer> 
+			Rebel, 
+				YT_1300_Freighter,
+				GR75_Freighter,
+			Empire, 
+				BFF_Bulk_Freighter,
+				Imperial_Gozanti_Freighter,
+			Underworld,
+				U_ActionIV_Freighter,
+				HF901_Freighter,
+		</Tactical_Buildable_Objects_Multiplayer>
+		<Tech_Level>99</Tech_Level>
+		<Is_Community_Property>Yes</Is_Community_Property>
+		<Abilities SubObjectList="Yes">
+
+            <Income_Stream_Ability Name="E_Mineral_Extractor_Income_Stream">
+				<Base_Income_Value>100</Base_Income_Value>
+				<Base_Interval_In_Secs>10</Base_Interval_In_Secs>
+				<Split_Income_With_Allies>Yes</Split_Income_With_Allies>
+				<Split_Favors_Owner>No</Split_Favors_Owner>
+				<Full_Amount_To_Everyone>Yes</Full_Amount_To_Everyone>
+				<Owner_Income_Percentage/>
+			</Income_Stream_Ability>
+
+            <Force_Healing_Ability Name="Orbital_Structure_Self_Repair">
+                <Activation_Style>Space_Automatic</Activation_Style>
+                <Heal_Range>0.0</Heal_Range>
+                <Heal_Percent>0.01</Heal_Percent>
+                <Heal_Amount>0.0</Heal_Amount>
+                <Heal_Interval_In_Secs>8.0</Heal_Interval_In_Secs>
+                <Single_Target_Heal>No</Single_Target_Heal>
+                <Applicable_Unit_Categories/>
+                <Applicable_Unit_Types/>
+                <SFXEvent_Target_Affected/>
+                <Owner_Particle_Bone_Name>ROOT</Owner_Particle_Bone_Name>
+                <Owner_Light_Effect_Type/>
+                <Owner_Light_Effect_Color/>
+                <Owner_Light_Effect_Color2/>
+                <Owner_Light_Effect_Duration/>
+                <Owner_Light_Effect_Pulse_Count/>
+            </Force_Healing_Ability>
+        </Abilities>
+		<Affiliation>Empire</Affiliation>
+		<SFXEvent_Unit_Under_Attack> EHD_Space_Station_Under_Attack </SFXEvent_Unit_Under_Attack>
+	</SpaceBuildable>
+	<SpaceBuildable Name="Rebel_Defense_Satellite_Tibana">
+		<Variant_Of_Existing_Type>Empire_Defense_Satellite_Tibana</Variant_Of_Existing_Type>
+		<Affiliation>Rebel</Affiliation>
+		<SFXEvent_Unit_Under_Attack> RHD_Space_Station_Under_Attack </SFXEvent_Unit_Under_Attack>
+	</SpaceBuildable>
+	<SpaceBuildable Name="Underworld_Defense_Satellite_Tibana">
+		<Variant_Of_Existing_Type>Empire_Defense_Satellite_Tibana</Variant_Of_Existing_Type>
+		<Affiliation>Underworld</Affiliation>
+		<SFXEvent_Unit_Under_Attack> UHD_Space_Station_Under_Attack </SFXEvent_Unit_Under_Attack>
+	</SpaceBuildable>
+
+	<SpaceBuildable Name="Empire_Defense_Satellite_XQ_Armored">
+		<Variant_Of_Existing_Type>T_XQ_Combat</Variant_Of_Existing_Type>
+		<SpaceBehavior> SPACE_OBSTACLE, DUMMY_ORBITAL_STRUCTURE, SELECTABLE, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, TARGETING, WEAPON, POWERED, SHIELDED, DAMAGE_TRACKING, TURRET, ION_STUN_EFFECT, TACTICAL_SELL </SpaceBehavior>
+		<SFXEvent_Unit_Under_Attack> EHD_Space_Station_Under_Attack </SFXEvent_Unit_Under_Attack>
+
+		<HardPoints>
+            HP_XQ_TLaser_00_SKIR,
+            HP_XQ_TLaser_01_SKIR,
+            HP_XQ_TLaser_02_SKIR,
+            HP_XQ_TLaser_03_SKIR,
+            HP_XQ_TLaser_04_SKIR,
+            HP_XQ_TLaser_05_SKIR,
+			HP_XQ_LC_06_SKIR,
+			HP_XQ_LC_07_SKIR,
+			HP_XQ_LC_08_SKIR,
+			HP_XQ_LC_09_SKIR,
+			HP_XQ_LC_10_SKIR,
+			HP_XQ_LC_11_SKIR,
+            HP_XQ_FLAK_00_SKIR,
+            HP_XQ_FLAK_01_SKIR,
+            HP_XQ_FLAK_02_SKIR,
+            HP_XQ_FLAK_03_SKIR,
+            HP_XQ_FLAK_04_SKIR,
+            HP_XQ_FLAK_05_SKIR,
+            HP_XQ3_Fighter_Bay_01,
+            HP_XQ3_Fighter_Bay_02,
+            HP_XQ3_Fighter_Bay_03,
+            HP_XQ3_DefenseLaser_00_SKIR,
+            HP_XQ3_DefenseLaser_01_SKIR,
+            HP_XQ3_DefenseLaser_02_SKIR,
+            HP_XQ3_Shield_00,
+            HP_XQ3_Shield_01,
+            HP_XQ3_Hull_Dummy,
+            HP_XQ3_Hull,
+            HP_XQ3_Tractor
+        </HardPoints>
+
+        <Targeting_Max_Attack_Distance>4500.0</Targeting_Max_Attack_Distance>
+		
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_COMBAT_STATION
+            AOTR_SPACE_ROLE_OUTPOST_STATION
+            AOTR_TEXT_EMPTY
+            AOTR_TEXT_XQ3_COMBAT_ENC
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_BALANCED_SLOW_8000
+            AOTR_SPACE_HULL_MEDIUM_11000
+            AOTR_SPACE_SENSOR_4000
+            AOTR_SPACE_RANGE_4500_3200
+            AOTR_SPACE_WEAPONS_XQ_COMBAT
+            AOTR_ABILITY_TRACTOR_BEAM
+        </Encyclopedia_Text>
+
+		<Unit_Abilities_Data SubObjectList="Yes">
+			<Unit_Ability>
+				<Type>TRACTOR_BEAM</Type>
+				<Mod_Multiplier>SPEED_MULTIPLIER, 0.6f</Mod_Multiplier>
+				<GUI_Activated_Ability_Name>Capital_Tractor_Beam</GUI_Activated_Ability_Name>
+				<Recharge_Seconds>5</Recharge_Seconds>
+				<SFXEvent_Target_Ability>Unit_Tractor_Beam_Star_Destroyer</SFXEvent_Target_Ability>
+				<SFXEvent_Special_Ability_Loop> Unit_Star_Destroyer_Tractor_Beam </SFXEvent_Special_Ability_Loop>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+		<Abilities SubObjectList="Yes">
+            <Tractor_Beam_Attack_Ability Name="Capital_Tractor_Beam">
+                <Activation_Style>User_Input</Activation_Style>
+				<Applicable_Unit_Categories>Transport | Corvette | Frigate | Cruiser | Capital | Gunship</Applicable_Unit_Categories>
+                <Applicable_Unit_Types>Millennium_Falcon, IG-2000, Slave_I, Houndstooth, Ravens_Claw, R_Dornean_Gunship,
+                     U_CROC_Gozanti_Cruiser</Applicable_Unit_Types>
+                <Activation_Min_Range>0</Activation_Min_Range>
+                <Activation_Max_Range>2500</Activation_Max_Range>
+                <!-- Modifiers. If 0 - no modifier is applied, 1 - "100% increase or decrease" -->
+                <Target_Speed_Decrease_Percent>0.45</Target_Speed_Decrease_Percent>
+                <Stacking_Category>2</Stacking_Category>
+            </Tractor_Beam_Attack_Ability>
+			<Force_Healing_Ability Name="Orbital_Structure_Self_Repair">
+				<Activation_Style>Space_Automatic</Activation_Style>
+				<Heal_Range>0.0</Heal_Range>
+				<Heal_Percent>0.01</Heal_Percent>
+				<Heal_Amount>0.0</Heal_Amount>
+				<Heal_Interval_In_Secs>8.0</Heal_Interval_In_Secs>
+				<Single_Target_Heal>No</Single_Target_Heal>
+				<Applicable_Unit_Categories/>
+				<Applicable_Unit_Types/>
+				<SFXEvent_Target_Affected/>
+				<Owner_Particle_Bone_Name>ROOT</Owner_Particle_Bone_Name>
+				<Owner_Light_Effect_Type/>
+				<Owner_Light_Effect_Color/>
+				<Owner_Light_Effect_Color2/>
+				<Owner_Light_Effect_Duration/>
+				<Owner_Light_Effect_Pulse_Count/>
+			</Force_Healing_Ability>
+		</Abilities>
+	</SpaceBuildable>
+	<SpaceBuildable Name="Rebel_Defense_Satellite_XQ_Armored">
+		<Variant_Of_Existing_Type>Empire_Defense_Satellite_XQ_Armored</Variant_Of_Existing_Type>
+		<Affiliation>Rebel</Affiliation>
+		<SFXEvent_Unit_Under_Attack> RHD_Space_Station_Under_Attack </SFXEvent_Unit_Under_Attack>
+	</SpaceBuildable>
+	<SpaceBuildable Name="Underworld_Defense_Satellite_XQ_Armored">
+		<Variant_Of_Existing_Type>Empire_Defense_Satellite_XQ_Armored</Variant_Of_Existing_Type>
+		<Affiliation>Underworld</Affiliation>
+		<SFXEvent_Unit_Under_Attack> UHD_Space_Station_Under_Attack </SFXEvent_Unit_Under_Attack>
+	</SpaceBuildable>
+
+	<!--**************** Orbital Construction Pod ************************-->
+	<SpaceBuildable Name="N_Orbital_Construction_Pod">
+		<Select_Box_Scale>600</Select_Box_Scale>
+		<GUI_Bounds_Scale>0.3</GUI_Bounds_Scale>
+		<Variant_Of_Existing_Type>Orbital_Construction_Pod</Variant_Of_Existing_Type>
+		<Behavior>REVEAL, HIDE_WHEN_FOGGED, CAPTURE_POINT, SELECTABLE, DUMMY_ORBITAL_STRUCTURE, SPACE_OBSTACLE</Behavior>
+		<Capture_Point_Transition_Time_Seconds>5</Capture_Point_Transition_Time_Seconds>
+		<Capture_Point_Radius>800</Capture_Point_Radius>
+		<Influences_Capture_Point>False</Influences_Capture_Point>
+		<Affiliation>Rebel, Empire, Neutral, Underworld</Affiliation>
+		<Tactical_Buildable_Objects_Multiplayer> 
+			Empire,
+				E_Corellian_Corvette,
+				E_Corellian_Gunship,
+				E_Cumulus_snub_fighter_S,
+				E_Venator_Star_Destroyer,
+			Rebel,
+				R_Z95_Headhunter_S,
+				R_ARC_170_S,
+				N_N1_Fighter_S,
+			Underworld,
+				U_CorSec_Frigate,
+				U_Cumulus_snub_fighter_S,
+				U_CorSec_Carrier,
+				N_N1_Fighter_S,
+				CSA_IRD_S,
+		</Tactical_Buildable_Objects_Multiplayer>
+		<Collidable_By_Projectile_Living> No </Collidable_By_Projectile_Living>
+		<Space_Layer> StaticObject </Space_Layer>
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+		<Radar_Icon_Name>mini_map_structure.tga</Radar_Icon_Name>
+		<Radar_Icon_Size>0.08  0.08</Radar_Icon_Size>
+		<SFXEvent_Select>Structure_Light_Factory_Select_SFX</SFXEvent_Select>
+		<Ownership_Sticks>Yes</Ownership_Sticks>
+		<Scale_Factor> 1.75 </Scale_Factor>
+		<Tactical_Health> 10000 </Tactical_Health>
+		<Base_Level_Available> 1 </Base_Level_Available>
+		<Required_Ground_Base_Level> 0 </Required_Ground_Base_Level>
+		<Space_FOW_Reveal_Range>850.0</Space_FOW_Reveal_Range>
+		<CategoryMask> SpaceStructure </CategoryMask>
+		<Is_Community_Property>Yes</Is_Community_Property>
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Build_Can_Be_Unlocked_By_Slicer>No</Build_Can_Be_Unlocked_By_Slicer>
+		<Has_Space_Evaluator>True</Has_Space_Evaluator>
+		<Text_ID> TEXT_STRUCTURE_MERCHANT_SPACE_DOCK </Text_ID>
+		<MP_Encyclopedia_Text> MP_TEXT_ENCYCLOPEDIA_MERCHANT_SPACE_DOCK_00 MP_TEXT_ENCYCLOPEDIA_MERCHANT_SPACE_DOCK_01 </MP_Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
+		<Last_State_Visible_Under_FOW> True </Last_State_Visible_Under_FOW>
+		<Initial_State_Visible_Under_FOW>True</Initial_State_Visible_Under_FOW>
+		<Property_Flags>NotOpportunityTarget</Property_Flags>
+		<Abilities SubObjectList="Yes">
+			
+		</Abilities>
+	</SpaceBuildable>
+	<!--**************** Mineral Extractors (income sources) ************************-->
+	<SpaceBuildable Name="Mineral_Extractor_Pad"> <!-- TODO: explain what this thing does in tooltip-->
+		<Select_Box_Scale>600</Select_Box_Scale>
+		<GUI_Bounds_Scale>0.25</GUI_Bounds_Scale>
+		<Behavior> SPACE_OBSTACLE, TACTICAL_BUILD_OBJECTS, REVEAL, CAPTURE_POINT, HIDE_WHEN_FOGGED </Behavior>
+		<Tactical_Buildable_Objects_Multiplayer> 
+			Empire, 
+				UC_Empire_Mineral_Extractor, 
+				UC_Empire_Defense_Satellite_XQ,
+				UC_Empire_Defense_Satellite_Tibana,
+				UC_Empire_Defense_Satellite_XQ_Armored,
+			Rebel,
+				UC_Rebel_Mineral_Extractor,
+				UC_Rebel_Defense_Satellite_XQ,
+				UC_Rebel_Defense_Satellite_Tibana,
+				UC_Rebel_Defense_Satellite_XQ_Armored,
+			Underworld,
+				UC_Underworld_Mineral_Extractor,
+				UC_Underworld_Defense_Satellite_XQ,
+				UC_Underworld_Defense_Satellite_Tibana,
+				UC_Underworld_Defense_Satellite_XQ_Armored
+
+		</Tactical_Buildable_Objects_Multiplayer>
+		<Text_ID> TEXT_ASTEROID_MINING_FACILITY </Text_ID>
+		<Space_Model_Name>NB_AsteroidMining_Pad.ALO</Space_Model_Name>
+		<Icon_Name>i_button_asteroidmining.tga</Icon_Name>
+		<GUI_Row> 0 </GUI_Row>
+		<Is_Dummy>Yes</Is_Dummy>
+		<Select_Box_Scale>330</Select_Box_Scale>
+		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
+		<Affiliation>Neutral, Rebel, Empire, Underworld</Affiliation>
+		<Size_Value>30</Size_Value>
+		<Space_FOW_Reveal_Range>275</Space_FOW_Reveal_Range>
+		<GUI_Model_Name>NB_AsteroidMining_Pad.ALO</GUI_Model_Name>
+		<GUI_Distance>1000</GUI_Distance>
+		<GUI_Offset>0 0 0</GUI_Offset>
+		<GUI_Velocity>45</GUI_Velocity>
+		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
+		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
+		<Death_SFXEvent_Start_Die>Unit_Generic_Building_Death_SFX</Death_SFXEvent_Start_Die>
+		<CategoryMask> SpaceStructure </CategoryMask>
+		<Armor_Type> Armor_Space_Medium </Armor_Type>
+		<GUI_Bracket_Size>2</GUI_Bracket_Size>
+		<Influences_Capture_Point>False</Influences_Capture_Point>
+		<Visible_To_Enemies_When_Empty>True</Visible_To_Enemies_When_Empty>
+		<Hides_When_Built_On>True</Hides_When_Built_On>
+		<Destroy_When_Child_Dies>True</Destroy_When_Child_Dies>
+		<Loop_Idle_Anim_00> No </Loop_Idle_Anim_00>
+		<Collidable_By_Projectile_Living> No </Collidable_By_Projectile_Living>
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+		<Radar_Show_Facing>No</Radar_Show_Facing>
+		<Radar_Icon_Name>mini_map_mining_facilities.tga</Radar_Icon_Name>
+		<Radar_Icon_Size>0.08  0.08</Radar_Icon_Size>
+		<Select_Box_Scale> 50 </Select_Box_Scale>
+		<Scale_Factor> 0.75 </Scale_Factor>
+		<Victory_Relevant> No </Victory_Relevant>
+		<Custom_Soft_Footprint_Radius> 275 </Custom_Soft_Footprint_Radius>
+		<Space_Obstacle_Offset> 0 0 0 </Space_Obstacle_Offset>
+		<Space_Layer> StaticObject </Space_Layer>
+		<Tactical_Respawn_Time_In_Secs>38</Tactical_Respawn_Time_In_Secs>
+		<Tactical_Health>1950</Tactical_Health>
+		<Score_Cost_Credits> 5000 </Score_Cost_Credits>
+		<Capture_Point_Radius>550.0</Capture_Point_Radius>
+		<Capture_Point_Transition_Time_Seconds>10</Capture_Point_Transition_Time_Seconds>
+		<Has_Space_Evaluator>True</Has_Space_Evaluator>
+		<Encyclopedia_Text> 
+		MP_TEXT_ENCYCLOPEDIA_ASTEROID_MINING_FACILITY_PAD_00
+		AOTR_TEXT_SPACE_SKIRMISH_CAPTUREABLE_ASTEROID 
+		AOTR_TEXT_SPACE_SKIRMISH_CAPTUREABLE_ASTEROID_OPTIONS_NEUTRAL
+		</Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
+		<Last_State_Visible_Under_FOW> True </Last_State_Visible_Under_FOW>
+		<Initial_State_Visible_Under_FOW>True</Initial_State_Visible_Under_FOW>
+		<Property_Flags>NotOpportunityTarget</Property_Flags>
+	</SpaceBuildable>
+	<SpaceBuildable Name="UC_Empire_Mineral_Extractor">
+		<GUI_Bounds_Scale>0.25</GUI_Bounds_Scale>
+		<Select_Box_Scale>600</Select_Box_Scale>
+		<Behavior>SPACE_OBSTACLE, TACTICAL_UNDER_CONSTRUCTION, SELECTABLE, REVEAL, HIDE_WHEN_FOGGED</Behavior>
+		<Tactical_Buildable_Constructed> Empire_Mineral_Extractor </Tactical_Buildable_Constructed>
+		<Tactical_Build_Start_Lower_Z> 0.0 </Tactical_Build_Start_Lower_Z>
+		<Scale_Factor> .75 </Scale_Factor>
+		<Text_ID> TEXT_ASTEROID_MINING_FACILITY </Text_ID>
+		<GUI_Row> 0 </GUI_Row>
+		<Is_Dummy>Yes</Is_Dummy>
+		<Space_Model_Name>NB_AsteroidMining.ALO</Space_Model_Name>
+		<Icon_Name>i_button_asteroidmining.tga</Icon_Name>
+		<Select_Box_Scale>330</Select_Box_Scale>
+		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
+		<Affiliation>Empire</Affiliation>
+		<Size_Value>30</Size_Value>
+		<Space_FOW_Reveal_Range>275</Space_FOW_Reveal_Range>
+		<Reinforcement_Prevention_Radius> 3000 </Reinforcement_Prevention_Radius>
+		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+		<Death_Explosions>Large_Explosion_Space</Death_Explosions>
+		<Victory_Relevant>no</Victory_Relevant>
+		<GUI_Model_Name>NB_AsteroidMining.ALO</GUI_Model_Name>
+		<GUI_Distance>1000</GUI_Distance>
+		<GUI_Offset>0 0 0</GUI_Offset>
+		<GUI_Velocity>45</GUI_Velocity>
+		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
+		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
+		<SFXEvent_Build_Started>EHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>EHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>EHD_Construction_Complete</SFXEvent_Build_Complete>
+		<Death_SFXEvent_Start_Die>Unit_Generic_Building_Death_SFX</Death_SFXEvent_Start_Die>
+		<CategoryMask> SpaceStructure </CategoryMask>
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+		<Radar_Icon_Size>0.08  0.08</Radar_Icon_Size>
+		<Armor_Type> Armor_Space_Medium </Armor_Type>
+		<GUI_Bracket_Size>2</GUI_Bracket_Size>
+		<Custom_Soft_Footprint_Radius> 275 </Custom_Soft_Footprint_Radius>
+		<Space_Obstacle_Offset> 0 0 0 </Space_Obstacle_Offset>
+		<Space_Layer> StaticObject </Space_Layer>
+		<Tactical_Health>1950</Tactical_Health>
+		<Tactical_Build_Cost_Multiplayer> 2500 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Time_Seconds> 35 </Tactical_Build_Time_Seconds>
+		<Has_Space_Evaluator>True</Has_Space_Evaluator>
+		<Encyclopedia_Text> TEXT_STRUCTURE_GENERIC_PAD_UC </Encyclopedia_Text>
+		<MP_Encyclopedia_Text> TEXT_STRUCTURE_GENERIC_PAD_UC </MP_Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
+		<Last_State_Visible_Under_FOW> True </Last_State_Visible_Under_FOW>
+		<Initial_State_Visible_Under_FOW>False</Initial_State_Visible_Under_FOW>
+		<Influences_Capture_Point> False </Influences_Capture_Point>
+	</SpaceBuildable>
+	<SpaceBuildable Name="UC_Rebel_Mineral_Extractor">
+		<Variant_Of_Existing_Type>UC_Empire_Mineral_Extractor</Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Rebel_Mineral_Extractor </Tactical_Buildable_Constructed>
+		<Affiliation>Rebel</Affiliation>
+		<SFXEvent_Build_Started>RHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>RHD_Construction_Complete</SFXEvent_Build_Complete>
+	</SpaceBuildable>
+	<SpaceBuildable Name="UC_Underworld_Mineral_Extractor">
+		<Variant_Of_Existing_Type>UC_Empire_Mineral_Extractor</Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Underworld_Mineral_Extractor </Tactical_Buildable_Constructed>
+		<Affiliation>Underworld</Affiliation>
+		<SFXEvent_Build_Started>UHD_Build_Structure</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>UHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>UHD_Construction_Complete</SFXEvent_Build_Complete>
+	</SpaceBuildable>
+	<SpaceBuildable Name="Empire_Mineral_Extractor">
+		<Variant_Of_Existing_Type>T_Asteroid_Base</Variant_Of_Existing_Type>
+		<Tech_Level>99</Tech_Level>
+		<SpaceBehavior> SPACE_OBSTACLE, DUMMY_ORBITAL_STRUCTURE, POWERED, SHIELDED, SELECTABLE, REVEAL, UNIT_AI, DAMAGE_TRACKING, IDLE, HIDE_WHEN_FOGGED </SpaceBehavior>
+		<Shield_Points>1000</Shield_Points>
+		<Shield_Refresh_Rate>10</Shield_Refresh_Rate>
+		<Armor_Type>Armor_Space_Light</Armor_Type>
+		<Shield_Armor_Type>Shield_Space_Balanced_Cruiser</Shield_Armor_Type>
+		<Abilities SubObjectList="Yes">
+			<Income_Stream_Ability Name="E_Mineral_Extractor_Income_Stream">
+				<Base_Income_Value>600</Base_Income_Value>
+				<Base_Interval_In_Secs>10</Base_Interval_In_Secs>
+				<Split_Income_With_Allies>Yes</Split_Income_With_Allies>
+				<Split_Favors_Owner>No</Split_Favors_Owner>
+				<Full_Amount_To_Everyone>Yes</Full_Amount_To_Everyone>
+				<Owner_Income_Percentage/>
+			</Income_Stream_Ability>
+			<Force_Healing_Ability Name="E_Mineral_Extractor_Self_Repair">
+				<Activation_Style>Skirmish_Automatic</Activation_Style>
+				<Heal_Range>0.0</Heal_Range>
+				<Heal_Percent>0.01</Heal_Percent>
+				<Heal_Amount>0.0</Heal_Amount>
+				<Heal_Interval_In_Secs>4,0</Heal_Interval_In_Secs>
+				<Single_Target_Heal>Yes</Single_Target_Heal>
+				<Applicable_Unit_Categories/>
+				<Applicable_Unit_Types/>
+				<SFXEvent_Target_Affected/>
+				<Owner_Particle_Bone_Name>ROOT</Owner_Particle_Bone_Name>
+				<Owner_Light_Effect_Type>Color_Flash</Owner_Light_Effect_Type>
+				<Owner_Light_Effect_Color>1.2, 1.2, 1.2</Owner_Light_Effect_Color>
+				<Owner_Light_Effect_Color2/>
+				<Owner_Light_Effect_Duration>0.6</Owner_Light_Effect_Duration>
+				<Owner_Light_Effect_Pulse_Count>1</Owner_Light_Effect_Pulse_Count>
+			</Force_Healing_Ability>
+		</Abilities>
+		<Tactical_Health>3200</Tactical_Health>
+		<Score_Cost_Credits> 5000 </Score_Cost_Credits>
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_ECONOMIC_STATION
+            AOTR_SPACE_ROLE_OUTPOST_STATION
+            AOTR_TEXT_EMPTY
+            AOTR_TEXT_SKIRMISH_MINE_TOOL
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_BALANCED_SLOW_3000
+            AOTR_SPACE_HULL_LIGHT_3300
+            AOTR_SPACE_SENSOR_2000
+            AOTR_SPACE_RANGE_3500_2000
+            AOTR_SPACE_WEAPONS_MINE_BAD
+			AOTR_TEXT_EMPTY
+			AOTR_SKIRMISH_INCOME_600_10
+        </Encyclopedia_Text>
+		<!-- <Tactical_Buildable_Objects_Multiplayer> 
+			Empire,
+				ES_Increased_Supplies_L1_Upgrade,
+				ES_Increased_Supplies_L2_Upgrade,				
+		</Tactical_Buildable_Objects_Multiplayer> -->
+		<Has_Space_Evaluator>True</Has_Space_Evaluator>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
+		<Last_State_Visible_Under_FOW> True </Last_State_Visible_Under_FOW>
+		<Initial_State_Visible_Under_FOW>False</Initial_State_Visible_Under_FOW>
+		<Influences_Capture_Point> False </Influences_Capture_Point>
+	</SpaceBuildable>
+	<SpaceBuildable Name="Rebel_Mineral_Extractor">
+		<Variant_Of_Existing_Type>Empire_Mineral_Extractor</Variant_Of_Existing_Type>
+		<Affiliation>Rebel</Affiliation>
+		<!-- <Tactical_Buildable_Objects_Multiplayer> 
+			Rebel,
+				RS_Increased_Supplies_L1_Upgrade,
+				RS_Increased_Supplies_L2_Upgrade,				
+		</Tactical_Buildable_Objects_Multiplayer> -->
+	</SpaceBuildable>
+	<SpaceBuildable Name="Underworld_Mineral_Extractor">
+		<Variant_Of_Existing_Type>Empire_Mineral_Extractor</Variant_Of_Existing_Type>
+		<Affiliation>Underworld</Affiliation>
+		<!-- <Tactical_Buildable_Objects_Multiplayer> 
+			Underworld,
+				UL_Extort_Cash_L1_Upgrade,
+				UL_Extort_Cash_L2_Upgrade,				
+		</Tactical_Buildable_Objects_Multiplayer> -->
+	</SpaceBuildable>
+    <!--Galleon Tuuret-->
+    <SpaceBuildable Name="Empire_Galleon_Defense_Satellite_Pad_Timed">
+        <Behavior> SPACE_OBSTACLE, TACTICAL_BUILD_OBJECTS, REVEAL, HIDE_WHEN_FOGGED </Behavior>
+		<Tactical_Buildable_Objects_Multiplayer>
+            Empire,
+            	Empire_Galleon_Defense_Satellite_UC_Timed,
+			Underworld,
+				Empire_Galleon_Defense_Satellite_UC_Timed,
+			Hutts,
+				Empire_Galleon_Defense_Satellite_UC_Timed,
+			Pirates,
+				Empire_Galleon_Defense_Satellite_UC_Timed,
+			Hostile,
+				Empire_Galleon_Defense_Satellite_UC_Timed,
+			Independent,
+				Empire_Galleon_Defense_Satellite_UC_Timed,
+        </Tactical_Buildable_Objects_Multiplayer>
+        <Tactical_Buildable_Objects_Campaign>
+            Empire,
+                Empire_Galleon_Defense_Satellite_UC_Timed,
+			Underworld,
+				Empire_Galleon_Defense_Satellite_UC_Timed,
+			Hutts,
+				Empire_Galleon_Defense_Satellite_UC_Timed,
+			Pirates,
+				Empire_Galleon_Defense_Satellite_UC_Timed,
+			Hostile,
+				Empire_Galleon_Defense_Satellite_UC_Timed,
+			Independent,
+				Empire_Galleon_Defense_Satellite_UC_Timed,
+        </Tactical_Buildable_Objects_Campaign>
+		<Text_ID> TEXT_ORBITAL_DEFENSE_SATELLITE </Text_ID>
+		<Space_Model_Name>EV_Satellite_Turret_build.ALO</Space_Model_Name>
+		<Icon_Name>I_BUTTON_DEFENSE_TURRET.tga</Icon_Name>
+		<GUI_Row> 0 </GUI_Row>
+		<Is_Dummy>Yes</Is_Dummy>
+		<Select_Box_Scale>330</Select_Box_Scale>
+		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
+		<Affiliation>Neutral, Rebel, Empire, Underworld</Affiliation>
+		<Size_Value>30</Size_Value>
+		<Tactical_Health>1200</Tactical_Health>
+		<Space_FOW_Reveal_Range>200.0</Space_FOW_Reveal_Range>
+		<GUI_Model_Name>NV_LDS_pad.ALO</GUI_Model_Name>
+		<GUI_Distance>1000</GUI_Distance>
+		<GUI_Offset>0 0 0</GUI_Offset>
+		<GUI_Velocity>45</GUI_Velocity>
+		<Mouse_Collide_Override_Sphere_Radius>50.0</Mouse_Collide_Override_Sphere_Radius>
+		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
+		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
+		<Death_SFXEvent_Start_Die>Unit_Generic_Building_Death_SFX</Death_SFXEvent_Start_Die>
+		<CategoryMask> SpaceStructure </CategoryMask>
+        <Property_Flags>Turret</Property_Flags>
+		<Armor_Type> Armor_Space_Light </Armor_Type>
+		<GUI_Bracket_Size>2</GUI_Bracket_Size>
+		<Capture_Point_Radius>350</Capture_Point_Radius>
+		<Influences_Capture_Point>False</Influences_Capture_Point>
+		<Capture_Point_Transition_Time_Seconds>8.0</Capture_Point_Transition_Time_Seconds>
+		<Visible_To_Enemies_When_Empty>True</Visible_To_Enemies_When_Empty>
+		<Hides_When_Built_On>True</Hides_When_Built_On>
+		<Destroy_When_Child_Dies>True</Destroy_When_Child_Dies>
+		<Loop_Idle_Anim_00> No </Loop_Idle_Anim_00>
+		<Collidable_By_Projectile_Living> No </Collidable_By_Projectile_Living>
+		<Is_Visible_On_Radar>True</Is_Visible_On_Radar>
+		<Radar_Icon_Size>0.04  0.04</Radar_Icon_Size>
+		<Select_Box_Scale> 50 </Select_Box_Scale>
+		<Scale_Factor> 1.0 </Scale_Factor>
+		<Victory_Relevant> No </Victory_Relevant>
+		<Custom_Soft_Footprint_Radius> 100 </Custom_Soft_Footprint_Radius>
+		<Space_Obstacle_Offset> 0 0 0 </Space_Obstacle_Offset>
+		<Space_Layer> Corvette </Space_Layer>
+		<Has_Space_Evaluator>True</Has_Space_Evaluator>
+		<Tactical_Respawn_Time_In_Secs>-1</Tactical_Respawn_Time_In_Secs>
+		<Encyclopedia_Text> MP_TEXT_ENCYCLOPEDIA_DEFENSE_SAT_PAD_EMPTY_00 TEXT_TOOLTIP_UNIT_CAPTUREABLE_STRUCTURE </Encyclopedia_Text>
+		<MP_Encyclopedia_Text> MP_TEXT_ENCYCLOPEDIA_DEFENSE_SAT_PAD_EMPTY_00 TEXT_TOOLTIP_UNIT_CAPTUREABLE_STRUCTURE </MP_Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
+		<Last_State_Visible_Under_FOW> True </Last_State_Visible_Under_FOW>
+		<Initial_State_Visible_Under_FOW>False</Initial_State_Visible_Under_FOW>
+		<Victory_Relevant>No</Victory_Relevant>
+        <Lua_Script>ObjectScript_Deployable_Turret</Lua_Script>
+
+    </SpaceBuildable>
+    <SpaceBuildable Name="Rebel_Galleon_Defense_Satellite_Pad_Timed">
+        <Variant_Of_Existing_Type>Empire_Galleon_Defense_Satellite_Pad_Timed</Variant_Of_Existing_Type>
+        <Tactical_Buildable_Objects_Multiplayer>
+            Rebel,
+            	Rebel_Galleon_Defense_Satellite_UC_Timed,
+			Hapans,
+				Rebel_Galleon_Defense_Satellite_UC_Timed,
+			Pirates,
+				Rebel_Galleon_Defense_Satellite_UC_Timed,
+			Independent,
+				Rebel_Galleon_Defense_Satellite_UC_Timed,
+        </Tactical_Buildable_Objects_Multiplayer>
+        <Tactical_Buildable_Objects_Campaign>
+            Rebel,
+                Rebel_Galleon_Defense_Satellite_UC_Timed,
+			Hapans,
+				Rebel_Galleon_Defense_Satellite_UC_Timed,
+			Pirates,
+				Rebel_Galleon_Defense_Satellite_UC_Timed,
+			Independent,
+				Rebel_Galleon_Defense_Satellite_UC_Timed,
+        </Tactical_Buildable_Objects_Campaign>
+        <Space_Model_Name>EV_Satellite_Turret_build.ALO</Space_Model_Name>
+        <Icon_Name>I_BUTTON_DEFENSE_TURRET.tga</Icon_Name>
+    </SpaceBuildable>
+    <SpaceBuildable Name="Empire_Galleon_Defense_Satellite_Pad">
+        <Variant_Of_Existing_Type>Empire_Galleon_Defense_Satellite_Pad_Timed</Variant_Of_Existing_Type>
+        <Tactical_Buildable_Objects_Multiplayer>
+            Empire,
+            	Empire_Galleon_Defense_Satellite_UC,
+        </Tactical_Buildable_Objects_Multiplayer>
+        <Tactical_Buildable_Objects_Campaign>
+            Empire,
+                Empire_Galleon_Defense_Satellite_UC,
+        </Tactical_Buildable_Objects_Campaign>
+        <Space_Model_Name>EV_Satellite_Turret_build.ALO</Space_Model_Name>
+        <Icon_Name>I_BUTTON_DEFENSE_TURRET.tga</Icon_Name>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Tactical_Respawn_Time_In_Secs>-1</Tactical_Respawn_Time_In_Secs>
+        <Lua_Script>ObjectScript_Deployable_Turret</Lua_Script>
+		<Death_Explosions>Fighter_Explosion_Space</Death_Explosions>
+    </SpaceBuildable>
+    <SpaceBuildable Name="Rebel_Galleon_Defense_Satellite_Pad">
+        <Variant_Of_Existing_Type>Empire_Galleon_Defense_Satellite_Pad_Timed</Variant_Of_Existing_Type>
+        <Tactical_Buildable_Objects_Multiplayer>
+            Rebel,
+            	Rebel_Galleon_Defense_Satellite_UC,
+			Hapans,
+				Rebel_Galleon_Defense_Satellite_UC,
+        </Tactical_Buildable_Objects_Multiplayer>
+        <Tactical_Buildable_Objects_Campaign>
+            Rebel,
+                Rebel_Galleon_Defense_Satellite_UC,
+            Hapans,
+                Rebel_Galleon_Defense_Satellite_UC,
+        </Tactical_Buildable_Objects_Campaign>
+        <Space_Model_Name>EV_Satellite_Turret_build.ALO</Space_Model_Name>
+        <Icon_Name>I_BUTTON_DEFENSE_TURRET.tga</Icon_Name>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Tactical_Respawn_Time_In_Secs>-1</Tactical_Respawn_Time_In_Secs>
+        <Lua_Script>ObjectScript_Deployable_Turret</Lua_Script>
+		<Death_Explosions>Fighter_Explosion_Space</Death_Explosions>
+    </SpaceBuildable>
+    <SpaceBuildable Name="Empire_Galleon_Defense_Satellite_UC_Timed">
+        <Behavior>SPACE_OBSTACLE, TACTICAL_UNDER_CONSTRUCTION, SELECTABLE, REVEAL, HIDE_WHEN_FOGGED</Behavior>
+        <Tactical_Buildable_Constructed> Empire_Galleon_Defense_Satellite_Timed </Tactical_Buildable_Constructed>
+        <Tactical_Build_Cost_Multiplayer> 875 </Tactical_Build_Cost_Multiplayer>
+        <Tactical_Build_Cost_Campaign>400</Tactical_Build_Cost_Campaign>
+        <Tactical_Build_Time_Seconds> 10 </Tactical_Build_Time_Seconds>
+        <Tactical_Build_Start_Lower_Z> 0.0 </Tactical_Build_Start_Lower_Z>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Text_ID>TEXT_SATELLITE_TURRETS</Text_ID>
+        <Encyclopedia_Text> TEXT_SATELLITE_TURRETS_ENC </Encyclopedia_Text>
+        <MP_Encyclopedia_Text> TEXT_SATELLITE_TURRETS_ENC </MP_Encyclopedia_Text>
+        <GUI_Row> 0 </GUI_Row>
+        <Is_Dummy>Yes</Is_Dummy>
+        <Space_Model_Name>EV_Satellite_Turret_build.ALO</Space_Model_Name>
+        <Select_Box_Scale>330</Select_Box_Scale>
+        <Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
+        <Affiliation>Empire</Affiliation>
+        <Size_Value>30</Size_Value>
+        <Tactical_Health>1200</Tactical_Health>
+        <AI_Combat_Power>1700</AI_Combat_Power>
+        <Space_FOW_Reveal_Range>200.0</Space_FOW_Reveal_Range>
+        <Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+		<Death_Explosions>Fighter_Explosion_Space</Death_Explosions>
+        <SFXEvent_Fire>Unit_A_Wing_Fire</SFXEvent_Fire>
+        <Icon_Name>I_BUTTON_DEFENSE_TURRET.tga</Icon_Name>
+        <GUI_Model_Name>EV_Satellite_Turret_build.ALO</GUI_Model_Name>
+        <GUI_Distance>1000</GUI_Distance>
+        <GUI_Offset>0 0 0</GUI_Offset>
+        <GUI_Velocity>45</GUI_Velocity>
+		<Mouse_Collide_Override_Sphere_Radius>50.0</Mouse_Collide_Override_Sphere_Radius>
+        <No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
+        <No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
+        <SFXEvent_Build_Started>EHD_Build_Structure</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>EHD_Building_Canceled</SFXEvent_Build_Cancelled>
+        <SFXEvent_Build_Complete>EHD_Construction_Complete</SFXEvent_Build_Complete>
+        <Death_SFXEvent_Start_Die>Unit_Generic_Building_Death_SFX</Death_SFXEvent_Start_Die>
+        <CategoryMask> SpaceStructure </CategoryMask>
+        <Property_Flags>Turret</Property_Flags>
+        <Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+        <Radar_Icon_Size>0.04  0.04</Radar_Icon_Size>
+        <Armor_Type> Armor_Space_Light </Armor_Type>
+        <GUI_Bracket_Size>2</GUI_Bracket_Size>
+        <Custom_Soft_Footprint_Radius> 100 </Custom_Soft_Footprint_Radius>
+        <Space_Obstacle_Offset> 0 0 0 </Space_Obstacle_Offset>
+        <Space_Layer> Corvette </Space_Layer>
+        <Has_Space_Evaluator>True</Has_Space_Evaluator>
+        <Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
+        <Last_State_Visible_Under_FOW> True </Last_State_Visible_Under_FOW>
+        <Initial_State_Visible_Under_FOW>False</Initial_State_Visible_Under_FOW>
+        <Influences_Capture_Point> False </Influences_Capture_Point>
+        <Victory_Relevant>No</Victory_Relevant>
+
+		<Override_Bounty_SP>10</Override_Bounty_SP>
+		<Override_Bounty_MP>10</Override_Bounty_MP>
+    </SpaceBuildable>
+    <SpaceBuildable Name="Rebel_Galleon_Defense_Satellite_UC_Timed">
+        <Variant_Of_Existing_Type>Empire_Galleon_Defense_Satellite_UC_Timed</Variant_Of_Existing_Type>
+        <Tactical_Buildable_Constructed> Rebel_Galleon_Defense_Satellite_Timed </Tactical_Buildable_Constructed>
+        <Affiliation>Rebel, Hapans</Affiliation>
+         <SFXEvent_Build_Started>RHD_Build_Structure</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>RHD_Building_Canceled</SFXEvent_Build_Cancelled>
+        <SFXEvent_Build_Complete>RHD_Construction_Complete</SFXEvent_Build_Complete>
+    </SpaceBuildable>
+    <SpaceBuildable Name="Empire_Galleon_Defense_Satellite_UC">
+        <Variant_Of_Existing_Type>Empire_Galleon_Defense_Satellite_UC_Timed</Variant_Of_Existing_Type>
+    </SpaceBuildable>
+     <SpaceBuildable Name="Rebel_Galleon_Defense_Satellite_UC">
+        <Variant_Of_Existing_Type>Empire_Galleon_Defense_Satellite_UC</Variant_Of_Existing_Type>
+        <Tactical_Buildable_Constructed> Rebel_Galleon_Defense_Satellite </Tactical_Buildable_Constructed>
+        <Affiliation>Rebel, Hapans</Affiliation>
+         <SFXEvent_Build_Started>RHD_Build_Structure</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>RHD_Building_Canceled</SFXEvent_Build_Cancelled>
+        <SFXEvent_Build_Complete>RHD_Construction_Complete</SFXEvent_Build_Complete>
+    </SpaceBuildable>
+    <SpaceBuildable Name="Empire_Galleon_Defense_Satellite">
+        <SpaceBehavior> SPACE_OBSTACLE, DUMMY_ORBITAL_STRUCTURE, SELECTABLE, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, TARGETING, POWERED, DAMAGE_TRACKING, TURRET, TACTICAL_SELL </SpaceBehavior>
+        <Text_ID>TEXT_SATELLITE_TURRETS</Text_ID>
+		<Encyclopedia_Text>
+			AOTR_SPACE_CLASS_STRUCTURE
+			AOTR_SPACE_ROLE_TURRET
+			AOTR_TEXT_EMPTY
+			TEXT_SATELLITE_TURRETS_ENC
+			AOTR_TEXT_EMPTY
+			AOTR_SPACE_HULL_HEAVY_FIGHTER_500
+			AOTR_SPACE_SENSOR_1000
+			AOTR_SPACE_RANGE_2700_2700
+			AOTR_SPACE_WEAPONS_DEF_SAT_GALLEON
+		</Encyclopedia_Text>
+        <MP_Encyclopedia_Text> TEXT_SATELLITE_TURRETS_ENC </MP_Encyclopedia_Text>
+        <GUI_Row> 0 </GUI_Row>
+        <Is_Dummy>Yes</Is_Dummy>
+        <Is_Targetable>yes</Is_Targetable>
+        <Space_Model_Name>EV_Satellite_Turret.ALO</Space_Model_Name>
+        <Icon_Name>I_BUTTON_DEFENSE_TURRET.tga</Icon_Name>
+        <Select_Box_Scale>330</Select_Box_Scale>
+        <Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
+        <Affiliation>Empire</Affiliation>
+        <Size_Value>30</Size_Value>
+        <Tactical_Health>500</Tactical_Health>
+        <Energy_Capacity>10000</Energy_Capacity>
+        <Energy_Refresh_Rate>25</Energy_Refresh_Rate>
+        <Damage>12</Damage>
+		<Mouse_Collide_Override_Sphere_Radius> 50.0 </Mouse_Collide_Override_Sphere_Radius>
+
+        <HardPoints>
+            HP_Star_Galleon_Turret_Laser_Top,
+            HP_Star_Galleon_Turret_Laser_Dorsal
+        </HardPoints>
+
+        <Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+        <Targeting_Max_Attack_Distance>3000.0</Targeting_Max_Attack_Distance>
+		<Space_FOW_Reveal_Range>1000</Space_FOW_Reveal_Range>
+		<Death_Explosions>Fighter_Explosion_Space</Death_Explosions>
+        <SFXEvent_Fire>Unit_Turret_Fire</SFXEvent_Fire>
+        <GUI_Model_Name>EV_Satellite_Turret.ALO</GUI_Model_Name>
+        <GUI_Distance>1000</GUI_Distance>
+        <GUI_Offset>0 0 0</GUI_Offset>
+        <GUI_Velocity>45</GUI_Velocity>
+        <No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
+        <No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
+        <SFXEvent_Build_Started>EHD_Build_Structure</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>EHD_Building_Canceled</SFXEvent_Build_Cancelled>
+        <SFXEvent_Build_Complete>EHD_Construction_Complete</SFXEvent_Build_Complete>
+        <Death_SFXEvent_Start_Die>Unit_Generic_Building_Death_SFX</Death_SFXEvent_Start_Die>
+
+        <Remove_Upon_Death>true</Remove_Upon_Death>
+        <CategoryMask> SpaceStructure </CategoryMask>
+        <Property_Flags>Turret</Property_Flags>
+        <Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+        <Radar_Icon_Size>0.04  0.04</Radar_Icon_Size>
+        <Armor_Type> Armor_Space_HeavyFighter </Armor_Type>
+        <GUI_Bracket_Size>1</GUI_Bracket_Size>
+        <Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
+        <Score_Cost_Credits> 25000 </Score_Cost_Credits>
+        <Custom_Soft_Footprint_Radius> 100 </Custom_Soft_Footprint_Radius>
+        <Reinforcement_Prevention_Radius> 50 </Reinforcement_Prevention_Radius>
+        <Space_Obstacle_Offset> 0 0 0 </Space_Obstacle_Offset>
+        <Space_Layer> Corvette </Space_Layer>
+        <Has_Space_Evaluator>True</Has_Space_Evaluator>
+        <Targeting_Priority_Set>Space_Corvette</Targeting_Priority_Set>
+        <Last_State_Visible_Under_FOW> True </Last_State_Visible_Under_FOW>
+        <Initial_State_Visible_Under_FOW>False</Initial_State_Visible_Under_FOW>
+        <Influences_Capture_Point> False </Influences_Capture_Point>
+        <Victory_Relevant>No</Victory_Relevant>
+
+		<Override_Bounty_SP>10</Override_Bounty_SP>
+		<Override_Bounty_MP>10</Override_Bounty_MP>
+    </SpaceBuildable>
+    <SpaceBuildable Name="Rebel_Galleon_Defense_Satellite">
+        <Variant_Of_Existing_Type>Empire_Galleon_Defense_Satellite</Variant_Of_Existing_Type>
+        <Affiliation>Rebel, Hapans</Affiliation>
+        <HardPoints>
+            HP_Star_Galleon_Turret_Laser_Top,
+            HP_Star_Galleon_Turret_Laser_Dorsal
+        </HardPoints>
+        <SFXEvent_Build_Started>RHD_Build_Structure</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>RHD_Building_Canceled</SFXEvent_Build_Cancelled>
+        <SFXEvent_Build_Complete>RHD_Construction_Complete</SFXEvent_Build_Complete>
+        
+    </SpaceBuildable>
+    <SpaceBuildable Name="Empire_Galleon_Defense_Satellite_Timed">
+        <Variant_Of_Existing_Type>Empire_Galleon_Defense_Satellite</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>
+			AOTR_SPACE_CLASS_STRUCTURE
+			AOTR_SPACE_ROLE_TURRET
+			AOTR_TEXT_EMPTY
+			TEXT_SATELLITE_TURRETS_ENC
+			AOTR_TEXT_EMPTY
+			AOTR_SPACE_HULL_LIGHT_500
+			AOTR_SPACE_SENSOR_1000
+			AOTR_SPACE_RANGE_2700_2700
+			AOTR_SPACE_WEAPONS_DEF_SAT_GALLEON
+			AOTR_TEXT_EMPTY
+			AOTR_TEXT_TIMED
+		</Encyclopedia_Text>
+        <Lua_Script>ObjectScript_TakeDamage</Lua_Script>
+    </SpaceBuildable>
+    <SpaceBuildable Name="Rebel_Galleon_Defense_Satellite_Timed">
+        <Variant_Of_Existing_Type>Empire_Galleon_Defense_Satellite_Timed</Variant_Of_Existing_Type>
+        <SFXEvent_Build_Started>RHD_Build_Structure</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>RHD_Building_Canceled</SFXEvent_Build_Cancelled>
+        <SFXEvent_Build_Complete>RHD_Construction_Complete</SFXEvent_Build_Complete>
+    </SpaceBuildable>
+
+    <SpaceBuildable Name="U_Massdriver_Satellite_Timed">
+        <Variant_Of_Existing_Type>Empire_Galleon_Defense_Satellite</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_SATELLITE_TURRETS_MD</Text_ID>
+		<Encyclopedia_Text>
+			AOTR_SPACE_CLASS_STRUCTURE
+			AOTR_SPACE_ROLE_TURRET
+			AOTR_TEXT_EMPTY
+			TEXT_SATELLITE_TURRETS_ENC
+			AOTR_TEXT_EMPTY
+			AOTR_SPACE_HULL_HEAVY_FIGHTER_100
+			AOTR_SPACE_SENSOR_1000
+			AOTR_SPACE_RANGE_5250_5250
+			AOTR_SPACE_WEAPONS_DEF_SAT_MD_SML
+			AOTR_TEXT_EMPTY
+			AOTR_TEXT_TIMED
+		</Encyclopedia_Text>
+        <Space_Model_Name>Turret_Space_Massdriver_00.ALO</Space_Model_Name>
+		<Scale_Factor>0.25</Scale_Factor>
+        <Icon_Name>I_BUTTON_DEFENSE_TURRET.tga</Icon_Name>
+        <Tactical_Health>100</Tactical_Health>
+		<Armor_Type> Armor_Space_HeavyFighter </Armor_Type>
+
+        <Turret_Rotate_Extent_Degrees>360</Turret_Rotate_Extent_Degrees>
+        <Turret_Elevate_Extent_Degrees>360</Turret_Elevate_Extent_Degrees>
+        <Barrel_Bone_Name>Barrel</Barrel_Bone_Name>
+        <Apply_Z_Turret_Rotate_To_Axis>2</Apply_Z_Turret_Rotate_To_Axis>
+        <Apply_Y_Turret_Rotate_To_Axis>1</Apply_Y_Turret_Rotate_To_Axis>
+        <Turret_Rotate_Speed>1.5</Turret_Rotate_Speed>
+        <Turret_Rest_Angle>0.0, 0.0, 0.0</Turret_Rest_Angle>
+        <Turret_Bone_Name>Turret</Turret_Bone_Name>
+
+        <HardPoints>
+            HP_Massdriver_Satellite,
+        </HardPoints>
+        <Targeting_Max_Attack_Distance>7000</Targeting_Max_Attack_Distance>
+        <Lua_Script>ObjectScript_TakeDamage</Lua_Script>
+    </SpaceBuildable>
+
+    <SpaceBuildable Name="U_Laser_Satellite_Timed">
+        <Variant_Of_Existing_Type>Empire_Galleon_Defense_Satellite</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>
+			AOTR_SPACE_CLASS_STRUCTURE
+			AOTR_SPACE_ROLE_TURRET
+			AOTR_TEXT_EMPTY
+			TEXT_SATELLITE_TURRETS_ENC
+			AOTR_TEXT_EMPTY
+			AOTR_SPACE_HULL_HEAVY_FIGHTER_100
+			AOTR_SPACE_SENSOR_1000
+			AOTR_SPACE_RANGE_2700_2700
+			AOTR_SPACE_WEAPONS_DEF_SAT_FLAK_SML
+			AOTR_TEXT_EMPTY
+			AOTR_TEXT_TIMED
+		</Encyclopedia_Text>
+        <Space_Model_Name>Turret_Space_QL_00.ALO</Space_Model_Name>
+        <Scale_Factor>0.25</Scale_Factor>
+        <Icon_Name>I_BUTTON_DEFENSE_TURRET.tga</Icon_Name>
+        <Tactical_Health>100</Tactical_Health>
+        <Armor_Type> Armor_Space_HeavyFighter </Armor_Type>
+
+        <Turret_Rotate_Extent_Degrees>360</Turret_Rotate_Extent_Degrees>
+        <Turret_Elevate_Extent_Degrees>360</Turret_Elevate_Extent_Degrees>
+        <Barrel_Bone_Name>Barrel</Barrel_Bone_Name>
+        <Apply_Z_Turret_Rotate_To_Axis>2</Apply_Z_Turret_Rotate_To_Axis>
+        <Apply_Y_Turret_Rotate_To_Axis>1</Apply_Y_Turret_Rotate_To_Axis>
+        <Turret_Rotate_Speed>1.5</Turret_Rotate_Speed>
+        <Turret_Rest_Angle>0.0, 0.0, 0.0</Turret_Rest_Angle>
+        <Turret_Bone_Name>Turret</Turret_Bone_Name>
+
+        <HardPoints>
+			HP_DefSat_Quad_Laser_01,
+        </HardPoints>
+        <Targeting_Max_Attack_Distance>2700</Targeting_Max_Attack_Distance>
+        <Lua_Script>ObjectScript_TakeDamage</Lua_Script>
+    </SpaceBuildable>
+</SpaceBuildables>

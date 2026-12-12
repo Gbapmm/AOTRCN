@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<FighterUnits>
+<SpaceUnit Name="Pirate_DF11_Scourge">
+    <Variant_Of_Existing_Type>A-Wing</Variant_Of_Existing_Type>
+    <Text_ID>TEXT_PIRATE_DF11</Text_ID>
+    <Space_Model_Name>Pirate_DF11_Scourge.ALO</Space_Model_Name>
+    <Scale_Factor>0.063</Scale_Factor>
+    <Select_Box_Scale>80</Select_Box_Scale>
+    <HardPoints> HP_HUTT_DF11_01, HP_HUTT_DF11_02 </HardPoints>
+    <Icon_Name>I_BUTTON_Pirate_DF11.tga</Icon_Name>
+    </SpaceUnit>
+    <SpaceUnit Name="HUTT_DF11_Scourge">
+    <Variant_Of_Existing_Type>A-Wing</Variant_Of_Existing_Type>
+    <Text_ID>TEXT_HUTT_DF11</Text_ID>
+    <Space_Model_Name>HUTT_DF11_Scourge.ALO</Space_Model_Name>
+    <Scale_Factor>0.063</Scale_Factor>
+    <Select_Box_Scale>80</Select_Box_Scale>
+    <HardPoints> HP_HUTT_DF11_01, HP_HUTT_DF11_02 </HardPoints>
+    <Icon_Name>I_BUTTON_HUTT_DF11.tga</Icon_Name>
+    </SpaceUnit>
+</FighterUnits>

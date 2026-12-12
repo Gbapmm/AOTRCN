@@ -1,0 +1,364 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mit XMLSpy v2007 sp2 (http://www.altova.com) von Heiko (EMBRACE) bearbeitet -->
+<Story>
+	<Event Name="Universal_Story_Start">
+		<Event_Type>STORY_ELAPSED</Event_Type>
+		<Event_Param1>0</Event_Param1>
+	</Event>
+	<Event Name="Spawn_DS2">
+		<Event_Type>STORY_FLAG</Event_Type>
+		<Event_Param1>Endor_Rebel_failed</Event_Param1>
+		<Event_Param2>1</Event_Param2>
+		<Event_Param3>GREATER_THAN_EQUAL_TO</Event_Param3>
+		<Reward_Type>UNIQUE_UNIT</Reward_Type>
+		<Reward_Param1>Death_Star_II</Reward_Param1>
+		<Reward_Param2>Coruscant</Reward_Param2>
+	</Event>
+
+	<Event Name="STORY_LOCK_IR_Tech_Empire">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>IR_Tech_Empire</Reward_Param1>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	<Event Name="LOCK_E_Capital_Building">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>E_Capital_Building</Reward_Param1>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	<Event Name="LOCK_Debug_Spy_Team">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>Debug_Spy_Team</Reward_Param1>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	<Event Name="LOCK_UNIT_Upgrade_Imperial_Escort_Carrier_Advanced_Loadout">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>Upgrade_Imperial_Escort_Carrier_Advanced_Loadout</Reward_Param1>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	<Event Name="LOCK_UNIT_Upgrade_Imperial_Escort_Carrier_Bomber_Loadout">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>Upgrade_Imperial_Escort_Carrier_Bomber_Loadout</Reward_Param1>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	<Event Name="LOCK_UNIT_Upgrade_Imperial_Escort_Carrier_Fighter_Loadout">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>Upgrade_Imperial_Escort_Carrier_Fighter_Loadout</Reward_Param1>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	<Event Name="LOCK_UNIT_Upgrade_E_Imperial_Star_Destroyer_2_Fighters">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>Upgrade_E_Imperial_Star_Destroyer_2_Fighters</Reward_Param1>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	<Event Name="LOCK_UNIT_Upgrade_Upgrade_Imperial_Star_Destroyer_Fighters">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>Upgrade_Imperial_Star_Destroyer_Fighters</Reward_Param1>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	<Event Name="LOCK_UNIT_Upgrade_Imperial_VictoryII_Destroyer_Fighters">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>Upgrade_Imperial_VictoryII_Destroyer_Fighters</Reward_Param1>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	<Event Name="LOCK_UNIT_Upgrade_Imperial_VictoryI_Destroyer_Fighters">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>Upgrade_Imperial_VictoryI_Destroyer_Fighters</Reward_Param1>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	<Event Name="LOCK_UNIT_Upgrade_Imperial_Gladiator_Star_Destroyer_Fighters">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>Upgrade_Imperial_Gladiator_Star_Destroyer_Fighters</Reward_Param1>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	<Event Name="LOCK_UNIT_Empire_Tech_NR">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>Empire_Tech_IR</Reward_Param1>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	<Event Name="Universal_Story_Start_Tech_Empire">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Event_Param1>0</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Empire</Reward_Param1>
+		<Reward_Param2>3</Reward_Param2>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	<!--<Event Name="Empire_AI_Heroes_01">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>SPAWN_HERO</Reward_Type>
+		<Reward_Param1>Grand_Moff_Tarkin_Team</Reward_Param1>
+		<Reward_Param2>Coruscant</Reward_Param2>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>-->
+	<Event Name="Empire_AI_Heroes_02">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>SPAWN_HERO</Reward_Type>
+		<Reward_Param1>Emperor_Palpatine_Team</Reward_Param1>
+		<Reward_Param2>Coruscant_Big</Reward_Param2>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+
+
+	<!-- Spawn Tech Level 1 Heroes -->
+	<Event Name="Empire_Enters_Tech_01">
+		<Event_Type>STORY_TECH_LEVEL</Event_Type>
+		<Event_Param1>1</Event_Param1>
+	</Event>
+	<!--<Event Name="Spawn_Covell">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>SPAWN_HERO</Reward_Type>
+		<Reward_Param1>General_Covell_Team</Reward_Param1>
+		<Reward_Param2>Corulag</Reward_Param2>
+		<Prereq>Empire_Enters_Tech_04</Prereq>
+	</Event>
+	<Event Name="Spawn_Tashkin">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>SPAWN_HERO</Reward_Type>
+		<Reward_Param1>Commander_Tashkin_Team</Reward_Param1>
+		<Reward_Param2>Anaxes</Reward_Param2>
+		<Prereq>Empire_Enters_Tech_03</Prereq>
+	</Event>
+	<Event Name="Spawn_Fulik">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>SPAWN_HERO</Reward_Type>
+		<Reward_Param1>CommanderFulik_Team</Reward_Param1>
+		<Reward_Param2>Anaxes</Reward_Param2>
+		<Prereq>Empire_Enters_Tech_03</Prereq>
+	</Event>-->
+	<Event Name="LOCK_UNIT_Hadrassian">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>Hadrassian_VT49</Reward_Param1>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	<Event Name="Spawn_Hadrassian">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>SPAWN_HERO</Reward_Type>
+		<Reward_Param1>Hadrassian_VT49</Reward_Param1>
+		<Reward_Param2>Axxila_Big</Reward_Param2>
+		<Prereq>Empire_Enters_Tech_02</Prereq>
+	</Event>
+	<!-- Spawn Time Era 2 Heroes -->
+	<Event Name="Empire_Enters_Tech_02">
+		<Event_Type>STORY_TECH_LEVEL</Event_Type>
+		<Event_Param1>2</Event_Param1>
+	</Event>
+	<Event Name="LOCK_UNIT_Veers">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>General_Veers_Team</Reward_Param1>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	<Event Name="Spawn_Veers">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>SPAWN_HERO</Reward_Type>
+		<Reward_Param1>General_Veers_Team</Reward_Param1>
+		<Reward_Param2>Balmorra_Big</Reward_Param2>
+		<Prereq>Empire_Enters_Tech_02</Prereq>
+	</Event>
+
+	<Event Name="LOCK_UNIT_Nemet">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>Captain_Dorja_ISD1_Relentless</Reward_Param1>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	<!-- Spawn Time Era 3 Heroes -->
+	<Event Name="Empire_Enters_Tech_03">
+		<Event_Type>STORY_TECH_LEVEL</Event_Type>
+		<Event_Param1>3</Event_Param1>
+	</Event>
+	<!-- Spawn Time Era 4 Heroes -->
+	<Event Name="Empire_Enters_Tech_04">
+		<Event_Type>STORY_TECH_LEVEL</Event_Type>
+		<Event_Param1>4</Event_Param1>
+	</Event>
+	<!--<Event Name="Arc_Hammer_Event_KI_Start1">
+		<Event_Type>STORY_ELAPSED</Event_Type>
+		<Event_Param1>1900</Event_Param1>
+		<Prereq>Empire_Enters_Tech_04</Prereq>
+	</Event>
+	<Event Name="Spawn_Arc_Hammer">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>UNIQUE_UNIT</Reward_Type>
+		<Reward_Param1>Arc_Hammer</Reward_Param1>
+		<Reward_Param2>Aargau</Reward_Param2>
+		<Prereq>Arc_Hammer_Event_KI_Start1</Prereq>
+		<Perpetual>false</Perpetual>
+	</Event>-->
+	<!-- Spawn Time Era 5 Heroes -->
+	<Event Name="Empire_Enters_Tech_05">
+		<Event_Type>STORY_TECH_LEVEL</Event_Type>
+		<Event_Param1>5</Event_Param1>
+	</Event>
+	<Event Name="LOCK_UNIT_Thrawn">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>Chimaera_Star_Destroyer</Reward_Param1>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	<Event Name="Spawn_Thrawn">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>UNIQUE_UNIT</Reward_Type>
+		<Reward_Param1>Chimaera_Star_Destroyer</Reward_Param1>
+		<Reward_Param2>Bilbringi_Big</Reward_Param2>
+		<Prereq>Empire_Enters_Tech_04</Prereq>
+	</Event>
+	<Event Name="LOCK_UNIT_Vader">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>Darth_Team_Devastator</Reward_Param1>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	<Event Name="Spawn_Vader">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>SPAWN_HERO</Reward_Type>
+		<Reward_Param1>Darth_Team_Devastator</Reward_Param1>
+		<Reward_Param2>Coruscant_Big</Reward_Param2>
+		<Prereq>Empire_Enters_Tech_02</Prereq>
+	</Event>
+	<Event Name="Spawn_Lemelisk">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>UNIQUE_UNIT</Reward_Type>
+		<Reward_Param1>Bevel_Lemelisk_Team</Reward_Param1>
+		<Reward_Param2>Kuat_Big</Reward_Param2>
+		<Prereq>Empire_Enters_Tech_03</Prereq>
+	</Event>
+	<Event Name="Spawn_Garindan">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>UNIQUE_UNIT</Reward_Type>
+		<Reward_Param1>Garindan_Team</Reward_Param1>
+		<Reward_Param2>Naboo_Big</Reward_Param2>
+		<Prereq>Empire_Enters_Tech_03</Prereq>
+	</Event>
+	<Event Name="Spawn_Essada">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>UNIQUE_UNIT</Reward_Type>
+		<Reward_Param1>Bin_Essada_Team</Reward_Param1>
+		<Reward_Param2>Corulag_Big</Reward_Param2>
+		<Prereq>Empire_Enters_Tech_03</Prereq>
+	</Event>
+	<Event Name="Spawn_Jerjerrod">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>UNIQUE_UNIT</Reward_Type>
+		<Reward_Param1>Moff_Jerjerrod_Team</Reward_Param1>
+		<Reward_Param2>Eriadu_Big</Reward_Param2>
+		<Prereq>Empire_Enters_Tech_03</Prereq>
+	</Event>
+
+	<Event Name="Set_Buildable_Executor">
+		<Event_Type>STORY_TACTICAL_DESTROY</Event_Type>
+		<Event_Param1>Captain_Piett_Executor</Event_Param1>
+		<Event_Param3>1</Event_Param3>
+		<Reward_Type>BUILDABLE_UNIT</Reward_Type>
+		<Reward_Param1>E_Executor_Star_Destroyer</Reward_Param1>
+		<Reward_Param2>Captain_Piett_Executor</Reward_Param2>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	<!-- DeathStar KI Event -->
+	<Event Name="STORY_CONSTRUCT_Tydirium">
+		<Event_Type>STORY_CONSTRUCT</Event_Type>
+		<Event_Param1>Tydirium</Event_Param1>
+		<Event_Param2>1</Event_Param2>
+		<Event_Param3>Rebel</Event_Param3>
+	</Event>
+	<Event Name="Give_Endor_to_Empire">
+		<Event_Type>STORY_ELAPSED</Event_Type>
+		<Event_Param1>1400</Event_Param1>
+		<Reward_Type>PLANET_FACTION</Reward_Type>
+		<Reward_Param1>Endor_Big</Reward_Param1>
+		<Reward_Param2>Empire</Reward_Param2>
+		<Prereq>STORY_CONSTRUCT_Tydirium</Prereq>
+	</Event>
+	<Event Name="Power_Generator_E_Spawn_Empire_Endor">
+		<Event_Type>STORY_ELAPSED</Event_Type>
+		<Event_Param1>2</Event_Param1>
+		<Reward_Type>UNIQUE_UNIT</Reward_Type>
+		<Reward_Param1>Power_Generator_E</Reward_Param1>
+		<Reward_Param2>Endor_Big</Reward_Param2>
+		<Prereq>Give_Endor_to_Empire</Prereq>
+	</Event>
+	<Event Name="Empire_Stronghold_Large_Spawn_Empire_Endor">
+		<Event_Type>STORY_ELAPSED</Event_Type>
+		<Event_Param1>2</Event_Param1>
+		<Reward_Type>UNIQUE_UNIT</Reward_Type>
+		<Reward_Param1>Empire_Stronghold_Large</Reward_Param1>
+		<Reward_Param2>Endor_Big</Reward_Param2>
+		<Prereq>Give_Endor_to_Empire</Prereq>
+	</Event>
+	<Event Name="STORY_LOCK_Death_Star_II">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>Death_Star_II</Reward_Param1>
+		<Prereq>DS2_Endor_erfolgreich_Rebels</Prereq>
+	</Event>
+
+	<Event Name="DS2_Endor_erfolgreich_Rebels">
+		<Event_Type>STORY_FLAG</Event_Type>
+		<Event_Param1>Endor_Rebel_failed</Event_Param1>
+		<Event_Param2>1</Event_Param2>
+		<Event_Param3>GREATER_THAN_EQUAL_TO</Event_Param3>
+	</Event>
+
+	<Event Name="IR_Tech_Empire">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>BUILDABLE_UNIT</Reward_Type>
+		<Reward_Param1>Empire_Tech_IR</Reward_Param1>
+		<Prereq>DS2_Endor_erfolgreich_Rebels</Prereq>
+		<Prereq>Spawn_DS2</Prereq>
+	</Event>
+
+	<Event Name="Remove_Vader">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>REMOVE_UNIT</Reward_Type>
+		<Reward_Param1>Darth_Team_Devastator</Reward_Param1>
+		<Prereq>DS2_Endor_erfolgreich_Rebels</Prereq>
+	</Event>
+	<Event Name="Remove_Vader_Trigger">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>TRIGGER_AI</Reward_Type>
+		<Reward_Param1>Darth_Team_Devastator_Removed</Reward_Param1>
+		<Reward_Param2>Empire</Reward_Param2>
+		<Prereq>Remove_Vader</Prereq>
+	</Event>
+
+	<Event Name="Remove_Palpatine">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>REMOVE_UNIT</Reward_Type>
+		<Reward_Param1>Emperor_Palpatine_Team</Reward_Param1>
+		<Prereq>DS2_Endor_erfolgreich_Rebels</Prereq>
+	</Event>
+	<Event Name="Remove_Palpatine_Trigger">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>TRIGGER_AI</Reward_Type>
+		<Reward_Param1>Emperor_Palpatine_Team_Removed</Reward_Param1>
+		<Reward_Param2>Empire</Reward_Param2>
+		<Prereq>Remove_Palpatine</Prereq>
+	</Event>
+
+	<Event Name="Remove_Jerjerrod">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>REMOVE_UNIT</Reward_Type>
+		<Reward_Param1>Moff_Jerjerrod_Team</Reward_Param1>
+		<Prereq>DS2_Endor_erfolgreich_Rebels</Prereq>
+	</Event>
+	<Event Name="Remove_Jerjerrod_Trigger">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>TRIGGER_AI</Reward_Type>
+		<Reward_Param1>Moff_Jerjerrod_Team_Removed</Reward_Param1>
+		<Reward_Param2>Empire</Reward_Param2>
+		<Prereq>Remove_Jerjerrod</Prereq>
+	</Event>
+</Story>

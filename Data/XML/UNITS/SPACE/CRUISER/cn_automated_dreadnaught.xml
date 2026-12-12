@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SpaceUnitsCruisers>
+    <SpaceUnit Name="E_Dreadnaught_Cruiser_Auto">
+        <Variant_Of_Existing_Type>T_Dreadnaught_Cruiser</Variant_Of_Existing_Type>
+        <Text_ID>AOTR_TEXT_UNIT_DREADNAUGHT_AUTOMATED</Text_ID>
+        <Encyclopedia_Text> 
+            AOTR_SPACE_CLASS_CRUISER
+            AOTR_SPACE_ROLE_BRAWLER
+            AOTR_MANUFACTURER_RENDILI
+            AOTR_TEXT_EMPTY
+            AOTR_TEXT_TOOLTIP_DREADNAUGHT_AUTOMATED
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_BALANCED_SLOW_3000
+            AOTR_SPACE_HULL_HEAVY_5000
+            AOTR_SPACE_MOVEMENT_LOW_ACC_LOW_TURN_200
+            AOTR_SPACE_SENSOR_2500
+            AOTR_SPACE_RANGE_2500_1500
+            AOTR_SPACE_WEAPONS_DREADNAUGHT
+            AOTR_COMPLEMENT_DREADNAUGHT_E_AUTOMATED
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_BRACE
+        </Encyclopedia_Text>
+        <Icon_Name>I_BUTTON_IMPERIAL_AUTO_DREADNAUGHT.TGA</Icon_Name>
+
+        <Space_Model_Name>EV_Dreadnaught.ALO</Space_Model_Name>
+        <Affiliation>Empire</Affiliation>
+        <Death_Clone>Damage_Normal, Dreadnaught_Death_Clone</Death_Clone>
+
+        <Starting_Spawned_Units_Tech_0>E_TIE_Droid_S, 1</Starting_Spawned_Units_Tech_0>
+        <Spawned_Squadron_Delay_Seconds>0</Spawned_Squadron_Delay_Seconds>
+
+    <Tactical_Build_Cost_Multiplayer>3800</Tactical_Build_Cost_Multiplayer>
+    <Tactical_Build_Time_Seconds>30</Tactical_Build_Time_Seconds>
+    </SpaceUnit>
+</SpaceUnitsCruisers>

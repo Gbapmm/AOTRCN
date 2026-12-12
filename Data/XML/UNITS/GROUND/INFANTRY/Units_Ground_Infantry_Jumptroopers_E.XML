@@ -1,0 +1,441 @@
+<?xml version="1.0"?>
+
+<GroundInfantry_Units>
+
+    <!-- External Hard Dependencies: Company_Spawner_Template, Infantry_Template, Company_Template, Infantry_Team_Template_Rows -->
+    <!-- External Hard Dependencies:  -->
+    <!-- External Soft Dependencies:  -->
+
+    <!-- Unit Definition(s) -->
+
+	<GroundInfantry Name="E_Jumptrooper_Carbine">
+		<Variant_Of_Existing_Type>Stormtrooper</Variant_Of_Existing_Type>
+        <Text_ID>DT_TEXT_JUMPTROOPER</Text_ID>
+        <Encyclopedia_Text>
+			AOTR_LAND_CLASS_INF_TRAINED
+			AOTR_LAND_ROLE_ANTI_ARMOR
+			AOTR_TEXT_EMPTY
+            AOTR_LAND_IWEAPON_P_E11
+            AOTR_TEXT_EMPTY
+			AOTR_LAND_HEALTH_20
+			AOTR_LAND_SPEED_9
+			AOTR_LAND_RANGE_500
+			AOTR_LAND_FOW_300
+            AOTR_TEXT_EMPTY
+            AOTR_ABILITY_JETPACK
+            AOTR_ABILITY_FIRE_JETPACK_ROCKETS
+        </Encyclopedia_Text>
+		<Tactical_Health>18</Tactical_Health>
+        <Variant_Of_Existing_Type>Infantry_Template</Variant_Of_Existing_Type>
+		<Encyclopedia_Unit_Class>AOTR_LAND_CLASS_INF_ELITE</Encyclopedia_Unit_Class>
+		<Land_Model_Name>Ei_Skytrooper.ALO</Land_Model_Name>
+		<Icon_Name>I_BUTTON_JUMPTROOPER_E.TGA</Icon_Name>
+		<Land_Terrain_Model_Mapping>
+			Temperate, 			Ei_Skytrooper.ALO,
+			Urban, 				Ei_Skytrooper.ALO,
+			Arctic, 			Ei_Skytrooper.ALO,
+			Volcanic, 			Ei_Skytrooper.ALO,
+			Desert, 			Ei_Skytrooper.ALO,
+			Forest, 			Ei_Skytrooper.ALO,
+			Swamp, 				Ei_Skytrooper.ALO
+		</Land_Terrain_Model_Mapping>
+		<Land_Model_Anim_Override_Name>Ei_Skytrooper.ALO</Land_Model_Anim_Override_Name>
+		
+		<LandBehavior>SELECTABLE, LURE, ABILITY_COUNTDOWN, SURFACE_FX,LAND_TEAM_INFANTRY_LOCOMOTOR,IDLE,WEAPON,STUNNABLE,REVEAL,HIDE_WHEN_FOGGED,DAMAGE_TRACKING, SPAWN_SQUADRON</LandBehavior>
+
+        <Movement_Animation_Speed> 1.3 </Movement_Animation_Speed>
+        <Rotation_Animation_Speed> 20.0 </Rotation_Animation_Speed>
+        <Max_Speed>0.9</Max_Speed>
+        <!-- <Max_Rate_Of_Turn>12.0</Max_Rate_Of_Turn> -->
+        <FormationSpacing> 1.5 </FormationSpacing>
+        <OverrideAcceleration> .1 </OverrideAcceleration>
+        <OverrideDeceleration> .1 </OverrideDeceleration>
+        <FormationOrder> 3 </FormationOrder>
+        <Stealth_Capable>Yes</Stealth_Capable>
+
+		<FormationOrder> 2 </FormationOrder>
+        <FormationSpacing> 1.0 </FormationSpacing>
+
+		<Scale_Factor>1.07</Scale_Factor>
+		<Affiliation>Empire</Affiliation>
+
+		<AI_Combat_Power>22.5</AI_Combat_Power>
+        <Damage>16</Damage>
+        <Autoresolve_Health>20</Autoresolve_Health>
+        <Tactical_Health>20</Tactical_Health>
+        <Score_Cost_Credits> 13 </Score_Cost_Credits>
+		
+        <Land_FOW_Reveal_Range>300.0</Land_FOW_Reveal_Range>
+		<Dense_FOW_Reveal_Range_Multiplier>0.5</Dense_FOW_Reveal_Range_Multiplier>
+        <Targeting_Max_Attack_Distance>500.0</Targeting_Max_Attack_Distance>
+		
+		<!-- Jetpack Settings -->
+		<Uses_Multiple_Locomotors> Yes </Uses_Multiple_Locomotors>
+		<Primary_Locomotor_Name>WALK_LOCOMOTOR</Primary_Locomotor_Name>
+		<Secondary_Locomotor_Name>JETPACK_LOCOMOTOR</Secondary_Locomotor_Name>
+		<Hover_Offset>70.0</Hover_Offset>
+		<Max_Lift> 1.2 </Max_Lift>
+		<Alternate_Max_Speed> 2.5 </Alternate_Max_Speed>
+		<SFXEvent_Engine_Moving_Loop> Unit_DT_Jet_Pack_Engine_Loop </SFXEvent_Engine_Moving_Loop>
+
+        <HardPoints>
+            HP_Armytrooper_E11
+        </HardPoints>
+		
+		<Death_Clone>Damage_Force_Whirlwind, Jumptrooper_Force_Whirlwind_Death_Clone</Death_Clone>
+		<Death_Clone>Damage_Force_Lightning, Jumptrooper_Force_Lightning_Death_Clone</Death_Clone>
+		<Death_Clone>Damage_Crush, Jumptrooper_Crush_Death_Clone</Death_Clone>
+		<Property_Flags> Kiter </Property_Flags>
+		
+		<Lua_Script>ObjectScript_Mandalorian</Lua_Script>
+
+		<!-- Non-Hero unit abilities description -->
+        <Unit_Abilities_Data SubObjectList="Yes">
+            <Unit_Ability>
+                <Type>JET_PACK</Type>
+                <Recharge_Seconds>45.0</Recharge_Seconds>
+                <GUI_Activated_Ability_Name> </GUI_Activated_Ability_Name> <!-- GUI Command Bar support -->
+                <SFXEvent_Target_Ability> Unit_Move_Dark_Trooper_2 </SFXEvent_Target_Ability> 
+                <Effective_Radius> 750.0 </Effective_Radius>
+            </Unit_Ability>
+            <Unit_Ability>
+                <Type>ROCKET_ATTACK</Type>
+                <Recharge_Seconds>15.0</Recharge_Seconds>
+                <Expiration_Seconds>1.0</Expiration_Seconds>
+                <Alternate_Name_Text>AOTR_FIRE_JETPACK_ROCKET_NAME</Alternate_Name_Text>
+                <Alternate_Description_Text>AOTR_FIRE_JETPACK_ROCKET_ENC_AT</Alternate_Description_Text>
+                <Alternate_Icon_Name>I_SA_SWAP_ROCKET.TGA</Alternate_Icon_Name>
+                <Supports_Autofire>True</Supports_Autofire>
+                <SFXEvent_GUI_Unit_Ability_Activated> Boba_Fett_Ground_Special_Ability </SFXEvent_GUI_Unit_Ability_Activated>
+            </Unit_Ability>
+        </Unit_Abilities_Data>
+	</GroundInfantry>
+
+    <GroundInfantry Name="E_Jumptrooper_Rifleman">
+        <Variant_Of_Existing_Type>E_Jumptrooper_Carbine</Variant_Of_Existing_Type>
+		<Text_ID>DT_TEXT_JUMPTROOPER_RIFLEMAN</Text_ID>
+		<Encyclopedia_Text>
+			AOTR_LAND_CLASS_INF_TRAINED
+			AOTR_LAND_ROLE_ANTI_ARMOR
+			AOTR_TEXT_EMPTY
+			AOTR_LAND_IWEAPON_P_DLT20A
+			AOTR_LAND_IWEAPON_S_RPS7
+			AOTR_TEXT_EMPTY
+			AOTR_LAND_HEALTH_20
+			AOTR_LAND_SPEED_9
+			AOTR_LAND_RANGE_500
+			AOTR_LAND_FOW_300
+            AOTR_TEXT_EMPTY
+            AOTR_ABILITY_JETPACK
+            AOTR_ABILITY_FIRE_JETPACK_ROCKETS
+		</Encyclopedia_Text>
+
+        <HardPoints>
+            HP_Jumptrooper_DLT20,
+			HP_Dumb_Fire_Rocket_Rocket_Attack
+        </HardPoints>
+    </GroundInfantry>
+	
+    <GroundInfantry Name="E_Jumptrooper_Gunner">
+        <Variant_Of_Existing_Type>E_Jumptrooper_Carbine</Variant_Of_Existing_Type>
+		<Text_ID>DT_TEXT_JUMPTROOPER_RIFLEMAN</Text_ID>
+		<Encyclopedia_Text>
+			AOTR_LAND_CLASS_INF_TRAINED
+			AOTR_LAND_ROLE_ANTI_ARMOR
+			AOTR_TEXT_EMPTY
+			AOTR_LAND_IWEAPON_P_DLT19
+			AOTR_TEXT_EMPTY
+			AOTR_LAND_HEALTH_20
+			AOTR_LAND_SPEED_9
+			AOTR_LAND_RANGE_500
+			AOTR_LAND_FOW_300
+            AOTR_TEXT_EMPTY
+            AOTR_ABILITY_JETPACK
+            AOTR_ABILITY_FIRE_JETPACK_ROCKETS
+		</Encyclopedia_Text>
+        <Land_Model_Anim_Override_Name>Ei_Skytrooper.ALO</Land_Model_Anim_Override_Name>
+
+        <Damage>8</Damage>
+        <CategoryMask> Infantry | AntiInfantry </CategoryMask>
+        <Targeting_Priority_Set>Ground_AntiInfantry</Targeting_Priority_Set>
+
+        <Highlight_Blob_Material_Name>Highlight_Infantry_Gunner</Highlight_Blob_Material_Name>
+        <Selection_Blob_Material_Name>Selection_Empire_Land</Selection_Blob_Material_Name>
+
+        <HardPoints>
+            HP_Jumptrooper_DLT19
+        </HardPoints>
+    </GroundInfantry>
+	
+	<GroundInfantry Name="E_Jumptrooper_Concussion_Grenade">
+		<Variant_Of_Existing_Type>E_Jumptrooper_Carbine</Variant_Of_Existing_Type>
+		<Scale_Factor>1.03</Scale_Factor>
+		<Encyclopedia_Text>
+			AOTR_LAND_CLASS_INF_TRAINED
+			AOTR_LAND_ROLE_ANTI_ARMOR
+			AOTR_TEXT_EMPTY
+			AOTR_LAND_IWEAPON_P_E11
+			AOTR_LAND_IWEAPON_S_CONCUSSION_GRENADE
+			AOTR_TEXT_EMPTY
+			AOTR_LAND_HEALTH_20
+			AOTR_LAND_SPEED_9
+			AOTR_LAND_RANGE_500
+			AOTR_LAND_FOW_300
+            AOTR_TEXT_EMPTY
+            AOTR_ABILITY_JETPACK
+            AOTR_ABILITY_FIRE_JETPACK_ROCKETS
+		</Encyclopedia_Text>
+		<Land_Model_Anim_Override_Name>Ei_Skytrooper.ALO</Land_Model_Anim_Override_Name>
+		
+		<HardPoints>
+			HP_Armytrooper_DLT20, 
+			HP_Concussion_Grenade
+		</HardPoints>
+		
+		<Highlight_Blob_Material_Name>Highlight_Infantry_Concussion_Grenade</Highlight_Blob_Material_Name>
+		<Selection_Blob_Material_Name>Selection_Empire_Land</Selection_Blob_Material_Name>
+	</GroundInfantry>
+
+    <GroundInfantry Name="E_Jumptrooper_Sergeant">
+        <Variant_Of_Existing_Type>E_Jumptrooper_Carbine</Variant_Of_Existing_Type>
+        <Text_ID>DT_TEXT_JUMPTROOPER_SERGEANT</Text_ID>
+        <Encyclopedia_Text>
+			AOTR_LAND_CLASS_INF_TRAINED
+			AOTR_LAND_ROLE_ANTI_ARMOR
+			AOTR_TEXT_EMPTY
+            AOTR_LAND_IWEAPON_P_DLT19
+			AOTR_LAND_IWEAPON_S_RPS7
+            AOTR_TEXT_EMPTY
+			AOTR_LAND_HEALTH_25
+			AOTR_LAND_SPEED_9
+			AOTR_LAND_RANGE_500
+			AOTR_LAND_FOW_400
+            AOTR_TEXT_EMPTY
+            AOTR_ABILITY_JETPACK
+            AOTR_ABILITY_FIRE_JETPACK_ROCKETS
+        </Encyclopedia_Text>
+        <Land_Model_Name>Ei_Skytrooper_Commander.ALO</Land_Model_Name>
+        <Land_Model_Anim_Override_Name>Ei_Skytrooper.ALO</Land_Model_Anim_Override_Name>
+		<Land_FOW_Reveal_Range>400.0</Land_FOW_Reveal_Range>
+		<Dense_FOW_Reveal_Range_Multiplier>0.5</Dense_FOW_Reveal_Range_Multiplier>
+        <Tactical_Health>25</Tactical_Health>
+        <No_Colorization_Color> 255, 255, 255, 255 </No_Colorization_Color>
+        <Highlight_Blob_Material_Name>Highlight_Infantry_Sergeant</Highlight_Blob_Material_Name>
+		<Selection_Blob_Material_Name>Selection_Empire_Land</Selection_Blob_Material_Name>
+		
+        <HardPoints>
+            HP_Jumptrooper_DLT19,
+			HP_Dumb_Fire_Rocket_Rocket_Attack
+        </HardPoints>
+
+		<Death_Clone>Damage_Force_Whirlwind, Jumptrooper_Force_Whirlwind_Death_Clone</Death_Clone>
+		<Death_Clone>Damage_Force_Lightning, Jumptrooper_Force_Lightning_Death_Clone</Death_Clone>
+    </GroundInfantry>
+	
+	<GroundInfantry Name="E_Jumptrooper_Platoon_Spawner">
+        <Variant_Of_Existing_Type> Company_Spawner_Template </Variant_Of_Existing_Type>
+        <Icon_Name>I_BUTTON_JUMPTROOPER_E.tga</Icon_Name>
+		<AI_Combat_Power>250</AI_Combat_Power>
+        <CategoryMask> Infantry | AntiVehicle | AntiStructure </CategoryMask>
+        <Affiliation>Empire</Affiliation>
+
+        <Unit_Abilities_Data SubObjectList="Yes">
+            <Unit_Ability>
+                <Type>JET_PACK</Type>
+                <Recharge_Seconds>45.0</Recharge_Seconds>
+                <GUI_Activated_Ability_Name> </GUI_Activated_Ability_Name> <!-- GUI Command Bar support -->
+                <SFXEvent_Target_Ability> Unit_Move_Dark_Trooper_2 </SFXEvent_Target_Ability> 
+                <Effective_Radius> 750.0 </Effective_Radius>
+            </Unit_Ability>
+            <Unit_Ability>
+                <Type>ROCKET_ATTACK</Type>
+                <Recharge_Seconds>15.0</Recharge_Seconds>
+                <Expiration_Seconds>1.0</Expiration_Seconds>
+                <Alternate_Name_Text>AOTR_FIRE_JETPACK_ROCKET_NAME</Alternate_Name_Text>
+                <Alternate_Description_Text>AOTR_FIRE_JETPACK_ROCKET_ENC_AT</Alternate_Description_Text>
+                <Alternate_Icon_Name>I_SA_SWAP_ROCKET.TGA</Alternate_Icon_Name>
+                <Supports_Autofire>True</Supports_Autofire>
+                <SFXEvent_GUI_Unit_Ability_Activated> Boba_Fett_Ground_Special_Ability </SFXEvent_GUI_Unit_Ability_Activated>
+            </Unit_Ability>
+        </Unit_Abilities_Data>
+	</GroundInfantry>
+
+	<!-- Platoon Definition -->
+	
+    <GroundCompany Name="E_Jumptrooper_Platoon">
+        <Variant_Of_Existing_Type>Company_Template</Variant_Of_Existing_Type>
+        <Text_ID>DT_TEXT_JUMPTROOPER_PLATOON</Text_ID>
+        <Encyclopedia_Text>
+			AOTR_LAND_CLASS_INF_TRAINED
+			AOTR_LAND_ROLE_ANTI_ARMOR
+            AOTR_TEXT_EMPTY
+            DT_TEXT_TOOLTIP_JUMPTROOPER_PLATOON
+            AOTR_TEXT_EMPTY
+            AOTR_AMOUNT_2_10
+            AOTR_COMPOSITION_JUMPTROOPER
+			AOTR_LAND_HEALTH_25
+			AOTR_LAND_SPEED_9
+			AOTR_LAND_RANGE_500
+			AOTR_LAND_FOW_400
+			AOTR_TEXT_EMPTY
+            AOTR_ABILITY_JETPACK
+            AOTR_ABILITY_FIRE_JETPACK_ROCKETS
+            AOTR_TEXT_EMPTY
+            TEXT_AOTR_BUILD_LIMIT_10
+			AOTR_TEXT_EMPTY
+            AOTR_TECH_GROUND_E_INFANTRY_3
+        </Encyclopedia_Text>
+        <Encyclopedia_Unit_Class>AOTR_LAND_CLASS_INF_ELITE</Encyclopedia_Unit_Class>
+        <Icon_Name>I_BUTTON_JUMPTROOPER_E.tga</Icon_Name>
+
+        <Affiliation>Neutral</Affiliation>
+        <Build_Cost_Credits>1900</Build_Cost_Credits>
+        <Build_Time_Seconds>127</Build_Time_Seconds>
+        <Tech_Level>0</Tech_Level>
+        <Required_Special_Structures>Empire_Barracks_Level_3</Required_Special_Structures>
+        <Required_Ground_Base_Level>1</Required_Ground_Base_Level>
+        <Required_Star_Base_Level>0</Required_Star_Base_Level>
+
+        <Company_Transport_Unit>Tie_Reaper_Transport</Company_Transport_Unit>
+        <Company_Units>
+            E_Jumptrooper_Platoon_Spawner
+        </Company_Units>
+
+        <SFXEvent_Build_Started>EHD_Build_Troops</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>EHD_Recruitment_Canceled</SFXEvent_Build_Cancelled>
+        <SFXEvent_Build_Complete>Unit_Select_Rebel_Infiltrator</SFXEvent_Build_Complete>
+        <SFXEvent_Fleet_Move>Unit_Fleet_Move_Rebel_Infiltrator</SFXEvent_Fleet_Move>
+
+        <Tactical_Build_Cost_Multiplayer>1500</Tactical_Build_Cost_Multiplayer>
+        <Tactical_Build_Time_Seconds>75</Tactical_Build_Time_Seconds>
+        <Tactical_Build_Prerequisites>EC_Level_Three_Tech_Upgrade</Tactical_Build_Prerequisites>
+        <Always_Spawn_In_Orbit>Yes</Always_Spawn_In_Orbit>
+		
+        <Unit_Abilities_Data SubObjectList="Yes">
+            <Unit_Ability>
+                <Type>JET_PACK</Type>
+                <Recharge_Seconds>45.0</Recharge_Seconds>
+                <GUI_Activated_Ability_Name> </GUI_Activated_Ability_Name> <!-- GUI Command Bar support -->
+                <SFXEvent_Target_Ability> Unit_Move_Dark_Trooper_2 </SFXEvent_Target_Ability> 
+                <Effective_Radius> 750.0 </Effective_Radius>
+            </Unit_Ability>
+            <Unit_Ability>
+                <Type>ROCKET_ATTACK</Type>
+                <Recharge_Seconds>15.0</Recharge_Seconds>
+                <Expiration_Seconds>1.0</Expiration_Seconds>
+                <Alternate_Name_Text>AOTR_FIRE_JETPACK_ROCKET_NAME</Alternate_Name_Text>
+                <Alternate_Description_Text>AOTR_FIRE_JETPACK_ROCKET_ENC_AT</Alternate_Description_Text>
+                <Alternate_Icon_Name>I_SA_SWAP_ROCKET.TGA</Alternate_Icon_Name>
+                <Supports_Autofire>True</Supports_Autofire>
+                <SFXEvent_GUI_Unit_Ability_Activated> Boba_Fett_Ground_Special_Ability </SFXEvent_GUI_Unit_Ability_Activated>
+            </Unit_Ability>
+        </Unit_Abilities_Data>
+    </GroundCompany>
+    <GroundCompany Name="E_Jumptrooper_Platoon_Dummy">
+        <Variant_Of_Existing_Type>E_Jumptrooper_Platoon</Variant_Of_Existing_Type>
+        <Affiliation>Hostile</Affiliation>
+
+        <Company_Units>
+            E_Jumptrooper_Sergeant
+			E_Jumptrooper_Carbine
+            E_Jumptrooper_Concussion_Grenade
+            E_Jumptrooper_Rifleman
+			E_Jumptrooper_Carbine
+            E_Jumptrooper_Gunner
+            E_Jumptrooper_Concussion_Grenade
+            E_Jumptrooper_Rifleman
+            E_Jumptrooper_Concussion_Grenade
+			E_Jumptrooper_Carbine
+			
+            E_Jumptrooper_Sergeant
+			E_Jumptrooper_Carbine
+            E_Jumptrooper_Concussion_Grenade
+            E_Jumptrooper_Rifleman
+			E_Jumptrooper_Carbine
+            E_Jumptrooper_Gunner
+            E_Jumptrooper_Concussion_Grenade
+            E_Jumptrooper_Rifleman
+            E_Jumptrooper_Concussion_Grenade
+			E_Jumptrooper_Carbine
+        </Company_Units>
+        <Create_Team_Type>E_Jumptrooper_Team</Create_Team_Type>
+        <Max_Squad_Size> 10 </Max_Squad_Size>
+        <Population_Value>0</Population_Value>
+    </GroundCompany>
+
+	<!-- Containers -->
+		
+	<Container Name="E_Jumptrooper_Team">
+        <Variant_Of_Existing_Type>Infantry_Team_Template</Variant_Of_Existing_Type>
+        <Text_ID>DT_TEXT_JUMPTROOPER_TEAM</Text_ID>
+        <Encyclopedia_Text>
+			AOTR_LAND_CLASS_INF_TRAINED
+			AOTR_LAND_ROLE_ANTI_ARMOR
+            AOTR_TEXT_EMPTY
+            DT_TEXT_TOOLTIP_JUMPTROOPER_PLATOON
+            AOTR_TEXT_EMPTY
+            AOTR_AMOUNT_7
+            AOTR_COMPOSITION_JUMPTROOPER
+            AOTR_LAND_SHIELD_TYPE_I
+			AOTR_LAND_SHIELD_15
+			AOTR_LAND_HEALTH_20
+			AOTR_LAND_SPEED_10
+			AOTR_LAND_RANGE_500
+			AOTR_LAND_FOW_300
+			AOTR_TEXT_EMPTY
+            AOTR_ABILITY_JETPACK
+            AOTR_ABILITY_FIRE_JETPACK_ROCKETS
+        </Encyclopedia_Text>
+        <Encyclopedia_Unit_Class>AOTR_LAND_CLASS_INF_ELITE</Encyclopedia_Unit_Class>
+
+        <Icon_Name>I_BUTTON_JUMPTROOPER_E.tga</Icon_Name>
+        <Max_Speed>1.0</Max_Speed>
+        <Targeting_Max_Attack_Distance>450.0</Targeting_Max_Attack_Distance>
+        <FormationSpacing>1.5</FormationSpacing>
+
+        <FormationOrder> 2 </FormationOrder>
+
+        <CategoryMask> Infantry | AntiVehicle | AntiStructure </CategoryMask>
+        <Property_Flags>Fodder</Property_Flags>
+        <Tactical_Bribe_Cost>1500</Tactical_Bribe_Cost>
+        <Unit_Abilities_Data SubObjectList="Yes">
+            <Unit_Ability>
+                <Type>JET_PACK</Type>
+                <Recharge_Seconds>45.0</Recharge_Seconds>
+                <GUI_Activated_Ability_Name> </GUI_Activated_Ability_Name> <!-- GUI Command Bar support -->
+                <SFXEvent_Target_Ability> Unit_Move_Dark_Trooper_2 </SFXEvent_Target_Ability> 
+                <Effective_Radius> 750.0 </Effective_Radius>
+            </Unit_Ability>
+            <Unit_Ability>
+                <Type>ROCKET_ATTACK</Type>
+                <Recharge_Seconds>15.0</Recharge_Seconds>
+                <Expiration_Seconds>1.0</Expiration_Seconds>
+                <Alternate_Name_Text>AOTR_FIRE_JETPACK_ROCKET_NAME</Alternate_Name_Text>
+                <Alternate_Description_Text>AOTR_FIRE_JETPACK_ROCKET_ENC_AT</Alternate_Description_Text>
+                <Alternate_Icon_Name>I_SA_SWAP_ROCKET.TGA</Alternate_Icon_Name>
+                <Supports_Autofire>True</Supports_Autofire>
+                <SFXEvent_GUI_Unit_Ability_Activated> Boba_Fett_Ground_Special_Ability </SFXEvent_GUI_Unit_Ability_Activated>
+            </Unit_Ability>
+        </Unit_Abilities_Data>
+    </Container>
+
+	<!-- Death Clones -->
+	
+    <GroundInfantry Name="Jumptrooper_Force_Whirlwind_Death_Clone">
+        <Variant_Of_Existing_Type>E_Jumptrooper_Carbine</Variant_Of_Existing_Type>
+        <Specific_Death_Anim_Index/>
+    </GroundInfantry>
+    <GroundInfantry Name="Jumptrooper_Force_Lightning_Death_Clone">
+        <Variant_Of_Existing_Type>E_Jumptrooper_Carbine</Variant_Of_Existing_Type>
+        <Specific_Death_Anim_Index/>
+    </GroundInfantry>
+    <GroundInfantry Name="Jumptrooper_Crush_Death_Clone">
+        <Variant_Of_Existing_Type>E_Jumptrooper_Carbine</Variant_Of_Existing_Type>
+        <Specific_Death_Anim_Index/>
+    </GroundInfantry>
+    <GroundInfantry Name="Jumptrooper_Remote_Bomb_Death_Clone">
+        <Variant_Of_Existing_Type>E_Jumptrooper_Carbine</Variant_Of_Existing_Type>
+        <Death_SFXEvent_Start_Die>Unit_Rebel_Soldier_Bomb_Death</Death_SFXEvent_Start_Die>
+    </GroundInfantry>
+    
+</GroundInfantry_Units>

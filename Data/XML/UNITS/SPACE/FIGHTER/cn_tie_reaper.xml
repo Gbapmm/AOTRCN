@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FighterUnits>
+
+    <!-- TIE/rp Reaper attack lander (canon: Rogue One). Shielded troop lander, 2 crew + 10 troopers,
+         2x L-s9.3 laser cannons. Based on Dark Times' E_TIE_Reaper; the non-canon ion cannon and
+         ion barrage were dropped, and its supplement drop kept to stand in for the lander's support role
+         (uses AotR's ObjectScript_DeploySupplementDrop / Supplement_Drop). Model is AotR's own. -->
+    <SpaceUnit Name="E_TIE_Reaper">
+        <Variant_Of_Existing_Type>SpaceUnit_Bomber_Shielded_Template</Variant_Of_Existing_Type>
+        <Text_ID>CN_TIE_REAPER</Text_ID>
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_GUNSHIP
+            AOTR_SPACE_ROLE_SUPPORT_GUNSHIP
+            AOTR_MANUFACTURER_SIENAR
+            AOTR_TEXT_EMPTY
+            CN_TIE_REAPER_TOOLTIP
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_ANTILC_REG_60
+            AOTR_SPACE_HULL_HEAVY_FIGHTER_80
+            AOTR_SPACE_MOVEMENT_LOW_TURN_350
+            AOTR_SPACE_SENSOR_3000
+            AOTR_SPACE_RANGE_1000_500
+            CN_SPACE_WEAPONS_TIE_REAPER
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_SUPPLEMENT_DROP
+        </Encyclopedia_Text>
+        <Icon_Name>I_BUTTON_CN_TIE_REAPER.TGA</Icon_Name>
+        <Space_Model_Name>EV_Tie_Reaper_Space.ALO</Space_Model_Name>
+
+        <Max_Speed>3.5</Max_Speed>
+        <Min_Speed>2.4</Min_Speed>
+        <Max_Lift>0.9</Max_Lift>
+        <Max_Thrust>1.0</Max_Thrust>
+        <Max_Rate_Of_Turn>0.56</Max_Rate_Of_Turn>
+        <Stopped_Rate_Of_Turn>0.28</Stopped_Rate_Of_Turn>
+        <Max_Rate_Of_Roll>0.045</Max_Rate_Of_Roll>
+        <Bank_Turn_Angle>45</Bank_Turn_Angle>
+
+        <Hyperspace>no</Hyperspace>
+        <Hyperspace_Speed>0</Hyperspace_Speed>
+
+        <Affiliation>Empire</Affiliation>
+
+        <AI_Combat_Power>120</AI_Combat_Power>
+        <Autoresolve_Health>40</Autoresolve_Health>
+
+        <Shield_Points>60</Shield_Points>
+        <Tactical_Health>80</Tactical_Health>
+        <Shield_Refresh_Rate>0.15</Shield_Refresh_Rate>
+
+        <Armor_Type>Armor_Space_HeavyFighter</Armor_Type>
+        <Shield_Armor_Type>Shield_Space_AntiLC_Fighter</Shield_Armor_Type>
+
+        <Hardpoints>
+            CN_HP_TIE_Reaper_Lasers
+        </Hardpoints>
+
+        <Space_FOW_Reveal_Range>2000</Space_FOW_Reveal_Range>
+        <Dense_FOW_Reveal_Range_Multiplier>0.75</Dense_FOW_Reveal_Range_Multiplier>
+
+        <Death_Explosions>Fighter_Explosion_Space_Empire</Death_Explosions>
+        <Death_SFXEvent_Start_Die>Unit_TIE_Fighter_Death_SFX</Death_SFXEvent_Start_Die>
+        <Asteroid_Damage_Hit_Particles>Small_Damage_Space</Asteroid_Damage_Hit_Particles>
+
+        <SFXEvent_Fire>Unit_TIE_Fighter_Fire</SFXEvent_Fire>
+        <SFXEvent_Select>Unit_Select_TIE_Fighter</SFXEvent_Select>
+        <SFXEvent_Move>Unit_Move_TIE_Fighter</SFXEvent_Move>
+        <SFXEvent_Fleet_Move>Unit_Fleet_Move_TIE_Fighter</SFXEvent_Fleet_Move>
+        <SFXEvent_Attack>Unit_Attack_TIE_Fighter</SFXEvent_Attack>
+        <SFXEvent_Guard>Unit_Guard_TIE_Fighter</SFXEvent_Guard>
+        <SFXEvent_Move_Into_Asteroid_Field>Unit_Asteroids_TIE_Fighter</SFXEvent_Move_Into_Asteroid_Field>
+        <SFXEvent_Move_Into_Nebula>Unit_Nebula_TIE_Fighter</SFXEvent_Move_Into_Nebula>
+
+        <SFXEvent_Health_Low_Warning>Unit_Health_Low_TIE_Fighter</SFXEvent_Health_Low_Warning>
+        <SFXEvent_Health_Critical_Warning>Unit_Health_Critical_TIE_Fighter</SFXEvent_Health_Critical_Warning>
+        <SFXEvent_Enemy_Damaged_Health_Low_Warning>Unit_Enemy_Health_Low_Tie_Fighter</SFXEvent_Enemy_Damaged_Health_Low_Warning>
+        <SFXEvent_Enemy_Damaged_Health_Critical_Warning>Unit_Enemy_Health_Critical_Tie_Fighter</SFXEvent_Enemy_Damaged_Health_Critical_Warning>
+
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_LASER, Unit_HP_LASER_TIE_Fighter</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_MISSILE, Unit_HP_MISSILE_TIE_Fighter</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_TORPEDO, Unit_HP_TORP_TIE_Fighter</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_ION_CANNON, Unit_HP_ION_TIE_Fighter</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_SHIELD_GENERATOR, Unit_HP_SHIELDS_TIE_Fighter</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_ENGINE, Unit_HP_ENGINES_TIE_Fighter</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_GRAVITY_WELL, Unit_HP_GRAV_TIE_Fighter</SFXEvent_Attack_Hardpoint>
+
+        <SFXEvent_Ambient_Moving>TIE_Fighter_Fly_By</SFXEvent_Ambient_Moving>
+        <SFXEvent_Ambient_Moving_Min_Delay_Seconds>5</SFXEvent_Ambient_Moving_Min_Delay_Seconds>
+        <SFXEvent_Ambient_Moving_Max_Delay_Seconds>10</SFXEvent_Ambient_Moving_Max_Delay_Seconds>
+        <SFXEvent_Engine_Cinematic_Focus_Loop>TIE_Fighter_Eng_Idle_Loop</SFXEvent_Engine_Cinematic_Focus_Loop>
+
+        <CategoryMask>Fighter | AntiLight</CategoryMask>
+        <Targeting_Priority_Set>Space_Fighter_AntiLight</Targeting_Priority_Set>
+
+        <Lua_Script>ObjectScript_DeploySupplementDrop</Lua_Script>
+
+        <Unit_Abilities_Data SubObjectList="Yes">
+            <Unit_Ability>
+                <Type>WEAKEN_ENEMY</Type>
+                <Recharge_Seconds>120</Recharge_Seconds>
+                <Effective_Radius>1000.0</Effective_Radius>
+                <Spawned_Object_Type>Supplement_Drop</Spawned_Object_Type>
+                <SFXEvent_Target_Ability>BS_Captor_Activate_Special_Ability</SFXEvent_Target_Ability>
+                <SFXEvent_GUI_Unit_Ability_Activated>BS_Captor_Activate_Special_Ability</SFXEvent_GUI_Unit_Ability_Activated>
+                <SFXEvent_GUI_Unit_Ability_Deactivated/>
+                <Area_Effect_Decal_Distance>500</Area_Effect_Decal_Distance>
+                <Alternate_Name_Text>TEXT_TOOLTIP_ABILITY_SUPPLEMENT_DROP_NAME</Alternate_Name_Text>
+                <Alternate_Description_Text>TEXT_TOOLTIP_ABILITY_SUPPLEMENT_DROP_DESC</Alternate_Description_Text>
+                <Alternate_Icon_Name>I_SA_AMMO_CONTAINER.TGA</Alternate_Icon_Name>
+                <GUI_Activated_Ability_Name>CN_Reaper_Supplement_Drop</GUI_Activated_Ability_Name>
+                <Supports_Autofire>True</Supports_Autofire>
+            </Unit_Ability>
+            <Unit_Ability>
+                <Type>HUNT</Type>
+            </Unit_Ability>
+        </Unit_Abilities_Data>
+
+        <Spin_Away_On_Death_Explosion>Fighter_Explosion_Space_Empire</Spin_Away_On_Death_Explosion>
+        <Spin_Away_On_Death_SFXEvent_Start_Die>Unit_TIE_Fighter_Spinning_By</Spin_Away_On_Death_SFXEvent_Start_Die>
+    </SpaceUnit>
+
+    <Squadron Name="E_TIE_Reaper_S">
+        <Text_ID>CN_TIE_REAPER_SQUAD</Text_ID>
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_GUNSHIP
+            AOTR_SPACE_ROLE_SUPPORT_GUNSHIP
+            AOTR_MANUFACTURER_SIENAR
+            AOTR_TEXT_EMPTY
+            CN_TIE_REAPER_TOOLTIP
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_ANTILC_REG_60
+            AOTR_SPACE_HULL_HEAVY_FIGHTER_80
+            AOTR_SPACE_MOVEMENT_LOW_TURN_350
+            AOTR_SPACE_SENSOR_3000
+            AOTR_SPACE_RANGE_1000_500
+            CN_SPACE_WEAPONS_TIE_REAPER
+            AOTR_SPACE_SQUADRON_SIZE_4
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_SUPPLEMENT_DROP
+        </Encyclopedia_Text>
+        <Encyclopedia_Good_Against/>
+        <Encyclopedia_Vulnerable_To/>
+        <Icon_Name>I_BUTTON_CN_TIE_REAPER.TGA</Icon_Name>
+        <GUI_Row>0</GUI_Row>
+        <Is_Dummy>Yes</Is_Dummy>
+        <Formation_Priority>1</Formation_Priority>
+        <Is_Escort>Yes</Is_Escort>
+        <Is_Bomber>no</Is_Bomber>
+        <Damage>200</Damage>
+        <Affiliation>Empire</Affiliation>
+        <Political_Control>0</Political_Control>
+        <AI_Combat_Power>480</AI_Combat_Power>
+        <Autoresolve_Health>192</Autoresolve_Health>
+        <Build_Cost_Credits>1400</Build_Cost_Credits>
+        <Piracy_Value_Credits>25</Piracy_Value_Credits>
+        <Build_Time_Seconds>52</Build_Time_Seconds>
+        <Tactical_Bribe_Cost>64</Tactical_Bribe_Cost>
+        <Score_Cost_Credits>64</Score_Cost_Credits>
+        <Build_Tab_Space_Units>No</Build_Tab_Space_Units>
+        <Build_Initially_Locked>Yes</Build_Initially_Locked>
+        <Build_Can_Be_Unlocked_By_Slicer>No</Build_Can_Be_Unlocked_By_Slicer>
+        <Tech_Level>1</Tech_Level>
+        <Required_Timeline/>
+        <Required_Star_Base_Level>1</Required_Star_Base_Level>
+        <Required_Special_Structures/>
+        <Behavior>DUMMY_SPACE_FIGHTER_SQUADRON</Behavior>
+        <SpaceBehavior>ABILITY_COUNTDOWN</SpaceBehavior>
+        <Squadron_Units>E_TIE_Reaper, E_TIE_Reaper</Squadron_Units>
+        <Squadron_Units>E_TIE_Reaper, E_TIE_Reaper</Squadron_Units>
+        <Max_Squad_Size>4</Max_Squad_Size>
+        <!-- TWO PAIR FORMATION -->
+        <Squadron_Offsets>45.0,-15.0,-15.0</Squadron_Offsets>
+        <Squadron_Offsets>0.0,30.0,15.0</Squadron_Offsets>
+        <Squadron_Offsets>-90.0,-60.0,-60.0</Squadron_Offsets>
+        <Squadron_Offsets>-135.0,-105.0,-30.0</Squadron_Offsets>
+        <GUI_Model_Name>EV_Tie_Reaper_Space.ALO</GUI_Model_Name>
+        <GUI_Distance>95</GUI_Distance>
+        <GUI_Offset>0 0 0</GUI_Offset>
+        <GUI_Velocity>45</GUI_Velocity>
+        <SFXEvent_Build_Started>EHD_Build_Unit</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>EHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+        <SFXEvent_Build_Complete>Unit_Complete_Tie_Fighter</SFXEvent_Build_Complete>
+        <FormationOrder>2</FormationOrder>
+        <Squadron_Formation_Error_Tolerance>100.0</Squadron_Formation_Error_Tolerance>
+        <Space_FOW_Reveal_Range>1000.0</Space_FOW_Reveal_Range>
+        <Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
+        <Guard_Chase_Range>200.0</Guard_Chase_Range>
+        <Idle_Chase_Range>1000.0</Idle_Chase_Range>
+        <Attack_Move_Response_Range>300.0</Attack_Move_Response_Range>
+        <Property_Flags>SmallShip</Property_Flags>
+        <Autonomous_Move_Extension_Vs_Attacker>500.0</Autonomous_Move_Extension_Vs_Attacker>
+        <Unit_Abilities_Data SubObjectList="Yes">
+            <Unit_Ability>
+                <Type>WEAKEN_ENEMY</Type>
+                <Recharge_Seconds>120</Recharge_Seconds>
+                <Effective_Radius>1000.0</Effective_Radius>
+                <Spawned_Object_Type>Supplement_Drop</Spawned_Object_Type>
+                <SFXEvent_Target_Ability>BS_Captor_Activate_Special_Ability</SFXEvent_Target_Ability>
+                <SFXEvent_GUI_Unit_Ability_Activated>BS_Captor_Activate_Special_Ability</SFXEvent_GUI_Unit_Ability_Activated>
+                <SFXEvent_GUI_Unit_Ability_Deactivated/>
+                <Area_Effect_Decal_Distance>500</Area_Effect_Decal_Distance>
+                <Alternate_Name_Text>TEXT_TOOLTIP_ABILITY_SUPPLEMENT_DROP_NAME</Alternate_Name_Text>
+                <Alternate_Description_Text>TEXT_TOOLTIP_ABILITY_SUPPLEMENT_DROP_DESC</Alternate_Description_Text>
+                <Alternate_Icon_Name>I_SA_AMMO_CONTAINER.TGA</Alternate_Icon_Name>
+                <GUI_Activated_Ability_Name>CN_Reaper_Supplement_Drop</GUI_Activated_Ability_Name>
+                <Supports_Autofire>True</Supports_Autofire>
+            </Unit_Ability>
+            <Unit_Ability>
+                <Type>HUNT</Type>
+            </Unit_Ability>
+        </Unit_Abilities_Data>
+        <!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
+        <Tactical_Build_Cost_Multiplayer>750</Tactical_Build_Cost_Multiplayer>
+        <Tactical_Build_Time_Seconds>10</Tactical_Build_Time_Seconds>
+        <Tactical_Build_Prerequisites/>
+        <Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+        <!--<MULTIPLAYER SKIRMISH VALUES END>-->
+        <Population_Value>1</Population_Value>
+        <Space_Override_Population_Value>6</Space_Override_Population_Value>
+        <Encyclopedia_Unit_Class>AOTR_TACTICAL_POP_REQ_6</Encyclopedia_Unit_Class>
+    </Squadron>
+
+</FighterUnits>

@@ -1,0 +1,402 @@
+<?xml version="1.0"?>
+
+<GroundInfantry_Units>
+
+    <!-- External Hard Dependencies: Company_Spawner_Template, Infantry_Template, Company_Template, Infantry_Team_Template_Rows -->
+    <!-- External Hard Dependencies: Vigo -->
+    <!-- External Soft Dependencies: CIS_Droid_Factory_Advanced -->
+
+    <!-- Unit Definition(s) -->
+	<GroundInfantry Name="E_Purgetrooper_Commander">
+        <Variant_Of_Existing_Type>Infantry_Template</Variant_Of_Existing_Type>
+		<Text_ID>DT_TEXT_UNIT_PURGE_TROOPER_COMMANDER</Text_ID>
+		<Encyclopedia_Text>
+			AOTR_LAND_CLASS_INF_COMMANDER
+			AOTR_LAND_ROLE_COMBAT_SUPPORT
+			AOTR_TEXT_EMPTY
+			DT_TEXT_PURGE_TROOPER_COMMANDER_ENC
+			AOTR_TEXT_EMPTY
+			AOTR_LAND_IWEAPON_P_DC15A
+			AOTR_LAND_IWEAPON_S_DC15A_STUN
+			AOTR_LAND_IWEAPON_T_STUN_GRENADE
+			AOTR_TEXT_EMPTY
+			AOTR_LAND_HEALTH_150
+			AOTR_LAND_SPEED_8
+			AOTR_LAND_RANGE_35
+			AOTR_LAND_FOW_300
+			AOTR_TEXT_EMPTY
+			AOTR_ABILITY_FIRING_POSITION
+			AOTR_ABILITY_FIRE_STUN_ROUNDS_PURGE
+			AOTR_ABILITY_UNSTUNABLE
+		</Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>AOTR_LAND_CLASS_INF_ELITE</Encyclopedia_Unit_Class>
+		<Land_Model_Name>Ei_Purgetrooper_DC15.ALO</Land_Model_Name>
+		<Icon_Name>I_BUTTON_PURGE_TROOPER_COMMANDER.tga</Icon_Name>
+		
+		<Scale_Factor>1.0</Scale_Factor>
+
+		<Movement_Animation_Speed> 2.5 </Movement_Animation_Speed>
+		<Rotation_Animation_Speed> 20.0 </Rotation_Animation_Speed>
+		<Walk_Animation_Speed> .366 </Walk_Animation_Speed>
+		<Crouch_Animation_Speed> .537 </Crouch_Animation_Speed>
+		<Max_Speed>0.8</Max_Speed>
+		<!-- <Max_Rate_Of_Turn>16.0</Max_Rate_Of_Turn> -->
+		<OverrideAcceleration> 0.05 </OverrideAcceleration>
+		<OverrideDeceleration> 0.05 </OverrideDeceleration>
+
+		<FormationOrder> 2 </FormationOrder>
+        <FormationSpacing> 1.0 </FormationSpacing>
+
+		<Affiliation>Empire</Affiliation>
+        <LandBehavior>SELECTABLE, STUNNABLE, SURFACE_FX, WALK_LOCOMOTOR, IDLE, TARGETING, WEAPON, REVEAL, HIDE_WHEN_FOGGED, DEMOLITION, DAMAGE_TRACKING, UNIT_AI, ABILITY_COUNTDOWN, GARRISON_UNIT</LandBehavior>
+
+
+		<AI_Combat_Power>170</AI_Combat_Power>
+        <Tactical_Health>150</Tactical_Health>
+		<Damage>2</Damage>
+		<Tactical_Bribe_Cost>2</Tactical_Bribe_Cost>
+
+        <Create_Team>No</Create_Team>
+        <Custom_Hard_XExtent> 2.0 </Custom_Hard_XExtent>
+        <Custom_Hard_YExtent> 2.0 </Custom_Hard_YExtent>
+		
+		<Targeting_Max_Attack_Distance>550.0</Targeting_Max_Attack_Distance>
+		<Land_FOW_Reveal_Range>400.0</Land_FOW_Reveal_Range>
+		<Dense_FOW_Reveal_Range_Multiplier>0.5</Dense_FOW_Reveal_Range_Multiplier>
+	
+		<SFXEvent_Select>PURGE_SELECT</SFXEvent_Select>
+		<SFXEvent_Move>PURGE_MOVE</SFXEvent_Move>
+		<SFXEvent_Fleet_Move>PURGE_FLEET_MOVE</SFXEvent_Fleet_Move>
+		<SFXEvent_Attack>PURGE_ATTACK</SFXEvent_Attack>
+		<SFXEvent_Guard>PURGE_GUARD</SFXEvent_Guard>
+		<SFXEvent_Fire>Electro_Staff_Swing</SFXEvent_Fire>
+		<SFXEvent_Assist_Move> PURGE_MOVE </SFXEvent_Assist_Move>
+		<SFXEvent_Assist_Attack> PURGE_ATTACK </SFXEvent_Assist_Attack>
+		<SFXEvent_Engine_Idle_Loop> Electro_Staff_Idle </SFXEvent_Engine_Idle_Loop>
+		<SFXEvent_Engine_Moving_Loop> Electro_Staff_Moving </SFXEvent_Engine_Moving_Loop>
+		<SFXEvent_Unit_Lost></SFXEvent_Unit_Lost>
+        <SFXEvent_Health_Low_Warning> PURGE_LOW_HEALTH </SFXEvent_Health_Low_Warning>
+        <SFXEvent_Health_Critical_Warning> PURGE_HEALTH_CRITICAL </SFXEvent_Health_Critical_Warning>
+		<SFXEvent_Enemy_Damaged_Health_Low_Warning>PURGE_ENEMY_HEALTH_LOW</SFXEvent_Enemy_Damaged_Health_Low_Warning>
+        <SFXEvent_Enemy_Damaged_Health_Critical_Warning>PURGE_ENEMY_HEALTH_CRITICAL</SFXEvent_Enemy_Damaged_Health_Critical_Warning>
+		<Death_SFXEvent_Start_Die>PURGE_DEATH</Death_SFXEvent_Start_Die>
+		<SFXEvent_Tactical_Build_Started> UHD_Reinforcements_En_Route </SFXEvent_Tactical_Build_Started>
+		<SFXEvent_Tactical_Build_Complete> UHD_Reinforcements_Available </SFXEvent_Tactical_Build_Complete>
+		<SFXEvent_Tactical_Build_Cancelled> UHD_Reinforcements_Cancelled  </SFXEvent_Tactical_Build_Cancelled>
+
+		<Death_Clone>Damage_Force_Whirlwind, E_Purgetrooper_Commander_Death_Clone</Death_Clone>
+		<Death_Clone>Damage_Crush, E_Purgetrooper_Commander_Death_Clone</Death_Clone>
+		<Death_Clone>Damage_Land_Disruptor, E_Purgetrooper_Commander_Death_Clone</Death_Clone>
+		<Death_Clone>Damage_Fire, E_Purgetrooper_Commander_Death_Clone</Death_Clone>
+		<Death_Clone>Damage_Infection, E_Purgetrooper_Commander_Death_Clone</Death_Clone>
+
+        <HardPoints>
+            DT_HP_DC15A,
+            HP_Purge_Trooper_Stun,
+            HP_Stun_Grenade,
+        </HardPoints>
+
+        <CategoryMask> LandHero | Infantry | AntiStructure | StealthRaidUnit </CategoryMask>
+
+        <Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+
+		<!-- Non-Hero unit abilities description -->
+		<Unit_Abilities_Data SubObjectList="Yes">
+            <Unit_Ability>
+                <Type>SPREAD_OUT</Type>
+                <Mod_Multiplier>SPEED_MULTIPLIER,	 0.5f</Mod_Multiplier>
+                <Mod_Multiplier>WEAPON_DELAY_MULTIPLIER, 0.75f</Mod_Multiplier>
+                <Mod_Multiplier>TAKE_DAMAGE_MULTIPLIER, 0.75f</Mod_Multiplier>
+                <Alternate_Icon_Name>I_SA_Firing_Position.tga</Alternate_Icon_Name>
+                <Alternate_Name_Text>TEXT_TOOLTIP_ABILITY_FIRING_POSITION_NAME</Alternate_Name_Text>
+                <Alternate_Description_Text>TEXT_TOOLTIP_ABILITY_FIRING_POSITION_DESC</Alternate_Description_Text>
+            </Unit_Ability>
+			<Unit_Ability>
+				<Type>ROCKET_ATTACK</Type>
+				<Recharge_Seconds>30</Recharge_Seconds>
+				<Expiration_Seconds>3.0</Expiration_Seconds>
+				<Alternate_Name_Text>AOTR_ABILITY_FIRE_STUN_ROUNDS_PURGE_NAME</Alternate_Name_Text>
+				<Alternate_Description_Text>AOTR_ABILITY_FIRE_STUN_ROUNDS_PURGE_DESCRIPTION</Alternate_Description_Text>
+				<Alternate_Icon_Name>I_SA_ION_BARRAGE.TGA</Alternate_Icon_Name>
+				<Targeting_Max_Attack_Distance>800</Targeting_Max_Attack_Distance>
+				<Supports_Autofire>True</Supports_Autofire>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+	</GroundInfantry>
+
+	<GroundInfantry Name="E_Purgetrooper_Electrostaff">
+		<Variant_Of_Existing_Type>Infantry_Template</Variant_Of_Existing_Type>
+		<Text_ID>DT_TEXT_UNIT_PURGE_TROOPER_ELECTROSTAFF</Text_ID>
+		<Encyclopedia_Text>
+			AOTR_LAND_CLASS_INF_ELITE
+			AOTR_LAND_ROLE_CQC
+			AOTR_TEXT_EMPTY
+			DT_TEXT_PURGE_TROOPER_ELECTROSTAFF_ENC
+			AOTR_TEXT_EMPTY
+			AOTCW_LAND_WEAPON_P_ELECTRO_STAFF
+			AOTR_TEXT_EMPTY
+			AOTR_LAND_HEALTH_100
+			AOTR_LAND_SPEED_12
+			AOTR_LAND_RANGE_35
+			AOTR_LAND_FOW_300
+			AOTR_TEXT_EMPTY
+			AOTR_ABILITY_DUELIST
+			AOTR_ABILITY_REFLECT
+			AOTR_ABILITY_UNSTUNABLE
+		</Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>AOTR_LAND_CLASS_INF_ELITE</Encyclopedia_Unit_Class>
+		<Land_Model_Name>Ei_Purgetrooper_ElectroStaff.ALO</Land_Model_Name>
+		<Target_Bones>MuzzleA_00</Target_Bones>
+		<Icon_Name>I_BUTTON_PURGE_TROOPER_ELECTROSTAFF.tga</Icon_Name>
+
+		<Is_Squashable_By_Supercrusher>Yes</Is_Squashable_By_Supercrusher>
+		<Ranking_In_Category>7</Ranking_In_Category>
+		<Mass>1.0</Mass>
+		<Scale_Factor>0.1</Scale_Factor>
+
+		<Movement_Animation_Speed> 2.5 </Movement_Animation_Speed>		<!--.8-->
+		<Rotation_Animation_Speed> 20.0 </Rotation_Animation_Speed>
+		<Walk_Animation_Speed> .366 </Walk_Animation_Speed>
+		<Crouch_Animation_Speed> .537 </Crouch_Animation_Speed>
+		<Max_Speed>1.2</Max_Speed>
+		<MinimumPushReturnDistance> 100 </MinimumPushReturnDistance>
+
+ 		<Custom_Hard_XExtent> 2.0 </Custom_Hard_XExtent>
+        <Custom_Hard_YExtent> 2.0 </Custom_Hard_YExtent>
+
+		<FormationSpacing> .3 </FormationSpacing>
+		<FormationOrder> 1 </FormationOrder>
+
+		<Behavior>SELECTABLE</Behavior>
+		<LandBehavior>ABILITY_COUNTDOWN, SURFACE_FX, AFFECTED_BY_SHIELD,WALK_LOCOMOTOR,TARGETING,IDLE,WEAPON,REVEAL,HIDE_WHEN_FOGGED,UNIT_AI,DAMAGE_TRACKING,GARRISON_UNIT</LandBehavior>
+
+		<Garrison_Category> Infantry </Garrison_Category>
+		<Garrison_Value>1</Garrison_Value>
+		<Affiliation>Empire</Affiliation>
+
+		<Targeting_Priority_Set>Ground_Melee</Targeting_Priority_Set>
+		<CategoryMask> Droid | AntiInfantry | MeleeUnit</CategoryMask>
+		<Space_Layer> Land </Space_Layer>
+
+		<AI_Combat_Power>66.7</AI_Combat_Power>
+		<Damage>20</Damage>
+		<Tactical_Health>100</Tactical_Health>
+		<Autoresolve_Health>100</Autoresolve_Health>
+		<Shield_Points>0</Shield_Points>
+		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
+		<Energy_Capacity>999</Energy_Capacity>
+		<Energy_Refresh_Rate>999</Energy_Refresh_Rate>
+		<Score_Cost_Credits>16</Score_Cost_Credits>
+
+		<Size_Value>75</Size_Value>
+		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+
+		<HardPoints>
+			DT_HP_Electro_Staff
+		</HardPoints>
+
+		<Is_Stationary_When_Attacking>Yes</Is_Stationary_When_Attacking>
+		<Projectile_Types> Proj_Electro_Staff </Projectile_Types>
+		<Projectile_Fire_Pulse_Count>1</Projectile_Fire_Pulse_Count>
+		<Projectile_Fire_Pulse_Delay_Seconds>1.0</Projectile_Fire_Pulse_Delay_Seconds>
+		<Projectile_Fire_Recharge_Seconds>1.0</Projectile_Fire_Recharge_Seconds>
+		<Projectile_Appearance_Delay_Frames> 6 </Projectile_Appearance_Delay_Frames>
+
+		<!-- <Is_Stationary_When_Attacking>No</Is_Stationary_When_Attacking> -->
+		<Create_Team>No</Create_Team>
+
+		<Land_FOW_Reveal_Range>400.0</Land_FOW_Reveal_Range>
+		<Dense_FOW_Reveal_Range_Multiplier>0.1</Dense_FOW_Reveal_Range_Multiplier>
+		<Targeting_Max_Attack_Distance>15.0</Targeting_Max_Attack_Distance>
+
+		<Remove_Upon_Death>true</Remove_Upon_Death>
+
+		<SFXEvent_Select>PURGE_SELECT</SFXEvent_Select>
+		<SFXEvent_Move>PURGE_MOVE</SFXEvent_Move>
+		<SFXEvent_Fleet_Move>PURGE_FLEET_MOVE</SFXEvent_Fleet_Move>
+		<SFXEvent_Attack>PURGE_ATTACK</SFXEvent_Attack>
+		<SFXEvent_Guard>PURGE_GUARD</SFXEvent_Guard>
+		<SFXEvent_Fire>Electro_Staff_Swing</SFXEvent_Fire>
+		<SFXEvent_Assist_Move> PURGE_MOVE </SFXEvent_Assist_Move>
+		<SFXEvent_Assist_Attack> PURGE_ATTACK </SFXEvent_Assist_Attack>
+		<SFXEvent_Engine_Idle_Loop> Electro_Staff_Idle </SFXEvent_Engine_Idle_Loop>
+		<SFXEvent_Engine_Moving_Loop> Electro_Staff_Moving </SFXEvent_Engine_Moving_Loop>
+		<SFXEvent_Unit_Lost></SFXEvent_Unit_Lost>
+        <SFXEvent_Health_Low_Warning> PURGE_LOW_HEALTH </SFXEvent_Health_Low_Warning>
+        <SFXEvent_Health_Critical_Warning> PURGE_HEALTH_CRITICAL </SFXEvent_Health_Critical_Warning>
+		<SFXEvent_Enemy_Damaged_Health_Low_Warning>PURGE_ENEMY_HEALTH_LOW</SFXEvent_Enemy_Damaged_Health_Low_Warning>
+        <SFXEvent_Enemy_Damaged_Health_Critical_Warning>PURGE_ENEMY_HEALTH_CRITICAL</SFXEvent_Enemy_Damaged_Health_Critical_Warning>
+		<Death_SFXEvent_Start_Die>PURGE_DEATH</Death_SFXEvent_Start_Die>
+		<SFXEvent_Tactical_Build_Started> UHD_Reinforcements_En_Route </SFXEvent_Tactical_Build_Started>
+		<SFXEvent_Tactical_Build_Complete> UHD_Reinforcements_Available </SFXEvent_Tactical_Build_Complete>
+		<SFXEvent_Tactical_Build_Cancelled> UHD_Reinforcements_Cancelled  </SFXEvent_Tactical_Build_Cancelled>
+
+		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
+		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
+		<Occlusion_Silhouette_Enabled>1</Occlusion_Silhouette_Enabled>
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+
+		<Ground_Vehicle_Turret_Target> Yes </Ground_Vehicle_Turret_Target>
+		
+		<Overall_Length>0.0</Overall_Length>
+		<Overall_Width>0.0</Overall_Width>
+
+		<Idle_Chase_Range>100.0</Idle_Chase_Range>
+		<Guard_Chase_Range>200.0</Guard_Chase_Range>
+		<Attack_Move_Response_Range>300.0</Attack_Move_Response_Range>
+		<Targeting_Stickiness_Time_Threshold>5.0</Targeting_Stickiness_Time_Threshold>
+		<Autonomous_Move_Extension_Vs_Attacker>200.0</Autonomous_Move_Extension_Vs_Attacker>
+
+		<Select_Box_Scale>20</Select_Box_Scale>
+		<Select_Box_Z_Adjust>3.0f</Select_Box_Z_Adjust>
+		<GUI_Bracket_Size>0</GUI_Bracket_Size>
+
+		<Blob_Shadow_Below_Detail_Level>2</Blob_Shadow_Below_Detail_Level>
+		<Blob_Shadow_Scale>12.0, 12.0</Blob_Shadow_Scale>
+		<Blob_Shadow_Material_Name>Generic_Shadow</Blob_Shadow_Material_Name>
+
+		<Death_Fade_Time>0.25</Death_Fade_Time>
+        <Death_Persistence_Duration>0.0</Death_Persistence_Duration>
+
+		<Influences_Capture_Point>True</Influences_Capture_Point>
+		<Base_Shield_Penetration_Particle>Shield_Penetration_Effect_Particle</Base_Shield_Penetration_Particle>
+		<Property_Flags> Kiter </Property_Flags>
+
+		<Death_Clone>Damage_Force_Whirlwind, E_Purgetrooper_Electrostaff_Death_Clone</Death_Clone>
+		<Death_Clone>Damage_Crush, E_Purgetrooper_Electrostaff_Death_Clone</Death_Clone>
+		<Death_Clone>Damage_Land_Disruptor, E_Purgetrooper_Electrostaff_Death_Clone</Death_Clone>
+		<Death_Clone>Damage_Fire, E_Purgetrooper_Electrostaff_Death_Clone</Death_Clone>
+		<Death_Clone>Damage_Infection, E_Purgetrooper_Electrostaff_Death_Clone</Death_Clone>
+
+		<Lua_Script>ObjectScript_Berserker</Lua_Script>
+		
+		<Abilities SubObjectList="Yes">
+			<Berserker_Ability Name="Balanced_Berserker_Attack">
+                <Activation_Style> Special_Attack </Activation_Style>
+                <Activation_Min_Range>0.0</Activation_Min_Range>
+                <Activation_Max_Range>50.0</Activation_Max_Range>
+                <Berserker_Speed>1.5</Berserker_Speed>
+                <Berserker_Damage>10.0</Berserker_Damage>
+                <Berserker_Damage_Range>5.0</Berserker_Damage_Range>
+                <Berserker_Duration_In_Secs>5.0</Berserker_Duration_In_Secs>
+                <Applicable_Unit_Categories>Infantry | Droid</Applicable_Unit_Categories>
+				<Excluded_Unit_Categories>InfantryHero | MeleeUnit | InfantryContainer</Excluded_Unit_Categories>
+            </Berserker_Ability>
+
+			<!-- Redirect Blaster must appear in the special ability list before Absorb Blaster -->
+			<Redirect_Blaster_Ability Name="DT1_Redirect_Blaster">
+				<Activation_Style>Take_Damage</Activation_Style>
+				<!-- Redirection chance is rolled first. If failed, we roll block chance. If failed, we take the damage. -->
+				<Redirect_Chance>0.20</Redirect_Chance>
+				<Block_Chance>0.75</Block_Chance>
+				<Reaction_Arc_In_Degrees>360.0</Reaction_Arc_In_Degrees>
+				<Max_Projectile_Redirection_Angle_In_Degrees> 90.0 </Max_Projectile_Redirection_Angle_In_Degrees>
+				<Turn_To_Face_Unblockable_Shots>No</Turn_To_Face_Unblockable_Shots>
+				<!-- We can block/redirect shots from the following units types (but no missiles or grenades): -->
+				<Applicable_Unit_Categories>Infantry | Droid</Applicable_Unit_Categories>
+				<Excluded_Unit_Categories>InfantryHero | MeleeUnit</Excluded_Unit_Categories>
+				<SFXEvent_Activate>Electro_Staff_Swing</SFXEvent_Activate>
+			</Redirect_Blaster_Ability>
+			<Redirect_Blaster_Ability Name="Block_Melee_Strong">
+				<Activation_Style>Take_Damage</Activation_Style>
+				<Redirect_Chance>0.0</Redirect_Chance>
+				<Block_Chance>0.7</Block_Chance>
+				<Reaction_Arc_In_Degrees>360.0</Reaction_Arc_In_Degrees>
+				<Max_Projectile_Redirection_Angle_In_Degrees> 360.0 </Max_Projectile_Redirection_Angle_In_Degrees>
+				<Turn_To_Face_Unblockable_Shots>No</Turn_To_Face_Unblockable_Shots>
+				<Applicable_Unit_Categories>MeleeUnit</Applicable_Unit_Categories>
+				<SFXEvent_Activate>Unit_Lightsaber_Projectile_Block</SFXEvent_Activate>
+			</Redirect_Blaster_Ability>
+		</Abilities>
+	</GroundInfantry>
+
+	<!-- Company Spawner -->
+	<GroundInfantry Name="E_Purgetrooper_Platoon_Spawner">
+		<Variant_Of_Existing_Type> Company_Spawner_Template </Variant_Of_Existing_Type>
+		<Icon_Name>I_BUTTON_PURGE_TROOPER_ELECTROSTAFF.TGA</Icon_Name>
+		<AI_Combat_Power>50</AI_Combat_Power>
+		<CategoryMask> Infantry </CategoryMask>
+		<Affiliation>Empire</Affiliation>
+	</GroundInfantry>
+
+    <!-- Company Definition(s) -->
+	<GroundCompany Name="E_Purgetrooper_Platoon">
+        <Variant_Of_Existing_Type>Company_Template</Variant_Of_Existing_Type>
+        <Text_ID>DT_TEXT_PURGE_TROOPER_PLATOON</Text_ID>
+		<Encyclopedia_Text>
+			AOTR_LAND_CLASS_INF_ELITE
+			AOTR_LAND_ROLE_CQC
+			AOTR_TEXT_EMPTY
+			AOTCW_TEXT_PURGE_TROOPER_COMPANY_ENC
+			AOTR_TEXT_EMPTY
+			AOTR_AMOUNT_4
+            DT_COMPOSITION_PURGE_TROOPER
+			AOTR_TEXT_EMPTY
+			AOTR_LAND_HEALTH_100
+			AOTR_LAND_SPEED_12
+			AOTR_LAND_RANGE_35
+			AOTR_LAND_FOW_300
+			AOTR_TEXT_EMPTY
+			AOTR_ABILITY_FIRING_POSITION
+			AOTR_ABILITY_FIRE_STUN_ROUNDS_PURGE
+			AOTR_ABILITY_DUELIST
+			AOTR_ABILITY_REFLECT
+			AOTR_ABILITY_UNSTUNABLE
+            AOTR_TEXT_EMPTY
+			DT_TECH_GROUND_E_SPECIAL_FORCES_1
+            DT_TEXT_BUILD_LIMIT_3_GROUP_LEGIONS
+		</Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>AOTR_LAND_CLASS_INF_ELITE</Encyclopedia_Unit_Class>
+        <Icon_Name>I_BUTTON_PURGE_TROOPER_COMP.TGA</Icon_Name>
+
+        <Affiliation>Empire</Affiliation>
+        <Build_Cost_Credits>2000</Build_Cost_Credits>
+        <Build_Time_Seconds>133</Build_Time_Seconds>
+        <Required_Special_Structures>Empire_Barracks_Level_3</Required_Special_Structures>
+        <Required_Ground_Base_Level>1</Required_Ground_Base_Level>
+        <Required_Star_Base_Level>0</Required_Star_Base_Level>
+
+        <Company_Transport_Unit>Tie_Reaper_Transport</Company_Transport_Unit>
+        <Company_Units>
+            E_Purgetrooper_Commander,
+            E_Purgetrooper_Electrostaff,
+            E_Purgetrooper_Electrostaff,
+            E_Purgetrooper_Electrostaff,
+        </Company_Units>
+
+        <SFXEvent_Build_Started>EHD_Build_Unit</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>EHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+        <SFXEvent_Build_Complete>PURGE_BUILD_COMPLETE</SFXEvent_Build_Complete>
+		<SFXEvent_Fleet_Move>PURGE_FLEET_MOVE</SFXEvent_Fleet_Move>
+
+        <Tactical_Build_Cost_Multiplayer>500</Tactical_Build_Cost_Multiplayer>
+        <Tactical_Build_Time_Seconds>25</Tactical_Build_Time_Seconds>
+        <Tactical_Build_Prerequisites>EC_Level_Two_Tech_Upgrade</Tactical_Build_Prerequisites>
+    </GroundCompany>
+    <GroundCompany Name="E_Purgetrooper_Platoon_Dummy">
+        <Variant_Of_Existing_Type>E_Purgetrooper_Platoon</Variant_Of_Existing_Type>
+        <Affiliation>Hostile</Affiliation>
+
+        <Company_Units>
+            E_Purgetrooper_Commander,
+            E_Purgetrooper_Electrostaff,
+            E_Purgetrooper_Electrostaff,
+            E_Purgetrooper_Electrostaff,
+        </Company_Units>
+    </GroundCompany>
+
+	<!-- Container Definition(s) -->
+
+	<!-- Death Clones -->
+	<GroundInfantry Name="E_Purgetrooper_Commander_Death_Clone">
+		<Variant_Of_Existing_Type>E_Purgetrooper_Commander</Variant_Of_Existing_Type>
+		<Specific_Death_Anim_Type>DIE</Specific_Death_Anim_Type>
+		<Specific_Death_Anim_Index>0</Specific_Death_Anim_Index>
+	</GroundInfantry>
+	<GroundInfantry Name="E_Purgetrooper_Electrostaff_Death_Clone">
+		<Variant_Of_Existing_Type>E_Purgetrooper_Electrostaff</Variant_Of_Existing_Type>
+		<Specific_Death_Anim_Type>DIE</Specific_Death_Anim_Type>
+		<Specific_Death_Anim_Index>0</Specific_Death_Anim_Index>
+	</GroundInfantry>
+
+</GroundInfantry_Units>

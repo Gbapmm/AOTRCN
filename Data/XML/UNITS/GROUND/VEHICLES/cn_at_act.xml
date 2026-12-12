@@ -1,0 +1,206 @@
+<?xml version="1.0"?>
+
+<EmpireGroundCompanies>
+
+	<GroundVehicle Name="AT_ACT_Walker">
+		<Variant_Of_Existing_Type>Ground_Vehicle_Walker_Big_Template</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_AT_ACT_WALKER</Text_ID>
+		<Encyclopedia_Text>
+			AOTR_LAND_CLASS_LRG_VEHICLE
+			AOTR_LAND_ROLE_BREAKTHROUGH_APC
+			AOTR_TEXT_EMPTY
+			TEXT_TOOLTIP_ATACT
+			AOTR_TEXT_EMPTY
+			AOTR_LAND_WEAPONS_ATACT
+			AOTR_TEXT_EMPTY
+			AOTR_LAND_ARMOR_SVH
+			AOTR_LAND_HEALTH_500
+			AOTR_LAND_MOVEMENT_WALKER_GIGANTIC
+			AOTR_LAND_SPEED_5
+			AOTR_LAND_RANGE_675
+			AOTR_LAND_FOW_1000
+		</Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>AOTR_LAND_CLASS_LRG_VEHICLE</Encyclopedia_Unit_Class>
+		<Icon_Name>i_button_atat.tga</Icon_Name>
+
+		<Land_Model_Name>ev_imperial_construction_atat_walker.ALO</Land_Model_Name>
+
+		<Scale_Factor>2.0</Scale_Factor>
+		<Select_Box_Scale>200</Select_Box_Scale>
+
+		<LandBehavior>ABILITY_COUNTDOWN, GARRISON_VEHICLE, WALK_LOCOMOTOR,IDLE,TARGETING, WEAPON, TURRET, POWERED,REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, STUNNABLE, DAMAGE_TRACKING, SQUASH, AFFECTED_BY_SHIELD, TELEKINESIS_TARGET</LandBehavior>
+
+		<Garrison_Bone_Names>ROOT</Garrison_Bone_Names>
+		<Garrison_Category> Infantry, Vehicle </Garrison_Category>
+		<Num_Garrison_Slots>4</Num_Garrison_Slots>
+		<Garrison_Exit_Dist>0</Garrison_Exit_Dist>
+		<Garrison_Enter_Dist>0</Garrison_Enter_Dist>
+		<Garrison_Radius>30</Garrison_Radius>
+		<Deployment_Anim_Rate>1.0</Deployment_Anim_Rate>
+		<Num_Garrison_Guns>0</Num_Garrison_Guns>
+
+		<Is_Supercrusher>Yes</Is_Supercrusher>
+		<Property_Flags>IsSupercrusher | CanContainGarrison | GiantUnit</Property_Flags>
+
+		<Locomotor_Has_Animation_Priority>yes</Locomotor_Has_Animation_Priority>
+		<Attack_Animation_Is_Overlay>yes</Attack_Animation_Is_Overlay>
+
+		<Movement_Animation_Speed> 0.1 </Movement_Animation_Speed>
+		<Rotation_Animation_Speed> 0.5 </Rotation_Animation_Speed>
+
+		<Max_Speed> 0.5 </Max_Speed>
+		<Max_Rate_Of_Turn> 0.25 </Max_Rate_Of_Turn>
+		<Stopped_Rate_Of_Turn> 0.5 </Stopped_Rate_Of_Turn>
+
+		<Locomotor_Has_Animation_Priority>yes</Locomotor_Has_Animation_Priority>
+		<Attack_Animation_Is_Overlay>yes</Attack_Animation_Is_Overlay>
+		<Walk_Transition>yes</Walk_Transition>
+		<Has_Pre_Turn_Anim>yes</Has_Pre_Turn_Anim>
+		<Close_Enough_Angle_For_Move_Start>45</Close_Enough_Angle_For_Move_Start>
+		<Should_Reinforcements_Move> false </Should_Reinforcements_Move>
+		<Cache_Crusher_Boxes>no</Cache_Crusher_Boxes>
+
+		<MovementClass>LargeWalker</MovementClass>
+		<Space_Layer>Land</Space_Layer>
+		<UnitCollisionClass>Large Vehicle</UnitCollisionClass>
+		<OccupationStyle>1x1</OccupationStyle>
+		<Custom_Hard_XExtent>28.0</Custom_Hard_XExtent>
+		<Custom_Hard_YExtent>10.0</Custom_Hard_YExtent>
+		<FormationSpacing>1</FormationSpacing>
+		<FormationOrder>2</FormationOrder>
+		<FormationGrouping>Standard</FormationGrouping>
+		<FormationRaggedness>0.5</FormationRaggedness>
+		<MaxJiggleDistance>0</MaxJiggleDistance>
+		<MinimumPushReturnDistance>100</MinimumPushReturnDistance>
+		<MovementPredictionInterval>9.0</MovementPredictionInterval>
+		<MovementBoxExpansionFactor>8.0</MovementBoxExpansionFactor>
+
+		<Land_Damage_Thresholds>1, 0.5, 0.25</Land_Damage_Thresholds>
+		<Land_Damage_Alternates>0, 1, 2</Land_Damage_Alternates>
+		<Land_Damage_SFX>null,SFX_Grenade_Detonation, SFX_Grenade_Detonation</Land_Damage_SFX>
+
+		<Deployment_Anim_Rate>1.0</Deployment_Anim_Rate>
+		<Affiliation>Empire</Affiliation>
+
+		<Armor_Type> Armor_Land_Vehicle_Super_Heavy </Armor_Type>
+		<Targeting_Priority_Set>Ground_AntiStructure</Targeting_Priority_Set>
+		<CategoryMask> BigVehicle | AntiStructure </CategoryMask>
+
+		<AI_Combat_Power>350</AI_Combat_Power>
+		<Tactical_Health>500</Tactical_Health>
+		<Autoresolve_Health>500</Autoresolve_Health>
+
+		<Land_FOW_Reveal_Range>1000.0</Land_FOW_Reveal_Range>
+		<Dense_FOW_Reveal_Range_Multiplier>0.1</Dense_FOW_Reveal_Range_Multiplier>
+		<Targeting_Max_Attack_Distance>650.0</Targeting_Max_Attack_Distance>
+
+		<Target_Bones> MISSILE_TARGET01, MISSILE_TARGET02 </Target_Bones>
+
+		<HardPoints>
+			HP_AT_ACT_MGL,
+			HP_AT_ACT_MGR
+		</HardPoints>
+
+		<Projectile_Types>Proj_Invisible</Projectile_Types>
+		<Projectile_Fire_Pulse_Count>2</Projectile_Fire_Pulse_Count>
+		<Projectile_Fire_Pulse_Delay_Seconds>10.0</Projectile_Fire_Pulse_Delay_Seconds>
+		<Projectile_Fire_Recharge_Seconds>10.0</Projectile_Fire_Recharge_Seconds>
+
+		<Turret_Targets_Ground_Vehicles> 1 </Turret_Targets_Ground_Vehicles>
+		<Turret_Targets_Ground_Infantry> 3 </Turret_Targets_Ground_Infantry>
+		<Turret_Targets_Air_Vehicles> 4 </Turret_Targets_Air_Vehicles>
+		<Turret_Targets_Anything_Else> 2 </Turret_Targets_Anything_Else>
+
+		<Deployed_Turret_Rotate_Extent_Degrees>55</Deployed_Turret_Rotate_Extent_Degrees>
+		<Deployed_Turret_Elevate_Extent_Degrees>60</Deployed_Turret_Elevate_Extent_Degrees>
+		<Turret_Rotate_Extent_Degrees>55</Turret_Rotate_Extent_Degrees>
+		<Turret_Elevate_Extent_Degrees>60</Turret_Elevate_Extent_Degrees>
+		<Turret_Bone_Name>Turret</Turret_Bone_Name>
+		<Barrel_Bone_Name>Barrel</Barrel_Bone_Name>
+		<Turret_Rotate_Speed>1.0</Turret_Rotate_Speed>
+
+		<Ranged_Target_Z_Adjust>100.0</Ranged_Target_Z_Adjust>
+
+		<Death_SFXEvent_Start_Die>Unit_AT_AT_Death_SFX</Death_SFXEvent_Start_Die>
+		<Play_SFXEvent_On_Sighting>True</Play_SFXEvent_On_Sighting>
+		<SFXEvent_Select>Unit_Select_AT_AT</SFXEvent_Select>
+		<SFXEvent_Move>Unit_Move_AT_AT</SFXEvent_Move>
+		<SFXEvent_Fleet_Move>Unit_Fleet_Move_AT_AT</SFXEvent_Fleet_Move>
+		<SFXEvent_Attack>Unit_Attack_AT_AT</SFXEvent_Attack>
+		<SFXEvent_Guard>Unit_Guard_AT_AT</SFXEvent_Guard>
+
+		<SFXEvent_Assist_Move> Unit_Assist_Move_AT_AT </SFXEvent_Assist_Move>
+		<SFXEvent_Assist_Attack> Unit_Assist_Attack_AT_AT </SFXEvent_Assist_Attack>
+
+		<SFXEvent_Unit_Lost> EHD_ATAT_Destroyed </SFXEvent_Unit_Lost>
+		<SFXEvent_Tactical_Build_Started> EHD_Reinforcements_En_Route </SFXEvent_Tactical_Build_Started>
+		<SFXEvent_Tactical_Build_Complete> EHD_Reinforcements_Available </SFXEvent_Tactical_Build_Complete>
+		<SFXEvent_Tactical_Build_Cancelled> EHD_Reinforcements_Cancelled </SFXEvent_Tactical_Build_Cancelled>
+
+		<MovementClass>LargeWalker</MovementClass>
+
+		<Overall_Length>60.0</Overall_Length>		<!-- Hand tweaked for vehicle pitching up and down on terrain -->
+		<Overall_Width>0.0</Overall_Width>		<!-- 0.0 means don't roll left and right on terrain -->
+
+		<GUI_Bracket_Size>2</GUI_Bracket_Size>
+
+		<Weather_Category>LargeWalker</Weather_Category>
+		<Death_Clone>Damage_Cable_Attack, AT_AT_Walker_Cable_Attack_Death_Clone</Death_Clone>
+		<Death_Clone>Damage_Normal, AT_AT_Walker_Death_Clone_00</Death_Clone>
+		<Vehicle_Thief_Inside_Clone>AT_AT_Walker_Captured</Vehicle_Thief_Inside_Clone>
+
+		<Radar_Icon_Size>0.1 0.1</Radar_Icon_Size>
+		<Radar_Icon_Name>I_RADAR_ATAT.tga</Radar_Icon_Name>
+		<Visible_On_Radar_When_Fogged>True</Visible_On_Radar_When_Fogged>
+		<Tactical_Bribe_Cost>4500</Tactical_Bribe_Cost>
+
+		<Unit_Abilities_Data SubObjectList="Yes">
+		</Unit_Abilities_Data>
+	</GroundVehicle>
+
+	<GroundCompany Name="Empire_At_Act">
+		<Variant_Of_Existing_Type>Company_Template</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_AT_ACT_WALKER</Text_ID>
+		<Encyclopedia_Text>
+			AOTR_LAND_CLASS_LRG_VEHICLE
+			AOTR_LAND_ROLE_BREAKTHROUGH_APC
+			AOTR_TEXT_EMPTY
+			TEXT_TOOLTIP_ATACT
+			AOTR_TEXT_EMPTY
+			AOTR_LAND_WEAPONS_ATACT
+			AOTR_TEXT_EMPTY
+			AOTR_LAND_ARMOR_SVH
+			AOTR_LAND_HEALTH_1400
+			AOTR_LAND_MOVEMENT_WALKER_GIGANTIC
+			AOTR_LAND_SPEED_5
+			AOTR_LAND_RANGE_675
+			AOTR_LAND_FOW_1000
+		</Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>AOTR_LAND_CLASS_LRG_VEHICLE</Encyclopedia_Unit_Class>
+		<Icon_Name>i_button_atat.tga</Icon_Name>
+
+		<Affiliation>Empire</Affiliation>
+		<Build_Cost_Credits>2500</Build_Cost_Credits>
+		<Build_Time_Seconds>300</Build_Time_Seconds>
+		<Required_Special_Structures>Empire_Factory_Advanced_Level_1</Required_Special_Structures>
+		<Required_Ground_Base_Level>1</Required_Ground_Base_Level>
+		<Required_Star_Base_Level>0</Required_Star_Base_Level>
+
+		<Company_Transport_Unit>Imperial_Gozanti_Cruiser_ATAT</Company_Transport_Unit>
+		<Company_Units>
+			AT_ACT_Walker
+		</Company_Units>
+		<Formation_Priority>4</Formation_Priority>
+
+		<Tech_Level>99</Tech_Level>
+
+		<SFXEvent_Build_Started>EHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>EHD_Vehicle_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_AT_AT</SFXEvent_Build_Complete>
+		<SFXEvent_Fleet_Move>Unit_Fleet_Move_AT_AT</SFXEvent_Fleet_Move>
+
+		<Tactical_Build_Cost_Multiplayer>1500</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Time_Seconds>75</Tactical_Build_Time_Seconds>
+		<Tactical_Build_Prerequisites>EC_Level_Two_Tech_Upgrade</Tactical_Build_Prerequisites>
+	</GroundCompany>
+</EmpireGroundCompanies>

@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SpecialStructures>
+    <SpecialStructure Name="E_EFF">
+        <Variant_Of_Existing_Type>Orbital_Structure_Template</Variant_Of_Existing_Type>
+        <Text_ID>AOTR_IMPERIAL_EFF_TXT</Text_ID>
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_MOBILE_SHIPYARD
+            AOTR_SPACE_ROLE_REPAIR_DOCKYARD
+            AOTR_TEXT_EMPTY
+            AOTR_SHIPYARD_E_EFF_BUILD_OPTIONS
+			AOTR_TEXT_EMPTY
+            AOTR_EMPIRE_E_EFF_OPTIONS_GCW
+			AOTR_TEXT_EMPTY
+			AOTR_EMPIRE_E_EFF_OPTIONS_IR
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_BALANCED_REG_6000
+            AOTR_SPACE_HULL_HEAVY_7500
+            AOTR_SPACE_MOVEMENT_LOW_ACC_VLOW_TURN_50
+            AOTR_SPACE_SENSOR_2000
+            AOTR_SPACE_RANGE_3000_2700
+            AOTR_SPACE_WEAPONS_FONDOR_SHIPYARD_1
+            AOTR_GARRISON_CUSTOMS_1
+            AOTR_TEXT_EMPTY
+            TEXT_AOTR_REPAIR_FIG_COR_FRI
+            AOTR_ABILITY_SPEED_UP_PRODUCTION_2
+            AOTR_UPKEEP_50
+        </Encyclopedia_Text>
+        <Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
+		<Icon_Name>i_button_fondor_shipyard_eff_EMPIRE.TGA</Icon_Name>
+        <Space_Model_Name>ESB_Fondor_lvl1_MOVE.alo</Space_Model_Name>
+
+        <Build_Cost_Credits>4000</Build_Cost_Credits>
+		<Build_Time_Seconds>120</Build_Time_Seconds>
+		<Score_Cost_Credits> 950 </Score_Cost_Credits>
+        <Required_Star_Base_Level>1</Required_Star_Base_Level>
+        <Required_Ground_Base_Level>0</Required_Ground_Base_Level>
+        <Build_Max_Instances_Per_Planet>1</Build_Max_Instances_Per_Planet>
+        <Affiliation>Empire</Affiliation>
+        <Tech_Level>0</Tech_Level>
+        <Build_Initially_Locked>No</Build_Initially_Locked>
+        <GUI_Row>0</GUI_Row>
+
+
+        <Required_Planets>
+            The_Maw_Big, Ession_Big, Lothal_Big, Cymoon_Big
+        </Required_Planets>
+
+		<Armor_Type>Armor_Space_Medium</Armor_Type>
+        <Shield_Armor_Type>Shield_Space_Balanced_Capital</Shield_Armor_Type>
+
+        <Max_Speed>0.5</Max_Speed>
+        <Max_Rate_Of_Turn>0.0222</Max_Rate_Of_Turn>
+        <Stopped_Rate_Of_Turn>0.0056</Stopped_Rate_Of_Turn>
+        <Max_Thrust>0.025</Max_Thrust>
+        <OverrideAcceleration>0.0013</OverrideAcceleration>
+        <OverrideDeceleration>0.0013</OverrideDeceleration>
+        <Max_Rate_Of_Roll>0.025</Max_Rate_Of_Roll>
+        <Bank_Turn_Angle>25</Bank_Turn_Angle>
+
+         <AI_Combat_Power>1000</AI_Combat_Power>
+        <Shield_Points>6000</Shield_Points>
+        <Shield_Refresh_Rate>13.33</Shield_Refresh_Rate>
+        <Energy_Capacity>6000</Energy_Capacity>
+        <Energy_Refresh_Rate>13.33</Energy_Refresh_Rate>
+        <Tactical_Health>7500</Tactical_Health>
+
+
+        <SpaceBehavior>LURE, ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, POWERED, SHIELDED, HIDE_WHEN_FOGGED, REVEAL,
+            TARGETING, UNIT_AI, ASTEROID_FIELD_DAMAGE, SPAWN_SQUADRON, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA
+        </SpaceBehavior>
+
+
+        <Starting_Spawned_Units_Tech_0>E_TIE_Fighter_S, 1</Starting_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>E_TIE_Fighter_S, 3</Reserve_Spawned_Units_Tech_0>
+        <Spawned_Squadron_Delay_Seconds>30</Spawned_Squadron_Delay_Seconds>
+
+        <Space_FOW_Reveal_Range>2000.0</Space_FOW_Reveal_Range>
+        <Targeting_Max_Attack_Distance>8000.0</Targeting_Max_Attack_Distance>
+        <Reinforcement_Prevention_Radius> 2000 </Reinforcement_Prevention_Radius>
+        <Victory_Relevant>No</Victory_Relevant>
+
+        <HardPoints>
+            HP_FondYard_Quad_Turret_00,
+            HP_FondYard_Quad_Turret_01,
+            HP_FondYard_Quad_Turret_02,
+            HP_FondYard_Quad_Turret_03,
+            HP_FondYard_Quad_Turret_04,
+            HP_FondYard_Quad_Turret_05,
+            <!-- HP_FondYard_Quad_Turret_06, -->
+            <!-- HP_FondYard_Quad_Turret_07, -->
+
+            HP_FondYard_DUAL_Turret_00,
+            HP_FondYard_DUAL_Turret_01,
+            <!-- HP_FondYard_DUAL_Turret_02, -->
+            <!-- HP_FondYard_DUAL_Turret_03, -->
+            <!-- HP_FondYard_DUAL_Turret_04, -->
+            <!-- HP_FondYard_DUAL_Turret_05, -->
+            <!-- HP_FondYard_DUAL_Turret_06, -->
+            <!-- HP_FondYard_DUAL_Turret_07, -->
+
+            HP_FondYard_Shields_00,
+            HP_FondYard_Engines_00,
+            HP_FondYard_Fighter_Bay_00,
+            HP_FondYard_Fighter_Bay_01,
+
+            HP_FondYard1_Hull_00_DUMMY,
+            HP_FondYard1_Hull_00,
+            HP_FondYard_Comm_Array_00
+        </HardPoints>
+
+        <SFXEvent_Select>Unit_Select_Star_Destroyer</SFXEvent_Select>
+        <SFXEvent_Move>Unit_Move_Star_Destroyer</SFXEvent_Move>
+        <SFXEvent_Fleet_Move>Unit_Fleet_Move_Star_Destroyer</SFXEvent_Fleet_Move>
+        <SFXEvent_Attack>Unit_Attack_Star_Destroyer</SFXEvent_Attack>
+        <SFXEvent_Guard>Unit_Guard_Star_Destroyer</SFXEvent_Guard>
+        <SFXEvent_Move_Opposite>Unit_Move_Opposite_Star_Destroyer</SFXEvent_Move_Opposite>
+        <SFXEvent_Barrage>Unit_Barrage_Star_Destroyer</SFXEvent_Barrage>
+        <SFXEvent_Stop>Unit_Stop_Star_Destroyer</SFXEvent_Stop>
+        <SFXEvent_Move_Into_Asteroid_Field>Unit_Asteroids_Star_Destroyer</SFXEvent_Move_Into_Asteroid_Field>
+        <SFXEvent_Move_Into_Nebula>Unit_Nebula_Star_Destroyer</SFXEvent_Move_Into_Nebula>
+        <SFXEvent_Damaged_By_Asteroid>SFX_Asteroid_Detonation</SFXEvent_Damaged_By_Asteroid>
+        <SFXEvent_Bombard_Select_Target>EHD_Bombard_Select_Target</SFXEvent_Bombard_Select_Target>
+        <SFXEvent_Bombard_Incoming>EHD_Bombard_Incoming</SFXEvent_Bombard_Incoming>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_LASER, Unit_HP_LASER_Star_Destroyer</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_MISSILE, Unit_HP_MISSILE_Star_Destroyer</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_TORPEDO, Unit_HP_TORP_Star_Destroyer</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_ION_CANNON, Unit_HP_ION_Star_Destroyer</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_SHIELD_GENERATOR, Unit_HP_SHIELDS_Star_Destroyer
+        </SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_ENGINE, Unit_HP_ENGINES_Star_Destroyer</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Ambient_Loop>Unit_Star_Destroyer_Idle_Engine_Loop</SFXEvent_Ambient_Loop>
+        <SFXEvent_Hardpoint_Destroyed>HARD_POINT_WEAPON_LASER, Unit_Lost_Laser_Star_Destroyer
+        </SFXEvent_Hardpoint_Destroyed>
+        <SFXEvent_Hardpoint_Destroyed>HARD_POINT_WEAPON_MISSILE,</SFXEvent_Hardpoint_Destroyed>
+        <SFXEvent_Hardpoint_Destroyed>HARD_POINT_WEAPON_TORPEDO,</SFXEvent_Hardpoint_Destroyed>
+        <SFXEvent_Hardpoint_Destroyed>HARD_POINT_WEAPON_ION_CANNON, Unit_Lost_Ion_Star_Destroyer
+        </SFXEvent_Hardpoint_Destroyed>
+        <SFXEvent_Hardpoint_Destroyed>HARD_POINT_SHIELD_GENERATOR, Unit_Lost_Shields_Star_Destroyer
+        </SFXEvent_Hardpoint_Destroyed>
+        <SFXEvent_Hardpoint_Destroyed>HARD_POINT_ENGINE, Unit_Lost_Engines_Star_Destroyer</SFXEvent_Hardpoint_Destroyed>
+        <SFXEvent_Hardpoint_Destroyed>HARD_POINT_GRAVITY_WELL,</SFXEvent_Hardpoint_Destroyed>
+        <SFXEvent_Hardpoint_Destroyed>HARD_POINT_FIGHTER_BAY, Unit_Lost_Bay_Star_Destroyer
+        </SFXEvent_Hardpoint_Destroyed>
+        <SFXEvent_Hardpoint_Destroyed>HARD_POINT_TRACTOR_BEAM,</SFXEvent_Hardpoint_Destroyed>
+        <SFXEvent_Hardpoint_Destroyed>HARD_POINT_ENABLE_SPECIAL_ABILITY,</SFXEvent_Hardpoint_Destroyed>
+        <Death_SFXEvent_Start_Die>Unit_Star_Destroyer_Death_Crack_SFX</Death_SFXEvent_Start_Die>
+        <SFXEvent_Build_Started>EHD_Build_Structure</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>EHD_Building_Canceled</SFXEvent_Build_Cancelled>
+        <SFXEvent_Build_Complete>EHD_Construction_Complete</SFXEvent_Build_Complete>
+        <SFXEvent_Turret_Rotating_Loop>Structure_Turret_Motor_Turbo</SFXEvent_Turret_Rotating_Loop>
+        <SFXEvent_Ambient_Loop>Space_Station_Ambient_Empire_Idle</SFXEvent_Ambient_Loop>
+        <SFXEvent_Engine_Idle_Loop>Space_Station_Ambient_Empire_Idle</SFXEvent_Engine_Idle_Loop>
+        <SFXEvent_Engine_Moving_Loop>Space_Station_Ambient_Empire_Idle</SFXEvent_Engine_Moving_Loop>
+        <SFXEvent_Engine_Cinematic_Focus_Loop>Space_Station_Ambient_Empire_Cinematic</SFXEvent_Engine_Cinematic_Focus_Loop>
+        <Death_SFXEvent_Start_Die>Unit_Space_Station_Death_SFX</Death_SFXEvent_Start_Die>
+        <SFXEvent_Unit_Lost> General_Main_Hardpoint_Lost </SFXEvent_Unit_Lost>
+        <SFXEvent_Select> Unit_Orbital_Facility_Select </SFXEvent_Select>
+
+        <CategoryMask>SpaceStructure</CategoryMask>
+        <Property_Flags>HealsFighters | HealsCorvettes | HealsFrigates | MovableStation</Property_Flags>
+
+        <Radar_Icon_Name>I_Radar_Fondoryard_1.TGA</Radar_Icon_Name>
+        <Radar_Icon_Size>0.10 0.10</Radar_Icon_Size>
+        <Radar_Rotate_Icon>Yes</Radar_Rotate_Icon>
+
+        <!--These would result in the collsion lighning up nearly perfectly with the ship-->
+        <Custom_Hard_XExtent>300.0</Custom_Hard_XExtent>
+        <Custom_Hard_YExtent>175.0</Custom_Hard_YExtent>
+        <Custom_Hard_XExtent_Offset>-75.0</Custom_Hard_XExtent_Offset>
+
+        <Land_Damage_Thresholds>1, 0.5, 0.25, 0.1</Land_Damage_Thresholds>
+        <Land_Damage_Alternates>0, 1, 2, 3</Land_Damage_Alternates>
+        <Land_Damage_SFX>null,Unit_Hardpoint_Ion_Death, Unit_Hardpoint_Ion_Death, Unit_Hardpoint_Ion_Death
+        </Land_Damage_SFX>
+        <Death_Explosions>Large_Explosion_Space</Death_Explosions>
+
+        <Abilities SubObjectList="Yes">
+            <Force_Healing_Ability Name="Orbital_Structure_Self_Repair">
+                <Activation_Style>Space_Automatic</Activation_Style>
+                <Heal_Range>0.0</Heal_Range>
+                <Heal_Percent>0.01</Heal_Percent>
+                <Heal_Amount>0.0</Heal_Amount>
+                <Heal_Interval_In_Secs>8.0</Heal_Interval_In_Secs>
+                <Single_Target_Heal>No</Single_Target_Heal>
+                <Applicable_Unit_Categories/>
+                <Applicable_Unit_Types/>
+                <SFXEvent_Target_Affected/>
+                <Owner_Particle_Bone_Name>ROOT</Owner_Particle_Bone_Name>
+                <Owner_Light_Effect_Type/>
+                <Owner_Light_Effect_Color/>
+                <Owner_Light_Effect_Color2/>
+                <Owner_Light_Effect_Duration/>
+                <Owner_Light_Effect_Pulse_Count/>
+            </Force_Healing_Ability>
+            <Planet_Income_Bonus_Ability Name="Structure_Upkeep">
+                <!-- 20% bonus to base planetary income -->
+                <Percentage_Income_Modifier>0.0</Percentage_Income_Modifier>
+                <!-- plus an absolute 50 credits to planetary income -->
+                <Absolute_Income_Modifier>-50</Absolute_Income_Modifier>
+                <!-- net effect of +( (base income * 0%) + 20) credits -->
+                <Additional_Multiplier_On_Mining_Colonies>0.0</Additional_Multiplier_On_Mining_Colonies>
+                <!-- net result above multiplied by 2.0 if the affected planet is a mining colony -->
+            </Planet_Income_Bonus_Ability>
+			<Force_Healing_Ability Name="Repair_Facility_Healing">
+				<Activation_Style>Space_Automatic</Activation_Style>
+				<Heal_Range>2000.0</Heal_Range>
+				<Heal_Percent> 0.05 </Heal_Percent>
+				<Blob_Color>0, 255, 0, 255</Blob_Color>
+				<Heal_Interval_In_Secs>2.0</Heal_Interval_In_Secs>
+				<Single_Target_Heal>No</Single_Target_Heal>
+				<Heal_Range_Blob_Material>Repair_Shadow_Blob</Heal_Range_Blob_Material>
+				<!-- We can heal the following unit types: -->
+				<Applicable_Unit_Categories>Fighter, Bomber, Corvette, Gunship, Transport, Frigate</Applicable_Unit_Categories>
+				<Applicable_Unit_Types/>
+				<SFXEvent_Target_Affected>Unit_Force_Healing_Pulse</SFXEvent_Target_Affected>
+                <Owner_Particle_Bone_Name>ROOT</Owner_Particle_Bone_Name>
+                <Owner_Light_Effect_Type/>
+                <Owner_Light_Effect_Color/>
+                <Owner_Light_Effect_Color2/>
+                <Owner_Light_Effect_Duration/>
+                <Owner_Light_Effect_Pulse_Count/>
+			</Force_Healing_Ability>
+            <Reduce_Production_Time_Ability Name="Rebel_Fighter_Shipyard_Production_Time_Reduction">
+                <Unit_Strength_Category />
+                <Applicable_Unit_Categories/>
+                <Applicable_Unit_Types>
+                    <!-- No Hyperdrive -->
+                    <!-- E_TIE_Droid_S, 
+                    E_TIE_Exp_M1_Fighter_S,
+                    E_TIE_Exp_M2_Fighter_S, -->
+                    E_TIE_Adv1_P,
+                    E_TIE_Advanced_S
+                </Applicable_Unit_Types>
+                <Excluded_Unit_Types/>
+                <Time_Reduction_Percentage>0.5</Time_Reduction_Percentage>
+                <Stacking_Category>9</Stacking_Category>
+                <Galaxy_Wide> No </Galaxy_Wide>
+            </Reduce_Production_Time_Ability>
+        </Abilities>
+
+        
+        <Score_Cost_Credits> 21000 </Score_Cost_Credits>
+        <Custom_Soft_Footprint_Radius> 200 </Custom_Soft_Footprint_Radius>
+        <Space_Obstacle_Offset> 0 0 0 </Space_Obstacle_Offset>
+        <Space_Layer> StaticObject </Space_Layer>
+        <Remove_Upon_Death>true</Remove_Upon_Death>
+        </SpecialStructure>
+
+    <SpaceUnit Name="E_EFF_ORBITAL_DUMMY">
+            <Variant_Of_Existing_Type>Orbital_Dummy_Template</Variant_Of_Existing_Type>
+            <Text_ID>AOTR_IMPERIAL_EFF_TXT</Text_ID>
+            <Encyclopedia_Text>
+                AOTR_SPACE_CLASS_MOBILE_SHIPYARD
+                AOTR_SPACE_ROLE_REPAIR_DOCKYARD
+                AOTR_TEXT_EMPTY
+                AOTR_SHIPYARD_E_EFF_BUILD_OPTIONS
+                AOTR_TEXT_EMPTY
+                AOTR_EMPIRE_E_EFF_OPTIONS_GCW
+                AOTR_TEXT_EMPTY
+                AOTR_EMPIRE_E_EFF_OPTIONS_IR
+                AOTR_TEXT_EMPTY
+                AOTR_SPACE_SHIELD_BALANCED_REG_6000
+                AOTR_SPACE_HULL_HEAVY_7500
+                AOTR_SPACE_MOVEMENT_LOW_ACC_VLOW_TURN_50
+                AOTR_SPACE_SENSOR_2000
+                AOTR_SPACE_RANGE_3000_2700
+                AOTR_SPACE_WEAPONS_FONDOR_SHIPYARD_1
+                AOTR_GARRISON_CUSTOMS_1
+                AOTR_TEXT_EMPTY
+                TEXT_AOTR_REPAIR_FIG_COR_FRI
+                AOTR_ABILITY_SPEED_UP_PRODUCTION_2
+                AOTR_UPKEEP_50
+            </Encyclopedia_Text>
+            <Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
+            <Icon_Name>i_button_fondor_shipyard_eff_EMPIRE.TGA</Icon_Name>
+            <GUI_Row>0</GUI_Row>
+        </SpaceUnit>
+    
+        <SpaceUnit Name="DELETE_STRUCTURE_E_EFF">
+            <Variant_Of_Existing_Type>DELETE_STRUCTURE_TEMPLATE</Variant_Of_Existing_Type>
+            <Text_ID>AOTR_TEXT_DELETE_EMPIRE_EFF</Text_ID>
+            <Required_Special_Structures>E_EFF</Required_Special_Structures>
+            <SFXEvent_Build_Started>EHD_Upgrade_Under_Construction</SFXEvent_Build_Started>
+            <SFXEvent_Build_Cancelled>EHD_Upgrade_Canceled</SFXEvent_Build_Cancelled>
+            <SFXEvent_Build_Complete>EHD_Upgrade_Complete</SFXEvent_Build_Complete>
+            <Affiliation>Empire</Affiliation>
+            <Tech_Level>0</Tech_Level>
+            <Icon_Name>i_button_fondor_shipyard_eff_EMPIRE_DEMO.tga</Icon_Name>
+            <GUI_Row>0</GUI_Row>
+        </SpaceUnit>
+</SpecialStructures>

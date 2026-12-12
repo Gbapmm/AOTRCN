@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mit XMLSpy v2007 sp2 (http://www.altova.com) von Heiko (EMBRACE) bearbeitet -->
+<Story>
+
+	<Event Name="Universal_Story_Start">
+		<Event_Type>STORY_ELAPSED</Event_Type>
+		<Event_Param1>0</Event_Param1>
+	</Event>
+
+	<Event Name="LOCK_Debug_Spy_Team">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>Debug_Spy_Team</Reward_Param1>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	<Event Name="LOCK_UNIT_Upgrade_Alliance_Dreadnaught_Light_Alliance_Frigate">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>Upgrade_Alliance_Dreadnaught_Light_Alliance_Frigate</Reward_Param1>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	<Event Name="LOCK_UNIT_Upgrade_Alliance_Dreadnaught_Alliance_Assault_Frigate">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>Upgrade_Alliance_Dreadnaught_Alliance_Assault_Frigate</Reward_Param1>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	<Event Name="LOCK_UNIT_Upgrade_Alliance_Escort_Carrier_Advanced_Loadout">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>Upgrade_Alliance_Escort_Carrier_Advanced_Loadout</Reward_Param1>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	<Event Name="LOCK_UNIT_Upgrade_Alliance_Escort_Carrier_New_Republic_Loadout">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>Upgrade_Alliance_Escort_Carrier_New_Republic_Loadout</Reward_Param1>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	<!-- Spawn Tech 1 Heroes -->
+	<Event Name="Rebels_Enter_Tech_01">
+		<Event_Type>STORY_TECH_LEVEL</Event_Type>
+		<Event_Param1>1</Event_Param1>
+	</Event>
+	<Event Name="Spawn_Mon_Mothma">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>SPAWN_HERO</Reward_Type>
+		<Reward_Param1>Mon_Mothma_Team</Reward_Param1>
+		<Reward_Param2>Hoth_Big</Reward_Param2>
+		<Prereq>Rebels_Enter_Tech_01</Prereq>
+	</Event>
+	<Event Name="Spawn_Droids">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>SPAWN_HERO</Reward_Type>
+		<Reward_Param1>Droids_Team</Reward_Param1>
+		<Reward_Param2>Hoth_Big</Reward_Param2>
+		<Prereq>Rebels_Enter_Tech_01</Prereq>
+	</Event>
+	
+
+	<!--<Event Name="Spawn_Antilles">-->
+	<!--<Event_Type>STORY_TRIGGER</Event_Type>-->
+	<!--<Reward_Type>SPAWN_HERO</Reward_Type>-->
+	<!--<Reward_Param1>Sundered_Heart</Reward_Param1>-->
+	<!--<Reward_Param2>Hoth</Reward_Param2>-->
+	<!--<Prereq>Rebels_Enter_Tech_01</Prereq>-->
+	<!--</Event>-->
+	<!-- Spawn Tech 2 Heroes -->
+	<Event Name="Rebels_Enter_Tech_02">
+		<Event_Type>STORY_TECH_LEVEL</Event_Type>
+		<Event_Param1>1</Event_Param1>
+	</Event>
+	
+	<Event Name="LOCK_UNIT_Leia">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>Leia_Organa_Team</Reward_Param1>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	<Event Name="Spawn_Leia">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>SPAWN_HERO</Reward_Type>
+		<Reward_Param1>Leia_Organa_Team</Reward_Param1>
+		<Reward_Param2>Hoth_Big</Reward_Param2>
+		<Prereq>Rebels_Enter_Tech_02</Prereq>
+	</Event>
+	<Event Name="LOCK_UNIT_Luke_Jedi">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>Luke_Skywalker_Jedi_Team</Reward_Param1>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	<!--<Event Name="Spawn_Red_Squadron">-->
+	<!--<Event_Type>STORY_TRIGGER</Event_Type>-->
+	<!--<Reward_Type>SPAWN_HERO</Reward_Type>-->
+	<!--<Reward_Param1>Red_Squadron</Reward_Param1>-->
+	<!--<Reward_Param2>Yavin</Reward_Param2>-->
+	<!--<Prereq>Rebels_Enter_Tech_02</Prereq>-->
+	<!--</Event>-->
+	<!-- Spawn Tech 3 Heroes -->
+	<Event Name="Rebels_Enter_Tech_03">
+		<Event_Type>STORY_TECH_LEVEL</Event_Type>
+		<Event_Param1>2</Event_Param1>
+	</Event>
+
+	<!-- Spawn Tech 4 Heroes (NR) -->
+	<Event Name="Rebels_Enter_Tech_04">
+		<Event_Type>STORY_TECH_LEVEL</Event_Type>
+		<Event_Param1>3</Event_Param1>
+	</Event>
+
+</Story>

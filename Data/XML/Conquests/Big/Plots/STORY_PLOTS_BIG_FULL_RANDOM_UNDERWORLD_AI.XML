@@ -1,0 +1,18 @@
+<?xml version="1.0" ?>
+
+
+<Story_Mode_Plots>
+    <Lua_Script>Respawn_Hero_AI_Underworld</Lua_Script>
+    <Active_Plot>Story_Missions_Underworld\Respawn_Hero_AI_Underworld.XML</Active_Plot>
+
+    <Lua_Script>Global_Tech_Underworld</Lua_Script>
+    <Active_Plot>GLOBAL_TECH_UNDERWORLD.XML</Active_Plot>
+
+    <Lua_Script>Story_Mission_Corruption_Underworld</Lua_Script>
+    <Active_Plot>Story_Mission_Corruption_Underworld.XML</Active_Plot>
+
+    <Lua_Script>Story_Build_Units_Underworld</Lua_Script>
+    <Active_Plot>Story_Missions_Generic\Story_Build_Units_Underworld.XML</Active_Plot>
+
+    <Active_Plot>Story_Missions_Generic\Story_Lock_AI_Units.XML</Active_Plot>
+</Story_Mode_Plots>

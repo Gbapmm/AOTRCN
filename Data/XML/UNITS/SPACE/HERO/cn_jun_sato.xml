@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SubmodHeroes>
+
+    <!-- Commander Jun Sato - "Phoenix Home" (Rebel tier 2 space hero)
+         Canon (Wookieepedia, checked 2026-12-09):
+           Jun Sato: https://starwars.fandom.com/wiki/Jun_Sato - commander of Phoenix Cell, died 2 BBY.
+           Phoenix Home: https://starwars.fandom.com/wiki/Phoenix_Home - modified Pelta-class frigate, Kuat Drive Yards,
+             282 m, crew 900, armed with turbolasers, carried 8 starfighters (5+ A-wings); destroyed by Vader 4 BBY.
+             The Alliance later modified another Pelta to Phoenix Home's specifications.
+         Complement: blue-marked A-wing squadron (R_A_Wing_Blue_S, cn_a_wing_blue.xml) for Phoenix Squadron.
+         Built on AOTRCN's R_Pelta_Combat_Frigate (model, weapons, abilities and death clone are inherited).
+         From Dark Times (Units_Space_Hero_Quasar_Sato.XML, Commander_Sato_Pelta): icon I_BUTTON_JUN_SATO.TGA,
+           hero setup, Commander_Fighter_L1_Bonus and Repair_Frigate_Light abilities. -->
+
+    <UniqueUnit Name="Jun_Sato_Phoenix_Home">
+        <Variant_Of_Existing_Type>R_Pelta_Combat_Frigate</Variant_Of_Existing_Type>
+        <Text_ID>CN_TEXT_UNIT_JUN_SATO</Text_ID>
+        <Encyclopedia_Text>
+            AOTR_COMMANDER_FIGHTER_L1_TOOL
+            CN_COMMANDS_SATO_PHOENIX_HOME
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_CLASS_FRIGATE
+            AOTR_SPACE_ROLE_COMMANDSHIP
+            AOTR_MANUFACTURER_KDY
+            AOTR_TEXT_EMPTY
+            CN_TEXT_TOOLTIP_JUN_SATO
+            AOTR_TEXT_EMPTY
+            CN_SPACE_SHIELD_ANTILC_REG_1725
+            CN_SPACE_HULL_LIGHT_2070
+            AOTR_SPACE_MOVEMENT_HIGH_ACC_HIGH_TURN_250
+            AOTR_SPACE_SENSOR_2000
+            AOTR_SPACE_RANGE_2000_1600
+            AOTR_SPACE_WEAPONS_PELTA_COMBAT_FRIGATE
+            CN_COMPLEMENT_SATO_PHOENIX_HOME
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_SFOILS_RETREAT_TRACTOR_BEAM
+        </Encyclopedia_Text>
+        <Encyclopedia_Good_Against/>
+        <Encyclopedia_Vulnerable_To/>
+        <Icon_Name>I_BUTTON_JUN_SATO.TGA</Icon_Name>
+
+        <Affiliation>Rebel</Affiliation>
+        <Is_Named_Hero>Yes</Is_Named_Hero>
+        <CategoryMask>Frigate | SpaceHero | AntiLight</CategoryMask>
+
+        <Required_Timeline>0</Required_Timeline>
+        <Required_Ground_Base_Level>0</Required_Ground_Base_Level>
+        <Required_Star_Base_Level>2</Required_Star_Base_Level>
+        <Build_Tab_Heroes>Yes</Build_Tab_Heroes>
+        <Build_Initially_Locked>No</Build_Initially_Locked>
+        <Build_Limit_Current_Per_Player>1</Build_Limit_Current_Per_Player>
+        <Build_Limit_Current_For_All_Allies>1</Build_Limit_Current_For_All_Allies>
+        <Build_Cost_Credits>4300</Build_Cost_Credits>
+        <Build_Time_Seconds>40</Build_Time_Seconds>
+
+        <Neutralization_Cost>6000.0</Neutralization_Cost>
+        <Can_Be_Neutralized_By_Major_Heroes>Yes</Can_Be_Neutralized_By_Major_Heroes>
+        <Can_Be_Neutralized_By_Minor_Heroes>No</Can_Be_Neutralized_By_Minor_Heroes>
+
+        <!-- +15% over the standard Pelta (1500 shield / 1800 hull) -->
+        <Shield_Points>1725</Shield_Points>
+        <Tactical_Health>2070</Tactical_Health>
+
+        <!-- Same as the Pelta, plus a fighter bay so the A-wings can launch -->
+        <HardPoints>
+            CN_HP_Pelta_TL_01,
+            CN_HP_Pelta_TL_02,
+            CN_HP_Pelta_TL_03,
+            CN_HP_Pelta_LC_01,
+            CN_HP_Pelta_LC_02,
+            CN_HP_Pelta_LC_03,
+            CN_HP_Pelta_LC_04,
+            CN_HP_Pelta_Tractor_Beam,
+            DUMMY_FACING_HARDPOINT,
+            CN_HP_Pelta_Hangar
+        </HardPoints>
+
+        <!-- 1/1 blue-marked A-wing squadron (Phoenix Squadron) -->
+        <Starting_Spawned_Units_Tech_0>R_A_Wing_Blue_S, 1</Starting_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>R_A_Wing_Blue_S, 1</Reserve_Spawned_Units_Tech_0>
+        <Spawned_Squadron_Delay_Seconds>20</Spawned_Squadron_Delay_Seconds>
+
+        <Abilities SubObjectList="Yes">
+            <Combat_Bonus_Ability Name="Commander_Fighter_L1_Bonus">
+                <Activation_Style>Space_Automatic</Activation_Style>
+                <Unit_Strength_Category>Fighter | Bomber</Unit_Strength_Category>
+                <Applicable_Unit_Categories>Fighter | Bomber</Applicable_Unit_Categories>
+                <Applicable_Unit_Types/>
+                <Health_Bonus_Percentage>0.1</Health_Bonus_Percentage>
+                <Damage_Bonus_Percentage>0.1</Damage_Bonus_Percentage>
+                <Energy_Pool_Bonus_Percentage>0.1</Energy_Pool_Bonus_Percentage>
+                <Shield_Bonus_Percentage>0.1</Shield_Bonus_Percentage>
+                <Defense_Bonus_Percentage>0.1</Defense_Bonus_Percentage>
+                <Movement_Speed_Bonus_Percentage>0.1</Movement_Speed_Bonus_Percentage>
+                <Stacking_Category>1</Stacking_Category>
+            </Combat_Bonus_Ability>
+            <Force_Healing_Ability Name="Repair_Frigate_Light">
+                <Activation_Style>Space_Automatic</Activation_Style>
+                <Heal_Range>0.0</Heal_Range>
+                <Heal_Percent>0.01</Heal_Percent>
+                <Heal_Amount>0.0</Heal_Amount>
+                <Heal_Interval_In_Secs>6.0</Heal_Interval_In_Secs>
+                <Single_Target_Heal>No</Single_Target_Heal>
+                <Applicable_Unit_Categories/>
+                <Applicable_Unit_Types/>
+                <SFXEvent_Target_Affected/>
+                <Owner_Particle_Bone_Name>ROOT</Owner_Particle_Bone_Name>
+            </Force_Healing_Ability>
+        </Abilities>
+
+        <!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
+        <Tactical_Build_Cost_Multiplayer>4300</Tactical_Build_Cost_Multiplayer>
+        <Tactical_Build_Time_Seconds>30</Tactical_Build_Time_Seconds>
+        <Tactical_Build_Prerequisites />
+        <Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+        <!--<MULTIPLAYER SKIRMISH VALUES END>-->
+    </UniqueUnit>
+
+</SubmodHeroes>

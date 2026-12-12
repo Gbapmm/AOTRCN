@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SpaceCorvettes>
+    <!-- Imperial DP20 gunship, 2026-12-10: same stats as R_Corellian_Gunship, red hull markings recoloured to grey (CN_DP20_Imp_diffuse.dds, models CN_Imperial_DP20 / CN_Imperial_DP20_Death). Skirmish: capturable merchant stations (Skirmish_Merchant_Dock, N_Orbital_Construction_Pod). -->
+    <SpaceUnit Name="E_Corellian_Gunship">
+        <Variant_Of_Existing_Type>R_Corellian_Gunship</Variant_Of_Existing_Type>
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_CORVETTE
+            AOTR_SPACE_ROLE_HUNTER
+            AOTR_MANUFACTURER_CEC
+            AOTR_TEXT_EMPTY
+            TEXT_TOOLTIP_CORELLIAN_GUNBOAT
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_ANTILC_FAST_450
+            AOTR_SPACE_HULL_LIGHT_450
+            AOTR_SPACE_MOVEMENT_HIGH_ACC_VHIGH_TURN_325
+            AOTR_SPACE_SENSOR_2000
+            AOTR_SPACE_RANGE_2500_2000
+            AOTR_SPACE_WEAPONS_DP20
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_TURBO
+        </Encyclopedia_Text>
+        <Space_Model_Name>CN_Imperial_DP20.ALO</Space_Model_Name>
+        <Death_Clone>Damage_Normal, E_Corellian_Gunship_Death_Clone</Death_Clone>
+        <Affiliation>Empire</Affiliation>
+        <Required_Special_Structures/>
+
+        <SFXEvent_Build_Started>EHD_Build_Unit</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>EHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+    </SpaceUnit>
+
+    <SpaceUnit Name="E_Corellian_Gunship_Death_Clone">
+        <Variant_Of_Existing_Type>Corellian_Gunboat_Death_Clone</Variant_Of_Existing_Type>
+        <Space_Model_Name>CN_Imperial_DP20_Death.ALO</Space_Model_Name>
+    </SpaceUnit>
+</SpaceCorvettes>

@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SpaceCorvettes>
+    <!-- Ported 2026-12-11 from Awakening of the New Republic; canon names, CN_ assets and hardpoints. -->
+    <SpaceUnit Name="R_Bunkerbuster">
+        <Variant_Of_Existing_Type>SpaceUnit_Corvette_Template</Variant_Of_Existing_Type>
+        <Text_ID>CN_BUNKERBUSTER</Text_ID>
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_CORVETTE
+            AOTR_SPACE_ROLE_TORPEDO_BOAT_DISABLER
+            AOTR_MANUFACTURER_CEC
+            AOTR_TEXT_EMPTY
+            CN_BUNKERBUSTER_TOOLTIP
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_ANTILASER_REG_800
+            AOTR_SPACE_HULL_LIGHT_1400
+            AOTR_SPACE_MOVEMENT_VHIGH_ACC_LOW_TURN_200
+            AOTR_SPACE_SENSOR_2000
+            AOTR_SPACE_RANGE_2000_1500
+            CN_SPACE_WEAPONS_BUNKERBUSTER
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_FULL_SALVO
+            AOTR_TEXT_EMPTY
+            AOTR_TECH_SPACE_R_SMALL_4
+        </Encyclopedia_Text>
+        <Icon_Name>I_BUTTON_CN_BUNKERBUSTER.TGA</Icon_Name>
+
+        <Space_Model_Name>CN_Bunkerbuster.alo</Space_Model_Name>
+        <Select_Box_Scale>370</Select_Box_Scale>
+
+        <Build_Cost_Credits>3560</Build_Cost_Credits>
+        <Build_Time_Seconds>77</Build_Time_Seconds>
+        <Affiliation>Rebel</Affiliation>
+        <Tech_Level>3</Tech_Level>
+        <Required_Ground_Base_Level>0</Required_Ground_Base_Level>
+        <Required_Star_Base_Level>1</Required_Star_Base_Level>
+        <Required_Special_Structures>Rebel_Fighter_Shipyard</Required_Special_Structures>
+
+        <Max_Speed>4.0</Max_Speed>
+        <Max_Rate_Of_Turn>0.2667</Max_Rate_Of_Turn>
+        <Stopped_Rate_Of_Turn>0.1333</Stopped_Rate_Of_Turn>
+        <Max_Thrust>3.6667</Max_Thrust>
+        <OverrideAcceleration>0.1333</OverrideAcceleration>
+        <OverrideDeceleration>0.1333</OverrideDeceleration>
+        <Bank_Turn_Angle>35</Bank_Turn_Angle>
+
+        <HardPoints>
+            CN_HP_Bunkerbuster_Turret_01,
+            CN_HP_Bunkerbuster_Turret_02,
+            CN_HP_Bunkerbuster_Laser_01,
+            CN_HP_Bunkerbuster_Laser_02,
+            CN_HP_Bunkerbuster_Laser_03,
+            CN_HP_Bunkerbuster_Laser_04,
+            CN_HP_Bunkerbuster_Torpedo_01,
+            CN_HP_Bunkerbuster_Torpedo_02,
+			CN_HP_Bunkerbuster_IonTorp_01,
+			CN_DUMMY_FACING_BUNKERBUSTER
+        </HardPoints>
+        <Space_FOW_Reveal_Range>2000.0</Space_FOW_Reveal_Range>
+        <Targeting_Max_Attack_Distance>1400.0</Targeting_Max_Attack_Distance>
+
+        <Armor_Type>Armor_Space_Light</Armor_Type>
+        <Shield_Armor_Type>Shield_Space_AntiLaser_Corvette</Shield_Armor_Type>
+        <Shield_Points>800</Shield_Points>
+        <Tactical_Health>1400</Tactical_Health>
+        <Shield_Refresh_Rate>2.66</Shield_Refresh_Rate>
+        <Energy_Capacity>3000</Energy_Capacity>
+        <Energy_Refresh_Rate>15</Energy_Refresh_Rate>
+        <AI_Combat_Power>1811.2</AI_Combat_Power>
+
+        <CategoryMask>Corvette | AntiHeavy</CategoryMask>
+        <Targeting_Priority_Set>Space_AntiHeavy</Targeting_Priority_Set>
+
+        <Death_Clone>Damage_Normal, Medium_Explosion_Death_Clone</Death_Clone>
+
+        <SFXEvent_Fire>Unit_Corvette_Fire</SFXEvent_Fire>
+        <SFXEvent_Build_Started>RHD_Build_Unit</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>RHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+        <SFXEvent_Build_Complete>Unit_Complete_Corvette</SFXEvent_Build_Complete>
+        <SFXEvent_Ambient_Loop>Unit_Corvette_Moving_Engine_Loop</SFXEvent_Ambient_Loop>
+        <SFXEvent_Select>Unit_Select_Corvette</SFXEvent_Select>
+        <SFXEvent_Move>Unit_Move_Corvette</SFXEvent_Move>
+        <SFXEvent_Fleet_Move>Unit_Fleet_Move_Corvette</SFXEvent_Fleet_Move>
+        <SFXEvent_Attack>Unit_Attack_Corvette</SFXEvent_Attack>
+        <SFXEvent_Guard>Unit_Guard_Corvette</SFXEvent_Guard>
+        <SFXEvent_Stop>Unit_Stop_Corvette</SFXEvent_Stop>
+        <SFXEvent_Barrage>Unit_Barrage_Corvette</SFXEvent_Barrage>
+        <SFXEvent_Move_Into_Nebula>Unit_Nebula_Corvette</SFXEvent_Move_Into_Nebula>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_LASER, Unit_HP_LASER_Corvette</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_MISSILE, Unit_HP_MISSILE_Corvette</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_TORPEDO, Unit_HP_TORP_Corvette</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_ION_CANNON, Unit_HP_ION_Corvette</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_SHIELD_GENERATOR, Unit_HP_SHIELDS_Corvette</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_ENGINE, Unit_HP_ENGINES_Corvette</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_GRAVITY_WELL, Unit_HP_GRAV_Corvette</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Engine_Idle_Loop>Unit_Corvette_Idle_Engine_Loop</SFXEvent_Engine_Idle_Loop>
+        <SFXEvent_Engine_Moving_Loop>Unit_Corvette_Moving_Engine_Loop</SFXEvent_Engine_Moving_Loop>
+        <SFXEvent_Engine_Cinematic_Focus_Loop>Unit_Corvette_Cinematic_Engine_Loop</SFXEvent_Engine_Cinematic_Focus_Loop>
+        <Death_SFXEvent_Start_Die>Unit_Corvette_Death_SFX</Death_SFXEvent_Start_Die>
+
+        <Tactical_Build_Cost_Multiplayer>2700</Tactical_Build_Cost_Multiplayer>
+        <Tactical_Build_Time_Seconds>22</Tactical_Build_Time_Seconds>
+
+        <Property_Flags>Kiter | ShieldPiercer | Destroyer</Property_Flags>
+
+        <Land_Damage_Thresholds>1, 0.5, 0.25</Land_Damage_Thresholds>
+        <Land_Damage_Alternates>0, 1, 2</Land_Damage_Alternates>
+        <Land_Damage_SFX>null,Unit_Hardpoint_Ion_Death, Unit_Hardpoint_Ion_Death</Land_Damage_SFX>
+
+        
+        <Custom_Hard_XExtent> 110 </Custom_Hard_XExtent>
+        <Custom_Hard_YExtent> 25 </Custom_Hard_YExtent>
+        <Custom_Hard_XExtent_Offset> -4 </Custom_Hard_XExtent_Offset>
+
+        <Population_Value>3</Population_Value>
+        <Space_Override_Population_Value>11</Space_Override_Population_Value>
+        <Encyclopedia_Unit_Class>AOTR_TACTICAL_POP_REQ_11</Encyclopedia_Unit_Class>
+
+        <Unit_Abilities_Data SubObjectList="Yes">
+			<Unit_Ability>
+				<Type>FULL_SALVO</Type>
+				<Recharge_Seconds>60</Recharge_Seconds>
+				<Expiration_Seconds>20</Expiration_Seconds>
+				<SFXEvent_GUI_Unit_Ability_Activated>Unit_Barrage_Assault_Frigate</SFXEvent_GUI_Unit_Ability_Activated>
+				<GUI_Activated_Ability_Name>Bothan_Full_Salvo</GUI_Activated_Ability_Name>
+				<Must_Be_Bought_On_Black_Market>No</Must_Be_Bought_On_Black_Market>
+			</Unit_Ability>
+        </Unit_Abilities_Data>
+
+        <Abilities SubObjectList="Yes">
+            <Force_Healing_Ability Name="Repair_Frigate_Light">
+                <Activation_Style>Space_Automatic</Activation_Style>
+                <Heal_Range>0.0</Heal_Range>
+                <Heal_Percent>0.01</Heal_Percent>
+                <Heal_Amount>0.0</Heal_Amount>
+                <Heal_Interval_In_Secs>6.0</Heal_Interval_In_Secs>
+                <Single_Target_Heal>No</Single_Target_Heal>
+                <Applicable_Unit_Categories/>
+                <Applicable_Unit_Types/>
+                <SFXEvent_Target_Affected/>
+                <Owner_Particle_Bone_Name>ROOT</Owner_Particle_Bone_Name>
+                <Owner_Light_Effect_Type/>
+                <Owner_Light_Effect_Color/>
+                <Owner_Light_Effect_Color2/>
+                <Owner_Light_Effect_Duration/>
+                <Owner_Light_Effect_Pulse_Count/>
+            </Force_Healing_Ability>
+        </Abilities>
+    </SpaceUnit>
+
+</SpaceCorvettes>

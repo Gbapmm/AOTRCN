@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SpaceCorvettes>
+    <SpaceUnit Name="E_Gozanti_Espionage">
+        <Variant_Of_Existing_Type>SpaceUnit_Raider_Template</Variant_Of_Existing_Type>
+        <Text_ID>TEXT_UNIT_GOZANTI_ESPIONAGE</Text_ID>
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_GUNSHIP
+            AOTR_SPACE_ROLE_GOZANTI_ESPIONAGE
+            AOTR_MANUFACTURER_CEC
+            AOTR_TEXT_EMPTY
+            TEXT_AOTR_EMPIRE_GOZANTI_ESPIONAGE_TOOLTIP
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_ANTILASER_REG_80
+            AOTR_SPACE_HULL_HEAVY_FIGHTER_120
+            AOTR_SPACE_MOVEMENT_REG_ACC_REG_TURN_300
+            AOTR_SPACE_SENSOR_2000
+            AOTR_SPACE_RANGE_1600_1400
+            AOTR_SPACE_WEAPONS_GOZANTI
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_PING
+        </Encyclopedia_Text>
+        <Icon_Name>I_BUTTON_IGV55.tga</Icon_Name>
+        <!-- Ev_IGV55 -->
+        <Space_Model_Name>Ev_IGV552.ALO</Space_Model_Name>
+        
+        <Max_Speed>3.25</Max_Speed>
+        <Min_Speed>1.5</Min_Speed>
+        <Max_Rate_Of_Turn>0.5</Max_Rate_Of_Turn>
+        <Max_Lift>0.5</Max_Lift>
+        <Max_Thrust>1.0</Max_Thrust>
+        <Max_Rate_Of_Roll>0.5</Max_Rate_Of_Roll>
+        <Bank_Turn_Angle>85</Bank_Turn_Angle>
+
+        <Armor_Type>Armor_Space_HeavyFighter</Armor_Type>
+        <Shield_Armor_Type>Shield_Space_AntiLaser_Corvette</Shield_Armor_Type>
+        <Affiliation>Empire</Affiliation>
+
+        <Required_Ground_Base_Level>0</Required_Ground_Base_Level>
+        <Required_Star_Base_Level>1</Required_Star_Base_Level>
+
+        <AI_Combat_Power>220.5</AI_Combat_Power>
+        <Tactical_Health>120</Tactical_Health>
+        <Shield_Points>80</Shield_Points>
+        <Shield_Refresh_Rate>0.53</Shield_Refresh_Rate>
+        <Energy_Capacity>80</Energy_Capacity>
+        <Energy_Refresh_Rate>0.53</Energy_Refresh_Rate>
+
+        <Build_Cost_Credits>700</Build_Cost_Credits>
+        <Build_Time_Seconds>23</Build_Time_Seconds>
+        <Cheap_Bribe_Cost>35</Cheap_Bribe_Cost>
+        <Expensive_Bribe_Cost>35</Expensive_Bribe_Cost>
+
+        <Space_FOW_Reveal_Range>2000.0</Space_FOW_Reveal_Range>
+        <Targeting_Max_Attack_Distance>700.0</Targeting_Max_Attack_Distance>
+
+        <Death_Explosions>Small_Explosion_Space</Death_Explosions>
+        <Death_Clone>Damage_Normal, Small_Explosion_Death_Clone</Death_Clone>
+
+        <Hardpoints> 
+            HP_Gozanti_Turret_01, 
+            HP_Gozanti_Turret_02, 
+            HP_Gozanti_Side_L,
+            HP_Gozanti_Side_R, 
+            <!-- HP_Gozanti_Tie_Attach -->
+        </Hardpoints>
+
+        <CategoryMask>Gunship</CategoryMask>
+        <Targeting_Priority_Set>Space_Corvette</Targeting_Priority_Set>
+
+        <SFXEvent_Fire>Unit_Corvette_Fire</SFXEvent_Fire>
+        <SFXEvent_Build_Started>EHD_Build_Unit</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>EHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+        <SFXEvent_Build_Complete>Unit_Complete_IPV</SFXEvent_Build_Complete>
+        <SFXEvent_Ambient_Loop>Unit_IPV1_Moving_Engine_Loop</SFXEvent_Ambient_Loop>
+        <SFXEvent_Select>Unit_Select_IPV</SFXEvent_Select>
+        <SFXEvent_Move>Unit_Move_IPV</SFXEvent_Move>
+        <SFXEvent_Fleet_Move>Unit_Fleet_Move_IPV</SFXEvent_Fleet_Move>
+        <SFXEvent_Attack>Unit_Attack_IPV</SFXEvent_Attack>
+        <SFXEvent_Guard>Unit_Guard_IPV</SFXEvent_Guard>
+        <SFXEvent_Stop>Unit_Stop_IPV</SFXEvent_Stop>
+        <SFXEvent_Barrage>Unit_Barrage_IPV</SFXEvent_Barrage>
+        <SFXEvent_Move_Into_Nebula>Unit_Nebula_IPV</SFXEvent_Move_Into_Nebula>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_LASER, Unit_HP_LASER_IPV</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_MISSILE, Unit_HP_MISSILE_IPV</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_TORPEDO, Unit_HP_TORP_IPV</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_ION_CANNON, Unit_HP_ION_IPV</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_SHIELD_GENERATOR, Unit_HP_SHIELDS_IPV</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_ENGINE, Unit_HP_ENGINES_IPV</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_GRAVITY_WELL, Unit_HP_GRAV_IPV</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Engine_Idle_Loop>Unit_IPV1_Idle_Engine_Loop</SFXEvent_Engine_Idle_Loop>
+        <SFXEvent_Engine_Moving_Loop>Unit_IPV1_Moving_Engine_Loop</SFXEvent_Engine_Moving_Loop>
+        <SFXEvent_Engine_Cinematic_Focus_Loop>Unit_IPV1_Cinematic_Engine_Loop</SFXEvent_Engine_Cinematic_Focus_Loop>
+        <Death_SFXEvent_Start_Die>Unit_Corvette_Death_SFX</Death_SFXEvent_Start_Die>
+
+        <Land_Damage_Thresholds>1, 0.5, 0.25</Land_Damage_Thresholds>
+        <Land_Damage_Alternates>0, 1, 2</Land_Damage_Alternates>
+        <Land_Damage_SFX>null,Unit_Hardpoint_Ion_Death, Unit_Hardpoint_Ion_Death</Land_Damage_SFX>
+
+        <Spin_Away_On_Death_Explosion>Fighter_Explosion_Space_Empire</Spin_Away_On_Death_Explosion>
+        <Spin_Away_On_Death_SFXEvent_Start_Die>Unit_Tie_Fighter_Spinning_By</Spin_Away_On_Death_SFXEvent_Start_Die>
+        <Population_Value>1</Population_Value>
+        <Encyclopedia_Unit_Class>AOTR_TACTICAL_POP_REQ_1</Encyclopedia_Unit_Class>
+
+        <Spawned_Squadron_Delay_Seconds>0</Spawned_Squadron_Delay_Seconds>
+
+        <Property_Flags>Kiter</Property_Flags>
+
+        <Unit_Abilities_Data SubObjectList="Yes">
+            <Unit_Ability>
+                <Type>FOW_REVEAL_PING</Type>
+                <Recharge_Seconds>60.0</Recharge_Seconds>
+                <Spawned_Object_Type>FOW_Reveal_Object</Spawned_Object_Type>
+                <Effective_Radius>0.0</Effective_Radius>
+                <!-- 0.0 means no distance factor, unlimited to entire map -->
+                <Area_Effect_Decal_Distance>600.0</Area_Effect_Decal_Distance>
+                <GUI_Activated_Ability_Name></GUI_Activated_Ability_Name>
+                <!-- GUI Command Bar support -->
+            </Unit_Ability>
+
+        </Unit_Abilities_Data>
+
+        <!-- AOTRCN 2026-12-09: passive repair moved out of Unit_Abilities_Data (suspected spawn crash) -->
+        <Abilities SubObjectList="Yes">
+                <Force_Healing_Ability Name="Repair_Corvette_HeavyFighter">
+                    <Activation_Style>Space_Automatic</Activation_Style>
+                    <Heal_Range>0.0</Heal_Range>
+                    <Heal_Percent>0.015</Heal_Percent>
+                    <Heal_Amount>0.0</Heal_Amount>
+                    <Heal_Interval_In_Secs>4.0</Heal_Interval_In_Secs>
+                    <Single_Target_Heal>No</Single_Target_Heal>
+                    <Applicable_Unit_Categories/>
+                    <Applicable_Unit_Types/>
+                    <SFXEvent_Target_Affected/>
+                    <Owner_Particle_Bone_Name>ROOT</Owner_Particle_Bone_Name>
+                    <Owner_Light_Effect_Type/>
+                    <Owner_Light_Effect_Color/>
+                    <Owner_Light_Effect_Color2/>
+                    <Owner_Light_Effect_Duration/>
+                    <Owner_Light_Effect_Pulse_Count/>
+                </Force_Healing_Ability>
+        </Abilities>
+    </SpaceUnit>
+
+    <Squadron Name="E_Gozanti_Espionage_S">
+        <Text_ID>TEXT_UNIT_GOZANTI_ESPIONAGE_S</Text_ID>
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_GUNSHIP
+            AOTR_SPACE_ROLE_GOZANTI_ESPIONAGE
+            AOTR_MANUFACTURER_CEC
+            AOTR_TEXT_EMPTY
+            TEXT_AOTR_EMPIRE_GOZANTI_ESPIONAGE_TOOLTIP
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_ANTILASER_REG_80
+            AOTR_SPACE_HULL_HEAVY_FIGHTER_120
+            AOTR_SPACE_MOVEMENT_REG_ACC_REG_TURN_300
+            AOTR_SPACE_SENSOR_2000
+            AOTR_SPACE_RANGE_1600_1400
+            AOTR_SPACE_WEAPONS_GOZANTI
+            AOTR_SPACE_SQUADRON_SIZE_1
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_PING
+        </Encyclopedia_Text>
+        <Encyclopedia_Good_Against/>
+        <Encyclopedia_Vulnerable_To/>
+        <Icon_Name>I_BUTTON_IGV55.tga</Icon_Name>
+
+        <GUI_Row>0</GUI_Row>
+        <Is_Dummy>Yes</Is_Dummy>
+        <Formation_Priority>1</Formation_Priority>
+        <Is_Escort>Yes</Is_Escort>
+        <Is_Bomber>no</Is_Bomber>
+        <AI_Combat_Power>425</AI_Combat_Power>
+        <Damage>100</Damage>
+        <Autoresolve_Health>500</Autoresolve_Health>
+        <Political_Control>0</Political_Control>
+        <Build_Cost_Credits>1250</Build_Cost_Credits>
+        <Destroy_When_Used_As_Corruption_Prereq>No</Destroy_When_Used_As_Corruption_Prereq>
+        <Cheap_Bribe_Cost>35</Cheap_Bribe_Cost>
+        <Expensive_Bribe_Cost>35</Expensive_Bribe_Cost>
+        <Piracy_Value_Credits>25</Piracy_Value_Credits>
+        <Build_Time_Seconds>38</Build_Time_Seconds>
+        <Tactical_Bribe_Cost>70</Tactical_Bribe_Cost>
+        <Score_Cost_Credits>70</Score_Cost_Credits>
+        <Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
+        <Required_Special_Structures/>
+        <Tech_Level>0</Tech_Level>
+        <Required_Star_Base_Level>1</Required_Star_Base_Level>
+        <Behavior>DUMMY_SPACE_FIGHTER_SQUADRON</Behavior>
+        <SpaceBehavior>ABILITY_COUNTDOWN</SpaceBehavior>
+        <Affiliation>Empire</Affiliation>
+        <Squadron_Units>E_Gozanti_Espionage</Squadron_Units>
+        <Squadron_Offsets>50.0,200.0,-25.0</Squadron_Offsets>
+        <Max_Squad_Size>1</Max_Squad_Size>
+
+        <SFXEvent_Build_Started>EHD_Build_Unit</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>EHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+        <SFXEvent_Build_Complete>Unit_Complete_IPV</SFXEvent_Build_Complete>
+
+        <FormationOrder>1</FormationOrder>
+        <Squadron_Formation_Error_Tolerance>50.0</Squadron_Formation_Error_Tolerance>
+        <Space_FOW_Reveal_Range>1000.0</Space_FOW_Reveal_Range>
+        <Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
+        <Guard_Chase_Range>200.0</Guard_Chase_Range>
+        <Idle_Chase_Range>500.0</Idle_Chase_Range>
+        <Attack_Move_Response_Range>300.0</Attack_Move_Response_Range>
+        <Autonomous_Move_Extension_Vs_Attacker>0.0</Autonomous_Move_Extension_Vs_Attacker>
+        <Build_Initially_Locked>No</Build_Initially_Locked>
+        <Build_Can_Be_Unlocked_By_Slicer>No</Build_Can_Be_Unlocked_By_Slicer>
+        <Property_Flags>SmallShip</Property_Flags>
+        <!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
+        <Tactical_Build_Cost_Multiplayer>700</Tactical_Build_Cost_Multiplayer>
+        <Tactical_Build_Time_Seconds>10</Tactical_Build_Time_Seconds>
+        <Tactical_Build_Prerequisites/>
+        <Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+        <!--<Build_Limit_Current_Per_Player>0</Build_Limit_Current_Per_Player>-->
+        <!--<Build_Limit_Lifetime_Per_Player>0</Build_Limit_Lifetime_Per_Player>-->
+        <!--<MULTIPLAYER SKIRMISH VALUES END>-->
+        <Population_Value>3</Population_Value>
+        <Space_Override_Population_Value>10</Space_Override_Population_Value>
+        <Encyclopedia_Unit_Class>AOTR_TACTICAL_POP_REQ_10</Encyclopedia_Unit_Class>
+        <Movie_Object>false</Movie_Object>
+        <Unit_Abilities_Data SubObjectList="Yes">
+            <Unit_Ability>
+                <Type>FOW_REVEAL_PING</Type>
+                <Recharge_Seconds>60.0</Recharge_Seconds>
+                <Spawned_Object_Type>FOW_Reveal_Object</Spawned_Object_Type>
+                <Effective_Radius>0.0</Effective_Radius>
+                <!-- 0.0 means no distance factor, unlimited to entire map -->
+                <Area_Effect_Decal_Distance>600.0</Area_Effect_Decal_Distance>
+                <GUI_Activated_Ability_Name></GUI_Activated_Ability_Name>
+                <!-- GUI Command Bar support -->
+            </Unit_Ability>
+        </Unit_Abilities_Data>
+    </Squadron>
+</SpaceCorvettes>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FighterUnits>
+
+    <!-- RZ-1 A-wing with blue markings (canon class: https://starwars.fandom.com/wiki/RZ-1_A-wing_interceptor)
+         Created 2026-12-09 from the former R-22 Spearhead unit (cn_r22_spearhead.xml, imported from Dark Times).
+         Model: Dark Times' awing.alo, renamed CN_A_Wing_Blue.alo (blue markings baked into a-wing_UVChannel_1_color.dds).
+         Stats, abilities and weapons come from the stock AotR A-wing (R_A_Wing / R_A_Wing_S). Only the model, icon,
+         text and weapon attachment points differ. The model uses MuzzleA_01/02 and MuzzleB_01/02 instead of
+         the stock A-wing's bones, so it has its own copies of the A-wing hardpoints (Hardpoints_Submod.xml).
+         Permission: the model is not credited in Dark Times' permissions file. Ask DT before publishing (ISS-022). -->
+
+    <SpaceUnit Name="R_A_Wing_Blue">
+        <Variant_Of_Existing_Type>R_A_Wing</Variant_Of_Existing_Type>
+        <Text_ID>CN_TEXT_UNIT_A_WING_BLUE</Text_ID>
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_FIGHTER
+            AOTR_SPACE_ROLE_INTERCEPTOR
+            AOTR_MANUFACTURER_ALLIANCE_UNDERGROUND
+            AOTR_TEXT_EMPTY
+            CN_TEXT_TOOLTIP_A_WING_BLUE
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_ANTILASER_FAST_6
+            AOTR_SPACE_HULL_FIGHTER_10
+            AOTR_SPACE_MOVEMENT_VHIGH_TURN_600
+            AOTR_SPACE_SENSOR_2000
+            AOTR_SPACE_RANGE_1500_500
+            AOTR_SPACE_WEAPONS_A_WING
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_TURBO
+            AOTR_SPACE_PASSIVES_PERSONAL_JAMMER
+        </Encyclopedia_Text>
+        <Icon_Name>I_BUTTON_A_WING_BLUE.TGA</Icon_Name>
+        <Space_Model_Name>CN_A_Wing_Blue.alo</Space_Model_Name>
+        <Scale_Factor>0.05</Scale_Factor>
+        <HardPoints>
+            CN_HP_A_WING_BLUE_ROCKET,
+            CN_HP_A_WING_BLUE_LASER
+        </HardPoints>
+    </SpaceUnit>
+
+    <Squadron Name="R_A_Wing_Blue_S">
+        <Variant_Of_Existing_Type>R_A_Wing_S</Variant_Of_Existing_Type>
+        <Text_ID>CN_TEXT_A_WING_BLUE_SQUADRON</Text_ID>
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_FIGHTER
+            AOTR_SPACE_ROLE_INTERCEPTOR
+            AOTR_MANUFACTURER_ALLIANCE_UNDERGROUND
+            AOTR_TEXT_EMPTY
+            CN_TEXT_TOOLTIP_A_WING_BLUE
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_ANTILASER_FAST_10
+            AOTR_SPACE_HULL_FIGHTER_10
+            AOTR_SPACE_MOVEMENT_VHIGH_TURN_600
+            AOTR_SPACE_SENSOR_2000
+            AOTR_SPACE_RANGE_1500_500
+            AOTR_SPACE_WEAPONS_A_WING
+            AOTR_SPACE_SQUADRON_SIZE_6
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_TURBO
+            AOTR_SPACE_PASSIVES_PERSONAL_JAMMER
+        </Encyclopedia_Text>
+        <Icon_Name>I_BUTTON_A_WING_BLUE.TGA</Icon_Name>
+        <GUI_Model_Name>CN_A_Wing_Blue.alo</GUI_Model_Name>
+        <Squadron_Units>R_A_Wing_Blue, R_A_Wing_Blue</Squadron_Units>
+        <Squadron_Units>R_A_Wing_Blue, R_A_Wing_Blue</Squadron_Units>
+        <Squadron_Units>R_A_Wing_Blue, R_A_Wing_Blue</Squadron_Units>
+    </Squadron>
+
+</FighterUnits>

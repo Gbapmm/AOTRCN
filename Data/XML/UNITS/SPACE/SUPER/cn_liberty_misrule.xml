@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<SpaceUnitsCapital>
+    <SpaceUnit Name="N_Liberty_Misrule_Star_Destroyer">
+        <Variant_Of_Existing_Type>E_Executor_Star_Destroyer</Variant_Of_Existing_Type>
+        <Text_ID>TEXT_UNIT_SSD_LIBERTY_MISRULE</Text_ID>
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_DREADNOUGHT
+            AOTR_SPACE_ROLE_COMMANDSHIP
+            AOTR_MANUFACTURER_KDY
+            AOTR_TEXT_EMPTY
+            AOTR_TEXT_TOOLTIP_LIBERTY_MISRULE
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_BALANCED_SLOW_200000
+            AOTR_SPACE_HULL_HEAVY_200000
+            AOTR_SPACE_MOVEMENT_LOW_ACC_VLOW_TURN_150
+            AOTR_SPACE_SENSOR_8000
+            AOTR_SPACE_RANGE_9000_7875
+            AOTR_SPACE_WEAPONS_EXECUTOR
+            AOTR_COMPLEMENT_LIBERTY_MISRULE
+            AOTR_TEXT_EMPTY
+            AOTR_ABILITY_RETREAT_PREVENTION
+            AOTR_SPACE_CAPABILITIES_BOMBARDMENT_BOMBING_RUN
+        </Encyclopedia_Text>
+        <Icon_Name>i_button_EV_ExecutorStarDestroyer.tga</Icon_Name>
+
+        <Space_Model_Name>Empire_Executor_Super_Star_Destroyer.ALO</Space_Model_Name>
+        <Scale_Factor>0.95</Scale_Factor>
+
+        <Affiliation>Neutrak, Pirates</Affiliation>
+        <Tech_Level>99</Tech_Level>
+        <Required_Special_Structures/>
+        <Build_Limit_Current_Per_Player>1</Build_Limit_Current_Per_Player>
+
+        <Starting_Spawned_Units_Tech_0>E_TIE_Fighter_S, 3</Starting_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>E_TIE_Fighter_S, 12</Reserve_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>N_Rihkxyrk_S, 2</Starting_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>N_Rihkxyrk_S, 8</Reserve_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>E_TIE_Interceptor_S, 1</Starting_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>E_TIE_Interceptor_S, 3</Reserve_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>E_TIE_Bomber_S, 1</Starting_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>E_TIE_Bomber_S, 6</Reserve_Spawned_Units_Tech_0>
+        <Spawned_Squadron_Delay_Seconds>7.5</Spawned_Squadron_Delay_Seconds>
+    </SpaceUnit>
+</SpaceUnitsCapital>

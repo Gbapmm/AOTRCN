@@ -1,0 +1,76 @@
+<?xml version="1.0" ?>
+
+<Story_Mode_Plots>
+    <Active_Plot>AotR_Guides.XML</Active_Plot>
+
+    <Lua_Script>Story_Sandbox_Big_Rebel_Random_Pirate_Starting_Forces</Lua_Script>
+    <Active_Plot>Conquests\Big\Story\STORY_BIG_FULL_REBEL_PLAYER.XML</Active_Plot>
+
+    <Lua_Script>Story_Sandbox_Difficulty_Starting_Forces</Lua_Script>
+    <Active_Plot>Conquests/Big/CampaignName/STORY_CAMPAIGN_NAME_BIG_FULL.XML</Active_Plot>
+    <!--
+	DOCUMENTATION:
+	Active Plots are always a part of the story
+	These missions will remain active for the entire duration of the campaign
+	Please take care to not have too many story missions in here,
+	as all the info will be loaded into memory throughout the entire existance of the campaign
+	-->
+    <Lua_Script>Global_Tech_Rebel</Lua_Script>
+    <Active_Plot>GLOBAL_SPACE_TECH_REBEL.XML</Active_Plot>
+
+    <Lua_Script>Story_Unit_Filter</Lua_Script>
+    <Active_Plot>Story_Unit_Filter.XML</Active_Plot>
+
+    <Lua_Script>Story_Unit_Unlock_AI</Lua_Script>
+    <Active_Plot>Story_Unit_Unlock_AI.XML</Active_Plot>
+
+    <Lua_Script>Story_Disable_Capital_Buildings</Lua_Script>
+	<Active_Plot>Story_Missions_Generic\Story_Disable_Capital_Buildings.XML</Active_Plot>
+
+    <Lua_Script>Story_Disable_Era_Upgrades</Lua_Script>
+	<Active_Plot>Story_Missions_Generic\Story_Disable_Era_Upgrades.XML</Active_Plot>
+
+    <Lua_Script>Story_Rescue_Rebel</Lua_Script>
+    <Active_Plot>Story_Rescue_Rebel.XML</Active_Plot>
+
+    <Lua_Script>Setup_Story_Rebel</Lua_Script>
+	<Active_Plot>Story_Missions_Rebel\Story_Mission_Rebel_MonMothma.XML</Active_Plot>
+
+    <Lua_Script>Story_Mission_Rebel_Katarn</Lua_Script>
+    <Active_Plot>Story_Missions_Rebel\Story_Mission_Rebel_Katarn.XML</Active_Plot>
+
+    <!--<Active_Plot>Story_Missions_Rebel\Story_Mission_Rebel_Luke_And_Rogue_Squadron.XML</Active_Plot>-->
+
+    <!-- Story Missions -->
+	<Lua_Script>Story_Mission_Rebel_Sullust_Liberation</Lua_Script>
+    <Active_Plot>Story_Missions_Rebel\Story_Mission_Rebel_Sullust_Liberation.XML</Active_Plot>
+
+    <Lua_Script>Story_Mission_Rebel_Ackbar</Lua_Script>
+    <Active_Plot>Story_Missions_Rebel\Story_Mission_Rebel_Ackbar.XML</Active_Plot>
+
+	<!--<Active_Plot>Story_Missions_Rebel\Story_Mission_Rebel_Diplomacy.XML</Active_Plot>-->
+
+    <Lua_Script>Setup_Story_Rebel</Lua_Script>
+	<Active_Plot>Story_Missions_Rebel\Story_Mission_Rebel_Lando.XML</Active_Plot>
+
+    <Lua_Script>Setup_Story_Rebel</Lua_Script>
+    <Active_Plot>Story_Missions_Rebel\Story_Mission_Rebel_Adar_Tallon.XML</Active_Plot>
+
+    <Lua_Script>Setup_Story_Rebel</Lua_Script>
+    <Active_Plot>Story_Missions_Rebel\Story_Mission_Rebel_Zhar.XML</Active_Plot>
+
+    <Lua_Script>Setup_Story_Rebel</Lua_Script>
+    <Active_Plot>Story_Missions_Rebel\Story_Mission_Rebel_Endor.XML</Active_Plot>
+
+    <Lua_Script>Story_Mission_NR_Conquest</Lua_Script>
+    <Active_Plot>Story_Missions_Rebel\Story_Mission_Rebel_NR.XML</Active_Plot>
+
+    <!-- <Active_Plot>Story_Missions_Rebel\Story_Mission_Rebel_Katana.XML</Active_Plot> -->
+
+    <!-- <Active_Plot>Story_Missions_Rebel\Story_Mission_Rebel_Jedi.XML</Active_Plot> -->
+
+	
+	<!-- Intervention missions -->
+    <Lua_Script>Interventions_Rebel_Master</Lua_Script>
+    <Active_Plot>Interventions_Rebel_Master.XML</Active_Plot>
+</Story_Mode_Plots>

@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<Story>
+ <!--Broadcasting the name of the GC -->
+	<Event Name="Conquest_Canon_Submod">
+        <Event_Type>STORY_ELAPSED</Event_Type>
+        <Event_Param1>1</Event_Param1>
+    </Event>
+</Story>

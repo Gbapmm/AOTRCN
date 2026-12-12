@@ -1,0 +1,115 @@
+<?xml version="1.0"?>
+
+<Warlord_Data>
+    <SpaceUnit Name="Warlord_Delvardus">
+        <Variant_Of_Existing_Type>E_Imperial_Star_Destroyer_2_Fighters</Variant_Of_Existing_Type>
+        <Is_Named_Hero>Yes</Is_Named_Hero>
+        <Text_ID>TEXT_AOTR_WARLORD_DELVARDUS_UNIT_ID</Text_ID>
+        <Encyclopedia_Text>AOTR_WARLORD_DELVARDUS_ENC </Encyclopedia_Text>
+        <Icon_Name>DELVARDUS.TGA</Icon_Name>
+        <Tech_Level>99</Tech_Level>
+        <Build_Initially_Locked>Yes</Build_Initially_Locked>
+    </SpaceUnit>
+    <SpaceUnit Name="Warlord_Teradoc">
+        <Variant_Of_Existing_Type>E_Imperial_Star_Destroyer_2_Fighters</Variant_Of_Existing_Type>
+        <Is_Named_Hero>Yes</Is_Named_Hero>
+        <Text_ID>TEXT_AOTR_WARLORD_TERADOC_UNIT_ID</Text_ID>
+        <Encyclopedia_Text>AOTR_WARLORD_TERADOC_ENC </Encyclopedia_Text>
+        <Icon_Name>TERADOC.TGA</Icon_Name>
+        <Tech_Level>99</Tech_Level>
+        <Build_Initially_Locked>Yes</Build_Initially_Locked>
+    </SpaceUnit>
+    <SpaceUnit Name="Warlord_Harrsk">
+        <Variant_Of_Existing_Type>E_Imperial_Star_Destroyer_2_Fighters</Variant_Of_Existing_Type>
+        <Is_Named_Hero>Yes</Is_Named_Hero>
+        <Text_ID>TEXT_AOTR_WARLORD_HARRSK_UNIT_ID</Text_ID>
+        <Encyclopedia_Text>AOTR_WARLORD_HARRSK_ENC </Encyclopedia_Text>
+        <Icon_Name>HARRSK.TGA</Icon_Name>
+        <Tech_Level>99</Tech_Level>
+        <Build_Initially_Locked>Yes</Build_Initially_Locked>
+    </SpaceUnit>
+    <SpaceUnit Name="Warlord_Zsinj">
+        <Variant_Of_Existing_Type>E_Executor_Star_Destroyer</Variant_Of_Existing_Type>
+        <Is_Named_Hero>Yes</Is_Named_Hero>
+        <Text_ID>TEXT_AOTR_WARLORD_ZSINJ_UNIT_ID</Text_ID>
+        <Encyclopedia_Text>AOTR_WARLORD_ZSINJ_ENC </Encyclopedia_Text>
+        <Icon_Name>ZSINJ.TGA</Icon_Name>
+        <Tech_Level>99</Tech_Level>
+        <Build_Initially_Locked>Yes</Build_Initially_Locked>
+    </SpaceUnit>
+
+    <SpaceUnit Name="Mr_President">
+        <Variant_Of_Existing_Type>E_Imperial_Star_Destroyer_3</Variant_Of_Existing_Type>
+        <Is_Named_Hero>Yes</Is_Named_Hero>
+        <Affiliation>Warlord</Affiliation>
+        <Text_ID>TEXT_AOTR_WARLORD_PRES_UNIT_ID</Text_ID>
+        <Encyclopedia_Text>AOTR_WARLORD_PRES_ENC </Encyclopedia_Text>
+		<!-- The shrimp is everywhere -->
+		<Icon_Name>I_BUTTON_KYRAMUD.TGA</Icon_Name>
+        <Tech_Level>99</Tech_Level>
+        <Starting_Spawned_Units_Tech_0>E_TIE_Interceptor_S, 1</Starting_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>E_TIE_Avenger_F, 1</Starting_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>E_XG1_Star_Wing_S,2</Starting_Spawned_Units_Tech_0>
+        <Spawned_Squadron_Delay_Seconds>4</Spawned_Squadron_Delay_Seconds>
+        <Reserve_Spawned_Units_Tech_0>E_TIE_Interceptor_S, 1</Reserve_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>E_TIE_Avenger_F, 1</Reserve_Spawned_Units_Tech_0>
+        <Reserve_Spawn_Units_Tech_0>E_XG1_Star_Wing_S,1</Reserve_Spawn_Units_Tech_0>
+        <Build_Initially_Locked>Yes</Build_Initially_Locked>
+               <Abilities SubObjectList="Yes">
+                <Combat_Bonus_Ability Name="Admiral_L3_Bonus">
+                    <Activation_Style>Space_Automatic</Activation_Style>
+                    <Unit_Strength_Category>SpaceUnit</Unit_Strength_Category>
+                    <Applicable_Unit_Categories>SpaceUnit</Applicable_Unit_Categories>
+                    <Applicable_Unit_Types />
+                    <Health_Bonus_Percentage>0.15</Health_Bonus_Percentage>
+                    <Damage_Bonus_Percentage>0.15</Damage_Bonus_Percentage>
+                    <Energy_Pool_Bonus_Percentage>0.15</Energy_Pool_Bonus_Percentage>
+                    <Shield_Bonus_Percentage>0.15</Shield_Bonus_Percentage>
+                    <Defense_Bonus_Percentage>0.15</Defense_Bonus_Percentage>
+                    <Movement_Speed_Bonus_Percentage>0.15</Movement_Speed_Bonus_Percentage>
+                    <Stacking_Category>0</Stacking_Category>
+            </Combat_Bonus_Ability>
+        </Abilities>
+    </SpaceUnit>
+
+
+    <SpaceUnit Name="Thans_Vans">
+        <Variant_Of_Existing_Type>E_Imperial_Star_Destroyer_3</Variant_Of_Existing_Type>
+        <Is_Named_Hero>Yes</Is_Named_Hero>
+        <Affiliation>Warlord</Affiliation>
+        <Text_ID>TEXT_AOTR_WARLORD_THANS_UNIT_ID</Text_ID>
+        <Encyclopedia_Text>AOTR_WARLORD_THANS_ENC </Encyclopedia_Text>
+		<!-- The shrimp is everywhere -->
+		<Icon_Name>I_BUTTON_KYRAMUD.TGA</Icon_Name>
+        <Tech_Level>99</Tech_Level>
+        <Build_Initially_Locked>Yes</Build_Initially_Locked>
+        <Starting_Spawned_Units_Tech_0>E_TIE_Interceptor_S, 1</Starting_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>E_TIE_Avenger_F, 1</Starting_Spawned_Units_Tech_0>
+        <Spawned_Squadron_Delay_Seconds>4</Spawned_Squadron_Delay_Seconds>
+        <Reserve_Spawned_Units_Tech_0>E_TIE_Interceptor_S, 1</Reserve_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>E_TIE_Avenger_F, 1</Reserve_Spawned_Units_Tech_0>
+        
+        <Abilities SubObjectList="Yes">
+            <Combat_Bonus_Ability Name="Admiral_L2_Bonus">
+                <Activation_Style>Space_Automatic</Activation_Style>
+                <Unit_Strength_Category>SpaceUnit</Unit_Strength_Category>
+                <Applicable_Unit_Categories>SpaceUnit</Applicable_Unit_Categories>
+                <Applicable_Unit_Types />
+                <Health_Bonus_Percentage>0.1</Health_Bonus_Percentage>
+                <Damage_Bonus_Percentage>0.1</Damage_Bonus_Percentage>
+                <Energy_Pool_Bonus_Percentage>0.1</Energy_Pool_Bonus_Percentage>
+                <Shield_Bonus_Percentage>0.1</Shield_Bonus_Percentage>
+                <Defense_Bonus_Percentage>0.1</Defense_Bonus_Percentage>
+                <Movement_Speed_Bonus_Percentage>0.1</Movement_Speed_Bonus_Percentage>
+                <Stacking_Category>0</Stacking_Category>
+            </Combat_Bonus_Ability>
+        </Abilities>
+    </SpaceUnit>
+	
+	
+</Warlord_Data>
+
+
+
+
+

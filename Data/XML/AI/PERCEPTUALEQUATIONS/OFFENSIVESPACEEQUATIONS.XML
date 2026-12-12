@@ -1,0 +1,1649 @@
+<?xml version="1.0" ?>
+
+<Equations>
+
+	<!-- Have to do it this way because Starbases are category mask "Capital" and not structure. 
+		Finding Capitol, will get Destroyers as well, which are not a base.
+	-->
+	<Has_Empire_Force>
+        (Variable_Self.Force {Parameter_Faction = "Empire"} > 0)
+	</Has_Empire_Force>
+
+	<Has_Rebel_Force>
+        (Variable_Self.Force {Parameter_Faction = "Rebel"} > 0)
+	</Has_Rebel_Force>
+
+	<Has_Underworld_Force>
+        (Variable_Self.Force {Parameter_Faction = "Underworld"} > 0)
+	</Has_Underworld_Force>
+
+	<Is_Attacker>
+       (1 - Variable_Self.IsDefender)
+	</Is_Attacker>
+
+	<Is_Defender>
+        (Variable_Self.IsDefender)
+	</Is_Defender>
+
+	<Distance_To_Nearest_Friendly_Starbase>
+		Variable_Target.DistanceToNearestFriendly {	Parameter_Category = GameObjectCategoryType[SpaceStructure] }
+	</Distance_To_Nearest_Friendly_Starbase>
+
+	<Distance_To_Nearest_Enemy_Starbase>
+		Variable_Target.DistanceToNearestEnemy { Parameter_Category = GameObjectCategoryType[SpaceStructure] }
+	</Distance_To_Nearest_Enemy_Starbase>
+
+	<Is_Starbase>
+		Variable_Target.Type.IsType {
+		Parameter_Type = "Rebel_Star_Base_1",
+		Parameter_Type = "Rebel_Star_Base_2",
+		Parameter_Type = "Rebel_Star_Base_3",
+		Parameter_Type = "Empire_Star_Base_1",
+		Parameter_Type = "Empire_Star_Base_2",
+		Parameter_Type = "Empire_Star_Base_3",
+		Parameter_Type = "Underworld_Star_Base_1",
+		Parameter_Type = "Underworld_Star_Base_2",
+		Parameter_Type = "Underworld_Star_Base_3",
+		Parameter_Type = "Skirmish_Rebel_Star_Base_1",
+		Parameter_Type = "Skirmish_Rebel_Star_Base_2",
+		Parameter_Type = "Skirmish_Rebel_Star_Base_3",
+		Parameter_Type = "Skirmish_Empire_Star_Base_1",
+		Parameter_Type = "Skirmish_Empire_Star_Base_2",
+		Parameter_Type = "Skirmish_Empire_Star_Base_3",
+		Parameter_Type = "Skirmish_Underworld_Star_Base_1",
+		Parameter_Type = "Skirmish_Underworld_Star_Base_2",
+		Parameter_Type = "Skirmish_Underworld_Star_Base_3",
+        Parameter_Type = "Hapan_Star_Base_3",
+        Parameter_Type = "Hapan_Star_Base_2",
+        Parameter_Type = "Hapan_Star_Base_1",
+        Parameter_Type = "CSA_Star_Base_3",
+        Parameter_Type = "CSA_Star_Base_2",
+        Parameter_Type = "CSA_Star_Base_1",
+        Parameter_Type = "Hutts_Star_Base_3",
+        Parameter_Type = "Hutts_Star_Base_2",
+        Parameter_Type = "Hutts_Star_Base_1",
+		Parameter_Type = "Warlords_Star_Base_3",
+        Parameter_Type = "Warlords_Star_Base_2",
+        Parameter_Type = "Warlords_Star_Base_1",
+		Parameter_Type = "Pirate_Star_Base_1"}
+	</Is_Starbase>
+
+	<Is_Secondary_Starbase>
+		Variable_Target.Force{Parameter_Category = GameObjectCategoryType[SpaceStructure]} > 0
+	</Is_Secondary_Starbase>
+
+	<Is_Space_Structure>
+		(Function_Is_Starbase.Evaluate + Function_Is_Secondary_Starbase.Evaluate) > 0
+	</Is_Space_Structure>
+
+
+	<!-- Certain plans are disallowed as a defender.  These plans are allowed if
+	It's a skirmish game
+	OR
+	It's a campaign game
+	AND
+	Offense time delay is over
+	AND
+		We're the attacker
+		OR
+		We're the defender without a space station
+		OR
+		We're the defender with a space station
+			AND
+			We have units to spare 
+			OR the target is close enough to the starbase (Capital is the base itself, Structure is any other friendly structures)
+
+
+	UNUSED PARTS
+		* 
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Offense_Delay_Space_Expired"})
+	-->
+	<Allowed_As_Defender_Space>
+		(Game.IsCampaignGame == 0)
+		+
+		(Game.IsCampaignGame == 1)	
+		*
+		(
+			(1 - Variable_Self.IsDefender)
+			+
+			(Variable_Self.IsDefender) * (Variable_Self.BaseLevel == 0)
+            +
+            (Variable_Self.IsDefender) * (Variable_Self.FriendlyForceUnnormalized {Parameter_Category = GameObjectCategoryType[SpaceStructure]} > 0.0)
+			+
+			(Variable_Self.IsDefender) * (Variable_Self.BaseLevel > 0) *
+			(
+				(
+					(
+						Variable_Self.FriendlyForceUnnormalized >= (2.0 * (Variable_Enemy.FriendlyForceUnnormalized + Variable_Enemy.ReinforcementsUnnormalized))
+					)
+					+
+					(2500 > Function_Distance_To_Nearest_Friendly_Starbase.Evaluate)
+				)
+				> 0
+			)
+		)
+	</Allowed_As_Defender_Space>
+
+	<Allowed_As_Defender_Space_Untargeted>
+        (Game.IsCampaignGame == 0)
+        +
+        (Game.IsCampaignGame == 1)
+        *
+        (
+            (1 - Variable_Self.IsDefender)
+            +
+            (Variable_Self.IsDefender) * (Variable_Self.FriendlyForceUnnormalized {Parameter_Category = GameObjectCategoryType[SpaceStructure]} == 0)
+            +
+            (
+            	(Variable_Self.IsDefender)
+            	*
+            	(Variable_Self.FriendlyForceUnnormalized {Parameter_Category = GameObjectCategoryType[SpaceStructure]} > 0)
+	            *
+				(
+					(Variable_Self.FriendlyForceUnnormalized - Variable_Self.FriendlyForceUnnormalized {Parameter_Category = GameObjectCategoryType[SpaceStructure]})  >= (2.0 * (Variable_Self.EnemyForceUnnormalized + Variable_Enemy.ReinforcementsUnnormalized))
+				)
+				*
+				(Game.Age > 120)
+	        )
+        )
+	</Allowed_As_Defender_Space_Untargeted>
+
+	<!-- unused and doesn't work 
+	<Offense_Delay_Space_Expired>
+		Game.Age > Variable_Target.Hints.OffenseDelaySpace
+	</Offense_Delay_Space_Expired>
+	-->
+
+	<!-- Defending units generally like to be in uncrowded areas near their starbase
+
+		UNUSED
+		(Variable_Target.FriendlyForce {Parameter_Category = GameObjectCategoryType[Capital]} > 0)
+	-->
+	<Is_Empty_Zone_Near_Base> 
+		Variable_Self.IsDefender
+		*
+		(2000 > Function_Distance_To_Nearest_Friendly_Starbase.Evaluate)
+		*
+		(1 - Variable_Target.FriendlyForce {Parameter_Category = GameObjectCategoryType[Fighter | Bomber | Corvette | Frigate]})
+	</Is_Empty_Zone_Near_Base>
+
+
+	<Should_Return_To_Base>
+		Function_Is_Empty_Zone_Near_Base.Evaluate * (1.0 - Function_Allowed_As_Defender_Space_Untargeted.Evaluate)
+	</Should_Return_To_Base>
+
+	<!-- 
+	Certain contestable structures can't easily be filtered out by a goal's AIGoalApplicationFlags
+	because they're structures.
+	-->
+	<Is_Space_Structure_Indestructable>
+		(Variable_Target.Owner.IsFaction {Parameter_Faction = "Neutral"})
+	</Is_Space_Structure_Indestructable>
+
+	<!-- 	
+		Zero if it's disallowed
+
+			The notion is that when ever enemy weaknesses are presented, we capitolize upon them.  Therefore,
+			Targets are prioritized for destruction first by
+			
+			nearness to greater friendly forces than enemies then by
+			isolation from allies then by
+			whether their shields are in poor shape then by
+			how relatively weakened the target is then by
+			big boost for being nearly dead
+			how relatively weak to the rest of the enemy units it is.
+			Add a constant at the end to make sure that we always have at least some desire to destroy everything.
+
+		-->
+	<!--(Function_Allowed_As_Defender_Space.Evaluate)-->
+
+	<Unit_Needs_To_Be_Destroyed>
+        (
+            (Script_IsFreestoreInAggressiveMode.Evaluate)
+            +
+            (1.0 - Game.IsCampaignGame)
+        )
+		*
+		(1 - Function_Is_Space_Structure_Indestructable.Evaluate)
+		*
+		(3250 > Variable_Target.DistanceToNearestFriendly)
+		*
+		(
+			3.0 * (Variable_Target.Location.FriendlyForce - Variable_Target.Location.EnemyForce)
+							<!--+
+			2.0 * (1.0 - Variable_Target.Location.EnemyForce)-->
+			+
+			1.5 * (1.0 - Variable_Target.Shield)
+			+
+			3.0 * (1.0 - Variable_Target.Health)
+			+ 
+			5.0 * Function_Is_Interdictor.Evaluate
+			+
+			1.5 * Variable_Target.ForceNBTD
+		)
+		*
+		(
+			((0.75#1.0) * Variable_Target.Force {Parameter_Category = GameObjectCategoryType[SpaceStructure|Capital]})
+			+
+			((0.5#1.0) * Variable_Target.Force {Parameter_Category = GameObjectCategoryType[Cruiser|Frigate]})
+		)
+	</Unit_Needs_To_Be_Destroyed>
+
+
+	<Unit_Needs_To_Be_Flanked>
+        (
+            (Script_IsFreestoreInAggressiveMode.Evaluate)
+            +
+            (1.0 - Game.IsCampaignGame)
+        )
+        *
+        (25 > Variable_Self.UnitSpaceAvailable)
+		*
+		(1 - Function_Is_Space_Structure_Indestructable.Evaluate)
+		*
+		(3250 > Variable_Target.DistanceToNearestFriendly)
+		*
+		(
+			3.0 * (Variable_Target.Location.FriendlyForce - Variable_Target.Location.EnemyForce)
+							<!--+
+			2.0 * (1.0 - Variable_Target.Location.EnemyForce)-->
+			+
+			1.5 * (1.0 - Variable_Target.Shield)
+			+
+			3.0 * (1.0 - Variable_Target.Health)
+			+ 
+			5.0 * Function_Is_Interdictor.Evaluate
+			+
+			1.5 * Variable_Target.ForceNBTD
+		)
+		*
+		(
+			((0.75#1.0) * Variable_Target.Force {Parameter_Category = GameObjectCategoryType[SpaceStructure|Capital]})
+			+
+			((0.5#1.0) * Variable_Target.Force {Parameter_Category = GameObjectCategoryType[Frigate|Cruiser]})
+			+
+			((0.01#0.5) * Variable_Target.Force {Parameter_Category = GameObjectCategoryType[Transport|Corvette]})
+		)
+	</Unit_Needs_To_Be_Flanked>
+
+	<Space_Structure_Needs_To_Be_Destroyed>
+		Function_Unit_Needs_To_Be_Destroyed.Evaluate
+		*
+		Function_Is_Space_Structure.Evaluate
+	</Space_Structure_Needs_To_Be_Destroyed>
+
+	<!-- This is a fallback version, so that there is usually some minimal desire to attack.
+	-->
+	<Unit_Needs_To_Be_Destroyed_Low_Desire>
+		0.01
+		*
+		(Function_Unit_Needs_To_Be_Destroyed.Evaluate > 3)
+	</Unit_Needs_To_Be_Destroyed_Low_Desire>
+
+
+	<Should_Begin_First_Assault>
+		10
+		*
+		Game.IsCampaignGame
+		*
+		(
+			<!--If I am the attacker or the defender and feel like im winning have no stations at all -->
+			(
+				Function_Allowed_As_Defender_Space_Untargeted.Evaluate
+				*
+				Variable_Target.EnemyUnitConcentration
+				*
+				(Variable_Target.DistanceToNearestFriendly > 5000)
+				*
+				(Script_IsFreestoreInAggressiveMode.Evaluate)
+				*
+				Function_Forces_Are_Not_Mainly_Transports.Evaluate
+			)
+		)
+		*
+		(	
+			(60 > Game.Age)
+			*
+			(1 - Variable_Self.IsDefender)
+            +
+            (Variable_Self.IsDefender)
+			+
+			(Variable_Self.IsFaction {Parameter_Faction = "Hostile"})
+		)
+		* 
+		(1.0 - Function_Want_To_Retreat_From_Space.Evaluate)
+	</Should_Begin_First_Assault>
+
+
+
+	<!-- 	This is used for Bombing Runs (which can penetrate shields).  Prioritize by:
+	
+			nearness to greater friendly forces than enemies 
+			isolation from allies
+			do they have a shield generator intact
+			is the shield up (if so, we're the only thing that can directly damage the hard point)
+			how powerful is the unit relative to its allies
+			how much health does it have left
+
+	-->
+	<Unit_Needs_To_Be_Disabled>
+		(
+            (Script_IsFreestoreInAggressiveMode.Evaluate)
+            +
+            (1.0 - Game.IsCampaignGame)
+        )
+		*
+		(1 - Function_Is_Space_Structure_Indestructable.Evaluate)
+		*
+		(
+			4.0 * ((Variable_Target.Location.FriendlyForce - Variable_Target.Location.EnemyForce) > 0.0)
+			+
+			3.0 * (1.0 - Variable_Target.Location.EnemyForce)
+			+
+			3.0 * (Variable_Target.HardPointHealth {Parameter_Hard_Point_Type = HardPointType[Shield_Generator]} > 0.0)
+			+
+			2.0 * (Variable_Target.Shield > 0.66)
+			+
+			2.0 * Variable_Target.ForceNBTD
+			+
+			1.0 * Variable_Target.Health
+			+
+			4.0 * Variable_Target.Force {Parameter_Category = GameObjectCategoryType[SpaceStructure|Capital]}
+			+
+			3.0 * Variable_Target.Force {Parameter_Category = GameObjectCategoryType[Frigate|Cruiser]}
+			+
+			2.0 * Variable_Target.Force {Parameter_Category = GameObjectCategoryType[Transport|Corvette]}
+			+
+			5.0 * Function_Is_Interdictor.Evaluate
+			-
+            5.0 * Variable_Target.Location.FriendlyForce {Parameter_Category = GameObjectCategoryType[Fighter | Corvette]}
+		)
+	</Unit_Needs_To_Be_Disabled>
+
+	<Prevent_Retreat_On_Priority_Target>
+        Game.IsCampaignGame
+        *
+		(Script_IsFreestoreInAggressiveMode.Evaluate)
+		*
+        Function_Forces_Are_Not_Mainly_Transports.Evaluate
+		*
+		(1 - Function_Is_Space_Structure_Indestructable.Evaluate)
+		*
+		(4250 > Variable_Target.DistanceToNearestFriendly)
+		*
+		(
+			(
+				(0.33 > Variable_Target.Health)
+				*
+			 	(
+					2.0 * (Variable_Target.Force {Parameter_Category = GameObjectCategoryType[Capital|SpaceStructure]} > 0)
+					+
+					(Variable_Target.Force {Parameter_Category = GameObjectCategoryType[Frigate|Cruiser]} > 0)
+			 	)
+	        )
+        )
+        *
+        (
+			Variable_Self.IsDifficulty{Parameter_Difficulty_Level_Type = DifficultyLevelType[Normal]}
+			+
+			Variable_Self.IsDifficulty{Parameter_Difficulty_Level_Type = DifficultyLevelType[Hard]}
+		)
+	</Prevent_Retreat_On_Priority_Target>
+
+	<Needs_To_Strike_Unit>
+        Game.IsCampaignGame
+        *
+        (Script_IsFreestoreInAggressiveMode.Evaluate)
+        *
+        (5000 > Variable_Target.DistanceToNearestFriendly)
+        *
+        (
+            (Variable_Target.Force {Parameter_Category = GameObjectCategoryType[Frigate|Corvette]} > 0)
+            +
+            Function_Is_Strike_Target.Evaluate
+        )
+	</Needs_To_Strike_Unit>
+
+
+	<Is_Interdictor>
+		Variable_Target.Type.IsType {Parameter_Type = "E_Interdictor_Cruiser",
+									Parameter_Type = "E_Dominator_Star_Destroyer",
+									Parameter_Type = "R_CC_7700",
+									Parameter_Type = "U_CC_7700",
+									Parameter_Type = "E_Gravity_Well_Station",
+									Parameter_Type = "R_Gravity_Well_Station",
+									Parameter_Type = "U_Gravity_Well_Station",
+									Parameter_Type = "M_Gravity_Well_Station"}
+	</Is_Interdictor>
+
+	<!-- Vulnerable Artillery Units -->
+	<Is_Strike_Target>
+        Variable_Target.Type.IsType {Parameter_Type = "U_Munificient_Light_Destroyer",
+                                    Parameter_Type = "U_Munificient_Light_Destroyer_Refit",
+                                    Parameter_Type = "R_Twin_Blade_Frigate",
+                                    Parameter_Type = "R_Corellian_Destroyer",
+                                    Parameter_Type = "E_Corellian_Destroyer",
+                                    Parameter_Type = "U_Corellian_Destroyer",
+                                    Parameter_Type = "P_Corellian_Destroyer",
+                                    Parameter_Type = "T_Corellian_Destroyer"}
+	</Is_Strike_Target>
+
+	<!-- 
+	Has enough time passed
+	Bullet: TODO: That upper bound Game.Age seems like an odd choice, maybe we should increase it to more than one minute
+	AND
+		Is our target a starbase and is this a skirmish
+		OR 
+		Does this unit generally need to be disabled
+	AND
+		Scale up by:
+		Give the fragile bombers some time for other units to occupy our enemies
+		Make sure there is a friendly non-bomber that is close enough to draw fire
+		Make sure there are enough friendlies in the area to give the bombers a chance
+		Avoid targets in areas with corvettes 
+
+	Note: this function must coordinate with Desire_To_Hide_At_Location .
+
+	-->
+	<Unit_Needs_To_Be_Bombed>
+		(Game.Age > (120 # 180))
+		*
+		(Script_IsFreestoreInAggressiveMode.Evaluate)
+		*
+		(Function_Unit_Needs_To_Be_Disabled.Evaluate)
+		*
+		(
+			1.0
+			+
+			2.0 * ((Variable_Target.Location.FriendlyForce {Parameter_Category = GameObjectCategoryType[Fighter|Corvette|Frigate|Cruiser|Capital|SpaceStructure]} * 1) > Variable_Target.Location.EnemyForce)
+			+
+			0.5 * (2000 > Variable_Target.DistanceToNearestFriendly {Parameter_Category = GameObjectCategoryType[Frigate|Cruiser|Capital|SpaceStructure]})
+		)
+	</Unit_Needs_To_Be_Bombed>
+
+	<Unit_Are_Engines_Online>
+		Variable_Target.AreEnginesOnline
+	</Unit_Are_Engines_Online>
+
+	<Unit_Are_Engines_Hardpoints_Online>
+		Variable_Target.HardPointHealth {Parameter_Hard_Point_Type = HardPointType[Engine]} > 0.0
+	</Unit_Are_Engines_Hardpoints_Online>
+
+	<Unit_Are_Shields_Hardpoints_Online>
+		Variable_Target.HardPointHealth {Parameter_Hard_Point_Type = HardPointType[Shield_Generator]} > 0.0
+	</Unit_Are_Shields_Hardpoints_Online>
+
+	<Unit_Are_Gravity_Well_Hardpoints_Online>
+		Variable_Target.HardPointHealth {Parameter_Hard_Point_Type = HardPointType[Gravity_Well]} > 0.0
+	</Unit_Are_Gravity_Well_Hardpoints_Online>
+
+	<Unit_Are_Fighter_Bay_Hardpoints_Online>
+        Variable_Target.HardPointHealth {Parameter_Hard_Point_Type = HardPointType[Fighter_Bay]} > 0.0
+	</Unit_Are_Fighter_Bay_Hardpoints_Online>
+
+	<Unit_Are_Tractor_Beam_Hardpoints_Online>
+        Variable_Target.HardPointHealth {Parameter_Hard_Point_Type = HardPointType[Tractor_Beam]} > 0.0
+	</Unit_Are_Tractor_Beam_Hardpoints_Online>
+
+	<Unit_Are_Weapon_Laser_Hardpoints_Online>
+        Variable_Target.HardPointHealth {Parameter_Hard_Point_Type = HardPointType[Weapon_Laser]} > 0.0
+	</Unit_Are_Weapon_Laser_Hardpoints_Online>
+
+	<Unit_Are_Weapon_Missile_Hardpoints_Online>
+        Variable_Target.HardPointHealth {Parameter_Hard_Point_Type = HardPointType[Weapon_Missile]} > 0.0
+	</Unit_Are_Weapon_Missile_Hardpoints_Online>
+
+	<Unit_Are_Weapon_Torpedo_Hardpoints_Online>
+        Variable_Target.HardPointHealth {Parameter_Hard_Point_Type = HardPointType[Weapon_Torpedo]} > 0.0
+	</Unit_Are_Weapon_Torpedo_Hardpoints_Online>
+
+	<Unit_Are_Weapon_Ion_Cannon_Hardpoints_Online>
+        Variable_Target.HardPointHealth {Parameter_Hard_Point_Type = HardPointType[Weapon_Ion_Cannon]} > 0.0
+	</Unit_Are_Weapon_Ion_Cannon_Hardpoints_Online>
+
+	<Unit_Are_Dummy_Art_Hardpoints_Online>
+        Variable_Target.HardPointHealth {Parameter_Hard_Point_Type = HardPointType[Dummy_Art]} > 0.0
+	</Unit_Are_Dummy_Art_Hardpoints_Online>
+
+	<Unit_Are_Weapon_Mass_Driver_Hardpoints_Online>
+        Variable_Target.HardPointHealth {Parameter_Hard_Point_Type = HardPointType[Weapon_Mass_Driver]} > 0.0
+	</Unit_Are_Weapon_Mass_Driver_Hardpoints_Online>
+
+	<Unit_Are_Weapon_Special_Hardpoints_Online>
+        Variable_Target.HardPointHealth {Parameter_Hard_Point_Type = HardPointType[Weapon_Special]} > 0.0
+	</Unit_Are_Weapon_Special_Hardpoints_Online>
+
+	<Forces_Are_Not_Mainly_Transports>
+		Variable_Self.FriendlyForceUnnormalized >= (3.0 * Variable_Self.FriendlyForceUnnormalized {Parameter_Category = GameObjectCategoryType[Transport]})
+	</Forces_Are_Not_Mainly_Transports>
+
+	<Enemy_Forces_Are_Mainly_Bombers>
+        Variable_Self.EnemyForceUnnormalized {Parameter_Category = GameObjectCategoryType[Bomber]} >= (0.33 * Variable_Self.EnemyForceUnnormalized)
+	</Enemy_Forces_Are_Mainly_Bombers>
+
+	<Forces_Are_Mainly_Capital>
+        Variable_Self.FriendlyForceUnnormalized {Parameter_Category = GameObjectCategoryType[Capital]} >= (0.33 * Variable_Self.FriendlyForceUnnormalized)
+	</Forces_Are_Mainly_Capital>
+
+	<Unit_Needs_Escort>
+        30.0
+		*
+        (1 - (Variable_Target.Force{Parameter_Category = GameObjectCategoryType[Fighter|Bomber|Corvette]} > 0))
+        *
+        (1.0 - (Script_TargetHasProperty.Evaluate{Parameter_Script_String = "TURRET"}))
+	</Unit_Needs_Escort>
+
+	<!-- Sweeps are primarily designed to find pockets of transports, fighters 
+			and bombers, because they don't show up as a Variable_Target when units 
+			are specified (they are found by location threat) 
+
+			Add a very small amount of desire for any unit presence, so we always have a desired goal
+			that can make contrast.
+
+			This desirability should be relatively low since it functions as a failsafe.
+			-->
+	<Area_Needs_Sweeping>
+		(
+			(1 - ((Variable_Self.IsDefender) * (Variable_Self.BaseLevel > 0)))
+			+
+			(Game.IsCampaignGame == 0)
+			> 0
+		)
+		*
+		(
+			 Variable_Target.EnemyForceNBTD {Parameter_Category = GameObjectCategoryType[Frigate | Cruiser | Capital | Super | SpaceStructure]}
+			 +
+			 0.001 * Variable_Target.EnemyForce
+		)
+	</Area_Needs_Sweeping>
+
+	<!-- Desire to uncover the fog of war in a zone depends on:
+	Not being pinned to the base
+	AND
+		Scout near the base if we haven't seen it in a while or it's early game
+		Scout away from the base and the enemy base if we haven't seen it in a while or it's early to mid game
+		Scout near the enemy base or start location if it's a campaign game or it's not early game or it hasn't been seen in a while
+
+	-->
+	<Space_Area_Needs_Scouting>
+		(Game.IsCampaignGame == 0.0)
+		*
+		Function_Allowed_As_Defender_Space.Evaluate
+		*
+		(
+			15 * (2000 > Function_Distance_To_Nearest_Friendly_Starbase.Evaluate)
+				* (((Variable_Target.TimeLastSeenUnnormalized > 120) + (20 > Game.Age)) > 0)
+			+
+			10	* (Function_Distance_To_Nearest_Friendly_Starbase.Evaluate > 2000)
+				* (Function_Distance_To_Nearest_Enemy_Starbase.Evaluate > 2000)
+				* (((Variable_Target.TimeLastSeenUnnormalized > 200) + (200 > Game.Age)) > 0)
+				* Variable_Target.TimeLastSeen
+			+
+			5 	* (Variable_Target.IsEnemyStartLocation + (2000 > Function_Distance_To_Nearest_Enemy_Starbase.Evaluate))
+				* (((Variable_Target.TimeLastSeenUnnormalized > 400) + (Game.Age > 400) + (Game.IsCampaignGame)) > 0)
+				* Variable_Target.TimeLastSeen
+		)
+	</Space_Area_Needs_Scouting>
+
+	<Space_Area_Is_Friendly>
+	  	(1.0 - 3.0 * Variable_Target.EnemyForce) *
+		(1.0 + Variable_Target.FriendlyForce)
+	</Space_Area_Is_Friendly>
+
+	<Need_To_Hide_Units>
+		5 * Function_Space_Area_Is_Hidden.Evaluate * Function_Allowed_As_Defender_Space_Untargeted.Evaluate
+	</Need_To_Hide_Units>
+
+	<Space_Area_Is_Empty>
+		(1 - Variable_Target.EnemyForce)
+		*
+		(1 - Variable_Target.FriendlyForce)
+		*
+		(Script_GetDistanceToNearestSpaceField.Evaluate{Parameter_Script_String = "ASTEROID"} > 1000)
+		*
+		(Script_GetDistanceToNearestSpaceField.Evaluate{Parameter_Script_String = "NEBULA"} > 1000)
+	</Space_Area_Is_Empty>
+
+	<Want_To_Reinforce_Units>
+		(Function_Space_Area_Is_Empty.Evaluate + Function_Space_Area_Is_Friendly.Evaluate)
+		*
+		Function_Has_Reinforcements.Evaluate
+		*
+		(Variable_Self.UnitSpaceAvailable > 3) 				<!-- 4 population is the minimum for any space unit -->
+	</Want_To_Reinforce_Units>
+
+	<Has_Reinforcements>
+        (Variable_Self.ReinforcementsUnnormalized > 0)
+	</Has_Reinforcements>
+
+	<!-- Hiding equation for surprise units.
+	
+		We must not be trying to burn units
+		There must be no enemies where we want to hide
+		SCALE UP
+			randomly prefer asteroids sometimes
+			randomly prefer nebulae sometimes
+		This drops in desirability after a while (Rebels hold off longer because their Y-wings are not as disposable)
+
+		only hide for a short duration;
+		
+	-->
+	<Desire_To_Hide_At_Location>
+		(Variable_Target.EnemyForce == 0.0)
+		*
+		(1 - Variable_Target.FriendlyForce)
+		*
+		(
+			1.0
+			+
+			(0#1>0.5) * 5 * (1000 > Script_GetDistanceToNearestSpaceField.Evaluate{Parameter_Script_String = "ASTEROID"})
+			+
+			(0#1>0.5) * 5 * (1000 > Script_GetDistanceToNearestSpaceField.Evaluate{Parameter_Script_String = "NEBULA"})
+		)
+		*
+		(
+			Function_Is_Rebel.Evaluate
+			*
+			(60 > Game.Age)
+			+
+			Function_Is_Empire.Evaluate
+			*
+			(40 > Game.Age)
+			+
+			Function_Is_Underworld.Evaluate
+			*
+			(60 > Game.Age)
+		)
+	</Desire_To_Hide_At_Location>
+
+	<!-- Hiding equation for transports
+	-->
+	<Space_Area_Is_Hidden>
+		0.001
+		+
+		1 * (Function_Distance_To_Nearest_Enemy_Starbase.Evaluate / 1000)
+		+
+		2 * (Variable_Target.EnemyForce == 0.0) * (1.0 - Variable_Target.FriendlyForce)
+	</Space_Area_Is_Hidden>
+
+	<!-- artillery want:
+		wait a random amount of time until other units have likely had a chance to engage
+		require areas within range of an enemy
+		require areas that are not too close to an enemy
+		SCALE BY
+			enough to be higher than hide_units
+			friendliness
+			areas with asteroids
+			areas with nebulae
+		-->
+	<Good_Space_Artillery_Area>
+		(Game.Age > (60 # 120))
+		*
+		(4000 > Variable_Target.DistanceToNearestEnemy)
+		*
+		(Variable_Target.DistanceToNearestEnemy > 2000)
+		*
+		(
+			30.0
+			+
+			2.0 * Function_Space_Area_Is_Friendly.Evaluate
+			+
+			5.0 * (2000 > Script_GetDistanceToNearestSpaceField.Evaluate{Parameter_Script_String = "ASTEROID"})
+			+
+			5.0 * (2000 > Script_GetDistanceToNearestSpaceField.Evaluate{Parameter_Script_String = "NEBULA"})
+		)
+	</Good_Space_Artillery_Area>
+
+	<Good_Space_Purrgil_Position>
+		10 
+		*
+		(Variable_Target.DistanceToNearestEnemy > 4000)
+		*
+		Variable_Target.TimeLastSeen
+	</Good_Space_Purrgil_Position>
+
+	<!--  
+		Big factor to make sure this comes top
+		Has enough time passed (different for attacker and defender so that we don't attack and then instantly retreat)
+		AND
+			Are we attackers AND greatly outnumbered 
+			OR
+			Are we defenders AND without a space station AND greatly outnumbered 
+			OR
+			Have we been caught with only shuttles
+			OR
+			Are we outnumbered with little real force and many transports
+			OR
+			Are we the defender and have enough transports that it's worth abandoning space control to save them
+		
+		Removed over attenuation - it could send force to zero (or negative) which could lead to retreating/not retreating in unexpected
+		circumstances
+		-->
+	<Want_To_Retreat_From_Space>
+		50.0
+		*
+		(1.0 - (Script_NotAbleToRetreat.Evaluate))
+		*
+		(
+            Variable_Self.IsDefender 				<!-- If im defender and i have no stations, consider retreat as early as possible. If i have a station, wait for defense fleet to spawn -->
+			*
+			(
+				(Game.Age > 30)
+				*
+				(Variable_Self.FriendlyForceUnnormalized {Parameter_Category = GameObjectCategoryType[SpaceStructure]} == 0)
+				+
+				(Game.Age > 120)
+				*
+				(Variable_Self.FriendlyForceUnnormalized {Parameter_Category = GameObjectCategoryType[SpaceStructure]} >= 1)
+			)
+            +
+            (1 - Variable_Self.IsDefender)
+			*
+			(
+				(Game.Age > 120)
+				+
+				(Game.Age > 30)
+				*
+				(1.0 - Function_Forces_Are_Not_Mainly_Transports.Evaluate)
+			)
+		)
+        *
+		(
+			(
+				Game.IsCampaignGame
+				*
+				(
+					(1.0 - Variable_Self.IsDefender)
+					*
+					(Variable_Self.EnemyForceUnnormalized >= (2.0 * (Variable_Self.FriendlyForceUnnormalized{Parameter_Category = GameObjectCategoryType[Capital | Cruiser | Frigate | Corvette | Bomber | Fighter]} + Variable_Self.ReinforcementsUnnormalized{Parameter_Attenuator = 0.8}) ) )
+					+
+					Variable_Self.IsDefender
+					*
+                    (
+                        (Variable_Self.EnemyForceUnnormalized >= ((2.0 + (2.0 * Function_Has_Powered_Ground_To_Space_Weapon.Evaluate) + (1.0 * (Variable_Self.BaseLevel > 0))) * (Variable_Self.FriendlyForceUnnormalized{Parameter_Category = GameObjectCategoryType[Capital | Cruiser | Frigate | Corvette | Bomber | Fighter]} + Variable_Self.ReinforcementsUnnormalized{Parameter_Attenuator = 0.8})))
+                        *
+                        (1 - Function_Has_Defensive_Space_Structure.Evaluate)
+                        +
+                        (Variable_Self.EnemyForceUnnormalized >= ((4.0 + (4.0 * Function_Has_Powered_Ground_To_Space_Weapon.Evaluate) + (1.0 * (Variable_Self.BaseLevel > 0))) * (Variable_Self.FriendlyForceUnnormalized{Parameter_Category = GameObjectCategoryType[SpaceStructure | Capital | Cruiser | Frigate | Corvette | Bomber | Fighter]} + Variable_Self.ReinforcementsUnnormalized{Parameter_Attenuator = 0.8})))
+                        *
+                       	(Function_Has_Defensive_Space_Structure.Evaluate)
+                    )
+					+
+					(1.0 - Function_Forces_Are_Not_Mainly_Transports.Evaluate)
+									<!-- DIDN'T WORK -->
+		<!--
+					+
+					(
+						Function_Enemy_Forces_Are_Mainly_Bombers.Evaluate 
+						*
+						Function_Forces_Are_Mainly_Capital.Evaluate 
+						* 
+						(Variable_Self.FriendlyForceUnnormalized{Parameter_Category = GameObjectCategoryType[Bomber]} >= Variable_Self.EnemyForceUnnormalized{Parameter_Category = GameObjectCategoryType[Capital], Parameter_Attenuator = 0.01})
+					)
+					-->
+				)
+				+
+				(1 - Game.IsCampaignGame)
+				*
+				(Variable_Self.BaseLevel == 0)
+			)
+			> 0
+		)
+	</Want_To_Retreat_From_Space>
+
+
+	<Has_Defensive_Space_Structure>
+		(Variable_Self.HasUnit{Parameter_Type = "E_Defense_Golan1",
+							Parameter_Type = "E_Defense_Golan2",
+							Parameter_Type = "E_Defense_Golan3",
+							Parameter_Type = "R_Defense_XQ1",
+							Parameter_Type = "R_Defense_Queen",
+							Parameter_Type = "R_Space_Outpost",
+							Parameter_Type = "R_Defense_Mistress",
+							Parameter_Type = "R_Defense_Empress",
+							Parameter_Type = "BS_Skyhook_1",
+							Parameter_Type = "BS_Skyhook_2",
+							Parameter_Type = "BS_Skyhook_3",
+							Parameter_Type = "T_FireStar",
+							Parameter_Type = "P_FireStar",
+							Parameter_Type = "U_FireStar",
+							Parameter_Type = "CSA_FireStar",
+							Parameter_Type = "H_FireStar",
+							Parameter_Type = "T_FireStar_2",
+							Parameter_Type = "P_FireStar_2",
+							Parameter_Type = "U_FireStar_2",
+							Parameter_Type = "CSA_FireStar_2",
+							Parameter_Type = "H_FireStar_2",
+							Parameter_Type = "U_Defense_Coreship",
+							Parameter_Type = "T_XQ_Combat",
+							Parameter_Type = "CSA_Defense_Golan1",
+							Parameter_Type = "Minor_Customs_Combat_1",
+							Parameter_Type = "Hutts_Customs_Combat_1",
+							Parameter_Type = "Hapan_Defense_Station_Small",
+							Parameter_Type = "Hapan_Defense_Station"
+						})
+	</Has_Defensive_Space_Structure>
+	<!-- 
+			Is this a campaign game (the AI doesn't retreat in skirmish)
+			AND
+			Are we capable of retreat
+			AND
+			Are we not pirates
+	-->
+	<Allowed_To_Retreat_From_Space>
+		Game.IsCampaignGame
+		*
+		Variable_Self.CanRetreat
+		*
+		(Game.Age > 30)
+		*
+		(
+			1.0 - 
+			(
+				Variable_Self.IsFaction {Parameter_Faction = "Pirates"}
+				+
+				Variable_Self.IsFaction {Parameter_Faction = "Independent"}
+				+
+				Variable_Self.IsFaction {Parameter_Faction = "Warlords"}
+				+
+				Variable_Self.IsFaction {Parameter_Faction = "Hostile"}
+				+
+				Variable_Self.IsFaction {Parameter_Faction = "Sarlacc"}
+			)
+		)
+		*
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Controlls_Multiple_Planets"})
+	</Allowed_To_Retreat_From_Space>
+
+	<Should_Retreat_From_Space>
+		Function_Want_To_Retreat_From_Space.Evaluate
+		*
+		Function_Allowed_To_Retreat_From_Space.Evaluate
+	</Should_Retreat_From_Space>
+
+	<Has_Space_Station>
+		(Variable_Target.StarbaseLevel > 0)
+	</Has_Space_Station>
+
+	<!-- Generally shoot at the greatest relative force, but prefer units over starbases 
+
+		don't bother with Corvettes, they're nearly impossible to hit
+
+	-->
+
+	<Has_Power_Generator>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Planet_Has_Power_Generator"})
+	</Has_Power_Generator>
+
+	<Planet_Has_Power_Generator>
+		(Variable_Target.StructureCount {Parameter_Type = "E_Galactic_Power_Generator",
+										Parameter_Type = "R_Galactic_Power_Generator",
+										Parameter_Type = "U_Galactic_Power_Generator",
+										Parameter_Type = "Minor_Galactic_Power_Generator"} > 0)
+	</Planet_Has_Power_Generator>
+
+	<Has_Ground_To_Space_Weapon>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Ground_To_Space_Weapon_Structure_Count"})
+	</Has_Ground_To_Space_Weapon>
+
+	<Has_Powered_Ground_To_Space_Weapon>
+		Function_Has_Power_Generator.Evaluate 
+		*
+		Function_Has_Ground_To_Space_Weapon.Evaluate
+	</Has_Powered_Ground_To_Space_Weapon>
+
+	<Needs_Hypervelocity_Shot>
+		100
+		*
+		(1 - (Variable_Target.Force{Parameter_Category = GameObjectCategoryType[Fighter|Bomber|Transport|Corvette]} > 0))
+		*
+		Variable_Target.Force
+		*
+		Function_Is_Enemy_Faction.Evaluate
+		*
+		(
+			1 * Function_Is_Space_Structure.Evaluate
+			+
+			20 * (1 - Function_Is_Space_Structure.Evaluate)
+		)
+		*
+		(Game.Age > 10.0)
+	</Needs_Hypervelocity_Shot>
+
+	<DS_Shooting_Factor>
+		50.0
+		*
+		Variable_Self.IsFaction {Parameter_Faction = "Empire"}
+	</DS_Shooting_Factor>
+
+	<Needs_DS_Shot>
+		100
+		*
+		(1 - (Variable_Target.Force{Parameter_Category = GameObjectCategoryType[Fighter|Bomber|Transport|Corvette]} > 0))
+		*
+		Variable_Target.Force
+		*
+		Function_Is_Enemy_Faction.Evaluate
+		*
+		(
+			1 * Function_Is_Space_Structure.Evaluate
+			+
+			20 * (1 - Function_Is_Space_Structure.Evaluate)
+		)
+		*
+		(Game.Age > 10.0)
+		* 
+		(1.0 - (Variable_Target.Type.IsType {Parameter_Type = "Home_One"}))
+	</Needs_DS_Shot>
+
+	<!-- Is this something we'd like to fire an Ion Cannon at?  If we just shot it, 
+		we may prefer firing on a weaker unit with full shields or energy.
+
+		don't bother with Corvettes, they're nearly impossible to hit
+	
+		the unit's relative force
+		the % of shield remaining 
+		their engines aren't currently disabled
+		prefer units over starbases
+		 
+		UNUSED
+		the % of energy remaining (used for engines, shields, and weapons)
+		+
+		Variable_Target.Energy
+	-->
+	<Needs_Ion_Shot>
+		100
+		*
+		(1 - (Variable_Target.Force{Parameter_Category = GameObjectCategoryType[Fighter|Bomber|Transport|Corvette]} > 0))
+		*
+        Function_Is_Enemy_Faction.Evaluate
+		*
+		(
+			2.5 * Variable_Target.Force
+			+
+			Variable_Target.Shield
+			+
+			Variable_Target.AreEnginesOnline
+		)
+		*
+		(
+			1 * Function_Is_Space_Structure.Evaluate
+			+
+			20 * (1 - Function_Is_Space_Structure.Evaluate)
+		)
+		*
+		(Game.Age > 10.0)
+	</Needs_Ion_Shot>
+
+	<Is_Enemy_Faction>
+		1
+		-
+		(Variable_Target.Owner.IsFaction {Parameter_Faction = "Neutral"}
+		+
+		Variable_Target.Owner.IsFaction {Parameter_Faction = "Sarlacc"})
+	</Is_Enemy_Faction>
+
+	<!-- These are fleeting opportunities, so go about these with high desire 
+
+	Does the area have relatively isolated weak units.  Magic number should result in this being the highest priority.
+	ADD DESIRE
+	Do we have some weak units that need assistance (dogfight conditions, for example)
+	ADD DESIRE
+	Is this near our starbase
+	-->
+	<!--
+	<Good_Turbo_Attack_Location_Opportunity>
+		(
+			20 * (Function_Fighter_Location_Isolated.Evaluate > 0.2) * Function_Fighter_Location_Isolated.Evaluate
+		)
+		+
+		(
+			15 * (Variable_Target.FriendlyForce {Parameter_Category = GameObjectCategoryType[Fighter|Bomber|Transport]} > 0) 
+			*
+			Variable_Target.EnemyForce {Parameter_Category = GameObjectCategoryType[Fighter|Bomber|Transport]} /
+			(Variable_Target.EnemyForce {Parameter_Category = GameObjectCategoryType[Fighter|Bomber|Transport]} +
+			Variable_Target.FriendlyForce {Parameter_Category = GameObjectCategoryType[Fighter|Bomber|Transport]})
+		)
+		+
+		(
+			15 * (Variable_Target.EnemyForce {Parameter_Category = GameObjectCategoryType[Fighter|Bomber|Transport]} > 0)
+			*(2000 > Function_Distance_To_Nearest_Friendly_Starbase.Evaluate)
+		)
+	</Good_Turbo_Attack_Location_Opportunity>
+-->
+	<Good_Turbo_Attack_Location_Opportunity>
+        20.0 * (Function_Unit_Isolation_Location.Evaluate - 0.2)
+        *
+        Variable_Target.Location.EnemyForce {Parameter_Category = GameObjectCategoryType[Fighter|Bomber|Transport]}
+        *
+        (Variable_Target.DistanceToNearestEnemy{Parameter_Category = GameObjectCategoryType[Frigate|Cruiser|Capital|SpaceStructure]} > 3000)
+        *
+        (4000 > Function_Distance_To_Nearest_Friendly_Starbase.Evaluate)
+        *
+						<!--
+        (Script_IsFreestoreInAggressiveMode.Evaluate)
+        *-->
+        (Game.Age > 30)
+	</Good_Turbo_Attack_Location_Opportunity>
+
+
+
+	<!-- normalized threat isolation for weak units by location
+	-->
+	<Fighter_Location_Isolated>
+		Variable_Target.EnemyForce {Parameter_Category = GameObjectCategoryType[Fighter|Bomber|Transport]}
+		/
+		(
+			Variable_Target.EnemyForce {Parameter_Category = GameObjectCategoryType[Fighter|Bomber|Transport]}
+			+
+			Variable_Target.EnemyForce {Parameter_Category = GameObjectCategoryType[Corvette|Frigate|Cruiser|Capital|SpaceStructure]}
+		)
+	</Fighter_Location_Isolated>
+
+	<!-- These are fleeting opportunities, so go about these with high desire 
+	Basically, we're looking for isolated weak units that we can quickly deal with.
+
+	Does the unit have shields down or nearly down
+	Is relativly isolated from allies, with a cutoff
+	OR
+	Is this an artillery piece
+
+	SCALE BY
+	Unit health
+
+
+	-->
+	<Good_Turbo_Attack_Unit_Opportunity>
+        20.0
+        *
+        (Function_Unit_Isolation.Evaluate - 0.2)
+        *
+        Variable_Target.Location.EnemyForce {Parameter_Category = GameObjectCategoryType[Fighter|Bomber|Transport]}
+        *
+        (Variable_Target.DistanceToNearestEnemy{Parameter_Category = GameObjectCategoryType[Frigate|Cruiser|Capital|SpaceStructure]} > 3000)
+        *
+        (4000 > Function_Distance_To_Nearest_Friendly_Starbase.Evaluate)
+        *
+        (Script_IsFreestoreInAggressiveMode.Evaluate)
+        *
+        (Game.Age > 30)
+	</Good_Turbo_Attack_Unit_Opportunity>
+
+	<!-- normalized threat isolation for a unit 
+	-->
+	<Unit_Isolation_Location>
+		Variable_Target.Location.Force / (Variable_Target.Location.EnemyForce + Variable_Target.Location.Force)
+	</Unit_Isolation_Location>
+
+	<Unit_Isolation>
+        Variable_Target.Force / (Variable_Target.EnemyForce + Variable_Target.Force)
+	</Unit_Isolation>
+
+	<!-- 
+	-->
+	<Need_To_Secure_Contestable>
+		Variable_Target.IsContestable
+		*
+		( 
+			5 * (Variable_Target.Location.EnemyForce == 0)
+			+
+			5 * (1 - Variable_Target.Location.EnemyForce)
+			+
+			20 * clamp( (10000 / (Variable_Target.DistanceToNearestFriendly {Parameter_Category = GameObjectCategoryType[SpaceStructure]} + 1)), 0, 2)
+			+
+			1
+		)
+		*
+		(1 - Variable_Target.HasBuiltObject)
+	</Need_To_Secure_Contestable>
+
+	<!-- 
+	Disallow securing distant contestables if this is an easy AI and it already has N resource plots.
+
+	For skirmish games, sink desire on non refinery build pads if we don't have any yet.
+		Note: space station reveal range is about 2000
+	-->
+	<Need_To_Secure_Contestable_Space>
+		(1 - Function_Should_Firesale_Space.Evaluate)
+		*
+		Function_Need_To_Secure_Contestable.Evaluate
+		<!--*
+		(Function_Distance_To_Nearest_Enemy_Starbase.Evaluate > 2500)-->
+		*
+		(
+			(
+				Game.IsCampaignGame
+				*
+				(
+					(
+						Variable_Self.IsDefender
+						*
+						(1.0 - Script_IsFreestoreInAggressiveMode.Evaluate)
+						*
+						(Script_TargetHasProperty.Evaluate{Parameter_Script_String = "TURRET"})
+					)
+					+
+					(
+						(1.0 - (Script_TargetHasProperty.Evaluate{Parameter_Script_String = "TURRET"}))
+					)
+				)
+				*
+				<!-- Need enough money to buy something -->
+				(Variable_Self.CreditsUnnormalized >= 1000)
+			)
+			+
+			(
+				(Game.IsCampaignGame == 0.0)
+				*
+				(
+					Function_Is_Refinery_Pad_Space.Evaluate
+					+
+					(1 - Function_Is_Refinery_Pad_Space.Evaluate)
+					*
+					(Function_Number_Resource_Structures_Space.Evaluate)
+				)
+			)
+		)
+	</Need_To_Secure_Contestable_Space>
+
+	<Number_Resource_Structures_Space>
+		Variable_Self.TacticalBuiltStructureCount{Parameter_Type = "Empire_Mineral_Extractor"
+													,Parameter_Type = "Rebel_Mineral_Extractor"
+													,Parameter_Type = "Underworld_Mineral_Extractor"
+													,Parameter_Type = "Rebel_Defense_Satellite_Tibana"
+													,Parameter_Type = "Empire_Defense_Satellite_Tibana"
+													,Parameter_Type = "Underworld_Defense_Satellite_Tibana"}
+	</Number_Resource_Structures_Space>
+
+
+	<!-- Really high desire if there are not many enemies around relative to our presence
+		*
+		(1 - Variable_Target.HasBuiltObject)
+	-->
+	<Need_To_Build_Structure_Space>
+		10.0 
+		*
+		(1 - Function_Is_Saving_For_Refineries_Space.Evaluate)
+		*
+		(1 - Function_Skirmish_Needs_New_Space_Station.Evaluate)
+		*
+		(
+			0.2 >
+			(
+				Variable_Target.Location.EnemyForce /
+				(Variable_Target.Location.EnemyForce + Variable_Target.Location.FriendlyForce )
+			)
+		)
+	</Need_To_Build_Structure_Space>
+
+	<!-- 
+		*
+		(1 - Variable_Target.HasBuiltObject)
+		Note: space station reveal range is about 2000
+	-->
+	<Need_To_Build_Refinery_Space>
+		50.0 
+		*
+		(
+			0.2 >
+			(
+				Variable_Target.Location.EnemyForce /
+				(Variable_Target.Location.EnemyForce + Variable_Target.Location.FriendlyForce )
+			)
+		)
+		<!--*
+		(Function_Distance_To_Nearest_Enemy_Starbase.Evaluate > 2500)-->
+	</Need_To_Build_Refinery_Space>
+
+	<!-- Save cash
+	If we have a refinery build pad without a refinery
+	AND
+	We don't have a surplus of cash
+	-->
+	<Is_Saving_For_Refineries_Space>
+		(Variable_Self.OpenBuildPadCount{Parameter_Type = "Mineral_Extractor_Pad"} > 0)
+		*
+		(1500 > Variable_Self.CreditsUnnormalized)
+	</Is_Saving_For_Refineries_Space>
+
+
+	<Is_Refinery_Pad_Space>
+		Variable_Target.Type.IsType {Parameter_Type = "Mineral_Extractor_Pad"}
+	</Is_Refinery_Pad_Space>
+
+	<!-- 
+	-->
+	<Tactical_Multiplayer_Should_Build_Generic_Space>
+		(1 - Function_Is_Saving_For_Refineries_Space.Evaluate)
+		*
+		Function_Tactical_Multiplayer_Should_Build_Generic.Evaluate
+	</Tactical_Multiplayer_Should_Build_Generic_Space>
+
+
+	<!-- 
+
+	-->
+	<Should_Purchase_Ability_Generic_Space>
+		<!--	(Game.Age > 120)
+		*
+		(Variable_Self.FriendlyForce > (0.5 * Variable_Self.EnemyForce))
+		*
+		(
+			(Game.IsCampaignGame == 0)
+			*
+			(1 - Function_Is_Saving_For_Refineries_Space.Evaluate)
+			*
+			(Function_Number_Resource_Structures_Space.Evaluate > 0)
+			*
+			(1 - Function_Skirmish_Needs_New_Space_Station.Evaluate)
+			*
+			(8 > Variable_Self.UnitSpaceAvailable)
+			*
+			(
+				1.0
+				+
+				10.0 * (Variable_Self.FriendlyForceUnnormalized{Parameter_Attenuator = 1.0} >= (0.8 * Variable_Enemy.ForceUnnormalized{Parameter_Attenuator = 1.0}))
+				+
+				(5.0 * (0#1>0.5))
+		))
+		+
+		(2.0 * (Game.IsCampaignGame)) -->
+		(Variable_Self.FriendlyForceUnnormalized {Parameter_Category = GameObjectCategoryType[Fighter | Bomber | Corvette | Frigate | Cruiser | Capital]} > 355.0)
+		*
+		(Variable_Self.CreditsUnnormalized >= 1800)
+		*
+		((Variable_Self.BaseLevel >= 1.0)
+		+
+		(Variable_Self.BaseLevel >= 2.0)
+		+
+		(Variable_Self.BaseLevel >= 3.0)
+		+
+		(Function_Number_Resource_Structures_Space.Evaluate)
+		+
+		((5.0 * (Variable_Self.CreditsUnnormalized >= 8000))
+		*
+		(Variable_Self.FriendlyForceUnnormalized {Parameter_Category = GameObjectCategoryType[Fighter | Bomber | Corvette | Frigate | Cruiser | Capital]} > 4000.0)))
+	</Should_Purchase_Ability_Generic_Space>
+
+	<Should_Setup_Minefield>
+		Variable_Target.EnemyUnitConcentration
+        *
+        Function_Is_Defender.Evaluate
+	</Should_Setup_Minefield>
+
+	<Should_Capture_Secondary_Structure>
+		(Game.IsCampaignGame == 1)
+        <!--*
+        (1.0 - Variable_Self.IsFaction {Parameter_Faction = "Hostile"})-->
+        *
+        (
+            Variable_Self.IsDifficulty{Parameter_Difficulty_Level_Type = DifficultyLevelType[Hard]}
+            +
+            (
+                Variable_Self.IsDifficulty{Parameter_Difficulty_Level_Type = DifficultyLevelType[Normal]}
+                *
+                (Game.Age > 15)
+            )
+            +
+            (
+                Variable_Self.IsDifficulty{Parameter_Difficulty_Level_Type = DifficultyLevelType[Easy]}
+                *
+                (Game.Age > 30)
+            )
+        )
+				<!--		*-->
+		<!--		Variable_Target.IsContestable-->
+		<!--		*-->
+		<!--		Function_Need_To_Secure_Contestable.Evaluate-->
+		*
+		50.0
+		*
+		(Script_DoCaptureablesExistSpace.Evaluate)
+				<!--		(1.0 - (Script_TargetHasProperty.Evaluate{Parameter_Script_String = "TURRET"}))-->
+		<!--		*-->
+		<!--		(1.0 + (1.0 * Variable_Target.Force{Parameter_Category = GameObjectCategoryType[Capital | Cruiser | Frigate | Corvette]}))-->
+		<!--		*-->
+		<!--		(-->
+		<!--			(-->
+		<!--				Variable_Self.IsDefender-->
+		<!--				*-->
+		<!--				Variable_Target.DistanceToNearestEnemy > 5000-->
+		<!--			)-->
+		<!--			+-->
+		<!--			(1.0 - Variable_Self.IsDefender)-->
+		<!--		)-->
+	</Should_Capture_Secondary_Structure>
+
+	<!-- 
+	High desire
+			Do we want to retreat
+			AND
+			We're not allowed
+		OR
+				It's a skirmish game
+				AND
+				If we're near the unit cap
+				AND
+					We've got better stuff in the reinforcement pool
+					OR
+					We've got some stuff in the reinforcement pool
+					OR
+					We've got more than the enemy has in reinforcements
+			OR
+				The enemy has no forces except capital (space station)
+
+	
+	-->
+	<Should_Burn_Units_Space>
+		50
+		*
+		<!-- Function_Should_Firesale_Space.Evaluate
+		* -->
+		(
+			(Game.IsCampaignGame == 0)
+			*
+			(
+				(5 > Variable_Self.UnitSpaceAvailable)
+				*
+				(
+					(Variable_Self.ReinforcementsUnnormalized > Variable_Self.FriendlyForceUnnormalized{Parameter_Category = GameObjectCategoryType[Fighter|Bomber|Corvette|Frigate]})
+					+
+					(Variable_Self.ReinforcementsUnnormalized > (Variable_Self.FriendlyForceUnnormalized{Parameter_Category = GameObjectCategoryType[Fighter|Bomber|Corvette|Frigate]} * 0.25))
+					+
+					(Variable_Self.ReinforcementsUnnormalized > Variable_Self.EnemyForceUnnormalized{Parameter_Category = GameObjectCategoryType[Fighter|Bomber|Corvette|Frigate]})
+				)
+			)
+			+
+			(Game.IsCampaignGame == 1)
+			*
+			(
+				(Game.Age > 300.0)
+				*
+				(4000 > Variable_Self.FriendlyForceUnnormalized{Parameter_Category = GameObjectCategoryType[Fighter|Bomber|Gunship|Corvette|Frigate|Cruiser|Capital]})
+				*
+				(
+					Variable_Self.IsDefender
+					<!-- *
+					(Variable_Self.BaseLevel == 0) -->
+					*
+					(1 - Function_Has_Defensive_Space_Structure.Evaluate)
+					<!-- +
+					(1 - Variable_Self.IsDefender) -->
+				)
+				*
+				(1.0 - Variable_Self.IsFaction {Parameter_Faction = "Sarlacc"})
+			)
+		)
+	</Should_Burn_Units_Space>
+
+	<Should_Firesale_Space>
+		Function_Want_To_Retreat_From_Space.Evaluate
+		*
+		(1 - Function_Allowed_To_Retreat_From_Space.Evaluate)
+	</Should_Firesale_Space>
+
+	<Enemy_Retreating>
+		Variable_Enemy.IsRetreating
+	</Enemy_Retreating>
+
+	<Self_Retreating>
+		Variable_Self.IsRetreating
+	</Self_Retreating>
+
+	<Important_Space_Units_Force>
+		Variable_Self.FriendlyForceUnnormalized {Parameter_Category = GameObjectCategoryType[Corvette | Frigate | Cruiser | Capital | SpaceStructure]}
+	</Important_Space_Units_Force>
+
+	<Important_Enemy_Space_Units_Force>
+		Variable_Self.EnemyForceUnnormalized {Parameter_Category = GameObjectCategoryType[Corvette | Frigate | Cruiser | Capital | SpaceStructure]}
+	</Important_Enemy_Space_Units_Force>
+
+	<Non_Space_Structure_Force_Unnormalized>
+		Variable_Self.FriendlyForceUnnormalized - Variable_Self.FriendlyForceUnnormalized {Parameter_Category = GameObjectCategoryType[SpaceStructure]}
+	</Non_Space_Structure_Force_Unnormalized>
+
+	<Need_To_Patrol_Space>
+        (1 - Function_Should_Burn_Units_Space.Evaluate)
+        *
+        clamp(	Variable_Self.IsDefender
+        *
+        (1 - Variable_Target.Location.FriendlyForce)
+        *
+        ( Variable_Target.DistanceToNearestFriendly / 10 )
+        ,0
+        ,3
+        )
+	</Need_To_Patrol_Space>
+
+	<Is_Skirmish_Mode>
+		Game.IsCampaignGame == 0.0
+	</Is_Skirmish_Mode>
+
+	<!-- Need a source of cash, a reasonable force in play (exclude capital since the station itself probably covers that
+		Base upgrades on time, or else any time the unit power race is way out of balance -->
+	<Skirmish_Needs_New_Space_Station>
+		(Game.IsCampaignGame == 0.0)
+		*
+		(Function_Number_Resource_Structures_Space.Evaluate >= 1.0)
+		*
+		(Variable_Self.FriendlyForceUnnormalized {Parameter_Category = GameObjectCategoryType[Fighter | Bomber | Gunship | Corvette | Frigate | Cruiser | Capital]} > 1000.0)
+		*
+		((Game.Age > 60.0) * (Variable_Self.BaseLevel == 1.0)
+		+
+		(Game.Age > 180.0) * (Variable_Self.BaseLevel == 2.0))
+	</Skirmish_Needs_New_Space_Station>
+
+	<Skirmish_Needs_New_Space_Station_With_Multiplier>
+		50.0 * Function_Skirmish_Needs_New_Space_Station.Evaluate
+	</Skirmish_Needs_New_Space_Station_With_Multiplier>
+
+	<Skirmish_Needs_Magic_Cash_Drop_Space>
+		50.0
+		*
+		(Variable_Self.BaseLevel > 0.0)
+		*
+		(1000.0 + (3000 * (Function_Number_Resource_Structures_Space.Evaluate == 0.0)) > Variable_Self.CreditsUnnormalized)
+		*
+		(Variable_Self.EnemyForceUnnormalized > Variable_Self.FriendlyForceUnnormalized)
+		*
+		(Game.Age > 180.0)
+		*
+		(Game.IsCampaignGame == 0.0)
+	</Skirmish_Needs_Magic_Cash_Drop_Space>
+
+	<Need_To_Defend_Space_Station>
+		50.0
+		*
+		((Game.IsCampaignGame == 0) + Variable_Self.IsDefender)
+		*
+        Function_Is_Space_Structure.Evaluate
+		*
+		(
+			(20 * Variable_Target.HasTakenDamage {Parameter_Time = 5})
+			+
+			(4000 > Variable_Target.DistanceToNearestEnemy )
+		)
+	</Need_To_Defend_Space_Station>
+
+	<Need_To_Defend_Secondary_Station>
+		50.0
+		*
+		((Game.IsCampaignGame == 0) + Variable_Self.IsDefender)
+		*
+		Function_Is_Secondary_Starbase.Evaluate
+		*
+		(
+			(20 * Variable_Target.HasTakenDamage {Parameter_Time = 5})
+			+
+			(4000 > Variable_Target.DistanceToNearestEnemy )
+		)
+	</Need_To_Defend_Secondary_Station>
+
+
+	<Has_Tech_For_Unit_Spawn_Empire_Tech_Space_Small_1>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Empire_Tech_Space_Small_1"})
+	</Has_Tech_For_Unit_Spawn_Empire_Tech_Space_Small_1>
+
+	<Has_Tech_For_Unit_Spawn_Empire_Tech_Space_Small_2>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Empire_Tech_Space_Small_2"})
+	</Has_Tech_For_Unit_Spawn_Empire_Tech_Space_Small_2>
+
+	<Has_Tech_For_Unit_Spawn_Empire_Tech_Space_Small_3>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Empire_Tech_Space_Small_3"})
+	</Has_Tech_For_Unit_Spawn_Empire_Tech_Space_Small_3>
+
+	<Has_Tech_For_Unit_Spawn_Empire_Tech_Space_Small_4>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Empire_Tech_Space_Small_4"})
+	</Has_Tech_For_Unit_Spawn_Empire_Tech_Space_Small_4>
+
+	<Has_Tech_For_Unit_Spawn_Empire_Tech_Space_Medium_1>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Empire_Tech_Space_Medium_1"})
+	</Has_Tech_For_Unit_Spawn_Empire_Tech_Space_Medium_1>
+
+	<Has_Tech_For_Unit_Spawn_Empire_Tech_Space_Medium_2>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Empire_Tech_Space_Medium_2"})
+	</Has_Tech_For_Unit_Spawn_Empire_Tech_Space_Medium_2>
+
+	<Has_Tech_For_Unit_Spawn_Empire_Tech_Space_Medium_3>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Empire_Tech_Space_Medium_3"})
+	</Has_Tech_For_Unit_Spawn_Empire_Tech_Space_Medium_3>
+
+	<Has_Tech_For_Unit_Spawn_Empire_Tech_Space_Medium_4>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Empire_Tech_Space_Medium_4"})
+	</Has_Tech_For_Unit_Spawn_Empire_Tech_Space_Medium_4>
+
+	<Has_Tech_For_Unit_Spawn_Empire_Tech_Space_Large_1>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Empire_Tech_Space_Large_1"})
+	</Has_Tech_For_Unit_Spawn_Empire_Tech_Space_Large_1>
+
+	<Has_Tech_For_Unit_Spawn_Empire_Tech_Space_Large_2>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Empire_Tech_Space_Large_2"})
+	</Has_Tech_For_Unit_Spawn_Empire_Tech_Space_Large_2>
+
+	<Has_Tech_For_Unit_Spawn_Empire_Tech_Space_Large_3>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Empire_Tech_Space_Large_3"})
+	</Has_Tech_For_Unit_Spawn_Empire_Tech_Space_Large_3>
+
+	<Has_Tech_For_Unit_Spawn_Empire_Tech_Space_Large_4>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Empire_Tech_Space_Large_4"})
+	</Has_Tech_For_Unit_Spawn_Empire_Tech_Space_Large_4>
+
+	<Has_Tech_For_Unit_Spawn_Empire_Tech_Space_Large_5>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Empire_Tech_Space_Large_5"})
+	</Has_Tech_For_Unit_Spawn_Empire_Tech_Space_Large_5>
+
+	<Has_Tech_For_Unit_Spawn_Rebel_Tech_Space_Small_1>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Rebel_Tech_Space_Small_1"})
+	</Has_Tech_For_Unit_Spawn_Rebel_Tech_Space_Small_1>
+
+	<Has_Tech_For_Unit_Spawn_Rebel_Tech_Space_Small_2>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Rebel_Tech_Space_Small_2"})
+	</Has_Tech_For_Unit_Spawn_Rebel_Tech_Space_Small_2>
+
+	<Has_Tech_For_Unit_Spawn_Rebel_Tech_Space_Small_3>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Rebel_Tech_Space_Small_3"})
+	</Has_Tech_For_Unit_Spawn_Rebel_Tech_Space_Small_3>
+
+	<Has_Tech_For_Unit_Spawn_Rebel_Tech_Space_Small_4>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Rebel_Tech_Space_Small_4"})
+	</Has_Tech_For_Unit_Spawn_Rebel_Tech_Space_Small_4>
+
+	<Has_Tech_For_Unit_Spawn_Rebel_Tech_Space_Medium_1>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Rebel_Tech_Space_Medium_1"})
+	</Has_Tech_For_Unit_Spawn_Rebel_Tech_Space_Medium_1>
+
+	<Has_Tech_For_Unit_Spawn_Rebel_Tech_Space_Medium_2>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Rebel_Tech_Space_Medium_2"})
+	</Has_Tech_For_Unit_Spawn_Rebel_Tech_Space_Medium_2>
+
+	<Has_Tech_For_Unit_Spawn_Rebel_Tech_Space_Medium_3>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Rebel_Tech_Space_Medium_3"})
+	</Has_Tech_For_Unit_Spawn_Rebel_Tech_Space_Medium_3>
+
+	<Has_Tech_For_Unit_Spawn_Rebel_Tech_Space_Medium_4>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Rebel_Tech_Space_Medium_4"})
+	</Has_Tech_For_Unit_Spawn_Rebel_Tech_Space_Medium_4>
+
+	<Has_Tech_For_Unit_Spawn_Rebel_Tech_Space_Medium_5>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Rebel_Tech_Space_Medium_5"})
+	</Has_Tech_For_Unit_Spawn_Rebel_Tech_Space_Medium_5>
+
+	<Has_Tech_For_Unit_Spawn_Rebel_Tech_Space_Large_1>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Rebel_Tech_Space_Large_1"})
+	</Has_Tech_For_Unit_Spawn_Rebel_Tech_Space_Large_1>
+
+	<Has_Tech_For_Unit_Spawn_Rebel_Tech_Space_Large_2>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Rebel_Tech_Space_Large_2"})
+	</Has_Tech_For_Unit_Spawn_Rebel_Tech_Space_Large_2>
+
+	<Has_Tech_For_Unit_Spawn_Rebel_Tech_Space_Large_3>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Rebel_Tech_Space_Large_3"})
+	</Has_Tech_For_Unit_Spawn_Rebel_Tech_Space_Large_3>
+
+	<Has_Tech_For_Unit_Spawn_Rebel_Tech_Space_Large_4>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Rebel_Tech_Space_Large_4"})
+	</Has_Tech_For_Unit_Spawn_Rebel_Tech_Space_Large_4>
+
+	<Has_Tech_For_Unit_Spawn_Rebel_Tech_Space_Large_5>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Rebel_Tech_Space_Large_5"})
+	</Has_Tech_For_Unit_Spawn_Rebel_Tech_Space_Large_5>
+
+	<Has_Tech_For_Unit_Spawn_Rebel_Tech_Space_Sullust_1>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Rebel_Tech_Space_Sullust_1"})
+	</Has_Tech_For_Unit_Spawn_Rebel_Tech_Space_Sullust_1>
+
+	<Has_Tech_For_Unit_Spawn_Rebel_Tech_Space_Sullust_2>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Rebel_Tech_Space_Sullust_2"})
+	</Has_Tech_For_Unit_Spawn_Rebel_Tech_Space_Sullust_2>
+
+
+	<Has_Tech_For_Unit_Spawn_Underworld_Tech_Xizor_1>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Underworld_Tech_Xizor_1"})
+	</Has_Tech_For_Unit_Spawn_Underworld_Tech_Xizor_1>
+
+	<Has_Tech_For_Unit_Spawn_Underworld_Tech_Xizor_2>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Underworld_Tech_Xizor_2"})
+	</Has_Tech_For_Unit_Spawn_Underworld_Tech_Xizor_2>
+
+	<Has_Tech_For_Unit_Spawn_Underworld_Tech_Xizor_3>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Underworld_Tech_Xizor_3"})
+	</Has_Tech_For_Unit_Spawn_Underworld_Tech_Xizor_3>
+
+	<Has_Tech_For_Unit_Spawn_Underworld_Tech_Hutts_1>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Underworld_Tech_Hutts_1"})
+	</Has_Tech_For_Unit_Spawn_Underworld_Tech_Hutts_1>
+
+	<Has_Tech_For_Unit_Spawn_Underworld_Tech_Hutts_2>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Underworld_Tech_Hutts_2"})
+	</Has_Tech_For_Unit_Spawn_Underworld_Tech_Hutts_2>
+
+	<Has_Tech_For_Unit_Spawn_Underworld_Tech_Hutts_3>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Underworld_Tech_Hutts_3"})
+	</Has_Tech_For_Unit_Spawn_Underworld_Tech_Hutts_3>
+
+	<Has_Tech_For_Unit_Spawn_Underworld_Tech_Zann_1>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Underworld_Tech_Zann_1"})
+	</Has_Tech_For_Unit_Spawn_Underworld_Tech_Zann_1>
+
+	<Has_Tech_For_Unit_Spawn_Underworld_Tech_Zann_2>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Underworld_Tech_Zann_2"})
+	</Has_Tech_For_Unit_Spawn_Underworld_Tech_Zann_2>
+
+	<Has_Tech_For_Unit_Spawn_Underworld_Tech_Zann_3>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Underworld_Tech_Zann_3"})
+	</Has_Tech_For_Unit_Spawn_Underworld_Tech_Zann_3>
+
+	<Has_Tech_For_Unit_Spawn_Underworld_Tech_IG88_1>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Underworld_Tech_IG88_1"})
+	</Has_Tech_For_Unit_Spawn_Underworld_Tech_IG88_1>
+
+	<Has_Tech_For_Unit_Spawn_Underworld_Tech_IG88_2>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Underworld_Tech_IG88_2"})
+	</Has_Tech_For_Unit_Spawn_Underworld_Tech_IG88_2>
+
+	<Has_Tech_For_Unit_Spawn_Underworld_Tech_IG88_3>
+		(Script_EvaluateInGalacticContext.Evaluate{Parameter_Script_String = "Has_Global_Building_Underworld_Tech_IG88_3"})
+	</Has_Tech_For_Unit_Spawn_Underworld_Tech_IG88_3>
+
+
+</Equations>

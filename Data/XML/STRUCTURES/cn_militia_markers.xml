@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<SecondaryStructures>
+
+    <MilitiaMarker Name="Marker_E_Pyke_Militia">
+        <Variant_Of_Existing_Type>Template_Marker_Militia</Variant_Of_Existing_Type>
+        <Affiliation>Empire</Affiliation>
+        <Starting_Spawned_Units_Tech_0>N_Pyke_Gunship_S_NV, 2</Starting_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>N_Pyke_Gunship_S_NV, 0</Reserve_Spawned_Units_Tech_0>
+    </MilitiaMarker>
+    <InfoMarker Name="Marker_Info_E_Pyke_Militia">
+        <Variant_Of_Existing_Type>Template_Marker_Info</Variant_Of_Existing_Type>
+    </InfoMarker>
+</SecondaryStructures>

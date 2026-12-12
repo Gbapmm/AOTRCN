@@ -1,0 +1,39 @@
+<?xml version="1.0" ?>
+
+<Story_Mode_Plots>
+    <Active_Plot>AotR_Guides.XML</Active_Plot>
+
+    <!-- Campaign Setup -->
+    <Lua_Script>Story_Sandbox_Big_BlackSun_Random_Pirate_Starting_Forces</Lua_Script>
+    <Active_Plot>Conquests\Big\Story\STORY_BIG_FULL_UNDERWORLD_PLAYER.XML</Active_Plot>
+
+    <Lua_Script>Story_Sandbox_Difficulty_Starting_Forces</Lua_Script>
+    <Active_Plot>Conquests/Big/CampaignName/STORY_CAMPAIGN_NAME_BIG_FULL.XML</Active_Plot>
+
+    <!-- Game Systems -->
+    <Lua_Script>Story_Unit_Filter</Lua_Script>
+    <Active_Plot>Story_Unit_Filter.XML</Active_Plot>
+
+    <Lua_Script>Story_Unit_Unlock_AI</Lua_Script>
+    <Active_Plot>Story_Unit_Unlock_AI.XML</Active_Plot>
+
+    <Lua_Script>Story_Disable_Capital_Buildings</Lua_Script>
+	<Active_Plot>Story_Missions_Generic\Story_Disable_Capital_Buildings.XML</Active_Plot>
+
+    <Lua_Script>Story_Rescue_Underworld</Lua_Script>
+    <Active_Plot>Story_Rescue_Underworld.XML</Active_Plot>
+
+    <Lua_Script>Global_Tech_Underworld</Lua_Script>
+    <Active_Plot>GLOBAL_TECH_UNDERWORLD.XML</Active_Plot>
+
+    <Lua_Script>Story_Mission_Corruption_Underworld</Lua_Script>
+    <Active_Plot>Story_Mission_Corruption_Underworld.XML</Active_Plot>
+
+     <!-- Story Missions -->
+    <Lua_Script>Story_Mission_Underworld_Free_Hutts</Lua_Script>
+    <Active_Plot>Story_Missions_Underworld\Story_Mission_Underworld_Free_Hutts.XML</Active_Plot>
+    
+     <!-- Intervention Missions -->
+    <Lua_Script>Interventions_Underworld_Master</Lua_Script>
+    <Active_Plot>Interventions_Underworld_Master.XML</Active_Plot>
+</Story_Mode_Plots>

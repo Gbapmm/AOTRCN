@@ -1,0 +1,72 @@
+<?xml version="1.0"?>
+<SpaceUnitsCapital>
+	<SpaceUnit Name="Gallius_Rax_Ravager">
+		<Variant_Of_Existing_Type>E_Executor_Star_Destroyer</Variant_Of_Existing_Type>
+		<Is_Named_Hero>Yes</Is_Named_Hero>
+		<Text_ID>TEXT_ROE_E_HERO_RAX</Text_ID>
+		<Icon_Name>ROE_GALLIUS_RAX.TGA</Icon_Name>
+		<Encyclopedia_Text>
+			AOTR_COMMANDS_EXECUTOR
+			AOTR_ADMIRAL_L3_TOOL
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_CLASS_DREADNOUGHT
+            AOTR_SPACE_ROLE_COMMANDSHIP
+            AOTR_MANUFACTURER_KDY
+            AOTR_TEXT_EMPTY
+            AOTR_TEXT_TOOLTIP_GALLIUS_RAX
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_BALANCED_SLOW_200000
+            AOTR_SPACE_HULL_HEAVY_200000
+            AOTR_SPACE_MOVEMENT_LOW_ACC_VLOW_TURN_150
+            AOTR_SPACE_SENSOR_8000
+            AOTR_SPACE_RANGE_9000_7875
+            AOTR_SPACE_WEAPONS_EXECUTOR
+            AOTR_COMPLEMENT_EXECUTOR
+            AOTR_TEXT_EMPTY
+            AOTR_ABILITY_RETREAT_PREVENTION
+            AOTR_SPACE_CAPABILITIES_BOMBARDMENT_BOMBING_RUN
+		</Encyclopedia_Text>
+        <Can_Be_Neutralized_By_Major_Heroes>No</Can_Be_Neutralized_By_Major_Heroes>
+        <Can_Be_Neutralized_By_Minor_Heroes>No</Can_Be_Neutralized_By_Minor_Heroes>
+
+		<Affiliation>Empire</Affiliation>
+		<Tech_Level>99</Tech_Level>
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Build_Limit_Current_Per_Player>1</Build_Limit_Current_Per_Player>
+
+        <Is_Named_Hero>Yes</Is_Named_Hero>
+        <CategoryMask> Capital | SpaceHero | AntiHeavy </CategoryMask>
+		<Ranking_In_Category>1</Ranking_In_Category>
+
+		<Required_Special_Structures />
+		<Required_Planets />
+		<Required_Star_Base_Level>0</Required_Star_Base_Level>
+
+		<AI_Combat_Power>90000</AI_Combat_Power>
+		<Autoresolve_Health>60000</Autoresolve_Health>
+
+		<Starting_Spawned_Units_Tech_0>E_TIE_Fighter_S, 3</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>E_TIE_Fighter_S, 18</Reserve_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>E_TIE_Interceptor_S, 1</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>E_TIE_Interceptor_S, 6</Reserve_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>E_TIE_Bomber_S, 1</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>E_TIE_Bomber_S, 6</Reserve_Spawned_Units_Tech_0>
+		<Spawned_Squadron_Delay_Seconds>7.5</Spawned_Squadron_Delay_Seconds>
+
+		<Abilities SubObjectList="Yes">
+			<Combat_Bonus_Ability Name="Admiral_L3_Bonus">
+				<Activation_Style>Space_Automatic</Activation_Style>
+				<Unit_Strength_Category>SpaceUnit</Unit_Strength_Category>
+				<Applicable_Unit_Categories>SpaceUnit</Applicable_Unit_Categories>
+				<Applicable_Unit_Types />
+				<Health_Bonus_Percentage>0.15</Health_Bonus_Percentage>
+				<Damage_Bonus_Percentage>0.15</Damage_Bonus_Percentage>
+				<Energy_Pool_Bonus_Percentage>0.15</Energy_Pool_Bonus_Percentage>
+				<Shield_Bonus_Percentage>0.15</Shield_Bonus_Percentage>
+				<Defense_Bonus_Percentage>0.15</Defense_Bonus_Percentage>
+				<Movement_Speed_Bonus_Percentage>0.15</Movement_Speed_Bonus_Percentage>
+				<Stacking_Category>0</Stacking_Category>
+			</Combat_Bonus_Ability>
+		</Abilities>
+	</SpaceUnit>
+</SpaceUnitsCapital>

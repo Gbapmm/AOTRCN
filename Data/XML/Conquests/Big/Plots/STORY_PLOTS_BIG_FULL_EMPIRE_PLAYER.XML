@@ -1,0 +1,60 @@
+<?xml version="1.0" ?>
+
+<Story_Mode_Plots>
+    <Active_Plot>AotR_Guides.XML</Active_Plot>
+
+     <!-- Campaign Setup -->
+    <Lua_Script>Story_Sandbox_Big_Empire_Random_Pirate_Starting_Forces</Lua_Script>
+    <Active_Plot>Conquests\Big\Story\STORY_BIG_FULL_EMPIRE_PLAYER.XML</Active_Plot>
+
+    <Lua_Script>Story_Sandbox_Difficulty_Starting_Forces</Lua_Script>
+    <Active_Plot>Conquests/Big/CampaignName/STORY_CAMPAIGN_NAME_BIG_FULL.XML</Active_Plot>
+    
+    <!-- System Story -->
+    <Lua_Script>Global_Tech_Empire</Lua_Script>
+    <Active_Plot>GLOBAL_SPACE_TECH_EMPIRE.XML</Active_Plot>
+
+    <Lua_Script>Story_Unit_Filter</Lua_Script>
+    <Active_Plot>Story_Unit_Filter.XML</Active_Plot>
+
+    <Lua_Script>Story_Unit_Unlock_AI</Lua_Script>
+    <Active_Plot>Story_Unit_Unlock_AI.XML</Active_Plot>
+
+    <Lua_Script>Story_Disable_Capital_Buildings</Lua_Script>
+	<Active_Plot>Story_Missions_Generic\Story_Disable_Capital_Buildings.XML</Active_Plot>
+
+    <Lua_Script>Story_Disable_Era_Upgrades</Lua_Script>
+	<Active_Plot>Story_Missions_Generic\Story_Disable_Era_Upgrades.XML</Active_Plot>
+
+    <Lua_Script>Story_Rescue_Empire</Lua_Script>
+    <Active_Plot>Story_Rescue_Empire.XML</Active_Plot>
+
+     <!-- Story Missions -->
+	<Lua_Script>Story_Canon_Full_Empire_Player_Master</Lua_Script>
+	<Active_Plot>Story_Missions_Empire\Story_Mission_Empire_Galactic_Lua_Triggers.XML</Active_Plot>
+	
+    <Lua_Script>Setup_Story_Empire</Lua_Script>
+    <Active_Plot>Story_Missions_Empire\Story_Mission_Empire_Bespin.XML</Active_Plot>
+
+    <Lua_Script>Story_Mission_Empire_Death_Star</Lua_Script>
+    <Active_Plot>Story_Missions_Empire\Story_Mission_Empire_Death_Star.XML</Active_Plot>
+	
+	<Lua_Script>Story_Mission_Empire_Zaarin</Lua_Script>
+    <Active_Plot>Story_Missions_Empire\Story_Mission_Empire_Zaarin.XML</Active_Plot>
+
+    <Lua_Script>Setup_Story_Empire</Lua_Script>
+    <Active_Plot>Story_Missions_Empire\Story_Mission_Empire_Hoth.XML</Active_Plot>
+
+    <Lua_Script>Setup_Story_Empire</Lua_Script>
+    <Active_Plot>Story_Missions_Empire\Story_Mission_Empire_Noghri.XML</Active_Plot>
+
+    <Lua_Script>Story_Mission_Empire_Sullust</Lua_Script>
+    <Active_Plot>Story_Missions_Empire\Story_Mission_Empire_Sullust.XML</Active_Plot>
+
+    <Lua_Script>Setup_Story_Empire</Lua_Script>
+    <Active_Plot>Story_Missions_Empire\Story_Mission_Empire_Zhar.XML</Active_Plot>
+
+    <!-- Intervention Missions -->
+    <Lua_Script>Interventions_Empire_Master</Lua_Script>
+    <Active_Plot>Interventions_Empire_Master.XML</Active_Plot>
+</Story_Mode_Plots>

@@ -1,0 +1,807 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SpaceUnits_NonVictory>
+    <SpaceUnit Name="N_Tri_Fighter_Discord_NV">
+        <Variant_Of_Existing_Type>N_Tri_Fighter_Discord</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <SpaceUnit Name="N_Tri_Fighter_NV">
+        <Variant_Of_Existing_Type>N_Tri_Fighter</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="N_Tri_Fighter_S_NV">
+        <Variant_Of_Existing_Type>N_Tri_Fighter_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>N_Tri_Fighter_Discord_NV, N_Tri_Fighter_NV</Squadron_Units>
+        <Squadron_Units>N_Tri_Fighter_NV, N_Tri_Fighter_NV</Squadron_Units>
+        <Squadron_Units>N_Tri_Fighter_NV, N_Tri_Fighter_Discord_NV</Squadron_Units>
+        <Squadron_Units>N_Tri_Fighter_NV, N_Tri_Fighter_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="N_Vulture_Droid_NV">
+        <Variant_Of_Existing_Type>N_Vulture_Droid</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="N_Vulture_Droid_S_NV">
+        <Variant_Of_Existing_Type>N_Vulture_Droid_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>N_Vulture_Droid_NV, N_Vulture_Droid_NV</Squadron_Units>
+        <Squadron_Units>N_Vulture_Droid_NV, N_Vulture_Droid_NV</Squadron_Units>
+        <Squadron_Units>N_Vulture_Droid_NV, N_Vulture_Droid_NV</Squadron_Units>
+        <Squadron_Units>N_Vulture_Droid_NV, N_Vulture_Droid_NV</Squadron_Units>
+        <Squadron_Units>N_Vulture_Droid_NV, N_Vulture_Droid_NV</Squadron_Units>
+        <Squadron_Units>N_Vulture_Droid_NV, N_Vulture_Droid_NV</Squadron_Units>
+        <Squadron_Units>N_Vulture_Droid_NV, N_Vulture_Droid_NV</Squadron_Units>
+        <Squadron_Units>N_Vulture_Droid_NV, N_Vulture_Droid_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="N_Mankvim_NV">
+        <Variant_Of_Existing_Type>N_Mankvim</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="N_Mankvim_S_NV">
+        <Variant_Of_Existing_Type>N_Mankvim_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>N_Mankvim_NV, N_Mankvim_NV</Squadron_Units>
+        <Squadron_Units>N_Mankvim_NV, N_Mankvim_NV</Squadron_Units>
+        <Squadron_Units>N_Mankvim_NV, N_Mankvim_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="N_Cloud_Car_NV">
+        <Variant_Of_Existing_Type>N_Cloud_Car</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="N_Cloud_Car_S_NV">
+        <Variant_Of_Existing_Type>N_Cloud_Car_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>N_Cloud_Car_NV, N_Cloud_Car_NV</Squadron_Units>
+        <Squadron_Units>N_Cloud_Car_NV, N_Cloud_Car_NV</Squadron_Units>
+        <Squadron_Units>N_Cloud_Car_NV, N_Cloud_Car_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="N_Umbaran_Starfighter_NV">
+        <Variant_Of_Existing_Type>N_Umbaran_Starfighter</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="N_Umbaran_Starfighter_S_NV">
+        <Variant_Of_Existing_Type>N_Umbaran_Starfighter_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>N_Umbaran_Starfighter_NV, N_Umbaran_Starfighter_NV</Squadron_Units>
+        <Squadron_Units>N_Umbaran_Starfighter_NV, N_Umbaran_Starfighter_NV</Squadron_Units>
+        <Squadron_Units>N_Umbaran_Starfighter_NV, N_Umbaran_Starfighter_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="N_Komrk_Fighter_NV">
+        <Variant_Of_Existing_Type>N_Komrk_Fighter</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="N_Komrk_Fighter_S_NV">
+        <Variant_Of_Existing_Type>N_Komrk_Fighter_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>N_Komrk_Fighter_NV, N_Komrk_Fighter_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="N_Razor_NV">
+        <Variant_Of_Existing_Type>N_Razor</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="N_Razor_S_NV">
+        <Variant_Of_Existing_Type>N_Razor_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>N_Razor_NV, N_Razor_NV</Squadron_Units>
+        <Squadron_Units>N_Razor_NV, N_Razor_NV</Squadron_Units>
+        <Squadron_Units>N_Razor_NV, N_Razor_NV</Squadron_Units>
+    </Squadron>
+    <Squadron Name="N_Razor_F_NV">
+        <Variant_Of_Existing_Type>N_Razor_S_NV</Variant_Of_Existing_Type>
+        <Squadron_Units>N_Razor_NV, N_Razor_NV</Squadron_Units>
+        <Squadron_Units>N_Razor_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="R_Cloakshape_NV">
+        <Variant_Of_Existing_Type>R_Cloakshape</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="R_Cloakshape_S_NV">
+        <Variant_Of_Existing_Type>R_Cloakshape_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>R_Cloakshape_NV, R_Cloakshape_NV</Squadron_Units>
+        <Squadron_Units>R_Cloakshape_NV, R_Cloakshape_NV</Squadron_Units>
+        <Squadron_Units>R_Cloakshape_NV, R_Cloakshape_NV</Squadron_Units>
+    </Squadron>
+    <Squadron Name="R_Cloakshape_F_NV">
+        <Variant_Of_Existing_Type>R_Cloakshape_S_NV</Variant_Of_Existing_Type>
+        <Squadron_Units>R_Cloakshape_NV, R_Cloakshape_NV</Squadron_Units>
+        <Squadron_Units>R_Cloakshape_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="N_Z95_Headhunter_NV">
+        <Variant_Of_Existing_Type>N_Z95_Headhunter</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="N_Z95_Headhunter_S_NV">
+        <Variant_Of_Existing_Type>R_Z95_Headhunter_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>N_Z95_Headhunter_NV, N_Z95_Headhunter_NV</Squadron_Units>
+        <Squadron_Units>N_Z95_Headhunter_NV, N_Z95_Headhunter_NV</Squadron_Units>
+        <Squadron_Units>N_Z95_Headhunter_NV, N_Z95_Headhunter_NV</Squadron_Units>
+    </Squadron>
+    <Squadron Name="N_Z95_Headhunter_F_NV">
+        <Variant_Of_Existing_Type>N_Z95_Headhunter_S_NV</Variant_Of_Existing_Type>
+        <Squadron_Units>N_Z95_Headhunter_NV, N_Z95_Headhunter_NV</Squadron_Units>
+        <Squadron_Units>N_Z95_Headhunter_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="R_R41_Starchaser_NV">
+        <Variant_Of_Existing_Type>R_R41_Starchaser</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="R_R41_Starchaser_S_NV">
+        <Variant_Of_Existing_Type>R_R41_Starchaser_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>R_R41_Starchaser_NV, R_R41_Starchaser_NV</Squadron_Units>
+        <Squadron_Units>R_R41_Starchaser_NV, R_R41_Starchaser_NV</Squadron_Units>
+        <Squadron_Units>R_R41_Starchaser_NV, R_R41_Starchaser_NV</Squadron_Units>
+    </Squadron>
+    <Squadron Name="R_R41_Starchaser_F_NV">
+        <Variant_Of_Existing_Type>R_R41_Starchaser_S_NV</Variant_Of_Existing_Type>
+        <Squadron_Units>R_R41_Starchaser_NV, R_R41_Starchaser_NV</Squadron_Units>
+        <Squadron_Units>R_R41_Starchaser_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="N_N1_Fighter_NV">
+        <Variant_Of_Existing_Type>N_N1_Fighter</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="N_N1_Fighter_S_NV">
+        <Variant_Of_Existing_Type>N_N1_Fighter_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>N_N1_Fighter_NV, N_N1_Fighter_NV</Squadron_Units>
+        <Squadron_Units>N_N1_Fighter_NV, N_N1_Fighter_NV</Squadron_Units>
+        <Squadron_Units>N_N1_Fighter_NV, N_N1_Fighter_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="N_Fang_Fighter_NV">
+        <Variant_Of_Existing_Type>N_Fang_Fighter</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="N_Fang_Fighter_S_NV">
+        <Variant_Of_Existing_Type>N_Fang_Fighter_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>N_Fang_Fighter_NV, N_Fang_Fighter_NV</Squadron_Units>
+        <Squadron_Units>N_Fang_Fighter_NV, N_Fang_Fighter_NV</Squadron_Units>
+        <Squadron_Units>N_Fang_Fighter_NV, N_Fang_Fighter_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="U_Scurrg_NV">
+        <Variant_Of_Existing_Type>U_Scurrg</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="U_Scurrg_S_NV">
+        <Variant_Of_Existing_Type>U_Scurrg_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>U_Scurrg_NV, U_Scurrg_NV</Squadron_Units>
+        <Squadron_Units>U_Scurrg_NV, U_Scurrg_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="U_Freefall_NV">
+        <Variant_Of_Existing_Type>U_Freefall</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="U_Freefall_S_NV">
+        <Variant_Of_Existing_Type>U_Freefall_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>U_Freefall_NV, U_Freefall_NV</Squadron_Units>
+        <Squadron_Units>U_Freefall_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="R_X_Wing_NV">
+        <Variant_Of_Existing_Type>R_X_Wing</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="R_X_Wing_S_NV">
+        <Variant_Of_Existing_Type>R_X_Wing_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>R_X_Wing_NV, R_X_Wing_NV</Squadron_Units>
+        <Squadron_Units>R_X_Wing_NV, R_X_Wing_NV</Squadron_Units>
+        <Squadron_Units>R_X_Wing_NV, R_X_Wing_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="R_U_Wing_NV">
+        <Variant_Of_Existing_Type>R_U_Wing</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="R_U_Wing_S_NV">
+        <Variant_Of_Existing_Type>R_U_Wing_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>R_U_Wing_NV, R_U_Wing_NV</Squadron_Units>
+        <Squadron_Units>R_U_Wing_NV</Squadron_Units>
+    </Squadron>
+
+
+    <SpaceUnit Name="R_T_Wing_NV">
+        <Variant_Of_Existing_Type>R_T_Wing</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="R_T_Wing_S_NV">
+        <Variant_Of_Existing_Type>R_T_Wing_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>R_T_Wing_NV, R_T_Wing_NV</Squadron_Units>
+        <Squadron_Units>R_T_Wing_NV, R_T_Wing_NV</Squadron_Units>
+        <Squadron_Units>R_T_Wing_NV, R_T_Wing_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="N_Toscan_Fighter_NV">
+        <Variant_Of_Existing_Type>N_Toscan_Fighter</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="N_Toscan_Fighter_S_NV">
+        <Variant_Of_Existing_Type>N_Toscan_Fighter_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>N_Toscan_Fighter_NV, N_Toscan_Fighter_NV</Squadron_Units>
+        <Squadron_Units>N_Toscan_Fighter_NV, N_Toscan_Fighter_NV</Squadron_Units>
+        <Squadron_Units>N_Toscan_Fighter_NV, N_Toscan_Fighter_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="U_Supafighter_NV">
+        <Variant_Of_Existing_Type>U_Supafighter</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="U_Supafighter_S_NV">
+        <Variant_Of_Existing_Type>U_Supafighter_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>U_Supafighter_NV, U_Supafighter_NV</Squadron_Units>
+        <Squadron_Units>U_Supafighter_NV, U_Supafighter_NV</Squadron_Units>
+        <Squadron_Units>U_Supafighter_NV, U_Supafighter_NV</Squadron_Units>
+    </Squadron>
+    <Squadron Name="U_Supafighter_F_NV">
+        <Variant_Of_Existing_Type>U_Supafighter_S_NV</Variant_Of_Existing_Type>
+        <Squadron_Units>U_Supafighter_NV, U_Supafighter_NV</Squadron_Units>
+        <Squadron_Units>U_Supafighter_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="N_LAF250_NV">
+        <Variant_Of_Existing_Type>N_LAF250</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="N_LAF250_S_NV">
+        <Variant_Of_Existing_Type>N_LAF250_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>N_LAF250_NV, N_LAF250_NV</Squadron_Units>
+        <Squadron_Units>N_LAF250_NV, N_LAF250_NV</Squadron_Units>
+        <Squadron_Units>N_LAF250_NV, N_LAF250_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="N_HLAF500_NV">
+        <Variant_Of_Existing_Type>N_HLAF500</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="N_HLAF500_S_NV">
+        <Variant_Of_Existing_Type>N_HLAF500_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>N_HLAF500_NV, N_HLAF500_NV</Squadron_Units>
+        <Squadron_Units>N_HLAF500_NV, N_HLAF500_NV</Squadron_Units>
+        <Squadron_Units>N_HLAF500_NV, N_HLAF500_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="R_ARC_170_NV">
+        <Variant_Of_Existing_Type>R_ARC_170</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="R_ARC_170_S_NV">
+        <Variant_Of_Existing_Type>R_ARC_170_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>R_ARC_170_NV, R_ARC_170_NV</Squadron_Units>
+        <Squadron_Units>R_ARC_170_NV, R_ARC_170_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="N_HWK_290_NV">
+        <Variant_Of_Existing_Type>N_HWK_290</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="N_HWK_290_S_NV">
+        <Variant_Of_Existing_Type>N_HWK_290_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>N_HWK_290_NV, N_HWK_290_NV</Squadron_Units>
+        <Squadron_Units>N_HWK_290_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="R_Wookiee_Gunship_NV">
+        <Variant_Of_Existing_Type>R_Wookiee_Gunship</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="R_Wookiee_Gunship_S_NV">
+        <Variant_Of_Existing_Type>R_Wookiee_Gunship_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>R_Wookiee_Gunship_NV, R_Wookiee_Gunship_NV</Squadron_Units>
+        <Squadron_Units>R_Wookiee_Gunship_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="N_Trandoshan_Dropship_NV">
+        <Variant_Of_Existing_Type>N_Trandoshan_Dropship</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="N_Trandoshan_Dropship_S_NV">
+        <Variant_Of_Existing_Type>N_Trandoshan_Dropship_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>N_Trandoshan_Dropship_NV, N_Trandoshan_Dropship_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="U_YV_666_NV">
+        <Variant_Of_Existing_Type>U_YV_666</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="U_YV_666_S_NV">
+        <Variant_Of_Existing_Type>U_YV_666_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>U_YV_666_NV, U_YV_666_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="N_YT_1300_NV">
+        <Variant_Of_Existing_Type>N_YT_1300</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="N_YT_1300_S_NV">
+        <Variant_Of_Existing_Type>N_YT_1300_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>N_YT_1300_NV, N_YT_1300_NV, N_YT_1300_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="N_Pinook_Fighter_NV">
+        <Variant_Of_Existing_Type>N_Pinook_Fighter</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="N_Pinook_Fighter_S_NV">
+        <Variant_Of_Existing_Type>N_Pinook_Fighter_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>N_Pinook_Fighter_NV, N_Pinook_Fighter_NV</Squadron_Units>
+        <Squadron_Units>N_Pinook_Fighter_NV, N_Pinook_Fighter_NV</Squadron_Units>
+        <Squadron_Units>N_Pinook_Fighter_NV, N_Pinook_Fighter_NV</Squadron_Units>
+        <Squadron_Units>N_Pinook_Fighter_NV, N_Pinook_Fighter_NV</Squadron_Units>
+        <Squadron_Units>N_Pinook_Fighter_NV, N_Pinook_Fighter_NV</Squadron_Units>
+        <Squadron_Units>N_Pinook_Fighter_NV, N_Pinook_Fighter_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="N_Planetary_Defender_NV">
+        <Variant_Of_Existing_Type>N_Planetary_Defender</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="N_Planetary_Defender_S_NV">
+        <Variant_Of_Existing_Type>N_Planetary_Defender_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>N_Planetary_Defender_NV, N_Planetary_Defender_NV</Squadron_Units>
+        <Squadron_Units>N_Planetary_Defender_NV, N_Planetary_Defender_NV</Squadron_Units>
+        <Squadron_Units>N_Planetary_Defender_NV, N_Planetary_Defender_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="N_Flarestar_NV">
+        <Variant_Of_Existing_Type>N_Flarestar</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="N_Flarestar_S_NV">
+        <Variant_Of_Existing_Type>N_Flarestar_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>N_Flarestar_NV, N_Flarestar_NV</Squadron_Units>
+        <Squadron_Units>N_Flarestar_NV, N_Flarestar_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="N_Dunelizard_NV">
+        <Variant_Of_Existing_Type>N_Dunelizard</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="N_Dunelizard_S_NV">
+        <Variant_Of_Existing_Type>N_Dunelizard_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>N_Dunelizard_NV, N_Dunelizard_NV</Squadron_Units>
+        <Squadron_Units>N_Dunelizard_NV, N_Dunelizard_NV</Squadron_Units>
+        <Squadron_Units>N_Dunelizard_NV, N_Dunelizard_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="N_V_Wing_NV">
+        <Variant_Of_Existing_Type>N_V_Wing</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="N_V_Wing_S_NV">
+        <Variant_Of_Existing_Type>N_V_Wing_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>N_V_Wing_NV, N_V_Wing_NV</Squadron_Units>
+        <Squadron_Units>N_V_Wing_NV, N_V_Wing_NV</Squadron_Units>
+        <Squadron_Units>N_V_Wing_NV, N_V_Wing_NV</Squadron_Units>
+        <Squadron_Units>N_V_Wing_NV, N_V_Wing_NV</Squadron_Units>
+        <Squadron_Units>N_V_Wing_NV, N_V_Wing_NV</Squadron_Units>
+        <Squadron_Units>N_V_Wing_NV, N_V_Wing_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="N_Warpod_NV">
+        <Variant_Of_Existing_Type>N_Warpod</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="N_Warpod_S_NV">
+        <Variant_Of_Existing_Type>N_Warpod_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>N_Warpod_NV, N_Warpod_NV</Squadron_Units>
+        <Squadron_Units>N_Warpod_NV, N_Warpod_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="N_Cutlass_9_NV">
+        <Variant_Of_Existing_Type>N_Cutlass_9</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="N_Cutlass_9_S_NV">
+        <Variant_Of_Existing_Type>N_Cutlass_9_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>N_Cutlass_9_NV, N_Cutlass_9_NV</Squadron_Units>
+        <Squadron_Units>N_Cutlass_9_NV, N_Cutlass_9_NV</Squadron_Units>
+        <Squadron_Units>N_Cutlass_9_NV, N_Cutlass_9_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="U_CROC_Gozanti_Cruiser_NV">
+        <Variant_Of_Existing_Type>U_CROC_Gozanti_Cruiser</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="U_CROC_Gozanti_Cruiser_S_NV">
+        <Variant_Of_Existing_Type>U_CROC_Gozanti_Cruiser_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>U_CROC_Gozanti_Cruiser_NV, U_CROC_Gozanti_Cruiser_NV</Squadron_Units>
+    </Squadron>
+
+
+    <SpaceUnit Name="R_Dornean_Gunship_NV">
+        <Variant_Of_Existing_Type>R_Dornean_Gunship</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="R_Dornean_Gunship_S_NV">
+        <Variant_Of_Existing_Type>R_Dornean_Gunship_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>R_Dornean_Gunship_NV, R_Dornean_Gunship_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="CSA_Dimel_Gunship_NV">
+        <Variant_Of_Existing_Type>CSA_Dimel_Gunship</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <Squadron Name="CSA_Dimel_Gunship_S_NV">
+        <Variant_Of_Existing_Type>CSA_Dimel_Gunship_S</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Squadron_Units>CSA_Dimel_Gunship_NV, CSA_Dimel_Gunship_NV</Squadron_Units>
+    </Squadron>
+
+    <SpaceUnit Name="R_Corellian_Corvette_NV">
+        <Variant_Of_Existing_Type>R_Corellian_Corvette</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <SpaceUnit Name="CSA_Corellian_Gunship_NV">
+        <Variant_Of_Existing_Type>CSA_Corellian_Gunship</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <SpaceUnit Name="U_Interceptor_4_Frigate_NV">
+        <Variant_Of_Existing_Type>U_Interceptor_4_Frigate</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <SpaceUnit Name="U_Etti_Cruiser_NV">
+        <Variant_Of_Existing_Type>U_Etti_Cruiser</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <SpaceUnit Name="T_Heavy_Corellian_Corvette_NV">
+        <Variant_Of_Existing_Type>T_Heavy_Corellian_Corvette</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <SpaceUnit Name="CSA_Etti_Lighter_NV">
+        <Variant_Of_Existing_Type>CSA_Etti_Lighter</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>No</Victory_Relevant>
+    </SpaceUnit>
+    <SpaceUnit Name="H_Interceptor_Frigate_NV">
+        <Variant_Of_Existing_Type>H_Interceptor_Frigate</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>Yes</Victory_Relevant>
+    </SpaceUnit>
+    <SpaceUnit Name="H_Marauder_Cruiser_NV">
+        <Variant_Of_Existing_Type>H_Marauder_Cruiser</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>Yes</Victory_Relevant>
+    </SpaceUnit>
+    <SpaceUnit Name="E_Arquitens_Light_Cruiser_NV">
+        <Variant_Of_Existing_Type>E_Arquitens_Light_Cruiser</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>Yes</Victory_Relevant>
+    </SpaceUnit>
+    <SpaceUnit Name="T_Nebulon_B_Frigate_NV">
+        <Variant_Of_Existing_Type>T_Nebulon_B_Frigate</Variant_Of_Existing_Type>
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_FRIGATE
+            AOTR_SPACE_ROLE_PICKET
+            AOTR_MANUFACTURER_KDY
+            AOTR_TEXT_EMPTY
+            AOTR_TEXT_TOOLTIP_NEBULON_B
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_BALANCED_FAST_1500
+            AOTR_SPACE_HULL_LIGHT_1200
+            AOTR_SPACE_MOVEMENT_LOW_ACC_LOW_TURN_250
+            AOTR_SPACE_SENSOR_4000
+            AOTR_SPACE_RANGE_2500_2000
+            AOTR_SPACE_WEAPONS_NEBULON_B
+            AOTR_COMPLEMENT_NEBULON_B_U
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_MISSILE_JAM
+        </Encyclopedia_Text>
+        <Affiliation>Neutral</Affiliation>
+        <Starting_Spawned_Units_Tech_0>R_R41_Starchaser_F_NV, 1</Starting_Spawned_Units_Tech_0>
+        <Victory_Relevant>Yes</Victory_Relevant>
+    </SpaceUnit>
+    <SpaceUnit Name="U_Heavy_Corellian_Gunship_NV">
+        <Variant_Of_Existing_Type>U_Heavy_Corellian_Gunship</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>Yes</Victory_Relevant>
+    </SpaceUnit>
+    <SpaceUnit Name="U_Longhorn_Frigate_NV">
+        <Variant_Of_Existing_Type>U_Longhorn_Frigate</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>Yes</Victory_Relevant>
+    </SpaceUnit>
+    <SpaceUnit Name="T_Corona_Armed_Frigate_NV">
+        <Variant_Of_Existing_Type>T_Corona_Armed_Frigate</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>Yes</Victory_Relevant>
+    </SpaceUnit>
+    <SpaceUnit Name="T_Mere_Cruiser_NV">
+        <Variant_Of_Existing_Type>T_Mere_Cruiser</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>Yes</Victory_Relevant>
+    </SpaceUnit>
+    <SpaceUnit Name="P_CorSec_Frigate_NV">
+        <Variant_Of_Existing_Type>P_CorSec_Frigate</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>Yes</Victory_Relevant>
+    </SpaceUnit>
+    <SpaceUnit Name="N_CorSec_Carrier_NV">
+        <Variant_Of_Existing_Type>T_CorSec_Carrier</Variant_Of_Existing_Type>
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_FRIGATE
+            AOTR_SPACE_ROLE_ENDURANCE_CARRIER
+            AOTR_MANUFACTURER_CEC
+            AOTR_TEXT_EMPTY
+            SAU_TOOLTIP_CORSEC_LIGHT_FRIGATE
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_BALANCED_REG_1600
+            AOTR_SPACE_HULL_LIGHT_2200
+            AOTR_SPACE_MOVEMENT_HIGH_ACC_VHIGH_TURN_250
+            AOTR_SPACE_SENSOR_3000
+            AOTR_SPACE_RANGE_2000_1200
+            AOTR_SPACE_WEAPONS_CORSEC_CARRIER
+            AOTR_COMPLEMENT_CORSEC_LIGHT
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_SUPPLEMENT_DROP_TURBO
+            AOTR_TEXT_EMPTY
+            TEXT_AOTR_BUILD_LIMIT_3
+        </Encyclopedia_Text>
+        <Starting_Spawned_Units_Tech_0>N_HLAF500_S_NV, 1</Starting_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>N_LAF250_S_NV, 1</Starting_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>N_HWK_290_S_NV, 1</Starting_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>N_HLAF500_S_NV,2</Reserve_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>N_LAF250_S_NV,2</Reserve_Spawned_Units_Tech_0>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>Yes</Victory_Relevant>
+    </SpaceUnit>
+    <SpaceUnit Name="CSA_Dreadnaught_Cruiser_NV">
+        <Variant_Of_Existing_Type>CSA_Dreadnaught_Cruiser</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>Yes</Victory_Relevant>
+    </SpaceUnit>
+    <SpaceUnit Name="N_Liberator_Cruiser_NV">
+        <Variant_Of_Existing_Type>T_Liberator_Cruiser</Variant_Of_Existing_Type>
+        <Starting_Spawned_Units_Tech_0>R_T_Wing_S_NV, 1</Starting_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>R_R41_Starchaser_S_NV, 1</Starting_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>U_Supafighter_S_NV, 1</Starting_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>R_T_Wing_S_NV, 2</Reserve_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>R_R41_Starchaser_S_NV, 2</Reserve_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>U_Supafighter_S_NV, 1</Reserve_Spawned_Units_Tech_0>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>Yes</Victory_Relevant>
+    </SpaceUnit>
+    <SpaceUnit Name="N_Acclamator_Assault_Ship_NV">
+        <Variant_Of_Existing_Type>T_Acclamator_Assault_Ship</Variant_Of_Existing_Type>
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_CRUISER
+            AOTR_SPACE_ROLE_BATTLE_CARRIER
+            AOTR_MANUFACTURER_ROTHANA
+            AOTR_TEXT_EMPTY
+            SAU_EV_ACCLAMATOR_TEXT
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_BALANCED_SLOW_3000
+            AOTR_SPACE_HULL_MEDIUM_5000
+            AOTR_SPACE_MOVEMENT_LOW_ACC_VLOW_TURN_400
+            AOTR_SPACE_SENSOR_2000
+            AOTR_SPACE_RANGE_2500_2000
+            AOTR_SPACE_WEAPONS_ACCLAMATOR
+            AOTR_COMPLEMENT_ACCLAMATOR_U
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_POWER_TO_WEAPONS
+        </Encyclopedia_Text>
+        <Starting_Spawned_Units_Tech_0>R_T_Wing_S_NV, 1</Starting_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>R_ARC_170_S_NV, 1</Starting_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>R_T_Wing_S_NV, 2</Reserve_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>R_ARC_170_S_NV, 2</Reserve_Spawned_Units_Tech_0>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>Yes</Victory_Relevant>
+    </SpaceUnit>
+    <SpaceUnit Name="U_Munificient_Light_Destroyer_NV">
+        <Variant_Of_Existing_Type>U_Munificient_Light_Destroyer</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>Yes</Victory_Relevant>
+    </SpaceUnit>
+    <SpaceUnit Name="CSA_Recusant_Light_Destroyer_NV">
+        <Variant_Of_Existing_Type>CSA_Recusant_Light_Destroyer</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>Yes</Victory_Relevant>
+    </SpaceUnit>
+    <SpaceUnit Name="R_Bulk_Cruiser_NV">
+        <Variant_Of_Existing_Type>R_Bulk_Cruiser</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>Yes</Victory_Relevant>
+    </SpaceUnit>
+    <SpaceUnit Name="P_Corellian_Destroyer_NV">
+        <Variant_Of_Existing_Type>P_Corellian_Destroyer</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>Yes</Victory_Relevant>
+    </SpaceUnit>
+    <SpaceUnit Name="P_Corellian_Battlecruiser_NV">
+        <Variant_Of_Existing_Type>P_Corellian_Battlecruiser</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>Yes</Victory_Relevant>
+    </SpaceUnit>
+    <SpaceUnit Name="P_Bakura_Destroyer_NV">
+        <Variant_Of_Existing_Type>Bakura_Destroyer</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>Yes</Victory_Relevant>
+        <Starting_Spawned_Units_Tech_0>N_Razor_F_NV, 1</Starting_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>N_Razor_F_NV, 2</Reserve_Spawned_Units_Tech_0>
+    </SpaceUnit>
+    <SpaceUnit Name="N_Providence_Cruiser_NV">
+        <Variant_Of_Existing_Type>T_Providence_Cruiser</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Icon_Name>I_Button_Providence_CIS.tga</Icon_Name>
+        <Space_Model_Name>NV_Providence_Carrier.ALO</Space_Model_Name>
+        <Victory_Relevant>Yes</Victory_Relevant>
+        <Starting_Spawned_Units_Tech_0>N_Z95_Headhunter_S_NV, 1</Starting_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>N_Z95_Headhunter_S_NV, 2</Reserve_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>R_R41_Starchaser_S_NV, 1</Starting_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>R_R41_Starchaser_S_NV, 2</Reserve_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>U_Supafighter_S_NV, 1</Starting_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>U_Supafighter_S_NV, 2</Reserve_Spawned_Units_Tech_0>
+
+        <Death_Clone>Damage_Normal, N_Providence_Cruiser_Death_Clone</Death_Clone>
+    </SpaceUnit>
+    <SpaceUnit Name="N_Sabaoth_Cruiser_NV">
+        <Variant_Of_Existing_Type>T_Sabaoth_Cruiser</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>Yes</Victory_Relevant>
+        <Starting_Spawned_Units_Tech_0>N_Z95_Headhunter_S_NV, 1</Starting_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>N_Z95_Headhunter_S_NV, 1</Reserve_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>R_R41_Starchaser_F_NV, 1</Starting_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>R_R41_Starchaser_F_NV, 1</Reserve_Spawned_Units_Tech_0>
+    </SpaceUnit>
+    <SpaceUnit Name="N_Kandosii_Dreadnaught_NV">
+        <Variant_Of_Existing_Type>T_Kandosii_Dreadnaught</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>Yes</Victory_Relevant>
+        <Starting_Spawned_Units_Tech_0>N_Fang_Fighter_S_NV, 1</Starting_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>N_Fang_Fighter_S_NV, 1</Reserve_Spawned_Units_Tech_0>
+    </SpaceUnit>
+    <SpaceUnit Name="N_Venator_Star_Destroyer_NV">
+        <Variant_Of_Existing_Type>T_Venator_Star_Destroyer</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>Yes</Victory_Relevant>
+        <Starting_Spawned_Units_Tech_0>R_ARC_170_S_NV, 1</Starting_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>R_Cloakshape_S_NV, 1</Starting_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>R_T_Wing_S_NV, 1</Starting_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>R_ARC_170_S_NV, 3</Reserve_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>R_Cloakshape_S_NV, 3</Reserve_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>R_T_Wing_S_NV, 3</Reserve_Spawned_Units_Tech_0>
+    </SpaceUnit>
+    <SpaceUnit Name="N_Heavy_Corellian_Gunship_NV">
+        <Variant_Of_Existing_Type>T_Heavy_Corellian_Gunship</Variant_Of_Existing_Type>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>Yes</Victory_Relevant>
+    </SpaceUnit>
+    <SpaceUnit Name="N_CC_7700_NV">
+        <Variant_Of_Existing_Type>R_CC_7700</Variant_Of_Existing_Type>
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_FRIGATE
+            AOTR_SPACE_ROLE_INTERDICTOR
+            AOTR_MANUFACTURER_CEC
+            AOTR_TEXT_EMPTY
+            AOTR_TEXT_TOOLTIP_CC7700
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_BALANCED_REG_3000
+            AOTR_SPACE_HULL_LIGHT_2500
+            AOTR_SPACE_MOVEMENT_HIGH_ACC_VHIGH_TURN_250
+            AOTR_SPACE_SENSOR_4000
+            AOTR_SPACE_RANGE_2000_2000
+            AOTR_SPACE_WEAPONS_CC7700
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_INTERDICT_TURBO
+        </Encyclopedia_Text>
+        <Affiliation>Neutral</Affiliation>
+        <Victory_Relevant>Yes</Victory_Relevant>
+    </SpaceUnit>
+</SpaceUnits_NonVictory>

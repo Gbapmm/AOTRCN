@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SpaceUnitsCruisers>
+    <SpaceUnit Name="Visler_Aqorian_Dread">
+        <Variant_Of_Existing_Type>T_Dreadnaught_Cruiser</Variant_Of_Existing_Type>
+        <Text_ID>TEXT_AOTR_EMPIRE_VISLER_AQORIAN_ID</Text_ID>
+        <Encyclopedia_Text>
+            AOTR_COMMANDS_EXPLORATOR
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_CLASS_CRUISER
+            AOTR_SPACE_ROLE_BRAWLER
+            AOTR_MANUFACTURER_RENDILI
+            AOTR_TEXT_EMPTY
+            AOTR_TEXT_TOOLTIP_VISLER_AQORIAN
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_BALANCED_SLOW_3000
+            AOTR_SPACE_HULL_HEAVY_5000
+            AOTR_SPACE_MOVEMENT_LOW_ACC_LOW_TURN_200
+            AOTR_SPACE_SENSOR_2500
+            AOTR_SPACE_RANGE_2500_1500
+            AOTR_SPACE_WEAPONS_DREADNAUGHT
+            AOTR_COMPLEMENT_DREADNAUGHT_E
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_BRACE
+        </Encyclopedia_Text>
+        <Icon_Name>I_BUTTON_VISLER_AQORIAN.TGA</Icon_Name>
+
+        <Tech_Level>99</Tech_Level>
+        <Required_Timeline>0</Required_Timeline>
+        <Required_Ground_Base_Level>0</Required_Ground_Base_Level>
+        <Required_Star_Base_Level>1</Required_Star_Base_Level>
+        <Required_Special_Structures>Moffs_Palace</Required_Special_Structures>
+
+        <Is_Generic_Hero>Yes</Is_Generic_Hero>
+        <IS_Named_Hero>No</IS_Named_Hero>
+        <Show_Hero_Head>Yes</Show_Hero_Head>
+        <Is_Sellable>Sellable_Always</Is_Sellable>
+        <CategoryMask> Capital | SpaceHero </CategoryMask>
+        <Affiliation>Empire</Affiliation>
+        <Build_Tab_Heroes>Yes</Build_Tab_Heroes>
+        <Build_Initially_Locked>No</Build_Initially_Locked>
+        <Build_Limit_Lifetime_Per_Player>1</Build_Limit_Lifetime_Per_Player>
+        <Build_Limit_Current_Per_Player>1</Build_Limit_Current_Per_Player>
+        <Build_Limit_Current_For_All_Allies>1</Build_Limit_Current_For_All_Allies>
+        <Prevents_Story_Campaign_Autoresolve>yes</Prevents_Story_Campaign_Autoresolve>
+
+        <Space_Model_Name>EV_Dreadnaught.ALO</Space_Model_Name>
+    
+        <Starting_Spawned_Units_Tech_0>E_TIE_Droid_S, 1</Starting_Spawned_Units_Tech_0>
+        <Spawned_Squadron_Delay_Seconds>0</Spawned_Squadron_Delay_Seconds>
+
+        <Build_Cost_Credits>4200</Build_Cost_Credits>
+        <Build_Time_Seconds>35</Build_Time_Seconds>
+        
+    <Tactical_Build_Cost_Multiplayer>4000</Tactical_Build_Cost_Multiplayer>
+    <Tactical_Build_Time_Seconds>28</Tactical_Build_Time_Seconds>
+      </SpaceUnit>
+</SpaceUnitsCruisers>

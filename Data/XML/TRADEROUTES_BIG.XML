@@ -1,0 +1,2813 @@
+<?xml version="1.0"?>
+<TradeRoutes>
+    <!--Corellian Run-->
+    <TradeRoute Name="Coruscant_Corellia_Big">
+        <Point_A>Coruscant_Big</Point_A>
+        <Point_B>Corellia_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Red</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Corellia_Denon_Big">
+        <Point_A>Corellia_Big</Point_A>
+        <Point_B>Denon_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Red</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Denon_Milagro_Big">
+        <Point_A>Denon_Big</Point_A>
+        <Point_B>Milagro_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Red</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Milagro_Druckenwell_Big">
+        <Point_A>Milagro_Big</Point_A>
+        <Point_B>Druckenwell_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Red</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Druckenwell_Mon_Gazza_Big">
+        <Point_A>Druckenwell_Big</Point_A>
+        <Point_B>Mon_Gazza_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Red</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Mon_Gazza_Christophsis_Big">
+        <Point_A>Mon_Gazza_Big</Point_A>
+        <Point_B>Christophsis_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Red</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Christophsis_Ryloth_Big">
+        <Point_A>Christophsis_Big</Point_A>
+        <Point_B>Ryloth_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Red</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Ryloth_Smugglers_Run_Big">
+        <Point_A>Ryloth_Big</Point_A>
+        <Point_B>Smugglers_Run_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Red</Visible_Line_Name>
+    </TradeRoute>
+    <!--Corellian Trade Spine-->
+    <TradeRoute Name="Corellia_Duro_Big">
+        <Point_A>Corellia_Big</Point_A>
+        <Point_B>Duro_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Green</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Corellia_Hosnian_Prime_Big">
+        <Point_A>Corellia_Big</Point_A>
+        <Point_B>Hosnian_Prime_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Green</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Duro_Hosnian_Prime_Big">
+        <Point_A>Duro_Big</Point_A>
+        <Point_B>Hosnian_Prime_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Green</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Hosnian_Prime_Bestine_Big">
+        <Point_A>Hosnian_Prime_Big</Point_A>
+        <Point_B>Bestine_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Green</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Bestine_Mechis_Big">
+        <Point_A>Bestine_Big</Point_A>
+        <Point_B>Mechis_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Green</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Mechis_Yag_Dhul_Big">
+        <Point_A>Mechis_Big</Point_A>
+        <Point_B>Yag_Dhul_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Green</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Yag_Dhul_Kinyen_Big">
+        <Point_A>Yag_Dhul_Big</Point_A>
+        <Point_B>Kinyen_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Green</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Kinyen_Gerrenthum_Big">
+        <Point_A>Kinyen_Big</Point_A>
+        <Point_B>Gerrenthum_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Green</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Gerrenthum_Bespin_Big">
+        <Point_A>Gerrenthum_Big</Point_A>
+        <Point_B>Bespin_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Green</Visible_Line_Name>
+    </TradeRoute>
+    <!--Hydian Way-->
+    <TradeRoute Name="Bonadan_Telos_Big">
+        <Point_A>Bonadan_Big</Point_A>
+        <Point_B>Telos_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Purple</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Telos_Toprawa_Big">
+        <Point_A>Telos_Big</Point_A>
+        <Point_B>Toprawa_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Purple</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Toprawa_Bandomeer_Big">
+        <Point_A>Toprawa_Big</Point_A>
+        <Point_B>Bandomeer_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Purple</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Bandomeer_Corsin_Big">
+        <Point_A>Bandomeer_Big</Point_A>
+        <Point_B>Corsin_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Purple</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Corsin_Bogden_Big">
+        <Point_A>Corsin_Big</Point_A>
+        <Point_B>Bogden_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Purple</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Bogden_Champala_Big">
+        <Point_A>Bogden_Big</Point_A>
+        <Point_B>Champala_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Purple</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Champala_Brentaal_IV_Big">
+        <Point_A>Champala_Big</Point_A>
+        <Point_B>Brentaal_IV_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Purple</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Brentaal_IV_Skako_Big">
+        <Point_A>Brentaal_IV_Big</Point_A>
+        <Point_B>Skako_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Purple</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Skako_Koensayr_Big">
+        <Point_A>Skako_Big</Point_A>
+        <Point_B>Koensayr_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Purple</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Koensayr_Denon_Big">
+        <Point_A>Koensayr_Big</Point_A>
+        <Point_B>Denon_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Purple</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Denon_Chardaan_Big">
+        <Point_A>Denon_Big</Point_A>
+        <Point_B>Chardaan_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Purple</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Chardaan_Malastare_Big">
+        <Point_A>Chardaan_Big</Point_A>
+        <Point_B>Malastare_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Purple</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Malastare_Eriadu_Big">
+        <Point_A>Malastare_Big</Point_A>
+        <Point_B>Eriadu_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Purple</Visible_Line_Name>
+    </TradeRoute>
+    <!--Perlemian Trade Route-->
+    <TradeRoute Name="Coruscant_Anaxes_Big">
+        <Point_A>Coruscant_Big</Point_A>
+        <Point_B>Anaxes_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Blue</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Coruscant_Corulag_Big">
+        <Point_A>Coruscant_Big</Point_A>
+        <Point_B>Corulag_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Blue</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Anaxes_Corulag_Big">
+        <Point_A>Anaxes_Big</Point_A>
+        <Point_B>Corulag_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Blue</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Corulag_Chandrila_Big">
+        <Point_A>Corulag_Big</Point_A>
+        <Point_B>Chandrila_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Blue</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Chandrila_Brentaal_IV_Big">
+        <Point_A>Chandrila_Big</Point_A>
+        <Point_B>Brentaal_IV_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Blue</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Brentaal_IV_Ralltiir_Big">
+        <Point_A>Brentaal_IV_Big</Point_A>
+        <Point_B>Ralltiir_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Blue</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Ralltir_Raithal_Big">
+        <Point_A>Ralltiir_Big</Point_A>
+        <Point_B>Raithal_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Blue</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Raithal_Taanab_Big">
+        <Point_A>Raithal_Big</Point_A>
+        <Point_B>Taanab_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Blue</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Taanab_Lantillies_Big">
+        <Point_A>Taanab_Big</Point_A>
+        <Point_B>Lantillies_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Blue</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Lantillies_RocheAsteroids_Big">
+        <Point_A>Lantillies_Big</Point_A>
+        <Point_B>RocheAsteroids_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Blue</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="RocheAsteroids_TheWheel_Big">
+        <Point_A>RocheAsteroids_Big</Point_A>
+        <Point_B>TheWheel_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Blue</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="TheWheel_Centares_Big">
+        <Point_A>TheWheel_Big</Point_A>
+        <Point_B>Centares_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Blue</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Centares_Lianna_Big">
+        <Point_A>Centares_Big</Point_A>
+        <Point_B>Lianna_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Blue</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Lianna_Quermia_Big">
+        <Point_A>Lianna_Big</Point_A>
+        <Point_B>Quermia_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Blue</Visible_Line_Name>
+    </TradeRoute>
+    <!--Rimma Traderoute-->
+    <TradeRoute Name="Abregado_Rae_Giju_Big">
+        <Point_A>Abregado_Rae_Big</Point_A>
+        <Point_B>Giju_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Orange</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Giju_Ghorman_Big">
+        <Point_A>Giju_Big</Point_A>
+        <Point_B>Ghorman_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Orange</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Ghorman_Thyferra_Big">
+        <Point_A>Ghorman_Big</Point_A>
+        <Point_B>Thyferra_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Orange</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Thyferra_Yag_Dhul_Big">
+        <Point_A>Thyferra_Big</Point_A>
+        <Point_B>Yag_Dhul_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Orange</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Thyferra_Giju_Big">
+        <Point_A>Thyferra_Big</Point_A>
+        <Point_B>Giju_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Orange</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Yag_Dhul_Sullust_Big">
+        <Point_A>Yag_Dhul_Big</Point_A>
+        <Point_B>Sullust_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Orange</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Sullust_Eriadu_Big">
+        <Point_A>Sullust_Big</Point_A>
+        <Point_B>Eriadu_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Orange</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Eriadu_Clak_Dor_Big">
+        <Point_A>Eriadu_Big</Point_A>
+        <Point_B>Clak_Dor_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Orange</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Clak_Dor_Sluis_Van_Big">
+        <Point_A>Clak_Dor_Big</Point_A>
+        <Point_B>Sluis_Van_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Orange</Visible_Line_Name>
+    </TradeRoute>
+
+    <!--Main Secondary Routes-->
+    <TradeRoute Name="Coruscant_Borleias_Big">
+        <Point_A>Coruscant_Big</Point_A>
+        <Point_B>Borleias_Big</Point_B>
+        <HS_Speed_Factor>1.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.75</Credit_Gain_Factor>
+        <Visible_Line_Name>Intersection</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Borleias_Bilbringi_Big">
+        <Point_A>Borleias_Big</Point_A>
+        <Point_B>Bilbringi_Big</Point_B>
+        <HS_Speed_Factor>1.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.75</Credit_Gain_Factor>
+        <Visible_Line_Name>Intersection</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Bilbringi_Dorin_Big">
+        <Point_A>Bilbringi_Big</Point_A>
+        <Point_B>Dorin_Big</Point_B>
+        <HS_Speed_Factor>1.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.75</Credit_Gain_Factor>
+        <Visible_Line_Name>Intersection</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Dorin_OrdMantell_Big">
+        <Point_A>Dorin_Big</Point_A>
+        <Point_B>OrdMantell_Big</Point_B>
+        <HS_Speed_Factor>1.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.75</Credit_Gain_Factor>
+        <Visible_Line_Name>Intersection</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Bilbringi_OrdMantell_Big">
+        <Point_A>Bilbringi_Big</Point_A>
+        <Point_B>OrdMantell_Big</Point_B>
+        <HS_Speed_Factor>1.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.75</Credit_Gain_Factor>
+        <Visible_Line_Name>Intersection</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="OrdMantell_Orinda_Big">
+        <Point_A>OrdMantell_Big</Point_A>
+        <Point_B>Orinda_Big</Point_B>
+        <HS_Speed_Factor>1.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.75</Credit_Gain_Factor>
+        <Visible_Line_Name>Intersection</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Orinda_Yaga_Minor_Big">
+        <Point_A>Orinda_Big</Point_A>
+        <Point_B>Yaga_Minor_Big</Point_B>
+        <HS_Speed_Factor>1.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.75</Credit_Gain_Factor>
+        <Visible_Line_Name>Intersection</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Yaga_Minor_Muunilinst_Big">
+        <Point_A>Yaga_Minor_Big</Point_A>
+        <Point_B>Muunilinst_Big</Point_B>
+        <HS_Speed_Factor>1.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.75</Credit_Gain_Factor>
+        <Visible_Line_Name>Intersection</Visible_Line_Name>
+    </TradeRoute>
+
+    <TradeRoute Name="Commenor_Zeltros_Big">
+        <Point_A>Commenor_Big</Point_A>
+        <Point_B>Zeltros_Big</Point_B>
+        <HS_Speed_Factor>1.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.75</Credit_Gain_Factor>
+        <Visible_Line_Name>Intersection</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Zeltros_Umbara_Big">
+        <Point_A>Zeltros_Big</Point_A>
+        <Point_B>Umbara_Big</Point_B>
+        <HS_Speed_Factor>1.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.75</Credit_Gain_Factor>
+        <Visible_Line_Name>Intersection</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Zeltros_Kashyyyk_Big">
+        <Point_A>Zeltros_Big</Point_A>
+        <Point_B>Kashyyyk_Big</Point_B>
+        <HS_Speed_Factor>1.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.75</Credit_Gain_Factor>
+        <Visible_Line_Name>Intersection</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Umbara_Kashyyyk_Big">
+        <Point_A>Umbara_Big</Point_A>
+        <Point_B>Kashyyyk_Big</Point_B>
+        <HS_Speed_Factor>1.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.75</Credit_Gain_Factor>
+        <Visible_Line_Name>Intersection</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Koensayr_Quellor_Big">
+        <Point_A>Koensayr_Big</Point_A>
+        <Point_B>Quellor_Big</Point_B>
+        <HS_Speed_Factor>1.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.75</Credit_Gain_Factor>
+        <Visible_Line_Name>Intersection</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Quellor_Antar_Big">
+        <Point_A>Quellor_Big</Point_A>
+        <Point_B>Antar_Big</Point_B>
+        <HS_Speed_Factor>1.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.75</Credit_Gain_Factor>
+        <Visible_Line_Name>Intersection</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Antar_Mimban_Big">
+        <Point_A>Antar_Big</Point_A>
+        <Point_B>Mimban_Big</Point_B>
+        <HS_Speed_Factor>1.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.75</Credit_Gain_Factor>
+        <Visible_Line_Name>Intersection</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Mimban_Toydaria_Big">
+        <Point_A>Mimban_Big</Point_A>
+        <Point_B>Toydaria_Big</Point_B>
+        <HS_Speed_Factor>1.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.75</Credit_Gain_Factor>
+        <Visible_Line_Name>Intersection</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Toydaria_NalHutta_Big">
+        <Point_A>Toydaria_Big</Point_A>
+        <Point_B>NalHutta_Big</Point_B>
+        <HS_Speed_Factor>1.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.75</Credit_Gain_Factor>
+        <Visible_Line_Name>Intersection</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Mimban_Quellor_Big">
+        <Point_A>Mimban_Big</Point_A>
+        <Point_B>Quellor_Big</Point_B>
+        <HS_Speed_Factor>1.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.75</Credit_Gain_Factor>
+        <Visible_Line_Name>Intersection</Visible_Line_Name>
+    </TradeRoute>
+
+    <TradeRoute Name="Bothawui_Rishi_Big">
+        <Point_A>Bothawui_Big</Point_A>
+        <Point_B>Rishi_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Rishi_Ukio_Big">
+        <Point_A>Rishi_Big</Point_A>
+        <Point_B>Ukio_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Bothawui_Kamino_Big">
+        <Point_A>Bothawui_Big</Point_A>
+        <Point_B>Kamino_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Bothawui_Ando_Big">
+        <Point_A>Bothawui_Big</Point_A>
+        <Point_B>Ando_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Kamino_Scarif_Big">
+        <Point_A>Kamino_Big</Point_A>
+        <Point_B>Scarif_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+
+    <TradeRoute Name="Muunilinst_Bastion_Big">
+        <Point_A>Muunilinst_Big</Point_A>
+        <Point_B>Bastion_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Muunilinst_Mygeeto_Big">
+        <Point_A>Muunilinst_Big</Point_A>
+        <Point_B>Mygeeto_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Scipio_Mygeeto_Big">
+        <Point_A>Scipio_Big</Point_A>
+        <Point_B>Mygeeto_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Scipio_Yaga_Minor_Big">
+        <Point_A>Scipio_Big</Point_A>
+        <Point_B>Yaga_Minor_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Muunilinst_Kalee_Big">
+        <Point_A>Muunilinst_Big</Point_A>
+        <Point_B>Kalee_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Muunilinst_Dantooine_Big">
+        <Point_A>Muunilinst_Big</Point_A>
+        <Point_B>Dantooine_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Generis_Dantooine_Big">
+        <Point_A>Generis_Big</Point_A>
+        <Point_B>Dantooine_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="AetenII_Adumar_Big">
+        <Point_A>AetenII_Big</Point_A>
+        <Point_B>Adumar_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Iridonia_Adumar_Big">
+        <Point_A>Iridonia_Big</Point_A>
+        <Point_B>Adumar_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Iridonia_OrdMantell_Big">
+        <Point_A>Iridonia_Big</Point_A>
+        <Point_B>OrdMantell_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Iridonia_Kril_Dor_Big">
+        <Point_A>Iridonia_Big</Point_A>
+        <Point_B>Kril_Dor_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="AetenII_Yaga_Minor_Big">
+        <Point_A>AetenII_Big</Point_A>
+        <Point_B>Yaga_Minor_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Ansion_Adumar_Big">
+        <Point_A>Ansion_Big</Point_A>
+        <Point_B>Adumar_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Ansion_Kril_Dor_Big">
+        <Point_A>Ansion_Big</Point_A>
+        <Point_B>Kril_Dor_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Kril_Dor_Ilum_Big">
+        <Point_A>Kril_Dor_Big</Point_A>
+        <Point_B>Ilum_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Ansion_Ilum_Big">
+        <Point_A>Ansion_Big</Point_A>
+        <Point_B>Ilum_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Kril_Dor_DeepSpace5_Big">
+        <Point_A>Kril_Dor_Big</Point_A>
+        <Point_B>DeepSpace5_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Adumar_Kril_Dor_Big">
+        <Point_A>Adumar_Big</Point_A>
+        <Point_B>Kril_Dor_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Kril_Dor_Jedha_Big">
+        <Point_A>Kril_Dor_Big</Point_A>
+        <Point_B>Jedha_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Kril_Dor_Bilbringi_Big">
+        <Point_A>Kril_Dor_Big</Point_A>
+        <Point_B>Bilbringi_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Dorin_DeepSpace5_Big">
+        <Point_A>Dorin_Big</Point_A>
+        <Point_B>DeepSpace5_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Jedha_DeepSpace5_Big">
+        <Point_A>Jedha_Big</Point_A>
+        <Point_B>DeepSpace5_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Ansion_Dorin_Big">
+        <Point_A>Ansion_Big</Point_A>
+        <Point_B>Dorin_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Ansion_Iridonia_Big">
+        <Point_A>Ansion_Big</Point_A>
+        <Point_B>Iridonia_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Orinda_Iridonia_Big">
+        <Point_A>Orinda_Big</Point_A>
+        <Point_B>Iridonia_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Orinda_Generis_Big">
+        <Point_A>Orinda_Big</Point_A>
+        <Point_B>Generis_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Orinda_Ansion_Big">
+        <Point_A>Orinda_Big</Point_A>
+        <Point_B>Ansion_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Jedha_Ilum_Big">
+        <Point_A>Jedha_Big</Point_A>
+        <Point_B>Ilum_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Jedha_Bilbringi_Big">
+        <Point_A>Jedha_Big</Point_A>
+        <Point_B>Bilbringi_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Jedha_Jakku_Big">
+        <Point_A>Jedha_Big</Point_A>
+        <Point_B>Jakku_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Byss_Jakku_Big">
+        <Point_A>Byss_Big</Point_A>
+        <Point_B>Jakku_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Rattatak_Jakku_Big">
+        <Point_A>Rattatak_Big</Point_A>
+        <Point_B>Jakku_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="OrdMantell_Ithor_Big">
+        <Point_A>OrdMantell_Big</Point_A>
+        <Point_B>Ithor_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Agamar_Ithor_Big">
+        <Point_A>Agamar_Big</Point_A>
+        <Point_B>Ithor_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Orinda_Ithor_Big">
+        <Point_A>Orinda_Big</Point_A>
+        <Point_B>Ithor_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Agamar_Orinda_Big">
+        <Point_A>Agamar_Big</Point_A>
+        <Point_B>Orinda_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Agamar_Bandomeer_Big">
+        <Point_A>Agamar_Big</Point_A>
+        <Point_B>Bandomeer_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Corsin_Ithor_Big">
+        <Point_A>Corsin_Big</Point_A>
+        <Point_B>Ithor_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Agamar_Generis_Big">
+        <Point_A>Agamar_Big</Point_A>
+        <Point_B>Generis_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Dantooine_Generis_Big">
+        <Point_A>Dantooine_Big</Point_A>
+        <Point_B>Generis_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Agamar_Taris_Big">
+        <Point_A>Agamar_Big</Point_A>
+        <Point_B>Taris_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Ithor_Taris_Big">
+        <Point_A>Ithor_Big</Point_A>
+        <Point_B>Taris_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Agamar_Dantooine_Big">
+        <Point_A>Agamar_Big</Point_A>
+        <Point_B>Dantooine_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Agamar_Ciutric_Big">
+        <Point_A>Agamar_Big</Point_A>
+        <Point_B>Ciutric_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Axxila_Ciutric_Big">
+        <Point_A>Axxila_Big</Point_A>
+        <Point_B>Ciutric_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Bandomeer_Taris_Big">
+        <Point_A>Bandomeer_Big</Point_A>
+        <Point_B>Taris_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Ciutric_Serenno_Big">
+        <Point_A>Ciutric_Big</Point_A>
+        <Point_B>Serenno_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Ciutric_Toprawa_Big">
+        <Point_A>Ciutric_Big</Point_A>
+        <Point_B>Toprawa_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Ciutric_Dathomir_Big">
+        <Point_A>Ciutric_Big</Point_A>
+        <Point_B>Dathomir_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Toprawa_Serenno_Big">
+        <Point_A>Toprawa_Big</Point_A>
+        <Point_B>Serenno_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Dathomir_Axxila_Big">
+        <Point_A>Dathomir_Big</Point_A>
+        <Point_B>Axxila_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Dathomir_Bandomeer_Big">
+        <Point_A>Dathomir_Big</Point_A>
+        <Point_B>Bandomeer_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Kinyen_Takodana_Big">
+        <Point_A>Kinyen_Big</Point_A>
+        <Point_B>Takodana_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Kinyen_Malastare_Big">
+        <Point_A>Kinyen_Big</Point_A>
+        <Point_B>Malastare_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Cerea_Takodana_Big">
+        <Point_A>Cerea_Big</Point_A>
+        <Point_B>Takodana_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Endor_Takodana_Big">
+        <Point_A>Endor_Big</Point_A>
+        <Point_B>Takodana_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Gerrenthum_Takodana_Big">
+        <Point_A>Gerrenthum_Big</Point_A>
+        <Point_B>Takodana_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Takodana_DeepSpace1_Big">
+        <Point_A>Takodana_Big</Point_A>
+        <Point_B>DeepSpace1_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Yag_Dhul_DeepSpace1_Big">
+        <Point_A>Yag_Dhul_Big</Point_A>
+        <Point_B>DeepSpace1_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Takodana_Rattatak_Big">
+        <Point_A>Takodana_Big</Point_A>
+        <Point_B>Rattatak_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Jakku_DeepSpace1_Big">
+        <Point_A>Jakku_Big</Point_A>
+        <Point_B>DeepSpace1_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Giju_DeepSpace1_Big">
+        <Point_A>Giju_Big</Point_A>
+        <Point_B>DeepSpace1_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Cerea_Gerrenthum_Big">
+        <Point_A>Cerea_Big</Point_A>
+        <Point_B>Gerrenthum_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Cerea_Endor_Big">
+        <Point_A>Cerea_Big</Point_A>
+        <Point_B>Endor_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Bakura_Endor_Big">
+        <Point_A>Bakura_Big</Point_A>
+        <Point_B>Endor_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Bakura_Rattatak_Big">
+        <Point_A>Bakura_Big</Point_A>
+        <Point_B>Rattatak_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Cerea_Rattatak_Big">
+        <Point_A>Cerea_Big</Point_A>
+        <Point_B>Rattatak_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Fondor_Abregado_Rae_Big">
+        <Point_A>Fondor_Big</Point_A>
+        <Point_B>Abregado_Rae_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Fondor_Thyferra_Big">
+        <Point_A>Fondor_Big</Point_A>
+        <Point_B>Thyferra_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Fondor_Bestine_Big">
+        <Point_A>Fondor_Big</Point_A>
+        <Point_B>Bestine_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Kalist_Abregado_Rae_Big">
+        <Point_A>Kalist_Big</Point_A>
+        <Point_B>Abregado_Rae_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Byss_Abregado_Rae_Big">
+        <Point_A>Byss_Big</Point_A>
+        <Point_B>Abregado_Rae_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Kalist_Byss_Big">
+        <Point_A>Kalist_Big</Point_A>
+        <Point_B>Byss_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Foerost_Byss_Big">
+        <Point_A>Foerost_Big</Point_A>
+        <Point_B>Byss_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Foerost_Coruscant_Big">
+        <Point_A>Foerost_Big</Point_A>
+        <Point_B>Coruscant_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Fresia_Coruscant_Big">
+        <Point_A>Fresia_Big</Point_A>
+        <Point_B>Coruscant_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Fresia_Jedha_Big">
+        <Point_A>Fresia_Big</Point_A>
+        <Point_B>Jedha_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Vardos_Anaxes_Big">
+        <Point_A>Vardos_Big</Point_A>
+        <Point_B>Anaxes_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Vardos_Corulag_Big">
+        <Point_A>Vardos_Big</Point_A>
+        <Point_B>Corulag_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Vardos_Champala_Big">
+        <Point_A>Vardos_Big</Point_A>
+        <Point_B>Champala_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Bogden_OrdMantell_Big">
+        <Point_A>Bogden_Big</Point_A>
+        <Point_B>OrdMantell_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Corsin_Obroa_Skai_Big">
+        <Point_A>Corsin_Big</Point_A>
+        <Point_B>Obroa_Skai_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Contruum_Obroa_Skai_Big">
+        <Point_A>Contruum_Big</Point_A>
+        <Point_B>Obroa_Skai_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Lantillies_Obroa_Skai_Big">
+        <Point_A>Lantillies_Big</Point_A>
+        <Point_B>Obroa_Skai_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Contruum_Lantillies_Big">
+        <Point_A>Contruum_Big</Point_A>
+        <Point_B>Lantillies_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Telos_Mirial_Big">
+        <Point_A>Telos_Big</Point_A>
+        <Point_B>Mirial_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Zygerria_Mirial_Big">
+        <Point_A>Zygerria_Big</Point_A>
+        <Point_B>Mirial_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Zygerria_Cantonica_Big">
+        <Point_A>Zygerria_Big</Point_A>
+        <Point_B>Cantonica_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Zygerria_EttiIV_Big">
+        <Point_A>Zygerria_Big</Point_A>
+        <Point_B>EttiIV_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Bonadan_Cantonica_Big">
+        <Point_A>Bonadan_Big</Point_A>
+        <Point_B>Cantonica_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Ession_Cantonica_Big">
+        <Point_A>Ession_Big</Point_A>
+        <Point_B>Cantonica_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Bonadan_EttiIV_Big">
+        <Point_A>Bonadan_Big</Point_A>
+        <Point_B>EttiIV_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Ession_EttiIV_Big">
+        <Point_A>Ession_Big</Point_A>
+        <Point_B>EttiIV_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Mandalore_Bandomeer_Big">
+        <Point_A>Mandalore_Big</Point_A>
+        <Point_B>Bandomeer_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Mandalore_Zanbar_Big">
+        <Point_A>Mandalore_Big</Point_A>
+        <Point_B>Zanbar_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Mandalore_Polus_Big">
+        <Point_A>Mandalore_Big</Point_A>
+        <Point_B>Polus_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Mandalore_Garos_Big">
+        <Point_A>Mandalore_Big</Point_A>
+        <Point_B>Garos_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Garos_TheWheel_Big">
+        <Point_A>Garos_Big</Point_A>
+        <Point_B>TheWheel_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Garos_RocheAsteroids_Big">
+        <Point_A>Garos_Big</Point_A>
+        <Point_B>RocheAsteroids_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Polus_Zanbar_Big">
+        <Point_A>Polus_Big</Point_A>
+        <Point_B>Zanbar_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Mandalore_Concord_Dawn_Big">
+        <Point_A>Mandalore_Big</Point_A>
+        <Point_B>Concord_Dawn_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Myrkr_Concord_Dawn_Big">
+        <Point_A>Myrkr_Big</Point_A>
+        <Point_B>Concord_Dawn_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Contruum_Concord_Dawn_Big">
+        <Point_A>Contruum_Big</Point_A>
+        <Point_B>Concord_Dawn_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Obroa_Skai_Myrkr_Big">
+        <Point_A>Obroa_Skai_Big</Point_A>
+        <Point_B>Myrkr_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Corsin_Myrkr_Big">
+        <Point_A>Corsin_Big</Point_A>
+        <Point_B>Myrkr_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Obroa_Skai_Concord_Dawn_Big">
+        <Point_A>Obroa_Skai_Big</Point_A>
+        <Point_B>Concord_Dawn_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Yavin_Toprawa_Big">
+        <Point_A>Yavin_Big</Point_A>
+        <Point_B>Toprawa_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Yavin_Polus_Big">
+        <Point_A>Yavin_Big</Point_A>
+        <Point_B>Polus_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Yavin_Korriban_Big">
+        <Point_A>Yavin_Big</Point_A>
+        <Point_B>Korriban_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Telos_Korriban_Big">
+        <Point_A>Telos_Big</Point_A>
+        <Point_B>Korriban_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Yavin_Rhen_Var_Big">
+        <Point_A>Yavin_Big</Point_A>
+        <Point_B>Rhen_Var_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Mirial_Korriban_Big">
+        <Point_A>Mirial_Big</Point_A>
+        <Point_B>Korriban_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Brentaal_IV_Tepasi_Big">
+        <Point_A>Brentaal_IV_Big</Point_A>
+        <Point_B>Tepasi_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Alderaan_Tepasi_Big">
+        <Point_A>Alderaan_Big</Point_A>
+        <Point_B>Tepasi_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Alderaan_Kuat_Big">
+        <Point_A>Alderaan_Big</Point_A>
+        <Point_B>Kuat_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Tepasi_Kuat_Big">
+        <Point_A>Tepasi_Big</Point_A>
+        <Point_B>Kuat_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Carida_Kuat_Big">
+        <Point_A>Carida_Big</Point_A>
+        <Point_B>Kuat_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Balmorra_Kuat_Big">
+        <Point_A>Balmorra_Big</Point_A>
+        <Point_B>Kuat_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Commenor_Kuat_Big">
+        <Point_A>Commenor_Big</Point_A>
+        <Point_B>Kuat_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Commenor_Cato_Neimodia_Big">
+        <Point_A>Commenor_Big</Point_A>
+        <Point_B>Cato_Neimodia_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Quellor_Cato_Neimodia_Big">
+        <Point_A>Quellor_Big</Point_A>
+        <Point_B>Cato_Neimodia_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Rendili_Cato_Neimodia_Big">
+        <Point_A>Rendili_Big</Point_A>
+        <Point_B>Cato_Neimodia_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Rendili_Corellia_Big">
+        <Point_A>Rendili_Big</Point_A>
+        <Point_B>Corellia_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Antar_Manaan_Big">
+        <Point_A>Antar_Big</Point_A>
+        <Point_B>Manaan_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Zeltros_Manaan_Big">
+        <Point_A>Zeltros_Big</Point_A>
+        <Point_B>Manaan_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Zeltros_Mimban_Big">
+        <Point_A>Zeltros_Big</Point_A>
+        <Point_B>Mimban_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Zeltros_Thrakia_Big">
+        <Point_A>Zeltros_Big</Point_A>
+        <Point_B>Thrakia_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Taanab_Terephon_Big">
+        <Point_A>Taanab_Big</Point_A>
+        <Point_B>Terephon_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Taanab_Onderon_Big">
+        <Point_A>Taanab_Big</Point_A>
+        <Point_B>Onderon_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Taanab_Obroa_Skai_Big">
+        <Point_A>Taanab_Big</Point_A>
+        <Point_B>Obroa_Skai_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Hapes_Terephon_Big">
+        <Point_A>Hapes_Big</Point_A>
+        <Point_B>Terephon_Big</Point_B>
+        <HS_Speed_Factor>1.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.75</Credit_Gain_Factor>
+        <Visible_Line_Name>Intersection</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Hapes_Thrakia_Big">
+        <Point_A>Hapes_Big</Point_A>
+        <Point_B>Thrakia_Big</Point_B>
+        <HS_Speed_Factor>1.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.75</Credit_Gain_Factor>
+        <Visible_Line_Name>Intersection</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Zeltros_Onderon_Big">
+        <Point_A>Zeltros_Big</Point_A>
+        <Point_B>Onderon_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Uyter_Onderon_Big">
+        <Point_A>Uyter_Big</Point_A>
+        <Point_B>Onderon_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Uyter_Lantillies_Big">
+        <Point_A>Uyter_Big</Point_A>
+        <Point_B>Lantillies_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Uyter_Kashyyyk_Big">
+        <Point_A>Uyter_Big</Point_A>
+        <Point_B>Kashyyyk_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Carida_Ralltiir_Big">
+        <Point_A>Carida_Big</Point_A>
+        <Point_B>Ralltiir_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Carida_Alderaan_Big">
+        <Point_A>Carida_Big</Point_A>
+        <Point_B>Alderaan_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Coruscant_Aargau_Big">
+        <Point_A>Coruscant_Big</Point_A>
+        <Point_B>Aargau_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Skako_Aargau_Big">
+        <Point_A>Skako_Big</Point_A>
+        <Point_B>Aargau_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Skako_Coruscant_Big">
+        <Point_A>Skako_Big</Point_A>
+        <Point_B>Coruscant_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Skako_Vulpter_Big">
+        <Point_A>Skako_Big</Point_A>
+        <Point_B>Vulpter_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Foerost_Vulpter_Big">
+        <Point_A>Foerost_Big</Point_A>
+        <Point_B>Vulpter_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Rendili_Vulpter_Big">
+        <Point_A>Rendili_Big</Point_A>
+        <Point_B>Vulpter_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Lianna_Zygerria_Big">
+        <Point_A>Lianna_Big</Point_A>
+        <Point_B>Zygerria_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Lianna_Felucia_Big">
+        <Point_A>Lianna_Big</Point_A>
+        <Point_B>Felucia_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Centares_Felucia_Big">
+        <Point_A>Centares_Big</Point_A>
+        <Point_B>Felucia_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Felucia_Rhen_Var_Big">
+        <Point_A>Felucia_Big</Point_A>
+        <Point_B>Rhen_Var_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Felucia_Yavin_Big">
+        <Point_A>Felucia_Big</Point_A>
+        <Point_B>Yavin_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Felucia_Florrum_Big">
+        <Point_A>Felucia_Big</Point_A>
+        <Point_B>Florrum_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Korriban_Florrum_Big">
+        <Point_A>Korriban_Big</Point_A>
+        <Point_B>Florrum_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Centares_Rhen_Var_Big">
+        <Point_A>Centares_Big</Point_A>
+        <Point_B>Rhen_Var_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Quermia_Raxus_Prime_Big">
+        <Point_A>Quermia_Big</Point_A>
+        <Point_B>Raxus_Prime_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Florrum_Raxus_Prime_Big">
+        <Point_A>Florrum_Big</Point_A>
+        <Point_B>Raxus_Prime_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Quermia_Florrum_Big">
+        <Point_A>Quermia_Big</Point_A>
+        <Point_B>Florrum_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="MonCalimari_Raxus_Prime_Big">
+        <Point_A>MonCalimari_Big</Point_A>
+        <Point_B>Raxus_Prime_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Centares_Sy_Myrth_Big">
+        <Point_A>Centares_Big</Point_A>
+        <Point_B>Sy_Myrth_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="TheWheel_Sy_Myrth_Big">
+        <Point_A>TheWheel_Big</Point_A>
+        <Point_B>Sy_Myrth_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Jabiim_Sy_Myrth_Big">
+        <Point_A>Jabiim_Big</Point_A>
+        <Point_B>Sy_Myrth_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Sy_Myrth_Saleucami_Big">
+        <Point_A>Sy_Myrth_Big</Point_A>
+        <Point_B>Saleucami_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Sy_Myrth_Lothal_Big">
+        <Point_A>Sy_Myrth_Big</Point_A>
+        <Point_B>Lothal_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Jabiim_Saleucami_Big">
+        <Point_A>Jabiim_Big</Point_A>
+        <Point_B>Saleucami_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Sriluur_Saleucami_Big">
+        <Point_A>Sriluur_Big</Point_A>
+        <Point_B>Saleucami_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Sriluur_Klatooine_Big">
+        <Point_A>Sriluur_Big</Point_A>
+        <Point_B>Klatooine_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Sleheyron_Klatooine_Big">
+        <Point_A>Sleheyron_Big</Point_A>
+        <Point_B>Klatooine_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Sleheyron_NalHutta_Big">
+        <Point_A>Sleheyron_Big</Point_A>
+        <Point_B>NalHutta_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Nimban_NalHutta_Big">
+        <Point_A>Nimban_Big</Point_A>
+        <Point_B>NalHutta_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Nimban_Klatooine_Big">
+        <Point_A>Nimban_Big</Point_A>
+        <Point_B>Klatooine_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Teth_NalHutta_Big">
+        <Point_A>Teth_Big</Point_A>
+        <Point_B>NalHutta_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Sleheyron_Nimban_Big">
+        <Point_A>Sleheyron_Big</Point_A>
+        <Point_B>Nimban_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Charros_Boz_Pity_Big">
+        <Point_A>Charros_Big</Point_A>
+        <Point_B>Boz_Pity_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Charros_Klatooine_Big">
+        <Point_A>Charros_Big</Point_A>
+        <Point_B>Klatooine_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Charros_Nimban_Big">
+        <Point_A>Charros_Big</Point_A>
+        <Point_B>Nimban_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Nimban_Boz_Pity_Big">
+        <Point_A>Nimban_Big</Point_A>
+        <Point_B>Boz_Pity_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Klatooine_Boz_Pity_Big">
+        <Point_A>Klatooine_Big</Point_A>
+        <Point_B>Boz_Pity_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Saleucami_Boz_Pity_Big">
+        <Point_A>Saleucami_Big</Point_A>
+        <Point_B>Boz_Pity_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Saleucami_Charros_Big">
+        <Point_A>Saleucami_Big</Point_A>
+        <Point_B>Charros_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Charros_Trandosha_Big">
+        <Point_A>Charros_Big</Point_A>
+        <Point_B>Trandosha_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Trandosha_Kashyyyk_Big">
+        <Point_A>Trandosha_Big</Point_A>
+        <Point_B>Kashyyyk_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Ubrikkia_Kashyyyk_Big">
+        <Point_A>Ubrikkia_Big</Point_A>
+        <Point_B>Kashyyyk_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Ubrikkia_Nimban_Big">
+        <Point_A>Ubrikkia_Big</Point_A>
+        <Point_B>Nimban_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Ubrikkia_Toydaria_Big">
+        <Point_A>Ubrikkia_Big</Point_A>
+        <Point_B>Toydaria_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Sriluur_Oba_Diah_Big">
+        <Point_A>Oba_Diah_Big</Point_A>
+        <Point_B>Sriluur_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Oba_Diah_Eadu_Big">
+        <Point_A>Oba_Diah_Big</Point_A>
+        <Point_B>Eadu_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Oba_Diah_Kessel_Big">
+        <Point_A>Oba_Diah_Big</Point_A>
+        <Point_B>Kessel_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Kessel_The_Maw_Big">
+        <Point_A>Kessel_Big</Point_A>
+        <Point_B>The_Maw_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Kessel_Honoghr_Big">
+        <Point_A>Kessel_Big</Point_A>
+        <Point_B>Honoghr_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Teth_Eadu_Big">
+        <Point_A>Teth_Big</Point_A>
+        <Point_B>Eadu_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Honoghr_Eadu_Big">
+        <Point_A>Honoghr_Big</Point_A>
+        <Point_B>Eadu_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Teth_Oba_Diah_Big">
+        <Point_A>Teth_Big</Point_A>
+        <Point_B>Oba_Diah_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Teth_Gamorr_Big">
+        <Point_A>Teth_Big</Point_A>
+        <Point_B>Gamorr_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Sleheyron_Kessel_Big">
+        <Point_A>Sleheyron_Big</Point_A>
+        <Point_B>Kessel_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Nimban_Kessel_Big">
+        <Point_A>Nimban_Big</Point_A>
+        <Point_B>Kessel_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Bestine_Devaron_Big">
+        <Point_A>Bestine_Big</Point_A>
+        <Point_B>Devaron_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Atzerri_Devaron_Big">
+        <Point_A>Atzerri_Big</Point_A>
+        <Point_B>Devaron_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Atzerri_Bestine_Big">
+        <Point_A>Atzerri_Big</Point_A>
+        <Point_B>Bestine_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Atzerri_Chardaan_Big">
+        <Point_A>Atzerri_Big</Point_A>
+        <Point_B>Chardaan_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Milagro_Aridus_Big">
+        <Point_A>Milagro_Big</Point_A>
+        <Point_B>Aridus_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Mimban_Aridus_Big">
+        <Point_A>Mimban_Big</Point_A>
+        <Point_B>Aridus_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Mimban_Manaan_Big">
+        <Point_A>Mimban_Big</Point_A>
+        <Point_B>Manaan_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Dressel_Aridus_Big">
+        <Point_A>Dressel_Big</Point_A>
+        <Point_B>Aridus_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Dressel_Bothawui_Big">
+        <Point_A>Dressel_Big</Point_A>
+        <Point_B>Bothawui_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Bothawui_DeepSpace4_Big">
+        <Point_A>Bothawui_Big</Point_A>
+        <Point_B>DeepSpace4_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Ylesia_DeepSpace4_Big">
+        <Point_A>Ylesia_Big</Point_A>
+        <Point_B>DeepSpace4_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Gamorr_DeepSpace4_Big">
+        <Point_A>Gamorr_Big</Point_A>
+        <Point_B>DeepSpace4_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Dressel_NalHutta_Big">
+        <Point_A>Dressel_Big</Point_A>
+        <Point_B>NalHutta_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="DeepSpace4_NalHutta_Big">
+        <Point_A>DeepSpace4_Big</Point_A>
+        <Point_B>NalHutta_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Kamino_Rishi_Big">
+        <Point_A>Kamino_Big</Point_A>
+        <Point_B>Rishi_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Kamino_Ord_Pardron_Big">
+        <Point_A>Kamino_Big</Point_A>
+        <Point_B>Ord_Pardron_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Bothawui_Kothlis_Big">
+        <Point_A>Bothawui_Big</Point_A>
+        <Point_B>Kothlis_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Ando_Kothlis_Big">
+        <Point_A>Ando_Big</Point_A>
+        <Point_B>Kothlis_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Ando_Mon_Gazza_Big">
+        <Point_A>Ando_Big</Point_A>
+        <Point_B>Mon_Gazza_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Ando_Falleen_Big">
+        <Point_A>Ando_Big</Point_A>
+        <Point_B>Falleen_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Druckenwell_Falleen_Big">
+        <Point_A>Druckenwell_Big</Point_A>
+        <Point_B>Falleen_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Dressel_Falleen_Big">
+        <Point_A>Dressel_Big</Point_A>
+        <Point_B>Falleen_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Druckenwell_Naboo_Big">
+        <Point_A>Druckenwell_Big</Point_A>
+        <Point_B>Naboo_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Milagro_DeepSpace3_Big">
+        <Point_A>Milagro_Big</Point_A>
+        <Point_B>DeepSpace3_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Chardaan_DeepSpace3_Big">
+        <Point_A>Chardaan_Big</Point_A>
+        <Point_B>DeepSpace3_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Scarif_Ukio_Big">
+        <Point_A>Scarif_Big</Point_A>
+        <Point_B>Ukio_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Gamorr_Ukio_Big">
+        <Point_A>Gamorr_Big</Point_A>
+        <Point_B>Ukio_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Gamorr_Scarif_Big">
+        <Point_A>Gamorr_Big</Point_A>
+        <Point_B>Scarif_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Scarif_Hypori_Big">
+        <Point_A>Scarif_Big</Point_A>
+        <Point_B>Hypori_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Geonosis_Hypori_Big">
+        <Point_A>Geonosis_Big</Point_A>
+        <Point_B>Hypori_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Geonosis_Tatooine_Big">
+        <Point_A>Geonosis_Big</Point_A>
+        <Point_B>Tatooine_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Scarif_Rothana_Big">
+        <Point_A>Scarif_Big</Point_A>
+        <Point_B>Rothana_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Christophsis_Rodia_Big">
+        <Point_A>Christophsis_Big</Point_A>
+        <Point_B>Rodia_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Christophsis_Tatooine_Big">
+        <Point_A>Christophsis_Big</Point_A>
+        <Point_B>Tatooine_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Ryloth_Geonosis_Big">
+        <Point_A>Ryloth_Big</Point_A>
+        <Point_B>Geonosis_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Rodia_Ord_Pardron_Big">
+        <Point_A>Rodia_Big</Point_A>
+        <Point_B>Ord_Pardron_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Rishi_Ord_Pardron_Big">
+        <Point_A>Rishi_Big</Point_A>
+        <Point_B>Ord_Pardron_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="NalHutta_Ylesia_Big">
+        <Point_A>NalHutta_Big</Point_A>
+        <Point_B>Ylesia_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Teth_Ylesia_Big">
+        <Point_A>Teth_Big</Point_A>
+        <Point_B>Ylesia_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Trandosha_RocheAsteroids_Big">
+        <Point_A>Trandosha_Big</Point_A>
+        <Point_B>RocheAsteroids_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Sluis_Van_Utapau_Big">
+        <Point_A>Sluis_Van_Big</Point_A>
+        <Point_B>Utapau_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Orto_Plutonia_Utapau_Big">
+        <Point_A>Orto_Plutonia_Big</Point_A>
+        <Point_B>Utapau_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Orto_Plutonia_Smugglers_Run_Big">
+        <Point_A>Orto_Plutonia_Big</Point_A>
+        <Point_B>Smugglers_Run_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Malastare_Crait_Big">
+        <Point_A>Malastare_Big</Point_A>
+        <Point_B>Crait_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Malastare_Naboo_Big">
+        <Point_A>Malastare_Big</Point_A>
+        <Point_B>Naboo_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="DQar_Naboo_Big">
+        <Point_A>DQar_Big</Point_A>
+        <Point_B>Naboo_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Zhar_Naboo_Big">
+        <Point_A>Zhar_Big</Point_A>
+        <Point_B>Naboo_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Zhar_Mon_Gazza_Big">
+        <Point_A>Zhar_Big</Point_A>
+        <Point_B>Mon_Gazza_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Zhar_Lok_Big">
+        <Point_A>Zhar_Big</Point_A>
+        <Point_B>Lok_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Christophsis_Lok_Big">
+        <Point_A>Christophsis_Big</Point_A>
+        <Point_B>Lok_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="VergessoAsteroids_Ryloth_Big">
+        <Point_A>VergessoAsteroids_Big</Point_A>
+        <Point_B>Ryloth_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="VergessoAsteroids_Orto_Plutonia_Big">
+        <Point_A>VergessoAsteroids_Big</Point_A>
+        <Point_B>Orto_Plutonia_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="VergessoAsteroids_Lok_Big">
+        <Point_A>VergessoAsteroids_Big</Point_A>
+        <Point_B>Lok_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="VergessoAsteroids_DQar_Big">
+        <Point_A>VergessoAsteroids_Big</Point_A>
+        <Point_B>DQar_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Naboo_Crait_Big">
+        <Point_A>Naboo_Big</Point_A>
+        <Point_B>Crait_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="VergessoAsteroids_Crait_Big">
+        <Point_A>VergessoAsteroids_Big</Point_A>
+        <Point_B>Crait_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="VergessoAsteroids_Utapau_Big">
+        <Point_A>VergessoAsteroids_Big</Point_A>
+        <Point_B>Utapau_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="DQar_Crait_Big">
+        <Point_A>DQar_Big</Point_A>
+        <Point_B>Crait_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Sullust_OrdIbanna_Big">
+        <Point_A>Sullust_Big</Point_A>
+        <Point_B>OrdIbanna_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Sullust_DeepSpace2_Big">
+        <Point_A>Sullust_Big</Point_A>
+        <Point_B>DeepSpace2_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Sluis_Van_DeepSpace2_Big">
+        <Point_A>Sluis_Van_Big</Point_A>
+        <Point_B>DeepSpace2_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Crait_DeepSpace2_Big">
+        <Point_A>Crait_Big</Point_A>
+        <Point_B>DeepSpace2_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Gerrenthum_OrdIbanna_Big">
+        <Point_A>Gerrenthum_Big</Point_A>
+        <Point_B>OrdIbanna_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Nevarro_Mustafar_Big">
+        <Point_A>Nevarro_Big</Point_A>
+        <Point_B>Mustafar_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Nevarro_Polis_Massa_Big">
+        <Point_A>Nevarro_Big</Point_A>
+        <Point_B>Polis_Massa_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Utapau_Polis_Massa_Big">
+        <Point_A>Utapau_Big</Point_A>
+        <Point_B>Polis_Massa_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Bespin_Anoat_Big">
+        <Point_A>Bespin_Big</Point_A>
+        <Point_B>Anoat_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Bespin_Hoth_Big">
+        <Point_A>Bespin_Big</Point_A>
+        <Point_B>Hoth_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Allyen_Gerrenthum_Big">
+        <Point_A>Allyen_Big</Point_A>
+        <Point_B>Gerrenthum_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Cymoon_Yag_Dhul_Big">
+        <Point_A>Yag_Dhul_Big</Point_A>
+        <Point_B>Cymoon_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Green</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Cymoon_Kinyen_Big">
+        <Point_A>Cymoon_Big</Point_A>
+        <Point_B>Kinyen_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Green</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Vulpinus_Kinyen_Big">
+        <Point_A>Vulpinus_Nebula_Big</Point_A>
+        <Point_B>Kinyen_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Vulpinus_Takodana_Big">
+        <Point_A>Vulpinus_Nebula_Big</Point_A>
+        <Point_B>Takodana_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Cerea_Castilon_Big">
+        <Point_A>Cerea_Big</Point_A>
+        <Point_B>Castilon_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Castilon_Takodana_Big">
+        <Point_A>Castilon_Big</Point_A>
+        <Point_B>Takodana_Big</Point_B>
+        <HS_Speed_Factor>1.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+        <Visible_Line_Name>Default</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Jabiim_Boonta_Big">
+        <Point_A>Jabiim_Big</Point_A>
+        <Point_B>Boonta_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Sriluur_Boonta_Big">
+        <Point_A>Sriluur_Big</Point_A>
+        <Point_B>Boonta_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Boonta_Boz_Pity_Big">
+        <Point_A>Boonta_Big</Point_A>
+        <Point_B>Boz_Pity_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Boonta_Saleucami_Big">
+        <Point_A>Boonta_Big</Point_A>
+        <Point_B>Saleucami_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Boonta_Toshara_Big">
+        <Point_A>Boonta_Big</Point_A>
+        <Point_B>Toshara_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Sriluur_Toshara_Big">
+        <Point_A>Sriluur_Big</Point_A>
+        <Point_B>Toshara_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+</TradeRoutes>

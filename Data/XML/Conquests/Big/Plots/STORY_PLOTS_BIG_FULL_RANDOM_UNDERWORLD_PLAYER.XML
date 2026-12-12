@@ -1,0 +1,35 @@
+<?xml version="1.0" ?>
+
+<Story_Mode_Plots>
+	<!-- <Active_Plot>Conquests\Big\Story\STORY_BIG_FULL_REBEL_PLAYER.XML</Active_Plot> -->
+
+
+	<!--
+	This is the plot file for the Awakening of the Rebellion campaign
+	Player faction is the Rebellion
+	-->
+	<Lua_Script>Story_Sandbox_Random_Big_Starting_Forces</Lua_Script>
+	<Active_Plot>Conquests\Random\Story\STORY_RANDOM_BIG_FULL_UNDERWORLD_PLAYER.XML</Active_Plot>
+
+    <Active_Plot>AotR_Guides.XML</Active_Plot>
+
+    <Lua_Script>Story_Unit_Filter</Lua_Script>
+    <Active_Plot>Story_Unit_Filter.XML</Active_Plot>
+
+    <Lua_Script>Story_Unit_Unlock_AI</Lua_Script>
+    <Active_Plot>Story_Unit_Unlock_AI.XML</Active_Plot>
+
+    <Lua_Script>Story_Rescue_Underworld</Lua_Script>
+    <Active_Plot>Story_Rescue_Underworld.XML</Active_Plot>
+
+    <Lua_Script>Global_Tech_Underworld</Lua_Script>
+    <Active_Plot>GLOBAL_TECH_UNDERWORLD.XML</Active_Plot>
+
+    <Lua_Script>Story_Mission_Corruption_Underworld</Lua_Script>
+    <Active_Plot>Story_Mission_Corruption_Underworld.XML</Active_Plot>
+
+     <!-- Intervention Missions -->
+    <Lua_Script>Interventions_Underworld_Master</Lua_Script>
+    <Active_Plot>Interventions_Underworld_Master.XML</Active_Plot>
+    
+</Story_Mode_Plots>

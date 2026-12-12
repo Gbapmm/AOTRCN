@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SpaceUnitsFrigates>
+    <SpaceUnit Name="R_Pelta_Combat_Frigate">
+        <Variant_Of_Existing_Type>SpaceUnit_Frigate_Template</Variant_Of_Existing_Type>
+        <Text_ID>CN_TEXT_UNIT_PELTA_COMBAT_FRIGATE</Text_ID>
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_FRIGATE
+            AOTR_SPACE_ROLE_PICKET
+            AOTR_MANUFACTURER_CEC
+            AOTR_TEXT_EMPTY
+            CN_TEXT_TOOLTIP_PELTA_COMBAT_FRIGATE
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_ANTILC_REG_1500
+            AOTR_SPACE_HULL_LIGHT_1800
+            AOTR_SPACE_MOVEMENT_HIGH_ACC_HIGH_TURN_250
+            AOTR_SPACE_SENSOR_2000
+            AOTR_SPACE_RANGE_2000_1600
+            AOTR_SPACE_WEAPONS_PELTA_COMBAT_FRIGATE
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_SFOILS_RETREAT_TRACTOR_BEAM
+            AOTR_TEXT_EMPTY
+            AOTR_TECH_SPACE_R_MEDIUM_1
+        </Encyclopedia_Text>
+        <Icon_Name>I_Button_Pelta_Combat.TGA</Icon_Name>
+
+        <Space_Model_Name>Rep_Pelta_Combat.alo</Space_Model_Name>
+        <Select_Box_Scale>370</Select_Box_Scale>
+
+        <Max_Speed>2.5</Max_Speed>
+        <Max_Rate_Of_Turn>0.4167</Max_Rate_Of_Turn>
+        <Stopped_Rate_Of_Turn>0.1667</Stopped_Rate_Of_Turn>
+        <Max_Thrust>0.4167</Max_Thrust>
+        <OverrideAcceleration>0.0208</OverrideAcceleration>
+        <OverrideDeceleration>0.0208</OverrideDeceleration>
+        <Bank_Turn_Angle>45</Bank_Turn_Angle>
+
+        <Armor_Type>Armor_Space_Light</Armor_Type>
+        <Shield_Armor_Type>Shield_Space_AntiLC_Frigate</Shield_Armor_Type>
+        <Affiliation>Rebel</Affiliation>
+        <Tech_Level>2</Tech_Level>
+
+        <Required_Ground_Base_Level>0</Required_Ground_Base_Level>
+        <Required_Star_Base_Level>2</Required_Star_Base_Level>
+        <Required_Special_Structures></Required_Special_Structures>
+        <AI_Combat_Power>1425</AI_Combat_Power>
+        <Tactical_Health>1800</Tactical_Health>
+        <Shield_Points>1500</Shield_Points>
+        <Shield_Refresh_Rate>5.0</Shield_Refresh_Rate>
+        <Energy_Capacity>1500</Energy_Capacity>
+        <Energy_Refresh_Rate>5.0</Energy_Refresh_Rate>
+        <Build_Cost_Credits>2850</Build_Cost_Credits>
+        <Build_Time_Seconds>57</Build_Time_Seconds>
+
+        <Space_FOW_Reveal_Range>2000.0</Space_FOW_Reveal_Range>
+        <Targeting_Max_Attack_Distance>1500.0</Targeting_Max_Attack_Distance>
+        <Hardpoints>
+            CN_HP_Pelta_TL_01,
+            CN_HP_Pelta_TL_02,
+            CN_HP_Pelta_TL_03,
+            CN_HP_Pelta_LC_01,
+            CN_HP_Pelta_LC_02,
+            CN_HP_Pelta_LC_03,
+            CN_HP_Pelta_LC_04,
+            CN_HP_Pelta_Tractor_Beam,
+            DUMMY_FACING_HARDPOINT
+        </Hardpoints>
+
+        <CategoryMask>Frigate | AntiLight</CategoryMask>
+        <Targeting_Priority_Set>Space_AntiLight</Targeting_Priority_Set>
+
+        <SFXEvent_Build_Started>UHD_Build_Unit</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>UHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+        <SFXEvent_Build_Complete>Unit_Complete_Nebulon</SFXEvent_Build_Complete>
+        <SFXEvent_Ambient_Loop>Unit_Nebulon_Moving_Engine_Loop</SFXEvent_Ambient_Loop>
+        <SFXEvent_Select>Unit_Select_Nebulon</SFXEvent_Select>
+        <SFXEvent_Move>Unit_Move_Nebulon</SFXEvent_Move>
+        <SFXEvent_Fleet_Move>Unit_Fleet_Move_Nebulon</SFXEvent_Fleet_Move>
+        <SFXEvent_Attack>Unit_Attack_Nebulon</SFXEvent_Attack>
+        <SFXEvent_Guard>Unit_Guard_Nebulon</SFXEvent_Guard>
+        <SFXEvent_Stop>Unit_Stop_Nebulon</SFXEvent_Stop>
+        <SFXEvent_Barrage>Unit_Barrage_Nebulon</SFXEvent_Barrage>
+        <SFXEvent_Move_Into_Asteroid_Field>Unit_Asteroids_Nebulon</SFXEvent_Move_Into_Asteroid_Field>
+        <SFXEvent_Move_Into_Nebula>Unit_Nebula_Nebulon</SFXEvent_Move_Into_Nebula>
+        <SFXEvent_Damaged_By_Asteroid>SFX_Asteroid_Detonation</SFXEvent_Damaged_By_Asteroid>
+
+        <SFXEvent_Engine_Idle_Loop>Unit_Nebulon_Idle_Engine_Loop</SFXEvent_Engine_Idle_Loop>
+        <SFXEvent_Engine_Moving_Loop>Unit_Nebulon_Moving_Engine_Loop</SFXEvent_Engine_Moving_Loop>
+        <SFXEvent_Engine_Cinematic_Focus_Loop>Unit_Nebulon_Cinematic_Engine_Loop</SFXEvent_Engine_Cinematic_Focus_Loop>
+        <Death_SFXEvent_Start_Die>Unit_Corvette_Death_SFX</Death_SFXEvent_Start_Die>
+
+        <Land_Damage_Thresholds>1, 0.5, 0.25</Land_Damage_Thresholds>
+        <Land_Damage_Alternates>0, 1, 2</Land_Damage_Alternates>
+        <Land_Damage_SFX>null,Unit_Hardpoint_Ion_Death, Unit_Hardpoint_Ion_Death</Land_Damage_SFX>
+
+        <Death_Clone>Damage_Normal, R_Pelta_Combat_Frigate_DC</Death_Clone>
+
+        <Property_Flags>Kiter</Property_Flags>
+        <!-- Added 10 to X and Y to stop frigates stuck on each other -->
+        <Custom_Hard_XExtent> 94 </Custom_Hard_XExtent>
+        <Custom_Hard_YExtent> 85 </Custom_Hard_YExtent>
+
+        <Unit_Abilities_Data SubObjectList="Yes">
+            <Unit_Ability>
+                <Type>SPOILER_LOCK</Type>
+                <Mod_Multiplier>WEAPON_DELAY_MULTIPLIER, 1.5f</Mod_Multiplier>
+                <Mod_Multiplier>SPEED_MULTIPLIER, 1.5f</Mod_Multiplier>
+                <SFXEvent_GUI_Unit_Ability_Activated>Clone_Ship_Turbo</SFXEvent_GUI_Unit_Ability_Activated>
+                <Alternate_Name_Text>TEXT_TOOLTIP_ABILITY_SPOILER_LOCK_RETREAT_NAME</Alternate_Name_Text>
+                <Alternate_Description_Text>TEXT_TOOLTIP_ABILITY_SPOILER_LOCK_RETREAT_DESCRIPTION</Alternate_Description_Text>
+            </Unit_Ability>
+            <Unit_Ability>
+                <Type>TRACTOR_BEAM</Type>
+                <Mod_Multiplier>SPEED_MULTIPLIER, 0.8f</Mod_Multiplier>
+                <GUI_Activated_Ability_Name>Frigate_Tractor_Beam</GUI_Activated_Ability_Name>
+                <Recharge_Seconds>25</Recharge_Seconds>
+                <SFXEvent_Target_Ability>Unit_Tractor_Beam_Star_Destroyer</SFXEvent_Target_Ability>
+                <SFXEvent_Special_Ability_Loop>Unit_Star_Destroyer_Tractor_Beam</SFXEvent_Special_Ability_Loop>
+                <Supports_Autofire>True</Supports_Autofire>
+            </Unit_Ability>
+        </Unit_Abilities_Data>
+
+        <Abilities SubObjectList="Yes">
+            <Tractor_Beam_Attack_Ability Name="Frigate_Tractor_Beam">
+                <Activation_Style>User_Input</Activation_Style>
+                <Applicable_Unit_Categories>Transport | Corvette | Gunship | Frigate</Applicable_Unit_Categories>
+                <Applicable_Unit_Types> Slave_I, Houndstooth,
+                    U_CROC_Gozanti_Cruiser
+                </Applicable_Unit_Types>
+                <Excluded_Unit_Types>Buzz_Droids</Excluded_Unit_Types>
+                <Activation_Min_Range>5</Activation_Min_Range>
+                <Activation_Max_Range>1500</Activation_Max_Range>
+                <Target_Speed_Decrease_Percent>0.45</Target_Speed_Decrease_Percent>
+                <Stacking_Category>2</Stacking_Category>
+            </Tractor_Beam_Attack_Ability>
+            <Force_Healing_Ability Name="Repair_Frigate_Light">
+                <Activation_Style>Space_Automatic</Activation_Style>
+                <Heal_Range>0.0</Heal_Range>
+                <Heal_Percent>0.01</Heal_Percent>
+                <Heal_Amount>0.0</Heal_Amount>
+                <Heal_Interval_In_Secs>6.0</Heal_Interval_In_Secs>
+                <Single_Target_Heal>No</Single_Target_Heal>
+                <Applicable_Unit_Categories />
+                <Applicable_Unit_Types />
+                <SFXEvent_Target_Affected />
+                <Owner_Particle_Bone_Name>ROOT</Owner_Particle_Bone_Name>
+                <Owner_Light_Effect_Type />
+                <Owner_Light_Effect_Color />
+                <Owner_Light_Effect_Color2 />
+                <Owner_Light_Effect_Duration />
+                <Owner_Light_Effect_Pulse_Count />
+            </Force_Healing_Ability>
+        </Abilities>
+
+        <Tactical_Build_Cost_Multiplayer>2850</Tactical_Build_Cost_Multiplayer>
+        <Tactical_Build_Time_Seconds>20</Tactical_Build_Time_Seconds>
+
+        <Population_Value>3</Population_Value>
+        <Space_Override_Population_Value>9</Space_Override_Population_Value>
+        <Encyclopedia_Unit_Class>AOTR_TACTICAL_POP_REQ_9</Encyclopedia_Unit_Class>
+    </SpaceUnit>
+
+    <SpaceUnit Name="R_Pelta_Combat_Frigate_DC">
+        <Text_ID>TEXT_UNIT_NEBULON_FRIGATE</Text_ID>
+        <Space_Model_Name>R_Pelta_Combat_DC.alo</Space_Model_Name>
+        <Death_SFXEvent_Start_Die>Unit_Cruiser_Dying_SFX</Death_SFXEvent_Start_Die>
+        <Scale_Factor>1.0</Scale_Factor>
+        <Affiliation>Neutral</Affiliation>
+        <Ship_Class>frigate</Ship_Class>
+        <Death_Persistence_Duration>0</Death_Persistence_Duration>
+        <Remove_Upon_Death>true</Remove_Upon_Death>
+    </SpaceUnit>
+</SpaceUnitsFrigates>

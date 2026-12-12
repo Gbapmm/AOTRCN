@@ -1,0 +1,17 @@
+<?xml version="1.0" ?>
+
+
+<Story_Mode_Plots>
+    <Active_Plot>Conquests\Big\Story\STORY_BIG_FULL_EMPIRE_AI.XML</Active_Plot>
+
+    <Lua_Script>Global_Tech_Empire</Lua_Script>
+	<Active_Plot>GLOBAL_SPACE_TECH_EMPIRE.XML</Active_Plot>
+    
+    <Lua_Script>Respawn_Hero_AI_Empire</Lua_Script>
+    <Active_Plot>Story_Missions_Empire\Respawn_Hero_AI_Empire.XML</Active_Plot>
+
+    <Lua_Script>Story_Build_Units_Empire</Lua_Script>
+    <Active_Plot>Story_Missions_Generic\Story_Build_Units_Empire.XML</Active_Plot>
+
+    <Active_Plot>Story_Missions_Generic\Story_Lock_AI_Units.XML</Active_Plot>
+</Story_Mode_Plots>

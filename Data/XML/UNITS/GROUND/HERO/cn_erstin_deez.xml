@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GroundInfantry_Units>
+    <HeroCompany Name="Erstin_Deez_Platoon">
+        <Text_ID>TEXT_UNIT_DEEZ</Text_ID>
+        <Encyclopedia_Text>
+            AOTR_LAND_CLASS_INF_HEAVY
+            AOTR_LAND_ROLE_DEMOLITIONS_ANTI_ARMOR_COVERT
+            AOTR_TEXT_EMPTY
+            TEXT_TOOLTIP_ERSTIN_DEEZ
+            AOTR_TEXT_EMPTY
+            AOTR_ABILITY_JETPACK
+            AOTR_ABILITY_FIRE_JETPACK_ROCKETS
+            AOTR_TEXT_EMPTY
+            AOTR_ABILITY_ASSASINATE_TOOL
+        </Encyclopedia_Text>
+        <Encyclopedia_Unit_Class>AOTR_LAND_CLASS_INF_HEAVY</Encyclopedia_Unit_Class>
+        <Icon_Name>I_BUTTON_ERSTIN_DEEZ.tga</Icon_Name>
+        <Is_Dummy>Yes</Is_Dummy>
+        <GUI_Row>1</GUI_Row>
+        <Damage>29</Damage>
+
+        <Affiliation>Empire</Affiliation>
+        <Build_Time_Seconds>25</Build_Time_Seconds>
+        <Combat_Power_Value>0</Combat_Power_Value>
+        <Tech_Level>0</Tech_Level>
+        <Required_Timeline>0</Required_Timeline>
+        <Required_Ground_Base_Level>1</Required_Ground_Base_Level>
+        <Required_Star_Base_Level>1</Required_Star_Base_Level>
+        <Build_Cost_Credits>3000</Build_Cost_Credits>
+        <Build_Tab_Heroes>Yes</Build_Tab_Heroes>
+        <Build_Initially_Locked>No</Build_Initially_Locked>
+        <Build_Limit_Lifetime_Per_Player>1</Build_Limit_Lifetime_Per_Player>
+        <Build_Limit_Current_Per_Player>1</Build_Limit_Current_Per_Player>
+        <Required_Special_Structures>Moffs_Palace</Required_Special_Structures>
+        <Behavior>DUMMY_GROUND_COMPANY</Behavior>
+
+        <Company_Transport_Unit>Imperial_Landing_Craft</Company_Transport_Unit>
+        <Company_Units>Erstin</Company_Units>
+        <Space_Override_Population_Value>7</Space_Override_Population_Value>
+        <Is_Named_Hero>Yes</Is_Named_Hero>
+        <Is_Stealth_Company>Yes</Is_Stealth_Company>
+        <Available_In_Skirmish>yes</Available_In_Skirmish>
+        <Can_Be_Only_One>true</Can_Be_Only_One>
+
+        <SFXEvent_Build_Started>UHD_Request_Assistance</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>UHD_Request_Canceled</SFXEvent_Build_Cancelled>
+        <SFXEvent_Build_Complete>Unit_Respawn_Boba_Fett</SFXEvent_Build_Complete>
+        <SFXEvent_Hero_Respawned>Unit_Respawn_Boba_Fett</SFXEvent_Hero_Respawned>
+        <SFXEvent_Fleet_Move>Unit_Fleet_Move_Boba_Fett</SFXEvent_Fleet_Move>
+
+        <Tactical_Build_Cost_Multiplayer>2500</Tactical_Build_Cost_Multiplayer>
+        <Tactical_Build_Time_Seconds>125</Tactical_Build_Time_Seconds>
+        <Tactical_Build_Prerequisites>UC_Level_Three_Tech_Upgrade</Tactical_Build_Prerequisites>
+        <Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+
+        <Unit_Abilities_Data SubObjectList="Yes">
+            <!-- Primary ability -->
+            <Unit_Ability>
+                <Type>FLAME_THROWER</Type>
+                <Recharge_Seconds>20.0</Recharge_Seconds>
+                <GUI_Activated_Ability_Name>Boba_Fett_Flame_Thrower</GUI_Activated_Ability_Name>
+                <!-- GUI Command Bar support -->
+            </Unit_Ability>
+            <!-- Secondary ability -->
+            <Unit_Ability>
+                <Type>JET_PACK</Type>
+                <Recharge_Seconds>20.0</Recharge_Seconds>
+                <GUI_Activated_Ability_Name />
+                <!-- GUI Command Bar support -->
+                <!-- Disabling these, since we now want Boba to be able to fly anywhere on the map,
+                even into FOW -->
+                <!-- <Area_Effect_Decal_Distance> 50.0 </Area_Effect_Decal_Distance> -->
+                <!-- <Effective_Radius> 300.0 </Effective_Radius> -->
+                <Effective_Radius>-1.0</Effective_Radius>
+                <!-- For the Jet Pack jump, the effect radius of -1.0 means unlimited range -->
+            </Unit_Ability>
+        </Unit_Abilities_Data>
+        <Score_Cost_Credits>250</Score_Cost_Credits>
+
+        <CategoryMask>SpaceHero</CategoryMask>
+        <Ranking_In_Category>3</Ranking_In_Category>
+        <Population_Value>1</Population_Value>
+    </HeroCompany>
+
+
+    <HeroUnit Name="Erstin">
+        <Is_Named_Hero>Yes</Is_Named_Hero>
+        <Text_ID>TEXT_UNIT_DEEZ</Text_ID>
+        <Encyclopedia_Text>
+            AOTR_GENERAL_L3_TOOL
+            AOTR_LAND_CLASS_INF_ELITE
+            AOTR_LAND_ROLE_ANTI_PERSONNEL_COVERT
+            AOTR_TEXT_EMPTY
+            AOTR_LAND_IWEAPON_P_E11
+            TEXT_TOOLTIP_ERSTIN_DEEZ
+            AOTR_LAND_SHIELD_TYPE_I
+            AOTR_LAND_SHIELD_15
+            AOTR_LAND_HEALTH_20
+            AOTR_LAND_SPEED_10
+            AOTR_LAND_RANGE_800
+            AOTR_LAND_FOW_300
+            AOTR_TEXT_EMPTY
+            AOTR_ABILITY_STEALTH
+            AOTR_ABILITY_FIRING_POSITION
+        </Encyclopedia_Text>
+        <Encyclopedia_Unit_Class> AOTR_LAND_CLASS_INF_HEAVY </Encyclopedia_Unit_Class>
+        <Land_Model_Name>EI_RoyalGuard.alo</Land_Model_Name>
+        <Icon_Name>I_BUTTON_ERSTIN_DEEZ.tga</Icon_Name>
+
+        <GalacticBehavior> SELECTABLE </GalacticBehavior>
+        <LandBehavior> SELECTABLE, STUNNABLE, SURFACE_FX, WALK_LOCOMOTOR, IDLE, TARGETING, WEAPON,
+            REVEAL, HIDE_WHEN_FOGGED, DAMAGE_TRACKING, UNIT_AI, ABILITY_COUNTDOWN, SPAWN_SQUADRON,
+            GARRISON_UNIT </LandBehavior>
+        <Garrison_Category> Infantry </Garrison_Category>
+        <Uses_Multiple_Locomotors> Yes </Uses_Multiple_Locomotors>
+        <Hover_Offset>16.0</Hover_Offset>
+        <Primary_Locomotor_Name>WALK_LOCOMOTOR</Primary_Locomotor_Name>
+
+
+        <Affiliation>Empire</Affiliation>
+
+
+        <Is_Named_Hero>Yes</Is_Named_Hero>
+
+        <Build_Tab_Heroes>Yes</Build_Tab_Heroes>
+        <Build_Initially_Locked>No</Build_Initially_Locked>
+        <Build_Limit_Lifetime_Per_Player>1</Build_Limit_Lifetime_Per_Player>
+        <Build_Limit_Current_Per_Player>1</Build_Limit_Current_Per_Player>
+        <Build_Limit_Current_For_All_Allies>1</Build_Limit_Current_For_All_Allies>
+        <Neutralization_Cost>7500.0</Neutralization_Cost>
+        <Can_Be_Neutralized_By_Major_Heroes>Yes</Can_Be_Neutralized_By_Major_Heroes>
+        <Can_Be_Neutralized_By_Minor_Heroes>Yes</Can_Be_Neutralized_By_Minor_Heroes>
+
+        <Required_Ground_Base_Level>99</Required_Ground_Base_Level>
+        <Required_Star_Base_Level>0</Required_Star_Base_Level>
+
+        <AI_Combat_Power>6737.5</AI_Combat_Power>
+        <Build_Cost_Credits>14000</Build_Cost_Credits>
+        <Build_Time_Seconds>280</Build_Time_Seconds>
+
+        <Starting_Spawned_Units_Tech_0>Imperial_Guard_Company, 1</Starting_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>Imperial_Guard_Company, 0</Reserve_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>Imperial_Guard_T21_Company, 1</Starting_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>Imperial_Guard_Company, 0</Reserve_Spawned_Units_Tech_0>
+        <Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
+
+        <SurfaceFX_Name>Generic_Footprint, Infantry_Terrain_Modifier</SurfaceFX_Name>
+        <Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+        <Loop_Idle_Anim_00>No</Loop_Idle_Anim_00>
+        <Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+        <CanCellStack>yes</CanCellStack>
+        <Mass>1.0</Mass>
+        <GUI_Bracket_Width>5</GUI_Bracket_Width>
+        <GUI_Bracket_Height>0</GUI_Bracket_Height>
+        <GUI_Bracket_Size>0</GUI_Bracket_Size>
+        <Mouse_Collide_Override_Sphere_Radius> 10.0 </Mouse_Collide_Override_Sphere_Radius>
+        <Movement_Animation_Speed> 0.8 </Movement_Animation_Speed>
+        <Max_Speed> 1.0 </Max_Speed>
+        <Alternate_Max_Speed> 2.5 </Alternate_Max_Speed>
+        <Max_Rate_Of_Turn> 20.0 </Max_Rate_Of_Turn>
+        <Alternate_Max_Rate_Of_Turn> 6.0 </Alternate_Max_Rate_Of_Turn>
+        <Custom_Soft_Footprint_Radius> 6.5 </Custom_Soft_Footprint_Radius>
+        <Custom_Hard_XExtent> 2.0 </Custom_Hard_XExtent>
+        <Custom_Hard_YExtent> 2.0 </Custom_Hard_YExtent>
+        <Space_Layer> Land </Space_Layer>
+        <UnitCollisionClass> Infantry </UnitCollisionClass>
+        <FormationSpacing> .5 </FormationSpacing>
+        <MinimumPushReturnDistance> 10 </MinimumPushReturnDistance>
+        <Min_Speed> .1 </Min_Speed>
+        <OverrideAcceleration> .1 </OverrideAcceleration>
+        <OverrideDeceleration> .1 </OverrideDeceleration>
+        <Max_Lift> 1.0 </Max_Lift>
+        <Scale_Factor>1.0</Scale_Factor>
+        <Type>Walk</Type>
+        <Deploys>No</Deploys>
+        <Size_Value>10</Size_Value>
+        <Sensor_Range>20</Sensor_Range>
+
+        <Armor_Type> Armor_Land_Infantry </Armor_Type>
+        <Targeting_Priority_Set>Ground_Melee</Targeting_Priority_Set>
+        <CategoryMask>LandHero | AntiInfantry | Infantry </CategoryMask>
+
+        <Damage>80</Damage>
+        <Autoresolve_Health>350</Autoresolve_Health>
+        <Tactical_Health>350</Tactical_Health>
+        <AI_Combat_Power>100</AI_Combat_Power>
+        <Score_Cost_Credits>69</Score_Cost_Credits>
+
+        <Attach_To_Flagship_During_Space_Battle>No</Attach_To_Flagship_During_Space_Battle>
+        <Stay_In_Transport_During_Ground_Battle>No</Stay_In_Transport_During_Ground_Battle>
+        <Ranking_In_Category> 5 </Ranking_In_Category>
+
+        <Hardpoints>
+            HP_Erstin_Royal_Guard_Pike
+        </Hardpoints>
+
+        <Projectile_Types>Proj_Dummy</Projectile_Types>
+        <Projectile_Fire_Recharge_Seconds>3.0</Projectile_Fire_Recharge_Seconds>
+        <Projectile_Fire_Pulse_Count>1</Projectile_Fire_Pulse_Count>
+        <Projectile_Fire_Pulse_Delay_Seconds>0.2</Projectile_Fire_Pulse_Delay_Seconds>
+
+        <Land_FOW_Reveal_Range>400.0</Land_FOW_Reveal_Range>
+        <Dense_FOW_Reveal_Range_Multiplier>0.5</Dense_FOW_Reveal_Range_Multiplier>
+
+        <Idle_Chase_Range>250.0</Idle_Chase_Range>
+        <Guard_Chase_Range>250.0</Guard_Chase_Range>
+        <Attack_Move_Response_Range>250.0</Attack_Move_Response_Range>
+
+        <Targeting_Max_Attack_Distance>35.0</Targeting_Max_Attack_Distance>
+        <Ranged_Target_Z_Adjust>7.0</Ranged_Target_Z_Adjust>
+
+        <Stealth_Capable>No</Stealth_Capable>
+        <Victory_Relevant>yes</Victory_Relevant>
+
+        <SFXEvent_Select>Unit_Select_Rebel_Infiltrator</SFXEvent_Select>
+        <SFXEvent_Move>Unit_Move_Rebel_Infiltrator</SFXEvent_Move>
+        <SFXEvent_Fleet_Move>Unit_Fleet_Move_Rebel_Infiltrator</SFXEvent_Fleet_Move>
+        <SFXEvent_Attack>Unit_Attack_Rebel_Infiltrator</SFXEvent_Attack>
+        <SFXEvent_Guard>Unit_Guard_Rebel_Infiltrator</SFXEvent_Guard>
+        <SFXEvent_Fire>Unit_Rebel_Infantry_Fire</SFXEvent_Fire>
+        <Death_SFXEvent_Start_Die>Unit_Rebel_Soldier_3_Death</Death_SFXEvent_Start_Die>
+        <!-- Placeholder events for Frank -->
+        <SFXEvent_Assist_Move> Unit_Assist_Move_Rebel_Infiltrator </SFXEvent_Assist_Move>
+        <SFXEvent_Assist_Attack> Unit_Assist_Attack_Rebel_Infiltrator </SFXEvent_Assist_Attack>
+        <SFXEvent_Fire />
+        <Death_SFXEvent_Start_Die>Unit_Rebel_Soldier_3_Death</Death_SFXEvent_Start_Die>
+
+        <SFXEvent_Build_Started>EHD_Build_Troops</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>EHD_Recruitment_Canceled</SFXEvent_Build_Cancelled>
+
+        <Ranking_In_Category> 3 </Ranking_In_Category>
+        <MovementClass>Infantry</MovementClass>
+        <OccupationStyle>1x1</OccupationStyle>
+        <Blob_Shadow_Below_Detail_Level>3</Blob_Shadow_Below_Detail_Level>
+        <Blob_Shadow_Scale>5.0, 5.0</Blob_Shadow_Scale>
+        <Blob_Shadow_Material_Name>Generic_Shadow</Blob_Shadow_Material_Name>
+        <Blob_Shadow_Bone_Name>B_Chest</Blob_Shadow_Bone_Name>
+        <Ground_Infantry_Turret_Target> Yes </Ground_Infantry_Turret_Target>
+        <Attach_To_Flagship_During_Space_Battle>No</Attach_To_Flagship_During_Space_Battle>
+        <Stay_In_Transport_During_Ground_Battle>No</Stay_In_Transport_During_Ground_Battle>
+        <Lua_Script>ObjectScript_BobaFett</Lua_Script>
+        <Always_Spawn_In_Orbit>Yes</Always_Spawn_In_Orbit>
+
+        <Select_Box_Scale>27</Select_Box_Scale>
+        <Select_Box_Z_Adjust>3.0f</Select_Box_Z_Adjust>
+        <Selection_Blob_Material_Name>Selection_Empire_Hero</Selection_Blob_Material_Name>
+        <Highlight_Blob_Material_Name>Highlight_Underworld_Hero</Highlight_Blob_Material_Name>
+
+        <Has_Land_Evaluator>True</Has_Land_Evaluator>
+        <Idle_Chase_Range>100.0</Idle_Chase_Range>
+        <Guard_Chase_Range>0.0</Guard_Chase_Range>
+        <Attack_Move_Response_Range>300.0</Attack_Move_Response_Range>
+        <Targeting_Stickiness_Time_Threshold>5.0</Targeting_Stickiness_Time_Threshold>
+        <Targeting_Priority_Set>Ground_AntiInfantry</Targeting_Priority_Set>
+        <Autonomous_Move_Extension_Vs_Attacker>0.0</Autonomous_Move_Extension_Vs_Attacker>
+
+        <Occlusion_Silhouette_Enabled>0</Occlusion_Silhouette_Enabled>
+        <Play_SFXEvent_On_Sighting>True</Play_SFXEvent_On_Sighting>
+
+        <Death_Fade_Time>0.25</Death_Fade_Time>
+        <Death_Persistence_Duration>0.0</Death_Persistence_Duration>
+        <Property_Flags> Kiter </Property_Flags>
+        <Presence_Induced_Animations>
+            Attention,
+            Emperor_Palpatine,
+            Darth_Vader_AotR,
+            NEW_Mara_Jade,
+        </Presence_Induced_Animations>
+
+        <Neutralization_Cost>2500.0</Neutralization_Cost>
+        <Can_Be_Neutralized_By_Major_Heroes>Yes</Can_Be_Neutralized_By_Major_Heroes>
+        <Can_Be_Neutralized_By_Minor_Heroes>No</Can_Be_Neutralized_By_Minor_Heroes>
+        <!-- Non-Hero unit abilities description -->
+        <Unit_Abilities_Data SubObjectList="Yes">
+            <Unit_Ability>
+                <Type>STEALTH</Type>
+                <Alternate_Name_Text>TEXT_TOOLTIP_TYBER_CLOAKING</Alternate_Name_Text>
+                <Alternate_Description_Text>TEXT_TYBER_CLOAKING_DESCRIPTION</Alternate_Description_Text>
+                <Recharge_Seconds>10.0</Recharge_Seconds>
+                <Expiration_Seconds>35.0</Expiration_Seconds>
+                <GUI_Activated_Ability_Name>Stealth_Assassin</GUI_Activated_Ability_Name>
+                <SFXEvent_GUI_Unit_Ability_Activated />
+                <SFXEvent_GUI_Unit_Ability_Deactivated />
+            </Unit_Ability>
+            <Unit_Ability>
+                <Type>SPRINT</Type>
+                <Expiration_Seconds> 8.0 </Expiration_Seconds>
+                <Recharge_Seconds> 45.0 </Recharge_Seconds>
+                <Mod_Multiplier>SPEED_MULTIPLIER, 2.0f</Mod_Multiplier>
+                <Mod_Multiplier>TAKE_DAMAGE_MULTIPLIER, 1.33f</Mod_Multiplier>
+            </Unit_Ability>
+
+        </Unit_Abilities_Data>
+
+        <Abilities SubObjectList="Yes">
+
+            <Stealth_Ability Name="Stealth_Assassin">
+                <Activation_Style> User_Input </Activation_Style>
+                <Stealth_Color>255, 120, 120, 120</Stealth_Color>
+                <Stealth_Transition_Time>.4</Stealth_Transition_Time>
+            </Stealth_Ability>
+
+            <Galactic_Stealth_Ability Name="Smuggler_Galactic_Stealth">
+                <Initially_Enabled>Yes</Initially_Enabled>
+                <Activation_Style>Galactic_Automatic</Activation_Style>
+                <Causes_Despawn>No</Causes_Despawn>
+                <Evade_Detection_Chance>0.0</Evade_Detection_Chance>
+            </Galactic_Stealth_Ability>
+            <Combat_Bonus_Ability Name="Admiral_L2_Bonus">
+                <Activation_Style>Space_Automatic</Activation_Style>
+                <Unit_Strength_Category>SpaceUnit</Unit_Strength_Category>
+                <Applicable_Unit_Categories>SpaceUnit</Applicable_Unit_Categories>
+                <Applicable_Unit_Types />
+                <Health_Bonus_Percentage>0.1</Health_Bonus_Percentage>
+                <Damage_Bonus_Percentage>0.1</Damage_Bonus_Percentage>
+                <Energy_Pool_Bonus_Percentage>0.1</Energy_Pool_Bonus_Percentage>
+                <Shield_Bonus_Percentage>0.1</Shield_Bonus_Percentage>
+                <Defense_Bonus_Percentage>0.1</Defense_Bonus_Percentage>
+                <Movement_Speed_Bonus_Percentage>0.1</Movement_Speed_Bonus_Percentage>
+                <Stacking_Category>0</Stacking_Category>
+            </Combat_Bonus_Ability>
+            <Combat_Bonus_Ability Name="General_L3_Bonus">
+                <Activation_Style>Ground_Automatic</Activation_Style>
+                <Unit_Strength_Category>GroundUnit</Unit_Strength_Category>
+                <Applicable_Unit_Categories>GroundUnit</Applicable_Unit_Categories>
+                <Applicable_Unit_Types />
+                <Health_Bonus_Percentage>0.15</Health_Bonus_Percentage>
+                <Damage_Bonus_Percentage>0.15</Damage_Bonus_Percentage>
+                <Energy_Pool_Bonus_Percentage>0.15</Energy_Pool_Bonus_Percentage>
+                <Shield_Bonus_Percentage>0.15</Shield_Bonus_Percentage>
+                <Defense_Bonus_Percentage>0.15</Defense_Bonus_Percentage>
+                <Movement_Speed_Bonus_Percentage>0.15</Movement_Speed_Bonus_Percentage>
+                <Stacking_Category>0</Stacking_Category>
+            </Combat_Bonus_Ability>
+
+        </Abilities>
+
+        <Unique_Space_Unit>Sarkli_Imperial_Escort_Frigate</Unique_Space_Unit>
+    </HeroUnit>
+</GroundInfantry_Units>
+    

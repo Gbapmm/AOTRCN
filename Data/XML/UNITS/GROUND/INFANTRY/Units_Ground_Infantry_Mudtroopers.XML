@@ -1,0 +1,913 @@
+<?xml version="1.0"?>
+
+<GroundInfantry_Units>
+
+    <!-- External Hard Dependencies: Company_Spawner_Template, Infantry_Template, Company_Template, Infantry_Team_Template_Rows -->
+    <!-- External Hard Dependencies: Rebel_Dual_LAAT_Landing_Craft -->
+    <!-- External Soft Dependencies: Rep_Barracks_Level_1 -->
+
+    <!-- Unit Definition(s) -->
+	<GroundInfantry Name="E_Mud_Trooper_Carbine">
+		<Variant_Of_Existing_Type>Armytrooper</Variant_Of_Existing_Type>
+        <LOD_Bias>2</LOD_Bias>
+		<Text_ID>DT_TEXT_UNIT_MUDTROOPER</Text_ID>
+		<Encyclopedia_Text>
+			AOTR_LAND_CLASS_INF_TRAINED
+			AOTR_LAND_ROLE_ANTI_PERSONNEL_ENTRENCHMENT_SUPPORT
+			AOTR_TEXT_EMPTY
+            AOTR_LAND_IWEAPON_P_E10
+            AOTR_TEXT_EMPTY
+            AOTR_LAND_HEALTH_15
+            AOTR_LAND_SPEED_8
+            AOTR_LAND_RANGE_500
+            AOTR_LAND_FOW_250
+            AOTR_TEXT_EMPTY
+            AOTR_ABILITY_TAKE_COVER
+            AOTR_ABILITY_PROXIMITY_MINE
+		</Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>AOTR_LAND_CLASS_INF_BASIC</Encyclopedia_Unit_Class>
+		<!-- <Land_Model_Name>Rep_Militia.ALO</Land_Model_Name> -->
+        <Land_Model_Name>Ei_Mudtrooper.ALO</Land_Model_Name>
+		<Land_Terrain_Model_Mapping>
+			Temperate, 			Ei_Mudtrooper.ALO,
+			Urban, 				Ei_Mudtrooper.ALO,
+			Arctic, 			Ei_Mudtrooper.ALO,
+			Volcanic, 			Ei_Mudtrooper.ALO,
+			Desert, 			Ei_Mudtrooper.ALO,
+			Forest, 			Ei_Mudtrooper.ALO,
+			Swamp, 				Ei_Mudtrooper.ALO
+		</Land_Terrain_Model_Mapping>
+		<Land_Model_Anim_Override_Name>Ei_Mudtrooper.ALO</Land_Model_Anim_Override_Name>
+        <!--<Land_Model_Anim_Override_Name>NI_Santhetrooper.ALO</Land_Model_Anim_Override_Name>-->
+		<Icon_Name>I_BUTTON_MUDTROOPERS.TGA</Icon_Name>
+
+		<Movement_Animation_Speed> 0.8 </Movement_Animation_Speed>
+		<Rotation_Animation_Speed> 20.0 </Rotation_Animation_Speed>
+		<Walk_Animation_Speed> .366 </Walk_Animation_Speed>
+		<Crouch_Animation_Speed> .537 </Crouch_Animation_Speed>
+		<Max_Speed>0.65</Max_Speed>
+		<!-- <Max_Rate_Of_Turn>16.0</Max_Rate_Of_Turn> -->
+		<OverrideAcceleration> 0.05 </OverrideAcceleration>
+		<OverrideDeceleration> 0.05 </OverrideDeceleration>
+
+		<FormationOrder> 2 </FormationOrder>
+		<FormationSpacing> 0.5 </FormationSpacing>
+
+		<Scale_Factor>1.0</Scale_Factor>
+		<Affiliation>Empire</Affiliation>
+
+		<AI_Combat_Power>2.5</AI_Combat_Power>
+		<Tactical_Health>15</Tactical_Health>
+		<Shield_Points>0</Shield_Points>
+		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
+		<Damage>1</Damage>
+		<Tactical_Bribe_Cost>2</Tactical_Bribe_Cost>
+
+		<Targeting_Max_Attack_Distance>400.0</Targeting_Max_Attack_Distance>
+		<Land_FOW_Reveal_Range>250.0</Land_FOW_Reveal_Range>
+		<Dense_FOW_Reveal_Range_Multiplier>1.0</Dense_FOW_Reveal_Range_Multiplier>
+		
+		<SFXEvent_Select>SwampTroopers_Select</SFXEvent_Select>
+		<SFXEvent_Move>SwampTroopers_Move</SFXEvent_Move>
+		<SFXEvent_Fleet_Move>SwampTroopers_Move</SFXEvent_Fleet_Move>
+		<SFXEvent_Attack>SwampTroopers_Attack</SFXEvent_Attack>
+		<SFXEvent_Guard>SwampTroopers_Guard</SFXEvent_Guard>
+		<Death_SFXEvent_Start_Die>SwampTroopers_Death</Death_SFXEvent_Start_Die>
+		<SFXEvent_Assist_Move>  </SFXEvent_Assist_Move>		
+		<SFXEvent_Assist_Attack>  </SFXEvent_Assist_Attack>
+		<SFXEvent_Health_Low_Warning> SwampTroopers_Low_Health </SFXEvent_Health_Low_Warning>
+		<SFXEvent_Health_Critical_Warning> SwampTroopers_Critical </SFXEvent_Health_Critical_Warning>
+		<SFXEvent_Enemy_Damaged_Health_Low_Warning>SwampTroopers_Enemy_Low</SFXEvent_Enemy_Damaged_Health_Low_Warning>
+        <SFXEvent_Enemy_Damaged_Health_Critical_Warning>SwampTroopers_Enemy_Low</SFXEvent_Enemy_Damaged_Health_Critical_Warning>
+		<SFXEvent_Build_Complete> SwampTroopers_Select </SFXEvent_Build_Complete>
+		<SFXEvent_Tactical_Build_Started> EHD_Reinforcements_En_Route </SFXEvent_Tactical_Build_Started>
+		<SFXEvent_Tactical_Build_Complete> SwampTroopers_Select </SFXEvent_Tactical_Build_Complete>		
+		<SFXEvent_Tactical_Build_Cancelled> EHD_Reinforcements_Cancelled  </SFXEvent_Tactical_Build_Cancelled>
+		<SFXEvent_GUI_Unit_Ability_Activated> Army_Troopers_Take_Cover </SFXEvent_GUI_Unit_Ability_Activated>
+
+		<SFXEvent_Ambient_Moving> SwampTroopers_Ambient </SFXEvent_Ambient_Moving>
+		<SFXEvent_Ambient_Moving_Min_Delay_Seconds> 5 </SFXEvent_Ambient_Moving_Min_Delay_Seconds>
+		<SFXEvent_Ambient_Moving_Max_Delay_Seconds> 10 </SFXEvent_Ambient_Moving_Max_Delay_Seconds>
+
+		<Property_Flags>Fodder</Property_Flags>
+
+		<Death_Clone>Damage_Force_Whirlwind, Rep_Defense_Trooper_FW_DC</Death_Clone>
+		<Death_Clone>Damage_Force_Lightning, Rep_Defense_Trooper_FL_DC</Death_Clone>
+
+		<Presence_Induced_Animations>
+			Attention, 
+				Emperor_Palpatine,
+		</Presence_Induced_Animations>
+
+		<HardPoints>
+            HP_E11_Stormtrooper
+		</HardPoints>
+
+		<!-- Non-Hero unit abilities description -->
+		<Unit_Abilities_Data SubObjectList="Yes">
+            <Unit_Ability>
+                <Type>SPREAD_OUT</Type>
+                <Mod_Multiplier>SPEED_MULTIPLIER,	 0.5f</Mod_Multiplier>
+                <Mod_Multiplier>TAKE_DAMAGE_MULTIPLIER, 0.75f</Mod_Multiplier>
+                <SFXEvent_GUI_Unit_Ability_Activated>Unit_Take_Cover_Storm_Trooper</SFXEvent_GUI_Unit_Ability_Activated>
+                <Alternate_Icon_Name>I_SA_Take_Cover.tga</Alternate_Icon_Name>
+                <Alternate_Name_Text>TEXT_TOOLTIP_ABILITY_TAKE_COVER_NAME</Alternate_Name_Text>
+                <Alternate_Description_Text>TEXT_TOOLTIP_ABILITY_TAKE_COVER_DESC</Alternate_Description_Text>
+            </Unit_Ability>
+            <Unit_Ability>
+                <Type>PROXIMITY_MINES</Type>
+                <Recharge_Seconds>80.0</Recharge_Seconds>
+                <GUI_Activated_Ability_Name> RebSpecial_Proximity </GUI_Activated_Ability_Name>
+                <SFXEvent_GUI_Unit_Ability_Activated>SwampTroopers_Mines</SFXEvent_GUI_Unit_Ability_Activated>
+                <Effective_Radius> 100.0 </Effective_Radius>
+                <SFXEvent_Target_Ability />
+                <Area_Effect_Decal_Distance> 50.0 </Area_Effect_Decal_Distance>
+                <Must_Be_Bought_On_Black_Market>No</Must_Be_Bought_On_Black_Market>
+                <Supports_Autofire>False</Supports_Autofire>
+            </Unit_Ability>
+		</Unit_Abilities_Data>
+        <Abilities SubObjectList="Yes">
+            <Proximity_Mines_Ability Name="RebSpecial_Proximity">
+                <Activation_Style> User_Input </Activation_Style>
+                <Activation_Min_Range>0.0</Activation_Min_Range>
+                <Activation_Max_Range>100.0</Activation_Max_Range>
+                <Mine_Type>Proximity_Mine</Mine_Type>
+                <Trigger_Radius>30</Trigger_Radius>
+                <Number_Of_Mines>6</Number_Of_Mines>
+                <Activation_Time_In_Seconds>3</Activation_Time_In_Seconds>
+                <Activate_SFX>SwampTroopers_Mines</Activate_SFX>
+                <Must_Be_Bought_On_Black_Market>No</Must_Be_Bought_On_Black_Market>
+            </Proximity_Mines_Ability>
+        </Abilities>
+	</GroundInfantry>
+    <GroundInfantry Name="E_Mud_Trooper_Carbine_Concussion_Grenade">
+        <Variant_Of_Existing_Type>E_Mud_Trooper_Carbine</Variant_Of_Existing_Type>
+		<Text_ID>DT_TEXT_UNIT_MUDTROOPER</Text_ID>
+		<Encyclopedia_Text>
+			AOTR_LAND_CLASS_INF_TRAINED
+			AOTR_LAND_ROLE_ANTI_PERSONNEL_ENTRENCHMENT_SUPPORT
+			AOTR_TEXT_EMPTY
+            AOTR_LAND_IWEAPON_P_E10
+			AOTR_LAND_IWEAPON_S_CONCUSSION_GRENADE
+            AOTR_TEXT_EMPTY
+            AOTR_LAND_HEALTH_15
+            AOTR_LAND_SPEED_8
+            AOTR_LAND_RANGE_500
+            AOTR_LAND_FOW_250
+            AOTR_TEXT_EMPTY
+            AOTR_ABILITY_TAKE_COVER
+            AOTR_ABILITY_PROXIMITY_MINE
+		</Encyclopedia_Text>
+
+        <HardPoints>
+            HP_E11_Stormtrooper,
+            HP_Concussion_Grenade
+        </HardPoints>
+
+        <Highlight_Blob_Material_Name>Highlight_Infantry_Concussion_Grenade</Highlight_Blob_Material_Name>
+        <Selection_Blob_Material_Name>Selection_Empire_Land</Selection_Blob_Material_Name>
+    </GroundInfantry>
+    <GroundInfantry Name="E_Mud_Trooper_Gunner">
+        <Variant_Of_Existing_Type>E_Mud_Trooper_Carbine</Variant_Of_Existing_Type>
+		<Text_ID>DT_TEXT_UNIT_MUDTROOPER</Text_ID>
+		<Encyclopedia_Text>
+			AOTR_LAND_CLASS_INF_TRAINED
+			AOTR_LAND_ROLE_ANTI_PERSONNEL_ENTRENCHMENT_SUPPORT
+			AOTR_TEXT_EMPTY
+            AOTR_LAND_IWEAPON_P_DLT19
+            AOTR_TEXT_EMPTY
+            AOTR_LAND_HEALTH_15
+            AOTR_LAND_SPEED_8
+            AOTR_LAND_RANGE_500
+            AOTR_LAND_FOW_250
+            AOTR_TEXT_EMPTY
+            AOTR_ABILITY_TAKE_COVER
+            AOTR_ABILITY_PROXIMITY_MINE
+		</Encyclopedia_Text>
+        <Land_Model_Name>Ei_Mudtrooper_DLT19.ALO</Land_Model_Name>
+		<Land_Terrain_Model_Mapping>
+			Temperate, 			Ei_Mudtrooper_DLT19.ALO,
+			Urban, 				Ei_Mudtrooper_DLT19.ALO,
+			Arctic, 			Ei_Mudtrooper_DLT19.ALO,
+			Volcanic, 			Ei_Mudtrooper_DLT19.ALO,
+			Desert, 			Ei_Mudtrooper_DLT19.ALO,
+			Forest, 			Ei_Mudtrooper_DLT19.ALO,
+			Swamp, 				Ei_Mudtrooper_DLT19.ALO
+		</Land_Terrain_Model_Mapping>
+		<Land_Model_Anim_Override_Name>Ei_Armytrooper_DLT19.ALO</Land_Model_Anim_Override_Name>
+
+        <HardPoints>
+            HP_Mudtrooper_DLT19
+        </HardPoints>
+		
+        <Highlight_Blob_Material_Name>Highlight_Infantry_Gunner</Highlight_Blob_Material_Name>
+        <Selection_Blob_Material_Name>Selection_Empire_Land</Selection_Blob_Material_Name>
+    </GroundInfantry>
+    <GroundInfantry Name="E_Mud_Trooper_Gunner_Flash">
+        <Variant_Of_Existing_Type>E_Mud_Trooper_Carbine</Variant_Of_Existing_Type>
+		<Text_ID>DT_TEXT_UNIT_MUDTROOPER</Text_ID>
+		<Encyclopedia_Text>
+			AOTR_LAND_CLASS_INF_TRAINED
+			AOTR_LAND_ROLE_ANTI_PERSONNEL_ENTRENCHMENT_SUPPORT
+			AOTR_TEXT_EMPTY
+            AOTR_LAND_IWEAPON_P_DLT19
+			AOTR_LAND_IWEAPON_S_FLASH_GRENADE
+            AOTR_TEXT_EMPTY
+            AOTR_LAND_HEALTH_15
+            AOTR_LAND_SPEED_8
+            AOTR_LAND_RANGE_500
+            AOTR_LAND_FOW_250
+            AOTR_TEXT_EMPTY
+            AOTR_ABILITY_TAKE_COVER
+            AOTR_ABILITY_PROXIMITY_MINE
+		</Encyclopedia_Text>
+        <Land_Model_Name>Ei_Mudtrooper_DLT19_var2.ALO</Land_Model_Name>
+		<Land_Terrain_Model_Mapping>
+			Temperate, 			Ei_Mudtrooper_DLT19_var2.ALO,
+			Urban, 				Ei_Mudtrooper_DLT19_var2.ALO,
+			Arctic, 			Ei_Mudtrooper_DLT19_var2.ALO,
+			Volcanic, 			Ei_Mudtrooper_DLT19_var2.ALO,
+			Desert, 			Ei_Mudtrooper_DLT19_var2.ALO,
+			Forest, 			Ei_Mudtrooper_DLT19_var2.ALO,
+			Swamp, 				Ei_Mudtrooper_DLT19_var2.ALO
+		</Land_Terrain_Model_Mapping>
+		<Land_Model_Anim_Override_Name>Ei_Armytrooper_DLT19.ALO</Land_Model_Anim_Override_Name>
+
+        <HardPoints>
+            HP_Mudtrooper_DLT19,
+			HP_Flash_Grenade
+        </HardPoints>
+		
+        <Highlight_Blob_Material_Name>Highlight_Infantry_Flash_Grenade</Highlight_Blob_Material_Name>
+        <Selection_Blob_Material_Name>Selection_Empire_Land</Selection_Blob_Material_Name>
+    </GroundInfantry>
+    <GroundInfantry Name="E_Mud_Trooper_Medic_Carbine_Concussion_Grenade">
+        <Variant_Of_Existing_Type>E_Mud_Trooper_Carbine_Concussion_Grenade</Variant_Of_Existing_Type>
+		<Text_ID>DT_TEXT_UNIT_MUDTROOPER</Text_ID>
+		<Encyclopedia_Text>
+			AOTR_LAND_CLASS_INF_TRAINED
+			AOTR_LAND_ROLE_ANTI_PERSONNEL_ENTRENCHMENT_SUPPORT
+			AOTR_TEXT_EMPTY
+            AOTR_LAND_IWEAPON_P_E10
+			AOTR_LAND_IWEAPON_S_CONCUSSION_GRENADE
+            AOTR_TEXT_EMPTY
+            AOTR_LAND_HEALTH_15
+            AOTR_LAND_SPEED_8
+            AOTR_LAND_RANGE_500
+            AOTR_LAND_FOW_250
+            AOTR_TEXT_EMPTY
+            AOTR_ABILITY_TAKE_COVER
+            AOTR_ABILITY_SMOKESCREEN
+		</Encyclopedia_Text>
+		
+		<Unit_Abilities_Data SubObjectList="Yes">
+            <Unit_Ability>
+                <Type>SPREAD_OUT</Type>
+                <Mod_Multiplier>SPEED_MULTIPLIER,	 0.5f</Mod_Multiplier>
+                <Mod_Multiplier>TAKE_DAMAGE_MULTIPLIER, 0.75f</Mod_Multiplier>
+                <SFXEvent_GUI_Unit_Ability_Activated>Unit_Take_Cover_Storm_Trooper</SFXEvent_GUI_Unit_Ability_Activated>
+                <Alternate_Icon_Name>I_SA_Take_Cover.tga</Alternate_Icon_Name>
+                <Alternate_Name_Text>TEXT_TOOLTIP_ABILITY_TAKE_COVER_NAME</Alternate_Name_Text>
+                <Alternate_Description_Text>TEXT_TOOLTIP_ABILITY_TAKE_COVER_DESC</Alternate_Description_Text>
+            </Unit_Ability>
+			<Unit_Ability>
+				<Type>LURE</Type>
+				<Effective_Radius>1</Effective_Radius>
+				<Target_Types/>
+				<Recharge_Seconds>60</Recharge_Seconds>
+				<Expiration_Seconds>10</Expiration_Seconds>
+				<Is_Pulsing>Yes</Is_Pulsing>
+				<Pulse_Frequency_Secs>0.5</Pulse_Frequency_Secs>
+				<Max_Number_Of_Pulses>40</Max_Number_Of_Pulses>
+				<Particle_Effect>Smokescreen_Land</Particle_Effect>
+				<Mod_Multiplier>TAKE_DAMAGE_MULTIPLIER, 0.75f</Mod_Multiplier>
+				<Mod_Multiplier>SPEED_MULTIPLIER,       0.25f</Mod_Multiplier>
+				<SFXEvent_GUI_Unit_Ability_Activated>SwampTroopers_Smoke</SFXEvent_GUI_Unit_Ability_Activated>
+				<Alternate_Name_Text>TEXT_TOOLTIP_ABILITY_SMOKESCREEN_NAME</Alternate_Name_Text>
+				<Alternate_Description_Text>TEXT_TOOLTIP_ABILITY_SMOKESCREEN_DESCRIPTION</Alternate_Description_Text>
+				<Alternate_Icon_Name>i_sa_smokescreen.tga</Alternate_Icon_Name>
+				<Supports_Autofire>True</Supports_Autofire>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+    </GroundInfantry>
+    <GroundInfantry Name="E_Mud_Trooper_Medic_Gunner">
+        <Variant_Of_Existing_Type>E_Mud_Trooper_Gunner</Variant_Of_Existing_Type>
+		<Text_ID>DT_TEXT_UNIT_MUDTROOPER</Text_ID>
+		<Encyclopedia_Text>
+			AOTR_LAND_CLASS_INF_TRAINED
+			AOTR_LAND_ROLE_ANTI_PERSONNEL_ENTRENCHMENT_SUPPORT
+			AOTR_TEXT_EMPTY
+            AOTR_LAND_IWEAPON_P_DLT19
+            AOTR_TEXT_EMPTY
+            AOTR_LAND_HEALTH_15
+            AOTR_LAND_SPEED_8
+            AOTR_LAND_RANGE_500
+            AOTR_LAND_FOW_250
+            AOTR_TEXT_EMPTY
+            AOTR_ABILITY_TAKE_COVER
+            AOTR_ABILITY_SMOKESCREEN
+		</Encyclopedia_Text>
+        <Land_Model_Name>Ei_Mudtrooper_DLT19.ALO</Land_Model_Name>
+		<Land_Terrain_Model_Mapping>
+			Temperate, 			Ei_Mudtrooper_DLT19.ALO,
+			Urban, 				Ei_Mudtrooper_DLT19.ALO,
+			Arctic, 			Ei_Mudtrooper_DLT19.ALO,
+			Volcanic, 			Ei_Mudtrooper_DLT19.ALO,
+			Desert, 			Ei_Mudtrooper_DLT19.ALO,
+			Forest, 			Ei_Mudtrooper_DLT19.ALO,
+			Swamp, 				Ei_Mudtrooper_DLT19.ALO
+		</Land_Terrain_Model_Mapping>
+		<Land_Model_Anim_Override_Name>Ei_Armytrooper_DLT19.ALO</Land_Model_Anim_Override_Name>
+		
+		<Unit_Abilities_Data SubObjectList="Yes">
+            <Unit_Ability>
+                <Type>SPREAD_OUT</Type>
+                <Mod_Multiplier>SPEED_MULTIPLIER,	 0.5f</Mod_Multiplier>
+                <Mod_Multiplier>TAKE_DAMAGE_MULTIPLIER, 0.75f</Mod_Multiplier>
+                <SFXEvent_GUI_Unit_Ability_Activated>Unit_Take_Cover_Storm_Trooper</SFXEvent_GUI_Unit_Ability_Activated>
+                <Alternate_Icon_Name>I_SA_Take_Cover.tga</Alternate_Icon_Name>
+                <Alternate_Name_Text>TEXT_TOOLTIP_ABILITY_TAKE_COVER_NAME</Alternate_Name_Text>
+                <Alternate_Description_Text>TEXT_TOOLTIP_ABILITY_TAKE_COVER_DESC</Alternate_Description_Text>
+            </Unit_Ability>
+			<Unit_Ability>
+				<Type>LURE</Type>
+				<Effective_Radius>1</Effective_Radius>
+				<Target_Types/>
+				<Recharge_Seconds>60</Recharge_Seconds>
+				<Expiration_Seconds>10</Expiration_Seconds>
+				<Is_Pulsing>Yes</Is_Pulsing>
+				<Pulse_Frequency_Secs>0.5</Pulse_Frequency_Secs>
+				<Max_Number_Of_Pulses>40</Max_Number_Of_Pulses>
+				<Particle_Effect>Smokescreen_Land</Particle_Effect>
+				<Mod_Multiplier>TAKE_DAMAGE_MULTIPLIER, 0.75f</Mod_Multiplier>
+				<Mod_Multiplier>SPEED_MULTIPLIER,       0.25f</Mod_Multiplier>
+				<SFXEvent_GUI_Unit_Ability_Activated>Unit_Vehicle_Smoke_Screen</SFXEvent_GUI_Unit_Ability_Activated>
+				<Alternate_Name_Text>TEXT_TOOLTIP_ABILITY_SMOKESCREEN_NAME</Alternate_Name_Text>
+				<Alternate_Description_Text>TEXT_TOOLTIP_ABILITY_SMOKESCREEN_DESCRIPTION</Alternate_Description_Text>
+				<Alternate_Icon_Name>i_sa_smokescreen.tga</Alternate_Icon_Name>
+				<Supports_Autofire>True</Supports_Autofire>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+    </GroundInfantry>
+    <GroundInfantry Name="E_Mud_Trooper_Medic_Gunner_Flash">
+        <Variant_Of_Existing_Type>E_Mud_Trooper_Gunner_Flash</Variant_Of_Existing_Type>
+		<Text_ID>DT_TEXT_UNIT_MUDTROOPER</Text_ID>
+		<Encyclopedia_Text>
+			AOTR_LAND_CLASS_INF_TRAINED
+			AOTR_LAND_ROLE_ANTI_PERSONNEL_ENTRENCHMENT_SUPPORT
+			AOTR_TEXT_EMPTY
+            AOTR_LAND_IWEAPON_P_DLT19
+			AOTR_LAND_IWEAPON_S_FLASH_GRENADE
+            AOTR_TEXT_EMPTY
+            AOTR_LAND_HEALTH_15
+            AOTR_LAND_SPEED_8
+            AOTR_LAND_RANGE_500
+            AOTR_LAND_FOW_250
+            AOTR_TEXT_EMPTY
+            AOTR_ABILITY_TAKE_COVER
+            AOTR_ABILITY_SMOKESCREEN
+		</Encyclopedia_Text>
+        <Land_Model_Name>Ei_Mudtrooper_DLT19_var2.ALO</Land_Model_Name>
+		<Land_Terrain_Model_Mapping>
+			Temperate, 			Ei_Mudtrooper_DLT19_var2.ALO,
+			Urban, 				Ei_Mudtrooper_DLT19_var2.ALO,
+			Arctic, 			Ei_Mudtrooper_DLT19_var2.ALO,
+			Volcanic, 			Ei_Mudtrooper_DLT19_var2.ALO,
+			Desert, 			Ei_Mudtrooper_DLT19_var2.ALO,
+			Forest, 			Ei_Mudtrooper_DLT19_var2.ALO,
+			Swamp, 				Ei_Mudtrooper_DLT19_var2.ALO
+		</Land_Terrain_Model_Mapping>
+		<Land_Model_Anim_Override_Name>Ei_Armytrooper_DLT19.ALO</Land_Model_Anim_Override_Name>
+		
+		<Unit_Abilities_Data SubObjectList="Yes">
+            <Unit_Ability>
+                <Type>SPREAD_OUT</Type>
+                <Mod_Multiplier>SPEED_MULTIPLIER,	 0.5f</Mod_Multiplier>
+                <Mod_Multiplier>TAKE_DAMAGE_MULTIPLIER, 0.75f</Mod_Multiplier>
+                <SFXEvent_GUI_Unit_Ability_Activated>Unit_Take_Cover_Storm_Trooper</SFXEvent_GUI_Unit_Ability_Activated>
+                <Alternate_Icon_Name>I_SA_Take_Cover.tga</Alternate_Icon_Name>
+                <Alternate_Name_Text>TEXT_TOOLTIP_ABILITY_TAKE_COVER_NAME</Alternate_Name_Text>
+                <Alternate_Description_Text>TEXT_TOOLTIP_ABILITY_TAKE_COVER_DESC</Alternate_Description_Text>
+            </Unit_Ability>
+			<Unit_Ability>
+				<Type>LURE</Type>
+				<Effective_Radius>1</Effective_Radius>
+				<Target_Types/>
+				<Recharge_Seconds>60</Recharge_Seconds>
+				<Expiration_Seconds>10</Expiration_Seconds>
+				<Is_Pulsing>Yes</Is_Pulsing>
+				<Pulse_Frequency_Secs>0.5</Pulse_Frequency_Secs>
+				<Max_Number_Of_Pulses>40</Max_Number_Of_Pulses>
+				<Particle_Effect>Smokescreen_Land</Particle_Effect>
+				<Mod_Multiplier>TAKE_DAMAGE_MULTIPLIER, 0.75f</Mod_Multiplier>
+				<Mod_Multiplier>SPEED_MULTIPLIER,       0.25f</Mod_Multiplier>
+				<SFXEvent_GUI_Unit_Ability_Activated>Unit_Vehicle_Smoke_Screen</SFXEvent_GUI_Unit_Ability_Activated>
+				<Alternate_Name_Text>TEXT_TOOLTIP_ABILITY_SMOKESCREEN_NAME</Alternate_Name_Text>
+				<Alternate_Description_Text>TEXT_TOOLTIP_ABILITY_SMOKESCREEN_DESCRIPTION</Alternate_Description_Text>
+				<Alternate_Icon_Name>i_sa_smokescreen.tga</Alternate_Icon_Name>
+				<Supports_Autofire>True</Supports_Autofire>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+    </GroundInfantry>
+    <GroundInfantry Name="E_Mud_Trooper_Medic">
+        <Variant_Of_Existing_Type>E_Mud_Trooper_Carbine</Variant_Of_Existing_Type>
+		<Text_ID>DT_TEXT_UNIT_MUDTROOPER_MEDIC</Text_ID>
+		<Encyclopedia_Text>
+			AOTR_LAND_CLASS_INF_TRAINED
+			AOTR_LAND_ROLE_ANTI_PERSONNEL_ENTRENCHMENT_SUPPORT
+			AOTR_TEXT_EMPTY
+            AOTR_LAND_IWEAPON_P_E10
+            AOTR_TEXT_EMPTY
+            AOTR_LAND_HEALTH_15
+            AOTR_LAND_SPEED_8
+            AOTR_LAND_RANGE_500
+            AOTR_LAND_FOW_250
+            AOTR_TEXT_EMPTY
+            AOTR_ABILITY_TAKE_COVER
+            AOTR_ABILITY_SMOKESCREEN
+			AOTR_ABILITY_MEDIC
+		</Encyclopedia_Text>
+
+        <HardPoints>
+            HP_E11_Stormtrooper
+        </HardPoints>
+
+        <Highlight_Blob_Material_Name>Highlight_Infantry_Medic</Highlight_Blob_Material_Name>
+        <Selection_Blob_Material_Name>Selection_Empire_Land</Selection_Blob_Material_Name>
+		
+		<Unit_Abilities_Data SubObjectList="Yes">
+            <Unit_Ability>
+                <Type>SPREAD_OUT</Type>
+                <Mod_Multiplier>SPEED_MULTIPLIER,	 0.5f</Mod_Multiplier>
+                <Mod_Multiplier>TAKE_DAMAGE_MULTIPLIER, 0.75f</Mod_Multiplier>
+                <SFXEvent_GUI_Unit_Ability_Activated>Unit_Take_Cover_Storm_Trooper</SFXEvent_GUI_Unit_Ability_Activated>
+                <Alternate_Icon_Name>I_SA_Take_Cover.tga</Alternate_Icon_Name>
+                <Alternate_Name_Text>TEXT_TOOLTIP_ABILITY_TAKE_COVER_NAME</Alternate_Name_Text>
+                <Alternate_Description_Text>TEXT_TOOLTIP_ABILITY_TAKE_COVER_DESC</Alternate_Description_Text>
+            </Unit_Ability>
+			<Unit_Ability>
+				<Type>LURE</Type>
+				<Effective_Radius>1</Effective_Radius>
+				<Target_Types/>
+				<Recharge_Seconds>60</Recharge_Seconds>
+				<Expiration_Seconds>10</Expiration_Seconds>
+				<Is_Pulsing>Yes</Is_Pulsing>
+				<Pulse_Frequency_Secs>0.5</Pulse_Frequency_Secs>
+				<Max_Number_Of_Pulses>40</Max_Number_Of_Pulses>
+				<Particle_Effect>Smokescreen_Land</Particle_Effect>
+				<Mod_Multiplier>TAKE_DAMAGE_MULTIPLIER, 0.75f</Mod_Multiplier>
+				<Mod_Multiplier>SPEED_MULTIPLIER,       0.25f</Mod_Multiplier>
+				<SFXEvent_GUI_Unit_Ability_Activated>Unit_Vehicle_Smoke_Screen</SFXEvent_GUI_Unit_Ability_Activated>
+				<Alternate_Name_Text>TEXT_TOOLTIP_ABILITY_SMOKESCREEN_NAME</Alternate_Name_Text>
+				<Alternate_Description_Text>TEXT_TOOLTIP_ABILITY_SMOKESCREEN_DESCRIPTION</Alternate_Description_Text>
+				<Alternate_Icon_Name>i_sa_smokescreen.tga</Alternate_Icon_Name>
+				<Supports_Autofire>True</Supports_Autofire>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+        <Abilities SubObjectList="Yes">
+			<Force_Healing_Ability Name="MEDIC_Healing">
+				<Activation_Style>Ground_Automatic</Activation_Style>
+				<Heal_Range>100.0</Heal_Range>
+				<Heal_Amount>0.5</Heal_Amount>
+				<Heal_Interval_In_Secs>2.0</Heal_Interval_In_Secs>
+				<Single_Target_Heal>Yes</Single_Target_Heal>
+				<!-- We can heal the following unit types: -->
+				<Heal_Range_Blob_Material>Medic_Shadow_Blob</Heal_Range_Blob_Material>
+				<Applicable_Unit_Categories>Infantry | LandHero</Applicable_Unit_Categories>
+				<Applicable_Unit_Types />
+				<Excluded_Unit_Types>Droid_R2D2, Droid_C3P0, IG-88, 4LOM_BS, Scout_Trooper_Biker, Rebel_SpecForce_Biker, Pirate_Swoop_Biker</Excluded_Unit_Types>
+				<SFXEvent_Target_Affected>Unit_Force_Healing_Pulse</SFXEvent_Target_Affected>
+				<Target_Particle_Effect>Unit_Healed_Particles</Target_Particle_Effect>
+				<Target_Particle_Bone_Name>B_HEAD</Target_Particle_Bone_Name>
+				<Target_Light_Effect_Type>Smooth_Pulse</Target_Light_Effect_Type>
+				<Target_Light_Effect_Color>1.2, 1.2, 2.0</Target_Light_Effect_Color>
+				<Target_Light_Effect_Color2 />
+				<Target_Light_Effect_Duration>0.6</Target_Light_Effect_Duration>
+				<Target_Light_Effect_Pulse_Count>1</Target_Light_Effect_Pulse_Count>
+			</Force_Healing_Ability>
+        </Abilities>
+    </GroundInfantry>
+    <GroundInfantry Name="E_Mud_Trooper_Sergeant">
+        <Variant_Of_Existing_Type>E_Mud_Trooper_Carbine</Variant_Of_Existing_Type>
+		<Text_ID>DT_TEXT_UNIT_MUDTROOPER_SERGEANT</Text_ID>
+		<Encyclopedia_Text>
+			AOTR_LAND_CLASS_INF_TRAINED
+			AOTR_LAND_ROLE_ANTI_PERSONNEL_ENTRENCHMENT_SUPPORT
+			AOTR_TEXT_EMPTY
+            AOTR_LAND_IWEAPON_P_E10
+            AOTR_TEXT_EMPTY
+            AOTR_LAND_HEALTH_20
+            AOTR_LAND_SPEED_8
+            AOTR_LAND_RANGE_500
+            AOTR_LAND_FOW_250
+            AOTR_TEXT_EMPTY
+            AOTR_ABILITY_TAKE_COVER
+            AOTR_ABILITY_PROXIMITY_MINE
+		</Encyclopedia_Text>
+        <Land_Model_Name>Ei_Mudtrooper_Leader.ALO</Land_Model_Name>
+		<Land_Terrain_Model_Mapping>
+			Temperate, 			Ei_Mudtrooper_Leader.ALO,
+			Urban, 				Ei_Mudtrooper_Leader.ALO,
+			Arctic, 			Ei_Mudtrooper_Leader.ALO,
+			Volcanic, 			Ei_Mudtrooper_Leader.ALO,
+			Desert, 			Ei_Mudtrooper_Leader.ALO,
+			Forest, 			Ei_Mudtrooper_Leader.ALO,
+			Swamp, 				Ei_Mudtrooper_Leader.ALO
+		</Land_Terrain_Model_Mapping>
+		<Land_Model_Anim_Override_Name>Ei_Armytrooper_Leader.ALO</Land_Model_Anim_Override_Name>
+
+        <HardPoints>
+            HP_E11_Stormtrooper
+        </HardPoints>
+
+         <Highlight_Blob_Material_Name>Highlight_Infantry_Sergeant</Highlight_Blob_Material_Name>
+        <Selection_Blob_Material_Name>Selection_Empire_Land</Selection_Blob_Material_Name>
+        <Land_FOW_Reveal_Range>300.0</Land_FOW_Reveal_Range>
+		<Dense_FOW_Reveal_Range_Multiplier>0.5</Dense_FOW_Reveal_Range_Multiplier>
+        <Tactical_Health>20</Tactical_Health>
+    </GroundInfantry>
+    <GroundInfantry Name="E_Mud_Trooper_Lieutenant">
+        <Variant_Of_Existing_Type>E_Mud_Trooper_Carbine</Variant_Of_Existing_Type>
+		<Text_ID>DT_TEXT_UNIT_MUDTROOPER_LIEUTENANT</Text_ID>
+		<Encyclopedia_Text>
+			AOTR_LAND_CLASS_INF_TRAINED
+			AOTR_LAND_ROLE_ANTI_PERSONNEL_ENTRENCHMENT_SUPPORT
+			AOTR_TEXT_EMPTY
+            AOTR_LAND_IWEAPON_P_E10
+            AOTR_TEXT_EMPTY
+            AOTR_LAND_HEALTH_25
+            AOTR_LAND_SPEED_8
+            AOTR_LAND_RANGE_500
+            AOTR_LAND_FOW_250
+            AOTR_TEXT_EMPTY
+            AOTR_ABILITY_TAKE_COVER
+            AOTR_ABILITY_SMOKESCREEN
+		</Encyclopedia_Text>
+        <Land_Model_Name>Ei_Mudtrooper_Leader.ALO</Land_Model_Name>
+		<Land_Terrain_Model_Mapping>
+			Temperate, 			Ei_Mudtrooper_Leader.ALO,
+			Urban, 				Ei_Mudtrooper_Leader.ALO,
+			Arctic, 			Ei_Mudtrooper_Leader.ALO,
+			Volcanic, 			Ei_Mudtrooper_Leader.ALO,
+			Desert, 			Ei_Mudtrooper_Leader.ALO,
+			Forest, 			Ei_Mudtrooper_Leader.ALO,
+			Swamp, 				Ei_Mudtrooper_Leader.ALO
+		</Land_Terrain_Model_Mapping>
+		<Land_Model_Anim_Override_Name>Ei_Armytrooper_Leader.ALO</Land_Model_Anim_Override_Name>
+
+        <HardPoints>
+            HP_E11_Stormtrooper
+        </HardPoints>
+
+         <Highlight_Blob_Material_Name>Highlight_Infantry_Lieutenant</Highlight_Blob_Material_Name>
+        <Selection_Blob_Material_Name>Selection_Empire_Land</Selection_Blob_Material_Name>
+        <Land_FOW_Reveal_Range>400.0</Land_FOW_Reveal_Range>
+		<Dense_FOW_Reveal_Range_Multiplier>0.5</Dense_FOW_Reveal_Range_Multiplier>
+        <Tactical_Health>25</Tactical_Health>
+		
+		<Unit_Abilities_Data SubObjectList="Yes">
+            <Unit_Ability>
+                <Type>SPREAD_OUT</Type>
+                <Mod_Multiplier>SPEED_MULTIPLIER,	 0.5f</Mod_Multiplier>
+                <Mod_Multiplier>TAKE_DAMAGE_MULTIPLIER, 0.75f</Mod_Multiplier>
+                <SFXEvent_GUI_Unit_Ability_Activated>Unit_Take_Cover_Storm_Trooper</SFXEvent_GUI_Unit_Ability_Activated>
+                <Alternate_Icon_Name>I_SA_Take_Cover.tga</Alternate_Icon_Name>
+                <Alternate_Name_Text>TEXT_TOOLTIP_ABILITY_TAKE_COVER_NAME</Alternate_Name_Text>
+                <Alternate_Description_Text>TEXT_TOOLTIP_ABILITY_TAKE_COVER_DESC</Alternate_Description_Text>
+            </Unit_Ability>
+			<Unit_Ability>
+				<Type>LURE</Type>
+				<Effective_Radius>1</Effective_Radius>
+				<Target_Types/>
+				<Recharge_Seconds>60</Recharge_Seconds>
+				<Expiration_Seconds>10</Expiration_Seconds>
+				<Is_Pulsing>Yes</Is_Pulsing>
+				<Pulse_Frequency_Secs>0.5</Pulse_Frequency_Secs>
+				<Max_Number_Of_Pulses>40</Max_Number_Of_Pulses>
+				<Particle_Effect>Smokescreen_Land</Particle_Effect>
+				<Mod_Multiplier>TAKE_DAMAGE_MULTIPLIER, 0.75f</Mod_Multiplier>
+				<Mod_Multiplier>SPEED_MULTIPLIER,       0.25f</Mod_Multiplier>
+				<SFXEvent_GUI_Unit_Ability_Activated>SwampTroopers_Smoke</SFXEvent_GUI_Unit_Ability_Activated>
+				<Alternate_Name_Text>TEXT_TOOLTIP_ABILITY_SMOKESCREEN_NAME</Alternate_Name_Text>
+				<Alternate_Description_Text>TEXT_TOOLTIP_ABILITY_SMOKESCREEN_DESCRIPTION</Alternate_Description_Text>
+				<Alternate_Icon_Name>i_sa_smokescreen.tga</Alternate_Icon_Name>
+				<Supports_Autofire>True</Supports_Autofire>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+        <Abilities SubObjectList="Yes">
+        </Abilities>
+    </GroundInfantry>
+	
+	<!-- Company Spawner -->
+	<GroundInfantry Name="Mud_Trooper_Team_Spawner">
+        <Variant_Of_Existing_Type> Company_Spawner_Template </Variant_Of_Existing_Type>
+        <Icon_Name>I_BUTTON_MUDTROOPERS.TGA</Icon_Name>
+		<AI_Combat_Power>0</AI_Combat_Power>
+        <Affiliation>Empire</Affiliation>
+        <Population_Value>0</Population_Value>
+	</GroundInfantry>
+    <GroundInfantry Name="Mud_Trooper_Medic_Team_Spawner">
+        <Variant_Of_Existing_Type> Company_Spawner_Template </Variant_Of_Existing_Type>
+        <Icon_Name>I_BUTTON_MUDTROOPERS_MEDIC.TGA</Icon_Name>
+		<AI_Combat_Power>0</AI_Combat_Power>
+        <Affiliation>Empire</Affiliation>
+        <Population_Value>0</Population_Value>
+	</GroundInfantry>
+	<GroundInfantry Name="Mud_Trooper_Platoon_Spawner">
+		<Variant_Of_Existing_Type> Company_Spawner_Template </Variant_Of_Existing_Type>
+		<Icon_Name>I_BUTTON_MUDTROOPERS.TGA</Icon_Name>
+		<AI_Combat_Power>100</AI_Combat_Power>
+		<Affiliation>Empire</Affiliation>
+
+		<Unit_Abilities_Data SubObjectList="Yes">
+            <Unit_Ability>
+                <Type>SPREAD_OUT</Type>
+                <Mod_Multiplier>SPEED_MULTIPLIER,	 0.5f</Mod_Multiplier>
+                <Mod_Multiplier>TAKE_DAMAGE_MULTIPLIER, 0.75f</Mod_Multiplier>
+                <SFXEvent_GUI_Unit_Ability_Activated>Unit_Take_Cover_Storm_Trooper</SFXEvent_GUI_Unit_Ability_Activated>
+                <Alternate_Icon_Name>I_SA_Take_Cover.tga</Alternate_Icon_Name>
+                <Alternate_Name_Text>TEXT_TOOLTIP_ABILITY_TAKE_COVER_NAME</Alternate_Name_Text>
+                <Alternate_Description_Text>TEXT_TOOLTIP_ABILITY_TAKE_COVER_DESC</Alternate_Description_Text>
+            </Unit_Ability>
+            <Unit_Ability>
+                <Type>PROXIMITY_MINES</Type>
+                <Recharge_Seconds>80.0</Recharge_Seconds>
+                <GUI_Activated_Ability_Name> RebSpecial_Proximity </GUI_Activated_Ability_Name>
+                <SFXEvent_GUI_Unit_Ability_Activated>SwampTroopers_Mines</SFXEvent_GUI_Unit_Ability_Activated>
+                <Effective_Radius> 100.0 </Effective_Radius>
+                <SFXEvent_Target_Ability />
+                <Area_Effect_Decal_Distance> 50.0 </Area_Effect_Decal_Distance>
+                <Must_Be_Bought_On_Black_Market>No</Must_Be_Bought_On_Black_Market>
+                <Supports_Autofire>False</Supports_Autofire>
+            </Unit_Ability>
+		</Unit_Abilities_Data>
+        <Abilities SubObjectList="Yes">
+            <Proximity_Mines_Ability Name="RebSpecial_Proximity">
+                <Activation_Style> User_Input </Activation_Style>
+                <Activation_Min_Range>0.0</Activation_Min_Range>
+                <Activation_Max_Range>100.0</Activation_Max_Range>
+                <Mine_Type>Proximity_Mine</Mine_Type>
+                <Trigger_Radius>30</Trigger_Radius>
+                <Number_Of_Mines>6</Number_Of_Mines>
+                <Activation_Time_In_Seconds>3</Activation_Time_In_Seconds>
+                <Activate_SFX>SwampTroopers_Mines</Activate_SFX>
+                <Must_Be_Bought_On_Black_Market>No</Must_Be_Bought_On_Black_Market>
+            </Proximity_Mines_Ability>
+        </Abilities>
+	</GroundInfantry>
+
+    <!-- Company Definition(s) -->
+	<GroundCompany Name="E_Mud_Trooper_Platoon">
+        <Variant_Of_Existing_Type>Company_Template</Variant_Of_Existing_Type>
+        <Text_ID>DT_TEXT_MUD_TROOPER_PLATOON</Text_ID>
+        <Encyclopedia_Text>
+			AOTR_LAND_CLASS_INF_TRAINED
+			AOTR_LAND_ROLE_ANTI_PERSONNEL_ENTRENCHMENT_SUPPORT
+			AOTR_TEXT_EMPTY
+            DT_TEXT_MUD_TROOPER_ENC
+            AOTR_TEXT_EMPTY
+            AOTR_AMOUNT_3_10
+            DT_COMPOSITION_MUD_TROOPER
+			DT_COMPOSITION_MUD_TROOPER_MEDIC_SQUAD
+            AOTR_TEXT_EMPTY
+            AOTR_LAND_HEALTH_15
+            AOTR_LAND_SPEED_8
+            AOTR_LAND_RANGE_600_500
+            AOTR_LAND_FOW_200
+            AOTR_TEXT_EMPTY
+            AOTR_ABILITY_TAKE_COVER
+            AOTR_ABILITY_PROXIMITY_MINE
+            AOTR_ABILITY_SMOKESCREEN
+			AOTR_ABILITY_MEDIC
+			AOTR_TEXT_EMPTY
+			DT_TEXT_BUILD_LIMIT_10_GROUP_LEGIONS
+			AOTR_TEXT_EMPTY
+			DT_TECH_GROUND_E_INFANTRY_1_SPECIAL_FORCES_1
+        </Encyclopedia_Text>
+        <Encyclopedia_Unit_Class>AOTR_LAND_CLASS_INF_BASIC</Encyclopedia_Unit_Class>
+        <Icon_Name>I_BUTTON_MUDTROOPERS.TGA</Icon_Name>
+
+        <Affiliation>Empire</Affiliation>
+        <Build_Cost_Credits>1300</Build_Cost_Credits>
+        <Build_Time_Seconds>122</Build_Time_Seconds>
+        <Required_Special_Structures>Empire_Barracks_Level_3</Required_Special_Structures>
+        <Required_Ground_Base_Level>1</Required_Ground_Base_Level>
+        <Required_Star_Base_Level>0</Required_Star_Base_Level>
+
+        <Company_Transport_Unit>Imperial_Landing_Craft</Company_Transport_Unit>
+        <Company_Units>
+            Mud_Trooper_Platoon_Spawner
+        </Company_Units>
+
+        <SFXEvent_Build_Started>EHD_Build_Troops</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>EHD_Recruitment_Canceled</SFXEvent_Build_Cancelled>
+        <SFXEvent_Build_Complete>SwampTroopers_Select</SFXEvent_Build_Complete>
+        <SFXEvent_Fleet_Move>SwampTroopers_Move</SFXEvent_Fleet_Move>
+
+        <Tactical_Build_Cost_Multiplayer>250</Tactical_Build_Cost_Multiplayer>
+        <Tactical_Build_Time_Seconds>12</Tactical_Build_Time_Seconds>
+        <Tactical_Build_Prerequisites></Tactical_Build_Prerequisites>
+    </GroundCompany>
+    <GroundCompany Name="Mud_Trooper_Platoon_Dummy">
+        <Variant_Of_Existing_Type>Mud_Trooper_Platoon</Variant_Of_Existing_Type>
+        <Affiliation>Hostile</Affiliation>
+
+        <Company_Units>
+			Mud_Trooper_Team_Spawner,
+			Mud_Trooper_Medic_Team_Spawner
+        </Company_Units>
+        <Population_Value>0</Population_Value>
+    </GroundCompany>
+    
+	<GroundCompany Name="Mud_Trooper_Team_Dummy">
+        <Variant_Of_Existing_Type>Infantry_Team_Template</Variant_Of_Existing_Type>
+        <Affiliation>Hostile</Affiliation>
+
+        <Company_Units> 
+            E_Mud_Trooper_Sergeant,
+            E_Mud_Trooper_Carbine,
+            E_Mud_Trooper_Gunner,
+            E_Mud_Trooper_Gunner,
+            E_Mud_Trooper_Carbine_Concussion_Grenade,
+            E_Mud_Trooper_Carbine,
+            E_Mud_Trooper_Gunner,
+            E_Mud_Trooper_Gunner_Flash,
+            E_Mud_Trooper_Carbine,
+            E_Mud_Trooper_Gunner,
+
+            E_Mud_Trooper_Sergeant,
+            E_Mud_Trooper_Carbine,
+            E_Mud_Trooper_Gunner,
+            E_Mud_Trooper_Gunner,
+            E_Mud_Trooper_Carbine_Concussion_Grenade,
+            E_Mud_Trooper_Carbine,
+            E_Mud_Trooper_Gunner,
+            E_Mud_Trooper_Gunner_Flash,
+            E_Mud_Trooper_Carbine
+            E_Mud_Trooper_Gunner,
+        </Company_Units>
+        <Max_Squad_Size> 10 </Max_Squad_Size>
+        <Create_Team_Type> Mud_Trooper_Team </Create_Team_Type>
+        <Population_Value>0</Population_Value>
+    </GroundCompany>
+	<GroundCompany Name="Mud_Trooper_Medic_Team_Dummy">
+        <Variant_Of_Existing_Type>Infantry_Team_Template</Variant_Of_Existing_Type>
+        <Affiliation>Hostile</Affiliation>
+
+        <Company_Units> 
+            E_Mud_Trooper_Lieutenant,
+            E_Mud_Trooper_Medic,
+            E_Mud_Trooper_Medic_Carbine_Concussion_Grenade,
+            E_Mud_Trooper_Medic_Gunner_Flash,
+            E_Mud_Trooper_Medic,
+            E_Mud_Trooper_Medic,
+            E_Mud_Trooper_Medic_Gunner,
+            E_Mud_Trooper_Medic_Gunner_Flash,
+            E_Mud_Trooper_Medic,
+            E_Mud_Trooper_Medic_Carbine_Concussion_Grenade,
+        </Company_Units>
+        <Max_Squad_Size> 10 </Max_Squad_Size>
+        <Create_Team_Type> Mud_Trooper_Medic_Team </Create_Team_Type>
+        <Population_Value>0</Population_Value>
+    </GroundCompany>
+	
+
+	<!-- Container Definition(s) -->
+    <Container Name="Mud_Trooper_Team">
+        <Variant_Of_Existing_Type>Infantry_Team_Template</Variant_Of_Existing_Type>
+        <Text_ID>DT_TEXT_MUD_TROOPER_TEAM</Text_ID>
+        <Encyclopedia_Text>
+			AOTR_LAND_CLASS_INF_TRAINED
+			AOTR_LAND_ROLE_ANTI_PERSONNEL_ENTRENCHMENT_SUPPORT
+			AOTR_TEXT_EMPTY
+            DT_TEXT_MUD_TROOPER_ENC
+            AOTR_TEXT_EMPTY
+            DT_COMPOSITION_MUD_TROOPER_SQUAD
+            AOTR_TEXT_EMPTY
+            AOTR_LAND_HEALTH_15
+            AOTR_LAND_SPEED_8
+            AOTR_LAND_RANGE_600_500
+            AOTR_LAND_FOW_200
+            AOTR_TEXT_EMPTY
+            AOTR_ABILITY_TAKE_COVER
+            AOTR_ABILITY_PROXIMITY_MINE
+        </Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>AOTR_LAND_CLASS_INF_BASIC</Encyclopedia_Unit_Class>
+        <Icon_Name>I_BUTTON_MUDTROOPERS.TGA</Icon_Name>
+
+        <FormationSpacing> 0.5 </FormationSpacing>
+        <Property_Flags>Fodder</Property_Flags>
+        <Tactical_Bribe_Cost>250</Tactical_Bribe_Cost>
+
+		<Unit_Abilities_Data SubObjectList="Yes">
+            <Unit_Ability>
+                <Type>SPREAD_OUT</Type>
+                <Mod_Multiplier>SPEED_MULTIPLIER,	 0.5f</Mod_Multiplier>
+                <Mod_Multiplier>TAKE_DAMAGE_MULTIPLIER, 0.75f</Mod_Multiplier>
+                <SFXEvent_GUI_Unit_Ability_Activated>Unit_Take_Cover_Storm_Trooper</SFXEvent_GUI_Unit_Ability_Activated>
+                <Alternate_Icon_Name>I_SA_Take_Cover.tga</Alternate_Icon_Name>
+                <Alternate_Name_Text>TEXT_TOOLTIP_ABILITY_TAKE_COVER_NAME</Alternate_Name_Text>
+                <Alternate_Description_Text>TEXT_TOOLTIP_ABILITY_TAKE_COVER_DESC</Alternate_Description_Text>
+            </Unit_Ability>
+            <Unit_Ability>
+                <Type>PROXIMITY_MINES</Type>
+                <Recharge_Seconds>80.0</Recharge_Seconds>
+                <GUI_Activated_Ability_Name> RebSpecial_Proximity </GUI_Activated_Ability_Name>
+                <SFXEvent_GUI_Unit_Ability_Activated>SwampTroopers_Mines</SFXEvent_GUI_Unit_Ability_Activated>
+                <Effective_Radius> 100.0 </Effective_Radius>
+                <SFXEvent_Target_Ability />
+                <Area_Effect_Decal_Distance> 50.0 </Area_Effect_Decal_Distance>
+                <Must_Be_Bought_On_Black_Market>No</Must_Be_Bought_On_Black_Market>
+                <Supports_Autofire>False</Supports_Autofire>
+            </Unit_Ability>
+		</Unit_Abilities_Data>
+        <Abilities SubObjectList="Yes">
+            <Proximity_Mines_Ability Name="RebSpecial_Proximity">
+                <Activation_Style> User_Input </Activation_Style>
+                <Activation_Min_Range>0.0</Activation_Min_Range>
+                <Activation_Max_Range>100.0</Activation_Max_Range>
+                <Mine_Type>Proximity_Mine</Mine_Type>
+                <Trigger_Radius>30</Trigger_Radius>
+                <Number_Of_Mines>6</Number_Of_Mines>
+                <Activation_Time_In_Seconds>3</Activation_Time_In_Seconds>
+                <Activate_SFX>SwampTroopers_Mines</Activate_SFX>
+                <Must_Be_Bought_On_Black_Market>No</Must_Be_Bought_On_Black_Market>
+            </Proximity_Mines_Ability>
+        </Abilities>
+	</Container>
+	
+    <Container Name="Mud_Trooper_Medic_Team">
+        <Variant_Of_Existing_Type>Infantry_Team_Template</Variant_Of_Existing_Type>
+        <Text_ID>DT_TEXT_MUD_TROOPER_MEDIC_TEAM</Text_ID>
+        <Encyclopedia_Text>
+			AOTR_LAND_CLASS_INF_TRAINED
+			AOTR_LAND_ROLE_ANTI_PERSONNEL_ENTRENCHMENT_SUPPORT
+			AOTR_TEXT_EMPTY
+            DT_TEXT_MUD_TROOPER_ENC
+            AOTR_TEXT_EMPTY
+            DT_COMPOSITION_MUD_TROOPER_MEDIC_SQUAD
+            AOTR_TEXT_EMPTY
+            AOTR_LAND_HEALTH_15
+            AOTR_LAND_SPEED_8
+            AOTR_LAND_RANGE_600_500
+            AOTR_LAND_FOW_200
+            AOTR_TEXT_EMPTY
+            AOTR_ABILITY_TAKE_COVER
+            AOTR_ABILITY_SMOKESCREEN
+			AOTR_ABILITY_MEDIC
+        </Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>AOTR_LAND_CLASS_INF_BASIC</Encyclopedia_Unit_Class>
+        <Icon_Name>I_BUTTON_MUDTROOPERS_MEDIC.TGA</Icon_Name>
+
+        <FormationSpacing> 0.5 </FormationSpacing>
+        <Property_Flags>Fodder</Property_Flags>
+        <Tactical_Bribe_Cost>250</Tactical_Bribe_Cost>
+		
+		<Lua_Script>ObjectScript_Smokescreen</Lua_Script>
+
+		<Unit_Abilities_Data SubObjectList="Yes">
+            <Unit_Ability>
+                <Type>SPREAD_OUT</Type>
+                <Mod_Multiplier>SPEED_MULTIPLIER,	 0.5f</Mod_Multiplier>
+                <Mod_Multiplier>TAKE_DAMAGE_MULTIPLIER, 0.75f</Mod_Multiplier>
+                <SFXEvent_GUI_Unit_Ability_Activated>Unit_Take_Cover_Storm_Trooper</SFXEvent_GUI_Unit_Ability_Activated>
+                <Alternate_Icon_Name>I_SA_Take_Cover.tga</Alternate_Icon_Name>
+                <Alternate_Name_Text>TEXT_TOOLTIP_ABILITY_TAKE_COVER_NAME</Alternate_Name_Text>
+                <Alternate_Description_Text>TEXT_TOOLTIP_ABILITY_TAKE_COVER_DESC</Alternate_Description_Text>
+            </Unit_Ability>
+			<Unit_Ability>
+				<Type>LURE</Type>
+				<Effective_Radius>1</Effective_Radius>
+				<Target_Types/>
+				<Recharge_Seconds>60</Recharge_Seconds>
+				<Expiration_Seconds>10</Expiration_Seconds>
+				<Is_Pulsing>Yes</Is_Pulsing>
+				<Pulse_Frequency_Secs>0.5</Pulse_Frequency_Secs>
+				<Max_Number_Of_Pulses>40</Max_Number_Of_Pulses>
+				<Particle_Effect>Smokescreen_Land</Particle_Effect>
+				<Mod_Multiplier>TAKE_DAMAGE_MULTIPLIER, 0.75f</Mod_Multiplier>
+				<Mod_Multiplier>SPEED_MULTIPLIER,       0.25f</Mod_Multiplier>
+				<SFXEvent_GUI_Unit_Ability_Activated>SwampTroopers_Smoke</SFXEvent_GUI_Unit_Ability_Activated>
+				<Alternate_Name_Text>TEXT_TOOLTIP_ABILITY_SMOKESCREEN_NAME</Alternate_Name_Text>
+				<Alternate_Description_Text>TEXT_TOOLTIP_ABILITY_SMOKESCREEN_DESCRIPTION</Alternate_Description_Text>
+				<Alternate_Icon_Name>i_sa_smokescreen.tga</Alternate_Icon_Name>
+				<Supports_Autofire>True</Supports_Autofire>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+        <Abilities SubObjectList="Yes">
+        </Abilities>
+	</Container>
+
+	<!-- Death Clones -->
+	<!--<GroundInfantry Name="Rep_Defense_Trooper_FW_DC">
+		<Variant_Of_Existing_Type>Rep_Defense_Trooper_Carbine</Variant_Of_Existing_Type>
+		<Specific_Death_Anim_Type>FW_DIE</Specific_Death_Anim_Type>
+		<Specific_Death_Anim_Index />
+	</GroundInfantry>
+	<GroundInfantry Name="Rep_Defense_Trooper_FL_DC">
+		<Variant_Of_Existing_Type>Rep_Defense_Trooper_Carbine</Variant_Of_Existing_Type>
+		<Specific_Death_Anim_Type>FL_DIE</Specific_Death_Anim_Type>
+		<Specific_Death_Anim_Index />
+	</GroundInfantry>-->
+
+</GroundInfantry_Units>

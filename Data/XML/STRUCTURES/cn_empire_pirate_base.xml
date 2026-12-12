@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SpecialStructures>
+    <SpecialStructure Name="E_Pirate_Base">
+        <Variant_Of_Existing_Type>Orbital_Structure_Template</Variant_Of_Existing_Type>
+        <Text_ID>AOTR_TEXT_UNIT_EMPIRE_PIRATE_BASE</Text_ID>
+		<Encyclopedia_Text>
+			AOTR_SPACE_CLASS_SUPPORT_STATION
+			AOTR_SPACE_ROLE_OUTPOST_STATION
+			AOTR_TEXT_EMPTY
+			AOTR_TOOLTIP_UNIT_EMPIRE_PIRATE_BASE
+			AOTR_TEXT_EMPTY
+			AOTR_SPACE_SHIELD_BALANCED_REG_3000
+			AOTR_SPACE_HULL_LIGHT_5000
+			AOTR_SPACE_SENSOR_1500
+			AOTR_SPACE_RANGE_3750_2400
+			AOTR_SPACE_WEAPONS_ASTEROID_BASE
+			AOTR_SPACE_GARRISON_EMPIRE_PIRATE_BASE
+		</Encyclopedia_Text>
+		<Icon_Name>i_button_NB_APBase.tga</Icon_Name>
+		<Space_Model_Name>NB_APBase.ALO</Space_Model_Name>
+
+        <Build_Initially_Locked>No</Build_Initially_Locked>
+        <Build_Cost_Credits>4000</Build_Cost_Credits>
+        <Build_Time_Seconds>80</Build_Time_Seconds>
+        <AI_Combat_Power>2000</AI_Combat_Power>
+        <Select_Box_Scale>1200</Select_Box_Scale>
+        <Select_Box_Z_Adjust>-50</Select_Box_Z_Adjust>
+        <Is_Dummy>No</Is_Dummy>
+        <Reinforcement_Prevention_Radius> 3500 </Reinforcement_Prevention_Radius>
+        <Autoresolve_Health>6600</Autoresolve_Health>
+        <Damage>660</Damage>
+        <Shield_Points>3000</Shield_Points>
+        <Tactical_Health>3300</Tactical_Health>
+        <Shield_Refresh_Rate>30</Shield_Refresh_Rate>
+        <Energy_Capacity>3000</Energy_Capacity>
+        <Energy_Refresh_Rate>30</Energy_Refresh_Rate>
+
+        <Death_Explosions>Huge_Explosion_Space</Death_Explosions>
+        <Space_FOW_Reveal_Range>2000.0</Space_FOW_Reveal_Range>
+        <Targeting_Max_Attack_Distance>3500.0</Targeting_Max_Attack_Distance>
+
+        <HardPoints>
+			HP_Pirate_Base_Fighter_Bay_00,
+			HP_Pirate_Base_Shield_Gen_00,
+			HP_Pirate_Base_Heavy_Turret_00,
+			HP_Pirate_Base_Heavy_Turret_01,
+			HP_Pirate_Base_Turbolaser_00,
+			HP_Pirate_Base_Turbolaser_01,
+			HP_Pirate_Base_Turbolaser_02,
+			HP_Pirate_Base_Turbolaser_03,
+			HP_Pirate_Base_Laser_Cannon_00,
+			HP_Pirate_Base_Laser_Cannon_01
+        </HardPoints>
+
+        <Starting_Spawned_Units_Tech_0>E_ARC_200_S, 2</Starting_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>E_ARC_200_S, 2</Reserve_Spawned_Units_Tech_0>
+        <Spawned_Squadron_Delay_Seconds>30</Spawned_Squadron_Delay_Seconds>
+
+        <SFXEvent_Ambient_Loop>Space_Station_Ambient_Empire_Idle</SFXEvent_Ambient_Loop>
+        <SFXEvent_Engine_Idle_Loop>Space_Station_Ambient_Empire_Idle</SFXEvent_Engine_Idle_Loop>
+        <SFXEvent_Fire>Unit_Turbo_Fire</SFXEvent_Fire>
+        <SFXEvent_Barrage>Unit_Barrage_Rebel_Space_Station</SFXEvent_Barrage>
+        <Death_SFXEvent_Start_Die>Unit_Space_Station_Death_SFX</Death_SFXEvent_Start_Die>
+        <SFXEvent_Build_Started>EHD_Build_Structure</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>EHD_Building_Canceled</SFXEvent_Build_Cancelled>
+        <SFXEvent_Build_Complete>EHD_Construction_Complete</SFXEvent_Build_Complete>
+        <SFXEvent_Unit_Under_Attack> EHD_Mining_Under_Attack </SFXEvent_Unit_Under_Attack>
+        <SFXEvent_Unit_Lost> EHD_Mining_Destroyed </SFXEvent_Unit_Lost>
+        <Death_Clone>Damage_Normal, Skirmish_Hutt_Asteroid_Base_Death_Clone</Death_Clone>
+        <Has_Space_Evaluator>True</Has_Space_Evaluator>
+        <Victory_Relevant>No</Victory_Relevant>
+        <Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+        <Radar_Icon_Size>0.06  0.06</Radar_Icon_Size>
+        <Radar_Icon_Name>i_radar_station1_p.tga</Radar_Icon_Name>
+        <GUI_Row> 0 </GUI_Row>
+
+        
+        <Required_Planets>
+            Tatooine_Big, Florrum_Big, OrdMantell_Big, Cantonica_Big, Toshara_Big
+            <!-- TODO -->
+            <!-- Kijimi_big, -->
+        </Required_Planets>
+
+        <!-- <Affiliation>Empire</Affiliation> -->
+        <Required_Star_Base_Level>1</Required_Star_Base_Level>
+        <Build_Max_Instances_Per_Planet> 1 </Build_Max_Instances_Per_Planet>
+        <Victory_Relevant>yes</Victory_Relevant>
+        <Armor_Type> Armor_Space_Medium </Armor_Type>
+        <Shield_Armor_Type>Shield_Space_Balanced_Capital</Shield_Armor_Type>
+        <Override_Bounty_SP>1250</Override_Bounty_SP>
+
+        <Abilities SubObjectList="Yes">
+            <Planet_Income_Bonus_Ability Name="Structure_Upkeep">
+                <!-- 20% bonus to base planetary income -->
+                <Percentage_Income_Modifier>0.0</Percentage_Income_Modifier>
+                <!-- plus an absolute 50 credits to planetary income -->
+                <Absolute_Income_Modifier>-20</Absolute_Income_Modifier>
+                <!-- net effect of +( (base income * 0%) + 20) credits -->
+                <Additional_Multiplier_On_Mining_Colonies>0.0</Additional_Multiplier_On_Mining_Colonies>
+                <!-- net result above multiplied by 2.0 if the affected planet is a mining colony -->
+            </Planet_Income_Bonus_Ability>
+            <Force_Healing_Ability Name="Orbital_Structure_Self_Repair">
+                <Activation_Style>Space_Automatic</Activation_Style>
+                <Heal_Range>0.0</Heal_Range>
+                <Heal_Percent>0.01</Heal_Percent>
+                <Heal_Amount>0.0</Heal_Amount>
+                <Heal_Interval_In_Secs>8.0</Heal_Interval_In_Secs>
+                <Single_Target_Heal>No</Single_Target_Heal>
+                <Applicable_Unit_Categories/>
+                <Applicable_Unit_Types/>
+                <SFXEvent_Target_Affected/>
+                <Owner_Particle_Bone_Name>ROOT</Owner_Particle_Bone_Name>
+                <Owner_Light_Effect_Type/>
+                <Owner_Light_Effect_Color/>
+                <Owner_Light_Effect_Color2/>
+                <Owner_Light_Effect_Duration/>
+                <Owner_Light_Effect_Pulse_Count/>
+            </Force_Healing_Ability>
+            <Reduce_Production_Time_Ability Name="Pirate_Base_Production_Time_Reduction">
+                <Unit_Strength_Category />
+                <Applicable_Unit_Categories/>
+                <Applicable_Unit_Types>
+                    E_ARC_200_S,
+                    E_Cumulus_snub_fighter_S,
+                </Applicable_Unit_Types>
+                <Excluded_Unit_Types/>
+                <Time_Reduction_Percentage>0.2</Time_Reduction_Percentage>
+                <Stacking_Category>9</Stacking_Category>
+                <Galaxy_Wide> No </Galaxy_Wide>
+            </Reduce_Production_Time_Ability>
+        </Abilities>
+
+        <Score_Cost_Credits> 8000 </Score_Cost_Credits>
+        <Custom_Soft_Footprint_Radius> 200 </Custom_Soft_Footprint_Radius>
+        <Space_Obstacle_Offset> 0 0 0 </Space_Obstacle_Offset>
+        <Space_Layer> StaticObject </Space_Layer>
+        <Remove_Upon_Death>true</Remove_Upon_Death>
+    </SpecialStructure>
+
+    <SpaceUnit Name="E_Pirate_Base_ORBITAL_DUMMY">
+        <Variant_Of_Existing_Type>Orbital_Dummy_Template</Variant_Of_Existing_Type>
+        <Text_ID>AOTR_TEXT_UNIT_EMPIRE_PIRATE_BASE</Text_ID>
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_SUPPORT_STATION
+			AOTR_SPACE_ROLE_OUTPOST_STATION
+			AOTR_TEXT_EMPTY
+			AOTR_TOOLTIP_UNIT_EMPIRE_PIRATE_BASE
+			AOTR_TEXT_EMPTY
+			AOTR_SPACE_SHIELD_BALANCED_REG_3000
+			AOTR_SPACE_HULL_LIGHT_5000
+			AOTR_SPACE_SENSOR_1500
+			AOTR_SPACE_RANGE_3750_2400
+			AOTR_SPACE_WEAPONS_ASTEROID_BASE
+			AOTR_SPACE_GARRISON_EMPIRE_PIRATE_BASE
+        </Encyclopedia_Text>
+        <Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
+        <Icon_Name>i_button_NB_APBase.TGA</Icon_Name>
+        <GUI_Row>0</GUI_Row>
+    </SpaceUnit>
+
+    <SpaceUnit Name="DELETE_STRUCTURE_E_Pirate_Base">
+        <Variant_Of_Existing_Type>DELETE_STRUCTURE_TEMPLATE</Variant_Of_Existing_Type>
+        <Text_ID>AOTR_TEXT_DELETE_EMPIRE_PIRATE_BASE</Text_ID>
+        <Required_Special_Structures>E_Pirate_Base</Required_Special_Structures>
+        <SFXEvent_Build_Started>EHD_Upgrade_Under_Construction</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>EHD_Upgrade_Canceled</SFXEvent_Build_Cancelled>
+        <SFXEvent_Build_Complete>EHD_Upgrade_Complete</SFXEvent_Build_Complete>
+        <Affiliation>Empire</Affiliation>
+        <Tech_Level>0</Tech_Level>
+        <Icon_Name>i_button_NB_APBase_DEMO.tga</Icon_Name>
+        <GUI_Row>0</GUI_Row>
+    </SpaceUnit>
+</SpecialStructures>

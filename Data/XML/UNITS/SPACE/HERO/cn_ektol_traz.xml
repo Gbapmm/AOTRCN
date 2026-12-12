@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SpaceUnitsCruisers>
+    <SpaceUnit Name="Ektol_Traz">
+        <Variant_Of_Existing_Type>E_Interdictor_Cruiser</Variant_Of_Existing_Type>
+        <Text_ID>TEXT_UNIT_EKTOL_TRAZ</Text_ID>
+        <Encyclopedia_Text>
+            AOTR_COMMANDS_SPECTRAL
+            AOTR_ADMIRAL_L1_TOOL
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_CLASS_CRUISER
+            AOTR_SPACE_ROLE_INTERDICTOR
+            AOTR_MANUFACTURER_SIENAR
+            AOTR_TEXT_EMPTY
+            AOTR_TEXT_TOOLTIP_EKTOL_TRAZ
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_4000_BALANCED_REG
+            AOTR_SPACE_HULL_MEDIUM_4500
+            AOTR_SPACE_MOVEMENT_200_HIGH_ACC_HIGH_TURN
+            AOTR_SPACE_SENSOR_4000
+            AOTR_SPACE_RANGE_4000_4000
+            AOTR_SPACE_WEAPONS_IMMOBILIZER
+            AOTR_COMPLEMENT_IMMOBILIZER
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_INTERDICT_TRACTOR_BEAM
+            AOTR_TEXT_EMPTY
+            AOTR_TECH_SPACE_E_MEDIUM_3
+        </Encyclopedia_Text>
+        <Icon_Name>I_BUTTON_EKTOL_TRAZ.tga</Icon_Name>
+
+        <Is_Named_Hero>Yes</Is_Named_Hero>
+
+        <Tech_Level>0</Tech_Level>
+        <Required_Timeline>0</Required_Timeline>
+        <Required_Ground_Base_Level>0</Required_Ground_Base_Level>
+        <Required_Star_Base_Level>1</Required_Star_Base_Level>
+        <Required_Special_Structures>Moffs_Palace</Required_Special_Structures>
+        <Required_Planets/>
+        <Build_Tab_Heroes>Yes</Build_Tab_Heroes>
+        <Build_Initially_Locked>No</Build_Initially_Locked>
+        <Build_Limit_Lifetime_Per_Player>1</Build_Limit_Lifetime_Per_Player>
+        <Build_Limit_Current_Per_Player>1</Build_Limit_Current_Per_Player>
+        <Build_Limit_Current_For_All_Allies>1</Build_Limit_Current_For_All_Allies>
+
+        <AI_Combat_Power>1500</AI_Combat_Power>
+        <Tactical_Health>4500</Tactical_Health>
+        <Shield_Points>4000</Shield_Points>
+        <Shield_Refresh_Rate>8.89</Shield_Refresh_Rate>
+        <Energy_Capacity>4000</Energy_Capacity>
+        <Energy_Refresh_Rate>8.89</Energy_Refresh_Rate>
+        <Build_Cost_Credits>1</Build_Cost_Credits>
+        <Build_Time_Seconds>1</Build_Time_Seconds>
+
+        
+        <Unit_Abilities_Data SubObjectList="Yes">
+            <Unit_Ability>
+              <Type>INTERDICT</Type>
+              <Disable_Movement>Yes</Disable_Movement>
+              <Expiration_Seconds>200</Expiration_Seconds>
+              <Recharge_Seconds>10000</Recharge_Seconds>
+              <SFXEvent_GUI_Unit_Ability_Activated>Unit_Interdictor_Interdictor</SFXEvent_GUI_Unit_Ability_Activated>
+              <SFXEvent_GUI_Unit_Ability_Deactivated/>
+            </Unit_Ability>
+            <Unit_Ability>
+              <Type>TRACTOR_BEAM</Type>
+              <Mod_Multiplier>SPEED_MULTIPLIER, 0.6f</Mod_Multiplier>
+              <GUI_Activated_Ability_Name>Capital_Tractor_Beam</GUI_Activated_Ability_Name>
+              <Recharge_Seconds>5</Recharge_Seconds>
+              <SFXEvent_Target_Ability>Unit_Tractor_Beam_Star_Destroyer</SFXEvent_Target_Ability>
+              <SFXEvent_Special_Ability_Loop> Unit_Star_Destroyer_Tractor_Beam </SFXEvent_Special_Ability_Loop>
+            </Unit_Ability>
+          </Unit_Abilities_Data>
+      
+          <Abilities SubObjectList="Yes">
+            <Combat_Bonus_Ability Name="Admiral_L1_Bonus">
+                <Activation_Style>Space_Automatic</Activation_Style>
+                <Unit_Strength_Category>SpaceUnit</Unit_Strength_Category>
+                <Applicable_Unit_Categories>SpaceUnit</Applicable_Unit_Categories>
+                <Applicable_Unit_Types />
+                <Health_Bonus_Percentage>0.05</Health_Bonus_Percentage>
+                <Damage_Bonus_Percentage>0.05</Damage_Bonus_Percentage>
+                <Energy_Pool_Bonus_Percentage>0.05</Energy_Pool_Bonus_Percentage>
+                <Shield_Bonus_Percentage>0.05</Shield_Bonus_Percentage>
+                <Defense_Bonus_Percentage>0.05</Defense_Bonus_Percentage>
+                <Movement_Speed_Bonus_Percentage>0.05</Movement_Speed_Bonus_Percentage>
+                <Stacking_Category>0</Stacking_Category>
+            </Combat_Bonus_Ability>
+            <Tractor_Beam_Attack_Ability Name="Capital_Tractor_Beam">
+              <Activation_Style>User_Input</Activation_Style>
+              <Applicable_Unit_Categories>Transport | Corvette | Frigate | Cruiser | Capital | Gunship</Applicable_Unit_Categories>
+              <Applicable_Unit_Types>Millennium_Falcon, IG-2000, Slave_I, Houndstooth, Ravens_Claw, R_Dornean_Gunship,
+                       U_CROC_Gozanti_Cruiser</Applicable_Unit_Types>
+              <Activation_Min_Range>0</Activation_Min_Range>
+              <Activation_Max_Range>2500</Activation_Max_Range>
+              <!-- Modifiers. If 0 - no modifier is applied, 1 - "100% increase or decrease" -->
+              <Target_Speed_Decrease_Percent>0.45</Target_Speed_Decrease_Percent>
+              <Stacking_Category>2</Stacking_Category>
+            </Tractor_Beam_Attack_Ability>
+            <Force_Healing_Ability Name="Repair_Cruiser_Medium">
+              <Activation_Style>Space_Automatic</Activation_Style>
+              <Heal_Range>0.0</Heal_Range>
+              <Heal_Percent>0.0075</Heal_Percent>
+              <Heal_Amount>0.0</Heal_Amount>
+              <Heal_Interval_In_Secs>8.0</Heal_Interval_In_Secs>
+              <Single_Target_Heal>No</Single_Target_Heal>
+              <Applicable_Unit_Categories/>
+              <Applicable_Unit_Types/>
+              <SFXEvent_Target_Affected/>
+              <Owner_Particle_Bone_Name>ROOT</Owner_Particle_Bone_Name>
+              <Owner_Light_Effect_Type/>
+              <Owner_Light_Effect_Color/>
+              <Owner_Light_Effect_Color2/>
+              <Owner_Light_Effect_Duration/>
+              <Owner_Light_Effect_Pulse_Count/>
+            </Force_Healing_Ability>
+          </Abilities>
+      </SpaceUnit>
+</SpaceUnitsCruisers>

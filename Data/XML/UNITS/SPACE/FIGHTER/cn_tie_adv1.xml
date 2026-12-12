@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FighterUnits>
+    <SpaceUnit Name="E_TIE_Adv1">
+        <Variant_Of_Existing_Type>SpaceUnit_Starfighter_Shielded_Template</Variant_Of_Existing_Type>
+        <Text_ID>AOTR_TEXT_UNIT_TIE_ADV1</Text_ID>
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_FIGHTER
+            AOTR_SPACE_ROLE_INTERCEPTOR
+            AOTR_MANUFACTURER_SIENAR
+            AOTR_TEXT_EMPTY
+            AOTR_TEXT_TOOLTIP_TIE_ADV1
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_ANTILASER_FAST_12
+            AOTR_SPACE_HULL_FIGHTER_20
+            AOTR_SPACE_MOVEMENT_VHIGH_TURN_550
+            AOTR_SPACE_SENSOR_1500
+            AOTR_SPACE_RANGE_1500_500
+            AOTR_SPACE_WEAPONS_TIE_ADV1
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_POWER_TO_WEAPONS
+        </Encyclopedia_Text>
+        <Space_Model_Name>TIE_ADv1.ALO</Space_Model_Name>
+        <Icon_Name>I_BUTTON_CN_TIE_ADV_V1.TGA</Icon_Name>
+
+        <Max_Speed>5.5</Max_Speed>
+        <Min_Speed>2.75</Min_Speed>
+        <Max_Rate_Of_Turn>2.2</Max_Rate_Of_Turn>
+        <Max_Lift>2.2</Max_Lift>
+        <Max_Thrust>1.0</Max_Thrust>
+        <Max_Rate_Of_Roll>2.2</Max_Rate_Of_Roll>
+        <Bank_Turn_Angle>90</Bank_Turn_Angle>
+
+        <Affiliation>Empire</Affiliation>
+
+        <AI_Combat_Power>72.2</AI_Combat_Power>
+        <Autoresolve_Health>34</Autoresolve_Health>
+
+        <Select_Box_Scale>120</Select_Box_Scale>
+		<Scale_Factor>0.0738</Scale_Factor>
+
+        <Shield_Points>12</Shield_Points>
+        <Tactical_Health>20</Tactical_Health>
+        <Shield_Refresh_Rate>0.12</Shield_Refresh_Rate>
+
+        <Armor_Type>Armor_Space_Fighter</Armor_Type>
+        <Shield_Armor_Type>Shield_Space_AntiLaser_Fighter</Shield_Armor_Type>
+
+        <HardPoints>
+            HP_TIE_Adv1_Lasers,
+            HP_TIE_Adv1_Concussion_Missile
+        </HardPoints>
+
+        <Targeting_Max_Attack_Distance>600.0</Targeting_Max_Attack_Distance>
+
+        <Death_SFXEvent_Start_Die>Unit_Tie_Fighter_Death_SFX</Death_SFXEvent_Start_Die>
+
+        <SFXEvent_Fire>Unit_TIE_Fighter_Fire</SFXEvent_Fire>
+        <SFXEvent_Select>TIEAvenger_Select</SFXEvent_Select>
+        <SFXEvent_Move>TIEAvenger_Move</SFXEvent_Move>
+        <SFXEvent_Fleet_Move>TIEAvenger_Move</SFXEvent_Fleet_Move>
+        <SFXEvent_Attack>TIEAvenger_Attack</SFXEvent_Attack>
+        <SFXEvent_Guard>TIEAvenger_Guard</SFXEvent_Guard>
+        <SFXEvent_Move_Into_Asteroid_Field>TIEAvenger_Move_Into_Astroids</SFXEvent_Move_Into_Asteroid_Field>
+        <SFXEvent_Move_Into_Nebula>TIEAvenger_Move_Into_Nebula</SFXEvent_Move_Into_Nebula>
+
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_LASER, TIEAvenger_Attack_Hardpoint_Lasers</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_MISSILE, TIEAvenger_Attack_Hardpoint_Missiles</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_TORPEDO, TIEAvenger_Attack_Hardpoint_Torps</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_ION_CANNON, TIEAvenger_Attack_Hardpoint_Ion_Cannons</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_SHIELD_GENERATOR, TIEAvenger_Attack_Hardpoint_Shields</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_TRACTOR_BEAM, TIEAvenger_Attack_Hardpoint_Tractor_Beam</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_ENGINE, TIEAvenger_Attack_Hardpoint_Engines</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_FIGHTER_BAY, TIEAvenger_Attack_Hardpoint_Fighter_Bay</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_GRAVITY_WELL, TIEAvenger_Attack_Hardpoint_Grav_Well</SFXEvent_Attack_Hardpoint>
+
+        <SFXEvent_Health_Low_Warning>TIEAvenger_Health_Low</SFXEvent_Health_Low_Warning>
+        <SFXEvent_Health_Critical_Warning>TIEAvenger_Health_Critical</SFXEvent_Health_Critical_Warning>
+        <SFXEvent_Enemy_Damaged_Health_Low_Warning>TIEAvenger_Enemy_Low</SFXEvent_Enemy_Damaged_Health_Low_Warning>
+        <SFXEvent_Enemy_Damaged_Health_Critical_Warning>TIEAvenger_Enemy_Critical</SFXEvent_Enemy_Damaged_Health_Critical_Warning>
+
+        <SFXEvent_Ambient_Moving>TIE_Fighter_Fly_By</SFXEvent_Ambient_Moving>
+        <SFXEvent_Ambient_Moving_Min_Delay_Seconds>5</SFXEvent_Ambient_Moving_Min_Delay_Seconds>
+        <SFXEvent_Ambient_Moving_Max_Delay_Seconds>10</SFXEvent_Ambient_Moving_Max_Delay_Seconds>
+        <SFXEvent_Engine_Cinematic_Focus_Loop>TIE_Fighter_Eng_Idle_Loop</SFXEvent_Engine_Cinematic_Focus_Loop>
+
+        <CategoryMask>Fighter | AntiFighter</CategoryMask>
+        <Targeting_Priority_Set>Space_Fighter_AntiFighter</Targeting_Priority_Set>
+
+        <Spin_Away_On_Death_Explosion>Fighter_Explosion_Space_Empire</Spin_Away_On_Death_Explosion>
+        <Spin_Away_On_Death_SFXEvent_Start_Die>Unit_Tie_Fighter_Spinning_By</Spin_Away_On_Death_SFXEvent_Start_Die>
+
+        <Unit_Abilities_Data SubObjectList="Yes">
+            <Unit_Ability>
+                <Type>POWER_TO_WEAPONS</Type>
+                <Mod_Multiplier>WEAPON_DELAY_MULTIPLIER,	0.5f</Mod_Multiplier>
+                <Mod_Multiplier>SPEED_MULTIPLIER,		0.75f</Mod_Multiplier>
+                <Mod_Multiplier>TAKE_DAMAGE_MULTIPLIER,		1.5f</Mod_Multiplier>
+                <Recharge_Seconds>60</Recharge_Seconds>
+                <Expiration_Seconds>10</Expiration_Seconds>
+                <SFXEvent_GUI_Unit_Ability_Activated>TIEAvenger_Attack</SFXEvent_GUI_Unit_Ability_Activated>
+            </Unit_Ability>
+            <Unit_Ability>
+                <Type>HUNT</Type>
+            </Unit_Ability>
+        </Unit_Abilities_Data>
+    </SpaceUnit>
+
+    <Squadron Name="E_TIE_Adv1_P">
+        <Text_ID>AOTR_TEXT_UNIT_TIE_ADV1_PAIR</Text_ID>
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_FIGHTER
+            AOTR_SPACE_ROLE_INTERCEPTOR
+            AOTR_MANUFACTURER_SIENAR
+            AOTR_TEXT_EMPTY
+            AOTR_TEXT_TOOLTIP_TIE_ADV1
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_ANTILASER_FAST_12
+            AOTR_SPACE_HULL_FIGHTER_20
+            AOTR_SPACE_MOVEMENT_VHIGH_TURN_550
+            AOTR_SPACE_SENSOR_1500
+            AOTR_SPACE_RANGE_1500_500
+            AOTR_SPACE_WEAPONS_TIE_ADV1
+            AOTR_SPACE_SQUADRON_SIZE_2
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_POWER_TO_WEAPONS
+                
+        </Encyclopedia_Text>
+        
+        <Required_Special_Structures>E_EFF</Required_Special_Structures>
+        <GUI_Row>0</GUI_Row>
+        <Is_Dummy>Yes</Is_Dummy>
+        <Formation_Priority>1</Formation_Priority>
+        <Is_Escort>Yes</Is_Escort>
+        <Is_Bomber>no</Is_Bomber>
+        <AI_Combat_Power>433</AI_Combat_Power>
+        <Autoresolve_Health>204</Autoresolve_Health>
+        <Damage>204</Damage>
+        <Affiliation>Empire</Affiliation>
+        <Political_Control>0</Political_Control>
+
+        <Build_Cost_Credits>650</Build_Cost_Credits>
+        <Build_Time_Seconds>20</Build_Time_Seconds>
+
+        <Piracy_Value_Credits>25</Piracy_Value_Credits>
+        <Score_Cost_Credits>66</Score_Cost_Credits>
+        <Tactical_Bribe_Cost>66</Tactical_Bribe_Cost>
+        <Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
+        <Tech_Level>1</Tech_Level>
+        <Required_Star_Base_Level>1</Required_Star_Base_Level>
+        <Behavior>DUMMY_SPACE_FIGHTER_SQUADRON</Behavior>
+        <SpaceBehavior>ABILITY_COUNTDOWN</SpaceBehavior>
+        <Squadron_Units>E_TIE_Adv1, E_TIE_Adv1</Squadron_Units>
+        <Max_Squad_Size>2</Max_Squad_Size>
+        <Squadron_Offsets>0.0,-45.0,30.0</Squadron_Offsets>
+        <Squadron_Offsets>0.0,45.0,30.0</Squadron_Offsets>
+        <Icon_Name>I_BUTTON_CN_TIE_ADV_V1.TGA</Icon_Name>
+        <GUI_Model_Name>TIE_ADv1.ALO</GUI_Model_Name>
+        <SFXEvent_Build_Started>EHD_Build_Unit</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>EHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+        <SFXEvent_Build_Complete>TIEAvenger_Select</SFXEvent_Build_Complete>
+        <FormationOrder>1</FormationOrder>
+        <Squadron_Formation_Error_Tolerance>50.0</Squadron_Formation_Error_Tolerance>
+        <Space_FOW_Reveal_Range>1000.0</Space_FOW_Reveal_Range>
+        <Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
+        <Guard_Chase_Range>200.0</Guard_Chase_Range>
+        <Idle_Chase_Range>1000.0</Idle_Chase_Range>
+        <Attack_Move_Response_Range>300.0</Attack_Move_Response_Range>
+        <Autonomous_Move_Extension_Vs_Attacker>500.0</Autonomous_Move_Extension_Vs_Attacker>
+        <Build_Initially_Locked>No</Build_Initially_Locked>
+        <Build_Can_Be_Unlocked_By_Slicer>No</Build_Can_Be_Unlocked_By_Slicer>
+        <Property_Flags>SmallShip</Property_Flags>
+        <Movie_Object>false</Movie_Object>
+        <Unit_Abilities_Data SubObjectList="Yes">
+            <Unit_Ability>
+                <Type>POWER_TO_WEAPONS</Type>
+                <Mod_Multiplier>WEAPON_DELAY_MULTIPLIER,	0.5f</Mod_Multiplier>
+                <Mod_Multiplier>SPEED_MULTIPLIER,		0.75f</Mod_Multiplier>
+                <Mod_Multiplier>TAKE_DAMAGE_MULTIPLIER,		1.5f</Mod_Multiplier>
+                <Recharge_Seconds>60</Recharge_Seconds>
+                <Expiration_Seconds>10</Expiration_Seconds>
+                <SFXEvent_GUI_Unit_Ability_Activated>TIEAvenger_Attack</SFXEvent_GUI_Unit_Ability_Activated>
+            </Unit_Ability>
+            <Unit_Ability>
+                <Type>HUNT</Type>
+            </Unit_Ability>
+        </Unit_Abilities_Data>
+        
+        <Tactical_Build_Cost_Multiplayer>450</Tactical_Build_Cost_Multiplayer>
+        <Tactical_Build_Time_Seconds>10</Tactical_Build_Time_Seconds>
+        <Tactical_Build_Prerequisites/>
+        <Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+
+        <Population_Value>1</Population_Value>
+        <Space_Override_Population_Value>5</Space_Override_Population_Value>
+        <Encyclopedia_Unit_Class>AOTR_TACTICAL_POP_REQ_5</Encyclopedia_Unit_Class>
+    </Squadron>
+</FighterUnits>

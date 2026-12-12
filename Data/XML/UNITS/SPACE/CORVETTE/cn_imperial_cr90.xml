@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SpaceCorvettes>
+    <!-- Imperial CR90: same stats as R_Corellian_Corvette, grey hull (red markings removed: EC_*_diffuse.dds) -->
+    <SpaceUnit Name="E_Corellian_Corvette">
+        <Variant_Of_Existing_Type>R_Corellian_Corvette</Variant_Of_Existing_Type>
+        <Space_Model_Name>ev_cr90.ALO</Space_Model_Name>
+        <Death_Clone>Damage_Normal, E_Corellian_Corvette_Death_Clone</Death_Clone>
+        <Affiliation>Empire</Affiliation>
+
+        <SFXEvent_Build_Started>EHD_Build_Unit</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>EHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+    </SpaceUnit>
+
+    <SpaceUnit Name="E_Corellian_Corvette_Death_Clone">
+        <Variant_Of_Existing_Type>Corellian_Corvette_Death_Clone</Variant_Of_Existing_Type>
+        <Space_Model_Name>ev_cr90_death.ALO</Space_Model_Name>
+    </SpaceUnit>
+</SpaceCorvettes>

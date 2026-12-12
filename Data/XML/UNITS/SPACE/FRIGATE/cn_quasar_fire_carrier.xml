@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SpaceUnitsFrigates>
+    <SpaceUnit Name="E_Quasar_Fire_Carrier">
+        <Variant_Of_Existing_Type>T_Quasar_Fire_Carrier</Variant_Of_Existing_Type>
+        <Text_ID>AOTR_EMPIRE_CARRIER</Text_ID>
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_FRIGATE
+            AOTR_SPACE_ROLE_ENDURANCE_CARRIER
+            AOTR_MANUFACTURER_SOROSUUB
+            AOTR_TEXT_EMPTY
+            AOTR_EMPIRE_CARRIER_DESC
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_BALANCED_REG_2000
+            AOTR_SPACE_HULL_LIGHT_1500
+            AOTR_SPACE_MOVEMENT_REG_ACC_REG_TURN_200
+            AOTR_SPACE_SENSOR_3000
+            AOTR_SPACE_RANGE_2000_1500
+            AOTR_SPACE_WEAPONS_QUASAR
+            AOTR_COMPLEMENT_QUASAR_E
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_SUPPLEMENT_DROP
+        </Encyclopedia_Text>
+        <Icon_Name>I_BUTTON_EV_QUASAR.TGA</Icon_Name>
+        <Space_Model_Name>EV_Quasar.ALO</Space_Model_Name>
+
+        <Affiliation>Empire</Affiliation>
+        <Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
+        <Build_Cost_Credits>6500</Build_Cost_Credits>
+        <Build_Time_Seconds>154</Build_Time_Seconds>
+        <Required_Special_Structures>E_Shipyard_FrigateModule</Required_Special_Structures>
+        <Starting_Spawned_Units_Tech_0>E_TIE_Bomber_S, 1</Starting_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>E_TIE_Interceptor_S, 1</Starting_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>E_TIE_Fighter_S, 1</Starting_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>E_TIE_Interceptor_S, 1</Reserve_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>E_TIE_Fighter_S, 1</Reserve_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>E_TIE_Bomber_S, 1</Reserve_Spawned_Units_Tech_0>
+        <Spawned_Squadron_Delay_Seconds>3</Spawned_Squadron_Delay_Seconds>
+
+        <Tactical_Build_Cost_Multiplayer>6500</Tactical_Build_Cost_Multiplayer>
+        <Tactical_Build_Time_Seconds>55</Tactical_Build_Time_Seconds>
+
+        <Population_Value>5</Population_Value>
+        <Space_Override_Population_Value>16</Space_Override_Population_Value>
+        <Encyclopedia_Unit_Class>AOTR_TACTICAL_POP_REQ_16</Encyclopedia_Unit_Class>
+
+        <Death_Clone>Damage_Normal, Empire_Quasar_Death</Death_Clone>
+    </SpaceUnit>
+
+    <SpaceUnit Name="E_Quasar_Fire_Carrier_Advanced">
+        <Variant_Of_Existing_Type>T_Quasar_Fire_Carrier</Variant_Of_Existing_Type>
+        <Text_ID>AOTR_EMPIRE_CARRIER_ADVANCED</Text_ID>
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_FRIGATE
+            AOTR_SPACE_ROLE_ENDURANCE_CARRIER
+            AOTR_MANUFACTURER_SOROSUUB
+            AOTR_TEXT_EMPTY
+            AOTR_EMPIRE_CARRIER_ADVANCED_DESC
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_BALANCED_REG_2000
+            AOTR_SPACE_HULL_LIGHT_1500
+            AOTR_SPACE_MOVEMENT_REG_ACC_REG_TURN_200
+            AOTR_SPACE_SENSOR_3000
+            AOTR_SPACE_RANGE_2000_1500
+            AOTR_SPACE_WEAPONS_QUASAR
+            AOTR_COMPLEMENT_QUASAR_E_ADVANCED
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_SUPPLEMENT_DROP
+            AOTR_TEXT_EMPTY
+            AOTR_TECH_SPACE_E_MEDIUM_2_SMALL_2
+            TEXT_AOTR_BUILD_LIMIT_5
+        </Encyclopedia_Text>
+        <Icon_Name>I_BUTTON_EV_QUASAR_ADVANCED.TGA</Icon_Name>
+        <Space_Model_Name>EV_Quasar.ALO</Space_Model_Name>
+
+        <Affiliation>Empire</Affiliation>
+        <Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
+        <Build_Cost_Credits>7500</Build_Cost_Credits>
+        <Build_Time_Seconds>155</Build_Time_Seconds>
+        <Required_Special_Structures>E_Shipyard_FrigateModule E_Shipyard_FighterModule</Required_Special_Structures>
+        <Starting_Spawned_Units_Tech_0>E_TIE_Punisher_S, 1</Starting_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>E_TIE_Avenger_S, 2</Starting_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>E_TIE_Avenger_S, 2</Reserve_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>E_TIE_Punisher_S, 1</Reserve_Spawned_Units_Tech_0>
+        <Spawned_Squadron_Delay_Seconds>3</Spawned_Squadron_Delay_Seconds>
+
+        <Tactical_Build_Cost_Multiplayer>7500</Tactical_Build_Cost_Multiplayer>
+        <Tactical_Build_Time_Seconds>55</Tactical_Build_Time_Seconds>
+
+        <Population_Value>5</Population_Value>
+        <Space_Override_Population_Value>16</Space_Override_Population_Value>
+        <Encyclopedia_Unit_Class>AOTR_TACTICAL_POP_REQ_16</Encyclopedia_Unit_Class>
+        <Build_Limit_Current_Per_Player>5</Build_Limit_Current_Per_Player>
+
+        <Death_Clone>Damage_Normal, Empire_Quasar_Death</Death_Clone>
+    </SpaceUnit>
+
+    <SpaceUnit Name="E_Quasar_Fire_Carrier_Bomber">
+        <Variant_Of_Existing_Type>T_Quasar_Fire_Carrier</Variant_Of_Existing_Type>
+        <Text_ID>AOTR_EMPIRE_CARRIER_BOMBER</Text_ID>
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_FRIGATE
+            AOTR_SPACE_ROLE_ENDURANCE_CARRIER
+            AOTR_MANUFACTURER_SOROSUUB
+            AOTR_TEXT_EMPTY
+            AOTR_EMPIRE_CARRIER_BOMBER_DESC
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_BALANCED_REG_2000
+            AOTR_SPACE_HULL_LIGHT_1500
+            AOTR_SPACE_MOVEMENT_REG_ACC_REG_TURN_200
+            AOTR_SPACE_SENSOR_3000
+            AOTR_SPACE_RANGE_2000_1500
+            AOTR_SPACE_WEAPONS_QUASAR
+            AOTR_COMPLEMENT_QUASAR_E_BOMBER
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_SUPPLEMENT_DROP
+            AOTR_TEXT_EMPTY
+            AOTR_TECH_SPACE_E_MEDIUM_1_SMALL_2
+            TEXT_AOTR_BUILD_LIMIT_5
+        </Encyclopedia_Text>
+        <Icon_Name>I_BUTTON_EV_QUASAR_BOMBER.TGA</Icon_Name>
+        <Space_Model_Name>EV_Quasar.ALO</Space_Model_Name>
+
+        <Affiliation>Empire</Affiliation>
+        <Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
+        <Build_Cost_Credits>9000</Build_Cost_Credits>
+        <Build_Time_Seconds>154</Build_Time_Seconds>
+        <Required_Special_Structures>E_Shipyard_FrigateModule E_Shipyard_FighterModule</Required_Special_Structures>
+        <Starting_Spawned_Units_Tech_0>E_TIE_Punisher_S, 1</Starting_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>E_TIE_Bomber_S, 2</Starting_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>E_TIE_Bomber_S, 2</Reserve_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>E_TIE_Punisher_S, 1</Reserve_Spawned_Units_Tech_0>
+        <Spawned_Squadron_Delay_Seconds>3</Spawned_Squadron_Delay_Seconds>
+
+        <Tactical_Build_Cost_Multiplayer>7500</Tactical_Build_Cost_Multiplayer>
+        <Tactical_Build_Time_Seconds>55</Tactical_Build_Time_Seconds>
+
+        <Population_Value>5</Population_Value>
+        <Space_Override_Population_Value>16</Space_Override_Population_Value>
+        <Encyclopedia_Unit_Class>AOTR_TACTICAL_POP_REQ_16</Encyclopedia_Unit_Class>
+        <Build_Limit_Current_Per_Player>5</Build_Limit_Current_Per_Player>
+
+        <Death_Clone>Damage_Normal, Empire_Quasar_Death</Death_Clone>
+    </SpaceUnit>
+
+    <SpaceUnit Name="E_Quasar_Fire_Carrier_Defender">
+        <Variant_Of_Existing_Type>T_Quasar_Fire_Carrier</Variant_Of_Existing_Type>
+        <Text_ID>AOTR_EMPIRE_CARRIER_DEFENDER</Text_ID>
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_FRIGATE
+            AOTR_SPACE_ROLE_ENDURANCE_CARRIER
+            AOTR_MANUFACTURER_SOROSUUB
+            AOTR_TEXT_EMPTY
+            AOTR_EMPIRE_CARRIER_DEFENDER_DESC
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_BALANCED_REG_2000
+            AOTR_SPACE_HULL_LIGHT_1500
+            AOTR_SPACE_MOVEMENT_REG_ACC_REG_TURN_200
+            AOTR_SPACE_SENSOR_3000
+            AOTR_SPACE_RANGE_2000_1500
+            AOTR_SPACE_WEAPONS_QUASAR
+            AOTR_COMPLEMENT_QUASAR_E_DEFENDER
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_SUPPLEMENT_DROP
+            AOTR_TEXT_EMPTY
+            AOTR_TECH_SPACE_E_MEDIUM_2_SMALL_3
+            TEXT_AOTR_BUILD_LIMIT_3
+        </Encyclopedia_Text>
+        <Icon_Name>I_BUTTON_EV_QUASAR_DEFENDER.TGA</Icon_Name>
+        <Space_Model_Name>EV_Quasar.ALO</Space_Model_Name>
+
+        <Affiliation>Empire</Affiliation>
+        <Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
+        <Build_Cost_Credits>10000</Build_Cost_Credits>
+        <Build_Time_Seconds>180</Build_Time_Seconds>
+        <Required_Special_Structures>E_EFF, E_Shipyard_FrigateModule</Required_Special_Structures>
+        <Starting_Spawned_Units_Tech_0>E_TIE_Defender_S, 2</Starting_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>E_TIE_Defender_S, 3</Reserve_Spawned_Units_Tech_0>
+        <Spawned_Squadron_Delay_Seconds>3</Spawned_Squadron_Delay_Seconds>
+
+        <Tactical_Build_Cost_Multiplayer>8500</Tactical_Build_Cost_Multiplayer>
+        <Tactical_Build_Time_Seconds>55</Tactical_Build_Time_Seconds>
+
+        <Population_Value>7</Population_Value>
+        <Space_Override_Population_Value>20</Space_Override_Population_Value>
+        <Encyclopedia_Unit_Class>AOTR_TACTICAL_POP_REQ_20</Encyclopedia_Unit_Class>
+        <Build_Limit_Current_Per_Player>3</Build_Limit_Current_Per_Player>
+
+        <Death_Clone>Damage_Normal, Empire_Quasar_Death</Death_Clone>
+    </SpaceUnit>
+
+    <SpaceUnit Name="E_Quasar_Fire_Carrier_Auto">
+        <Variant_Of_Existing_Type>T_Quasar_Fire_Carrier</Variant_Of_Existing_Type>
+        <Text_ID>AOTR_EMPIRE_CARRIER_AUTO</Text_ID>
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_FRIGATE
+            AOTR_SPACE_ROLE_ENDURANCE_CARRIER
+            AOTR_MANUFACTURER_SOROSUUB
+            AOTR_TEXT_EMPTY
+            AOTR_EMPIRE_CARRIER_AUTO_DESC
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_BALANCED_REG_2000
+            AOTR_SPACE_HULL_LIGHT_1500
+            AOTR_SPACE_MOVEMENT_REG_ACC_REG_TURN_200
+            AOTR_SPACE_SENSOR_3000
+            AOTR_SPACE_RANGE_2000_1500
+            AOTR_SPACE_WEAPONS_QUASAR
+            AOTR_COMPLEMENT_QUASAR_E_AUTO
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_SUPPLEMENT_DROP
+            AOTR_TEXT_EMPTY
+            AOTR_TECH_SPACE_E_MEDIUM_2_SMALL_3
+            TEXT_AOTR_BUILD_LIMIT_3
+        </Encyclopedia_Text>
+        <Icon_Name>I_BUTTON_EV_QUASAR_AUTO.TGA</Icon_Name>
+        <Space_Model_Name>EV_Quasar.ALO</Space_Model_Name>
+
+        <Affiliation>Empire</Affiliation>
+        <Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
+        <Tech_Level>4</Tech_Level>
+        <Required_Special_Structures>E_EFF, E_Shipyard_FrigateModule</Required_Special_Structures>
+        <Starting_Spawned_Units_Tech_0>E_TIE_Droid_S, 3</Starting_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>E_TIE_Droid_S, 3</Reserve_Spawned_Units_Tech_0>
+        <Spawned_Squadron_Delay_Seconds>3</Spawned_Squadron_Delay_Seconds>
+
+        <Tactical_Build_Cost_Multiplayer>8500</Tactical_Build_Cost_Multiplayer>
+        <Tactical_Build_Time_Seconds>55</Tactical_Build_Time_Seconds>
+
+        <Population_Value>7</Population_Value>
+        <Space_Override_Population_Value>20</Space_Override_Population_Value>
+        <Encyclopedia_Unit_Class>AOTR_TACTICAL_POP_REQ_20</Encyclopedia_Unit_Class>
+        <Build_Limit_Current_Per_Player>3</Build_Limit_Current_Per_Player>
+
+        <Death_Clone>Damage_Normal, Empire_Quasar_Death</Death_Clone>
+    </SpaceUnit>
+
+    <SpaceUnit Name="Upgrade_E_Quasar_Fire_Carrier_Advanced_Loadout">
+        <Variant_Of_Existing_Type>DELETE_STRUCTURE_TEMPLATE</Variant_Of_Existing_Type>
+        <Text_ID>AOTR_TEXT_UPGRADE_E_UNIT_CARRIER_ADVANCED_LOADOUT</Text_ID>
+        <Encyclopedia_Text>
+            AOTR_TEXT_UPGRADE_E_UNIT_CARRIER_ADVANCED_LOADOUT_ENC
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_CLASS_FRIGATE
+            AOTR_SPACE_ROLE_ENDURANCE_CARRIER
+            AOTR_MANUFACTURER_SOROSUUB
+            AOTR_TEXT_EMPTY
+            AOTR_EMPIRE_CARRIER_ADVANCED_DESC
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_BALANCED_REG_2000
+            AOTR_SPACE_HULL_LIGHT_1500
+            AOTR_SPACE_MOVEMENT_REG_ACC_REG_TURN_200
+            AOTR_SPACE_SENSOR_3000
+            AOTR_SPACE_RANGE_2000_1800
+            AOTR_SPACE_WEAPONS_QUASAR
+            AOTR_COMPLEMENT_QUASAR_E_ADVANCED
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_SUPPLEMENT_DROP
+            AOTR_SPACE_CAPABILITIES_BOMBING_RUN
+            AOTR_TEXT_EMPTY
+            AOTR_TECH_SPACE_E_MEDIUM_2_SMALL_2
+        </Encyclopedia_Text>
+        <Encyclopedia_Unit_Class>AOTR_TEXT_ENCYCLOPEDIA_CLASS_UPGRADE</Encyclopedia_Unit_Class>
+        <Required_Special_Structures>E_Shipyard_FighterModule</Required_Special_Structures>
+        <Required_Orbiting_Units>E_Quasar_Fire_Carrier</Required_Orbiting_Units>
+        <Affiliation>Empire</Affiliation>
+        <Tech_Level>0</Tech_Level>
+        <Icon_Name>I_BUTTON_E_QUASAR_ADVANCED_LOADOUT_UPGRADE.tga</Icon_Name>
+        <Lua_Script>Unit_Upgrade</Lua_Script>
+        <Build_Cost_Credits>1000</Build_Cost_Credits>
+        <Build_Time_Seconds>26</Build_Time_Seconds>
+        <Population_Value>1</Population_Value>
+        <GUI_Row>0</GUI_Row>
+
+        <SFXEvent_Build_Started>RHD_Build_Structure</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>RHD_Building_Canceled</SFXEvent_Build_Cancelled>
+        <SFXEvent_Build_Complete>RHD_Construction_Complete</SFXEvent_Build_Complete>
+    </SpaceUnit>
+
+    <SpaceUnit Name="Upgrade_E_Quasar_Fire_Carrier_Bomber_Loadout">
+        <Variant_Of_Existing_Type>DELETE_STRUCTURE_TEMPLATE</Variant_Of_Existing_Type>
+        <Text_ID>AOTR_TEXT_UPGRADE_E_UNIT_CARRIER_BOMBER_LOADOUT</Text_ID>
+        <Encyclopedia_Text>
+            AOTR_TEXT_UPGRADE_E_UNIT_CARRIER_BOMBER_LOADOUT_ENC
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_CLASS_FRIGATE
+            AOTR_SPACE_ROLE_ENDURANCE_CARRIER
+            AOTR_MANUFACTURER_SOROSUUB
+            AOTR_TEXT_EMPTY
+            AOTR_EMPIRE_CARRIER_BOMBER_DESC
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_BALANCED_REG_2000
+            AOTR_SPACE_HULL_LIGHT_1500
+            AOTR_SPACE_MOVEMENT_REG_ACC_REG_TURN_200
+            AOTR_SPACE_SENSOR_3000
+            AOTR_SPACE_RANGE_2000_1800
+            AOTR_SPACE_WEAPONS_QUASAR
+            AOTR_COMPLEMENT_QUASAR_E_BOMBER
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_SUPPLEMENT_DROP
+            AOTR_SPACE_CAPABILITIES_BOMBING_RUN
+            AOTR_TEXT_EMPTY
+            AOTR_TECH_SPACE_E_MEDIUM_1_SMALL_2
+        </Encyclopedia_Text>
+        <Encyclopedia_Unit_Class>AOTR_TEXT_ENCYCLOPEDIA_CLASS_UPGRADE</Encyclopedia_Unit_Class>
+        <Required_Special_Structures>E_Shipyard_FighterModule</Required_Special_Structures>
+        <Required_Orbiting_Units>E_Quasar_Fire_Carrier</Required_Orbiting_Units>
+        <Affiliation>Empire</Affiliation>
+        <Tech_Level>0</Tech_Level>
+        <Icon_Name>I_BUTTON_E_QUASAR_BOMBER_LOADOUT_UPGRADE.tga</Icon_Name>
+        <Lua_Script>Unit_Upgrade</Lua_Script>
+        <Build_Cost_Credits>2500</Build_Cost_Credits>
+        <Build_Time_Seconds>26</Build_Time_Seconds>
+        <Population_Value>1</Population_Value>
+        <GUI_Row>0</GUI_Row>
+
+        <SFXEvent_Build_Started>RHD_Build_Structure</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>RHD_Building_Canceled</SFXEvent_Build_Cancelled>
+        <SFXEvent_Build_Complete>RHD_Construction_Complete</SFXEvent_Build_Complete>
+    </SpaceUnit>
+    E_Quasar_Fire_Carrier_Defender
+    <SpaceUnit Name="Upgrade_E_Quasar_Fire_Carrier_Defender_Loadout">
+        <Variant_Of_Existing_Type>DELETE_STRUCTURE_TEMPLATE</Variant_Of_Existing_Type>
+        <Text_ID>AOTR_TEXT_UPGRADE_E_UNIT_CARRIER_DEFENDER_LOADOUT</Text_ID>
+        <Encyclopedia_Text>
+            AOTR_TEXT_UPGRADE_E_UNIT_CARRIER_DEFENDER_LOADOUT_ENC
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_CLASS_FRIGATE
+            AOTR_SPACE_ROLE_ENDURANCE_CARRIER
+            AOTR_MANUFACTURER_SOROSUUB
+            AOTR_TEXT_EMPTY
+            AOTR_ALLIANCE_CARRIER
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_BALANCED_REG_2000
+            AOTR_SPACE_HULL_LIGHT_1500
+            AOTR_SPACE_MOVEMENT_REG_ACC_REG_TURN_200
+            AOTR_SPACE_SENSOR_3000
+            AOTR_SPACE_RANGE_2000_1800
+            AOTR_SPACE_WEAPONS_QUASAR
+            AOTR_COMPLEMENT_QUASAR_E_DEFENDER
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_SUPPLEMENT_DROP
+            AOTR_SPACE_CAPABILITIES_BOMBING_RUN
+            AOTR_TEXT_EMPTY
+            AOTR_TECH_SPACE_E_MEDIUM_1_SMALL_2
+        </Encyclopedia_Text>
+        <Encyclopedia_Unit_Class>AOTR_TEXT_ENCYCLOPEDIA_CLASS_UPGRADE</Encyclopedia_Unit_Class>
+        <Required_Special_Structures>E_EFF</Required_Special_Structures>
+        <Required_Orbiting_Units>E_Quasar_Fire_Carrier</Required_Orbiting_Units>
+        <Affiliation>Empire</Affiliation>
+        <Tech_Level>0</Tech_Level>
+        <Icon_Name>I_BUTTON_E_QUASAR_DEFENDER_LOADOUT_UPGRADE.tga</Icon_Name>
+        <Lua_Script>Unit_Upgrade</Lua_Script>
+        <Build_Cost_Credits>3500</Build_Cost_Credits>
+        <Build_Time_Seconds>26</Build_Time_Seconds>
+        <Population_Value>1</Population_Value>
+        <GUI_Row>0</GUI_Row>
+
+        <SFXEvent_Build_Started>RHD_Build_Structure</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>RHD_Building_Canceled</SFXEvent_Build_Cancelled>
+        <SFXEvent_Build_Complete>RHD_Construction_Complete</SFXEvent_Build_Complete>
+    </SpaceUnit>
+
+    <SpaceUnit Name="Upgrade_E_Quasar_Fire_Carrier_Auto_Loadout">
+        <Variant_Of_Existing_Type>DELETE_STRUCTURE_TEMPLATE</Variant_Of_Existing_Type>
+        <Text_ID>AOTR_TEXT_UPGRADE_E_UNIT_CARRIER_AUTO_LOADOUT</Text_ID>
+        <Encyclopedia_Text>
+            AOTR_TEXT_UPGRADE_E_UNIT_CARRIER_AUTO_LOADOUT_ENC
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_CLASS_FRIGATE
+            AOTR_SPACE_ROLE_ENDURANCE_CARRIER
+            AOTR_MANUFACTURER_SOROSUUB
+            AOTR_TEXT_EMPTY
+            AOTR_ALLIANCE_CARRIER
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_BALANCED_REG_2000
+            AOTR_SPACE_HULL_LIGHT_1500
+            AOTR_SPACE_MOVEMENT_REG_ACC_REG_TURN_200
+            AOTR_SPACE_SENSOR_3000
+            AOTR_SPACE_RANGE_2000_1800
+            AOTR_SPACE_WEAPONS_QUASAR
+            AOTR_COMPLEMENT_QUASAR_E_AUTO
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_SUPPLEMENT_DROP
+            AOTR_SPACE_CAPABILITIES_BOMBING_RUN
+            AOTR_TEXT_EMPTY
+            AOTR_TECH_SPACE_E_MEDIUM_1_SMALL_2
+        </Encyclopedia_Text>
+        <Encyclopedia_Unit_Class>AOTR_TEXT_ENCYCLOPEDIA_CLASS_UPGRADE</Encyclopedia_Unit_Class>
+        <Required_Special_Structures>E_EFF, E_Shipyard_FighterModule, E_Shipyard_FrigateModule</Required_Special_Structures>
+        <Required_Orbiting_Units>E_Quasar_Fire_Carrier</Required_Orbiting_Units>
+        <Affiliation>Empire</Affiliation>
+        <Tech_Level>4</Tech_Level>
+        <Icon_Name>I_BUTTON_E_QUASAR_AUTO_LOADOUT_UPGRADE.tga</Icon_Name>
+        <Lua_Script>Unit_Upgrade</Lua_Script>
+        <Build_Cost_Credits>2500</Build_Cost_Credits>
+        <Build_Time_Seconds>26</Build_Time_Seconds>
+        <Population_Value>1</Population_Value>
+        <GUI_Row>0</GUI_Row>
+
+        <SFXEvent_Build_Started>RHD_Build_Structure</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>RHD_Building_Canceled</SFXEvent_Build_Cancelled>
+        <SFXEvent_Build_Complete>RHD_Construction_Complete</SFXEvent_Build_Complete>
+    </SpaceUnit>
+    
+</SpaceUnitsFrigates>

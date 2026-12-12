@@ -1,0 +1,937 @@
+<?xml version="1.0"?>
+<Planets>
+    <Planet Name="Galaxy_Core_Art_Model_Big">
+        <Variant_Of_Existing_Type>Galaxy_Core_Art_Model</Variant_Of_Existing_Type>
+        <Scale_Factor>2.0</Scale_Factor>
+        <Galactic_Position>-210.0, 50.0, 0.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Galaxy_Core_Art_Model_Big_Full">
+        <Variant_Of_Existing_Type>Galaxy_Core_Art_Model_Big</Variant_Of_Existing_Type>
+    </Planet>
+
+    <!--MaxiMs
+    additions for traderoutes-->
+    <Planet Name="Generis_Big">
+        <Variant_Of_Existing_Type>Generis</Variant_Of_Existing_Type>
+        <Galactic_Position>-126.0, 514.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Kinyen_Big">
+        <Variant_Of_Existing_Type>Kinyen</Variant_Of_Existing_Type>
+        <Galactic_Position>-191.0, -389.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Oba_Diah_Big">
+        <Variant_Of_Existing_Type>Oba_Diah</Variant_Of_Existing_Type>
+        <Galactic_Position>596.0, 108.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Axxila_Big">
+        <Variant_Of_Existing_Type>Axxila</Variant_Of_Existing_Type>
+        <Galactic_Position>70.0, 484.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Pako_Ramoon_Big">
+        <Variant_Of_Existing_Type>Pako_Ramoon</Variant_Of_Existing_Type>
+        <Galactic_Position>-309.0, -723.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Charros_Big">
+        <Variant_Of_Existing_Type>Charros</Variant_Of_Existing_Type>
+        <Galactic_Position>329.0, 186.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Toprawa_Big">
+        <Variant_Of_Existing_Type>Toprawa</Variant_Of_Existing_Type>
+        <Galactic_Position>153.0, 507.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Ubrikkia_Big">
+        <Variant_Of_Existing_Type>Ubrikkia</Variant_Of_Existing_Type>
+        <Galactic_Position>314.0, 68.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Florrum_Big">
+        <Variant_Of_Existing_Type>Florrum</Variant_Of_Existing_Type>
+        <Galactic_Position>370.0, 504.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Lothal_Big">
+        <Variant_Of_Existing_Type>Lothal</Variant_Of_Existing_Type>
+        <Galactic_Position>640.0, 270.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Ciutric_Big">
+        <Variant_Of_Existing_Type>Ciutric</Variant_Of_Existing_Type>
+        <Galactic_Position>17.0, 535.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Kalist_Big">
+        <Variant_Of_Existing_Type>Kalist</Variant_Of_Existing_Type>
+        <Galactic_Position>-212.0, -51.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Dressel_Big">
+        <Variant_Of_Existing_Type>Dressel</Variant_Of_Existing_Type>
+        <Galactic_Position>300.0, -202.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Orinda_Big">
+        <Variant_Of_Existing_Type>Orinda</Variant_Of_Existing_Type>
+        <Galactic_Position>-223.0, 426.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Clak_Dor_Big">
+        <Variant_Of_Existing_Type>Clak_Dor</Variant_Of_Existing_Type>
+        <Galactic_Position>-65.0, -633.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Ralltiir_Big">
+        <Variant_Of_Existing_Type>Ralltiir</Variant_Of_Existing_Type>
+        <Galactic_Position>-80.0, 193.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Quermia_Big">
+        <Variant_Of_Existing_Type>Quermia</Variant_Of_Existing_Type>
+        <Galactic_Position>458.0, 524.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Vulpter_Big">
+        <Variant_Of_Existing_Type>Vulpter</Variant_Of_Existing_Type>
+        <Galactic_Position>-162.0, 70.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Kothlis_Big">
+        <Variant_Of_Existing_Type>Kothlis</Variant_Of_Existing_Type>
+        <Galactic_Position>342.0, -281.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Milagro_Big">
+        <Variant_Of_Existing_Type>Milagro</Variant_Of_Existing_Type>
+        <Galactic_Position>110.0, -266.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Druckenwell_Big">
+        <Variant_Of_Existing_Type>Druckenwell</Variant_Of_Existing_Type>
+        <Galactic_Position>177.0, -337.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Mon_Gazza_Big">
+        <Variant_Of_Existing_Type>Mon_Gazza</Variant_Of_Existing_Type>
+        <Galactic_Position>246.0, -407.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Duro_Big">
+        <Variant_Of_Existing_Type>Duro</Variant_Of_Existing_Type>
+        <Galactic_Position>-64.0, -67.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Mechis_Big">
+        <Variant_Of_Existing_Type>Mechis</Variant_Of_Existing_Type>
+        <Galactic_Position>-110.0, -269.0.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Bandomeer_Big">
+        <Variant_Of_Existing_Type>Bandomeer</Variant_Of_Existing_Type>
+        <Galactic_Position>75.0, 402.0, 10.0</Galactic_Position>
+    </Planet>
+    <!--MaxiMs
+    Additions end-->
+
+    <Planet Name="Rishi_Big">
+        <Variant_Of_Existing_Type>Rishi</Variant_Of_Existing_Type>
+        <Galactic_Position>400.0, -306.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Ukio_Big">
+        <Variant_Of_Existing_Type>Ukio</Variant_Of_Existing_Type>
+        <Galactic_Position>433.0, -337.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Scarif_Big">
+        <Variant_Of_Existing_Type>Scarif</Variant_Of_Existing_Type>
+        <Galactic_Position>449.0, -366.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Ord_Pardron_Big">
+        <Variant_Of_Existing_Type>Ord_Pardron</Variant_Of_Existing_Type>
+        <Galactic_Position>363.0, -394.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Crait_Big">
+        <Variant_Of_Existing_Type>Crait</Variant_Of_Existing_Type>
+        <Galactic_Position>14.0, -519.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="DQar_Big">
+        <Variant_Of_Existing_Type>DQar</Variant_Of_Existing_Type>
+        <Galactic_Position>91.0, -555.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Ando_Big">
+        <Variant_Of_Existing_Type>Ando</Variant_Of_Existing_Type>
+        <Galactic_Position>254.0, -372.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Christophsis_Big">
+        <Variant_Of_Existing_Type>Christophsis</Variant_Of_Existing_Type>
+        <Galactic_Position>298.0, -460.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Smugglers_Run_Big">
+        <Variant_Of_Existing_Type>Smugglers_Run</Variant_Of_Existing_Type>
+        <Galactic_Position>430.0, -569.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Nevarro_Big">
+        <Variant_Of_Existing_Type>Nevarro</Variant_Of_Existing_Type>
+        <Galactic_Position>-180.0, -770.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Polis_Massa_Big">
+        <Variant_Of_Existing_Type>Polis_Massa</Variant_Of_Existing_Type>
+        <Galactic_Position>-120.0, -853.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Gerrenthum_Big">
+        <Variant_Of_Existing_Type>Gerrenthum</Variant_Of_Existing_Type>
+        <Galactic_Position>-278.0, -603.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Cerea_Big">
+        <Variant_Of_Existing_Type>Cerea</Variant_Of_Existing_Type>
+        <Galactic_Position>-410.0, -450.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Takodana_Big">
+        <Variant_Of_Existing_Type>Takodana</Variant_Of_Existing_Type>
+        <Galactic_Position>-367.0, -422.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Yag_Dhul_Big">
+        <Variant_Of_Existing_Type>Yag_Dhul</Variant_Of_Existing_Type>
+        <Galactic_Position>-126.0, -299.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Giju_Big">
+        <Variant_Of_Existing_Type>Giju</Variant_Of_Existing_Type>
+        <Galactic_Position>-198.0, -182.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Hosnian_Prime_Big">
+        <Variant_Of_Existing_Type>Hosnian_Prime</Variant_Of_Existing_Type>
+        <Galactic_Position>-71.0, -116.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Denon_Big">
+        <Variant_Of_Existing_Type>Denon</Variant_Of_Existing_Type>
+        <Galactic_Position>-4.0, -149.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Koensayr_Big">
+        <Variant_Of_Existing_Type>Koensayr</Variant_Of_Existing_Type>
+        <Galactic_Position>-29.0, -55.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Quellor_Big">
+        <Variant_Of_Existing_Type>Quellor</Variant_Of_Existing_Type>
+        <Galactic_Position>3.0, -57.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Antar_Big">
+        <Variant_Of_Existing_Type>Antar</Variant_Of_Existing_Type>
+        <Galactic_Position>44.0, -56.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Commenor_Big">
+        <Variant_Of_Existing_Type>Commenor</Variant_Of_Existing_Type>
+        <Galactic_Position>0.0, 39.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Mimban_Big">
+        <Variant_Of_Existing_Type>Mimban</Variant_Of_Existing_Type>
+        <Galactic_Position>122.0, -51.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Zeltros_Big">
+        <Variant_Of_Existing_Type>Zeltros</Variant_Of_Existing_Type>
+        <Galactic_Position>105.0, 64.0 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Uyter_Big">
+        <Variant_Of_Existing_Type>Uyter</Variant_Of_Existing_Type>
+        <Galactic_Position>191.0, 186.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Lantillies_Big">
+        <Variant_Of_Existing_Type>Lantillies</Variant_Of_Existing_Type>
+        <Galactic_Position>172.0, 230.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Foerost_Big">
+        <Variant_Of_Existing_Type>Foerost</Variant_Of_Existing_Type>
+        <Galactic_Position>-200.0, 85.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Brentaal_IV_Big">
+        <Variant_Of_Existing_Type>Brentaal_IV</Variant_Of_Existing_Type>
+        <Galactic_Position>-123.0, 171.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Raithal_Big">
+        <Variant_Of_Existing_Type>Raithal</Variant_Of_Existing_Type>
+        <Galactic_Position>-13.0, 210.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Skako_Big">
+        <Variant_Of_Existing_Type>Skako</Variant_Of_Existing_Type>
+        <Galactic_Position>-124.0, 113.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Tepasi_Big">
+        <Variant_Of_Existing_Type>Tepasi</Variant_Of_Existing_Type>
+        <Galactic_Position>-105.0, 156.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Sleheyron_Big">
+        <Variant_Of_Existing_Type>Sleheyron</Variant_Of_Existing_Type>
+        <Galactic_Position>465.0, 105.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Eadu_Big">
+        <Variant_Of_Existing_Type>Eadu</Variant_Of_Existing_Type>
+        <Galactic_Position>626.0, 56.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Teth_Big">
+        <Variant_Of_Existing_Type>Teth</Variant_Of_Existing_Type>
+        <Galactic_Position>588.0, -57.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Boz_Pity_Big">
+        <Variant_Of_Existing_Type>Boz_Pity</Variant_Of_Existing_Type>
+        <Galactic_Position>408.0, 176.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Klatooine_Big">
+        <Variant_Of_Existing_Type>Klatooine</Variant_Of_Existing_Type>
+        <Galactic_Position>470.0, 192.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Sriluur_Big">
+        <Variant_Of_Existing_Type>Sriluur</Variant_Of_Existing_Type>
+        <Galactic_Position>470.0, 222.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Centares_Big">
+        <Variant_Of_Existing_Type>Centares</Variant_Of_Existing_Type>
+        <Galactic_Position>372.0, 374.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Sy_Myrth_Big">
+        <Variant_Of_Existing_Type>Sy_Myrth</Variant_Of_Existing_Type>
+        <Galactic_Position>400.0, 342.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Vardos_Big">
+        <Variant_Of_Existing_Type>Vardos</Variant_Of_Existing_Type>
+        <Galactic_Position>-194.0, 175.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Dorin_Big">
+        <Variant_Of_Existing_Type>Dorin</Variant_Of_Existing_Type>
+        <Galactic_Position>-323.0, 291.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Ansion_Big">
+        <Variant_Of_Existing_Type>Ansion</Variant_Of_Existing_Type>
+        <Galactic_Position>-379.0, 383.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Agamar_Big">
+        <Variant_Of_Existing_Type>Agamar</Variant_Of_Existing_Type>
+        <Galactic_Position>-74.0, 487.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Lianna_Big">
+        <Variant_Of_Existing_Type>Lianna</Variant_Of_Existing_Type>
+        <Galactic_Position>408.0, 445.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Zygerria_Big">
+        <Variant_Of_Existing_Type>Zygerria</Variant_Of_Existing_Type>
+        <Galactic_Position>410.0, 597.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Serenno_Big">
+        <Variant_Of_Existing_Type>Serenno</Variant_Of_Existing_Type>
+        <Galactic_Position>133.0, 534.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Cantonica_Big">
+        <Variant_Of_Existing_Type>Cantonica</Variant_Of_Existing_Type>
+        <Galactic_Position>437.0, 630.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Mirial_Big">
+        <Variant_Of_Existing_Type>Mirial</Variant_Of_Existing_Type>
+        <Galactic_Position>285.0, 612.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Zanbar_Big">
+        <Variant_Of_Existing_Type>Zanbar</Variant_Of_Existing_Type>
+        <Galactic_Position>134.0, 392.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Obroa_Skai_Big">
+        <Variant_Of_Existing_Type>Obroa_Skai</Variant_Of_Existing_Type>
+        <Galactic_Position>52.0, 275.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Contruum_Big">
+        <Variant_Of_Existing_Type>Contruum</Variant_Of_Existing_Type>
+        <Galactic_Position>143.0, 254.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Corsin_Big">
+        <Variant_Of_Existing_Type>Corsin</Variant_Of_Existing_Type>
+        <Galactic_Position>-36.0, 326.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Bogden_Big">
+        <Variant_Of_Existing_Type>Bogden</Variant_Of_Existing_Type>
+        <Galactic_Position>-109.0, 276.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Champala_Big">
+        <Variant_Of_Existing_Type>Champala</Variant_Of_Existing_Type>
+        <Galactic_Position>-139.0, 236.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Taanab_Big">
+        <Variant_Of_Existing_Type>Taanab</Variant_Of_Existing_Type>
+        <Galactic_Position>105.0, 219.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Garos_Big">
+        <Variant_Of_Existing_Type>Garos</Variant_Of_Existing_Type>
+        <Galactic_Position>206.0, 342.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Chardaan_Big">
+        <Variant_Of_Existing_Type>Chardaan</Variant_Of_Existing_Type>
+        <Galactic_Position>-5.0, -251.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Kril_Dor_Big">
+        <Variant_Of_Existing_Type>Kril_Dor</Variant_Of_Existing_Type>
+        <Galactic_Position>-420.0, 330.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <!--**************************************************-->
+    <!--**************************************************-->
+    <!--***
+    MAIN  PLANETS                 ***-->
+    <!--**************************************************-->
+    <!--**************************************************-->
+    <!--**************************************************-->
+
+    <Planet Name="Polus_Big">
+        <Variant_Of_Existing_Type>Polus</Variant_Of_Existing_Type>
+        <Galactic_Position>127.0, 430.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Fondor_Big">
+        <Variant_Of_Existing_Type>Fondor</Variant_Of_Existing_Type>
+        <Galactic_Position>-149.0, -195.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Thyferra_Big">
+        <Variant_Of_Existing_Type>Thyferra</Variant_Of_Existing_Type>
+        <Galactic_Position>-143.0, -258.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Taris_Big">
+        <Variant_Of_Existing_Type>Taris</Variant_Of_Existing_Type>
+        <Galactic_Position>34.0, 405.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Endor_Big">
+        <Variant_Of_Existing_Type>Endor</Variant_Of_Existing_Type>
+        <Galactic_Position>-497.0, -466.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Jabiim_Big">
+        <Variant_Of_Existing_Type>Jabiim</Variant_Of_Existing_Type>
+        <Galactic_Position>452.0, 321.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Mandalore_Big">
+        <Variant_Of_Existing_Type>Mandalore</Variant_Of_Existing_Type>
+        <Galactic_Position>114.0, 360.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Ilum_Big">
+        <Variant_Of_Existing_Type>Ilum</Variant_Of_Existing_Type>
+        <Galactic_Position>-557.0, 337.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="AetenII_Big">
+        <Variant_Of_Existing_Type>AetenII</Variant_Of_Existing_Type>
+        <Galactic_Position>-347.0, 458.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Bastion_Big">
+        <Variant_Of_Existing_Type>Bastion</Variant_Of_Existing_Type>
+        <Galactic_Position>-278.0, 683.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Dathomir_Big">
+        <Variant_Of_Existing_Type>Dathomir</Variant_Of_Existing_Type>
+        <Galactic_Position>71.0, 437.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Dantooine_Big">
+        <Variant_Of_Existing_Type>Dantooine</Variant_Of_Existing_Type>
+        <Galactic_Position>-199.0, 607.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Manaan_Big">
+        <Variant_Of_Existing_Type>Manaan</Variant_Of_Existing_Type>
+        <Galactic_Position>74.0, 0.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Yaga_Minor_Big">
+        <Variant_Of_Existing_Type>Yaga_Minor</Variant_Of_Existing_Type>
+        <Galactic_Position>-284.0, 539.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Muunilinst_Big">
+        <Variant_Of_Existing_Type>Muunilinst</Variant_Of_Existing_Type>
+        <Galactic_Position>-270.0, 600.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Felucia_Big">
+        <Variant_Of_Existing_Type>Felucia</Variant_Of_Existing_Type>
+        <Galactic_Position>367.0, 452.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Bonadan_Big">
+        <Variant_Of_Existing_Type>Bonadan</Variant_Of_Existing_Type>
+        <Galactic_Position>439.0, 664.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Saleucami_Big">
+        <Variant_Of_Existing_Type>Saleucami</Variant_Of_Existing_Type>
+        <Galactic_Position>378.0, 288.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Myrkr_Big">
+        <Variant_Of_Existing_Type>Myrkr</Variant_Of_Existing_Type>
+        <Galactic_Position>32.0, 322.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Korriban_Big">
+        <Variant_Of_Existing_Type>Korriban</Variant_Of_Existing_Type>
+        <Galactic_Position>332.0, 527.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Yavin_Big">
+        <Variant_Of_Existing_Type>Yavin</Variant_Of_Existing_Type>
+        <Galactic_Position>196.0, 469.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="The_Maw_Big">
+        <Variant_Of_Existing_Type>The_Maw</Variant_Of_Existing_Type>
+        <Galactic_Position>532.0, 125.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Kessel_Big">
+        <Variant_Of_Existing_Type>Kessel</Variant_Of_Existing_Type>
+        <Galactic_Position>562.0, 114.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Kashyyyk_Big">
+        <Variant_Of_Existing_Type>Kashyyyk</Variant_Of_Existing_Type>
+        <Galactic_Position>207.0, 133.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Hapes_Big">
+        <Variant_Of_Existing_Type>Hapes</Variant_Of_Existing_Type>
+        <Galactic_Position>82.0, 146.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="MonCalimari_Big">
+        <Variant_Of_Existing_Type>MonCalimari</Variant_Of_Existing_Type>
+        <Galactic_Position>584.0, 409.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Kamino_Big">
+        <Variant_Of_Existing_Type>Kamino</Variant_Of_Existing_Type>
+        <Galactic_Position>404.0, -335.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="NalHutta_Big">
+        <Variant_Of_Existing_Type>NalHutta</Variant_Of_Existing_Type>
+        <Galactic_Position>408.0, -54.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Utapau_Big">
+        <Variant_Of_Existing_Type>Utapau</Variant_Of_Existing_Type>
+        <Galactic_Position>-23.0, -727.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Honoghr_Big">
+        <Variant_Of_Existing_Type>Honoghr</Variant_Of_Existing_Type>
+        <Galactic_Position>572.0, 69.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Ryloth_Big">
+        <Variant_Of_Existing_Type>Ryloth</Variant_Of_Existing_Type>
+        <Galactic_Position>380.0, -534.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Mustafar_Big">
+        <Variant_Of_Existing_Type>Mustafar</Variant_Of_Existing_Type>
+        <Galactic_Position>-155.0, -721.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Onderon_Big">
+        <Variant_Of_Existing_Type>Onderon</Variant_Of_Existing_Type>
+        <Galactic_Position>120.0, 139.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Hypori_Big">
+        <Variant_Of_Existing_Type>Hypori</Variant_Of_Existing_Type>
+        <Galactic_Position>436.0, -434.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Tatooine_Big">
+        <Variant_Of_Existing_Type>Tatooine</Variant_Of_Existing_Type>
+        <Galactic_Position>367.0, -458.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Geonosis_Big">
+        <Variant_Of_Existing_Type>Geonosis</Variant_Of_Existing_Type>
+        <Galactic_Position>397.0, -458.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Bespin_Big">
+        <Variant_Of_Existing_Type>Bespin</Variant_Of_Existing_Type>
+        <Galactic_Position>-293.0, -633.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Allyen_Big">
+        <Variant_Of_Existing_Type>Allyen</Variant_Of_Existing_Type>
+        <Galactic_Position>-225.0, -635.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Anoat_Big">
+        <Variant_Of_Existing_Type>Anoat</Variant_Of_Existing_Type>
+        <Galactic_Position>-315.0, -643.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Hoth_Big">
+        <Variant_Of_Existing_Type>Hoth</Variant_Of_Existing_Type>
+        <Galactic_Position>-288.0, -663.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Abregado_Rae_Big">
+        <Variant_Of_Existing_Type>Abregado_Rae</Variant_Of_Existing_Type>
+        <Galactic_Position>-204.0, -150.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Anaxes_Big">
+        <Variant_Of_Existing_Type>Anaxes</Variant_Of_Existing_Type>
+        <Galactic_Position>-181.0, 136.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Atzerri_Big">
+        <Variant_Of_Existing_Type>Atzerri</Variant_Of_Existing_Type>
+        <Galactic_Position>-37.0, -217.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Bothawui_Big">
+        <Variant_Of_Existing_Type>Bothawui</Variant_Of_Existing_Type>
+        <Galactic_Position>337.0, -251.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Byss_Big">
+        <Variant_Of_Existing_Type>Byss</Variant_Of_Existing_Type>
+        <Galactic_Position>-242.0, -33.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Carida_Big">
+        <Variant_Of_Existing_Type>Carida</Variant_Of_Existing_Type>
+        <Galactic_Position>-70.0, 176.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Corellia_Big">
+        <Variant_Of_Existing_Type>Corellia</Variant_Of_Existing_Type>
+        <Galactic_Position>-64.0, -37.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Corulag_Big">
+        <Variant_Of_Existing_Type>Corulag</Variant_Of_Existing_Type>
+        <Galactic_Position>-162.0, 148.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Coruscant_Big">
+        <Variant_Of_Existing_Type>Coruscant</Variant_Of_Existing_Type>
+        <Galactic_Position>-200.0, 124.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Eriadu_Big">
+        <Variant_Of_Existing_Type>Eriadu</Variant_Of_Existing_Type>
+        <Galactic_Position>-66.0, -593.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Fresia_Big">
+        <Variant_Of_Existing_Type>Fresia</Variant_Of_Existing_Type>
+        <Galactic_Position>-251.0, 99.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Kuat_Big">
+        <Variant_Of_Existing_Type>Kuat</Variant_Of_Existing_Type>
+        <Galactic_Position>-40.0, 73.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Naboo_Big">
+        <Variant_Of_Existing_Type>Naboo</Variant_Of_Existing_Type>
+        <Galactic_Position>88.0, -487.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Sullust_Big">
+        <Variant_Of_Existing_Type>Sullust</Variant_Of_Existing_Type>
+        <Galactic_Position>-66.0, -551.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Aargau_Big">
+        <Variant_Of_Existing_Type>Aargau</Variant_Of_Existing_Type>
+        <Galactic_Position>-166.0, 107.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Bilbringi_Big">
+        <Variant_Of_Existing_Type>Bilbringi</Variant_Of_Existing_Type>
+        <Galactic_Position>-305.0, 264.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Borleias_Big">
+        <Variant_Of_Existing_Type>Borleias</Variant_Of_Existing_Type>
+        <Galactic_Position>-236.0, 179.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Ghorman_Big">
+        <Variant_Of_Existing_Type>Ghorman</Variant_Of_Existing_Type>
+        <Galactic_Position>-176.0, -220.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Ylesia_Big">
+        <Variant_Of_Existing_Type>Ylesia</Variant_Of_Existing_Type>
+        <Galactic_Position>530.0, -61.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Zhar_Big">
+        <Variant_Of_Existing_Type>Zhar</Variant_Of_Existing_Type>
+        <Galactic_Position>206.0, -497.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Bakura_Big">
+        <Variant_Of_Existing_Type>Bakura</Variant_Of_Existing_Type>
+        <Galactic_Position>-579.0, -456.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="OrdIbanna_Big">
+        <Variant_Of_Existing_Type>OrdIbanna</Variant_Of_Existing_Type>
+        <Galactic_Position>-101.0, -551.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Kalee_Big">
+        <Variant_Of_Existing_Type>Kalee</Variant_Of_Existing_Type>
+        <Galactic_Position>-342.0, 614.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Lok_Big">
+        <Variant_Of_Existing_Type>Lok</Variant_Of_Existing_Type>
+        <Galactic_Position>246.0, -514.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Mygeeto_Big">
+        <Variant_Of_Existing_Type>Mygeeto</Variant_Of_Existing_Type>
+        <Galactic_Position>-214.0, 551.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Trandosha_Big">
+        <Variant_Of_Existing_Type>Trandosha</Variant_Of_Existing_Type>
+        <Galactic_Position>222.0, 158.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="EttiIV_Big">
+        <Variant_Of_Existing_Type>EttiIV</Variant_Of_Existing_Type>
+        <Galactic_Position>399.0, 670.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Ession_Big">
+        <Variant_Of_Existing_Type>Ession</Variant_Of_Existing_Type>
+        <Galactic_Position>403.0, 636.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="OrdMantell_Big">
+        <Variant_Of_Existing_Type>OrdMantell</Variant_Of_Existing_Type>
+        <Galactic_Position>-196.0, 345.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Gamorr_Big">
+        <Variant_Of_Existing_Type>Gamorr</Variant_Of_Existing_Type>
+        <Galactic_Position>530.0, -249.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Umbara_Big">
+        <Variant_Of_Existing_Type>Umbara</Variant_Of_Existing_Type>
+        <Galactic_Position>152.0, 108.0 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Telos_Big">
+        <Variant_Of_Existing_Type>Telos</Variant_Of_Existing_Type>
+        <Galactic_Position>238.0, 618.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Ithor_Big">
+        <Variant_Of_Existing_Type>Ithor</Variant_Of_Existing_Type>
+        <Galactic_Position>-105.0, 402.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="TheWheel_Big">
+        <Variant_Of_Existing_Type>TheWheel</Variant_Of_Existing_Type>
+        <Galactic_Position>343.0, 342.0, 10.0</Galactic_Position>
+    </Planet>
+    <!--**************************************************-->
+    <!--***
+    NEW PLANETS                 ***-->
+    <!--**************************************************-->
+    <Planet Name="Adumar_Big">
+        <Variant_Of_Existing_Type>Adumar</Variant_Of_Existing_Type>
+        <Galactic_Position>-368.0, 429.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Scipio_Big">
+        <Variant_Of_Existing_Type>Scipio</Variant_Of_Existing_Type>
+        <Galactic_Position>-241.0, 541.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Rhen_Var_Big">
+        <Variant_Of_Existing_Type>Rhen_Var</Variant_Of_Existing_Type>
+        <Galactic_Position>355.0, 415.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Raxus_Prime_Big">
+        <Variant_Of_Existing_Type>Raxus_Prime</Variant_Of_Existing_Type>
+        <Galactic_Position>466.0, 479.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Rothana_Big">
+        <Variant_Of_Existing_Type>Rothana</Variant_Of_Existing_Type>
+        <Galactic_Position>541.0, -356.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Rodia_Big">
+        <Variant_Of_Existing_Type>Rodia</Variant_Of_Existing_Type>
+        <Galactic_Position>316.0, -430.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Orto_Plutonia_Big">
+        <Variant_Of_Existing_Type>Orto_Plutonia</Variant_Of_Existing_Type>
+        <Galactic_Position>183.0, -691.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Malastare_Big">
+        <Variant_Of_Existing_Type>Malastare</Variant_Of_Existing_Type>
+        <Galactic_Position>-20.0, -467.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Sluis_Van_Big">
+        <Variant_Of_Existing_Type>Sluis_Van</Variant_Of_Existing_Type>
+        <Galactic_Position>-62.0, -669.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Rattatak_Big">
+        <Variant_Of_Existing_Type>Rattatak</Variant_Of_Existing_Type>
+        <Galactic_Position>-520, -402.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Concord_Dawn_Big">
+        <Variant_Of_Existing_Type>Concord_Dawn</Variant_Of_Existing_Type>
+        <Galactic_Position>102.0, 339.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Terephon_Big">
+        <Variant_Of_Existing_Type>Terephon</Variant_Of_Existing_Type>
+        <Galactic_Position>52.0, 176.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Thrakia_Big">
+        <Variant_Of_Existing_Type>Thrakia</Variant_Of_Existing_Type>
+        <Galactic_Position>32.0, 116.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Chandrila_Big">
+        <Variant_Of_Existing_Type>Chandrila</Variant_Of_Existing_Type>
+        <Galactic_Position>-143.0, 159.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Rendili_Big">
+        <Variant_Of_Existing_Type>Rendili</Variant_Of_Existing_Type>
+        <Galactic_Position>-79.0, 3.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Cato_Neimodia_Big">
+        <Variant_Of_Existing_Type>Cato_Neimodia</Variant_Of_Existing_Type>
+        <Galactic_Position>-13.0, 7.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Devaron_Big">
+        <Variant_Of_Existing_Type>Devaron</Variant_Of_Existing_Type>
+        <Galactic_Position>-76.0, -198.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Falleen_Big">
+        <Variant_Of_Existing_Type>Falleen</Variant_Of_Existing_Type>
+        <Galactic_Position>211.0, -340.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Toydaria_Big">
+        <Variant_Of_Existing_Type>Toydaria</Variant_Of_Existing_Type>
+        <Galactic_Position>380.0, -24.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Aridus_Big">
+        <Variant_Of_Existing_Type>Aridus</Variant_Of_Existing_Type>
+        <Galactic_Position>116.0, -230.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Nimban_Big">
+        <Variant_Of_Existing_Type>Nimban</Variant_Of_Existing_Type>
+        <Galactic_Position>424.0, 95.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="RocheAsteroids_Big">
+        <Variant_Of_Existing_Type>RocheAsteroids</Variant_Of_Existing_Type>
+        <Galactic_Position>257.0, 258.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Jakku_Big">
+        <Variant_Of_Existing_Type>Jakku</Variant_Of_Existing_Type>
+        <Galactic_Position>-439.0, -150.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Jedha_Big">
+        <Variant_Of_Existing_Type>Jedha</Variant_Of_Existing_Type>
+        <Galactic_Position>-491.0, 118.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Alderaan_Big">
+        <Variant_Of_Existing_Type>Alderaan</Variant_Of_Existing_Type>
+        <Galactic_Position>-69.0, 119.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Shola_Big">
+        <Variant_Of_Existing_Type>Shola</Variant_Of_Existing_Type>
+        <Galactic_Position>594.0, -240.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="VergessoAsteroids_Big">
+        <Variant_Of_Existing_Type>VergessoAsteroids</Variant_Of_Existing_Type>
+        <Galactic_Position>177.0, -568.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Balmorra_Big">
+        <Variant_Of_Existing_Type>Balmorra</Variant_Of_Existing_Type>
+        <Galactic_Position>-28.0, 98.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Bestine_Big">
+        <Variant_Of_Existing_Type>Bestine</Variant_Of_Existing_Type>
+        <Galactic_Position>-104.0, -220.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Wayland_Big">
+        <Variant_Of_Existing_Type>Wayland</Variant_Of_Existing_Type>
+        <Galactic_Position>68.0, 142.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="Iridonia_Big">
+        <Variant_Of_Existing_Type>Iridonia</Variant_Of_Existing_Type>
+        <Galactic_Position>-300.0, 378.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="DeepSpace1_Big">
+        <Variant_Of_Existing_Type>DeepSpace1</Variant_Of_Existing_Type>
+        <Galactic_Position>-320.0, -300.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="DeepSpace2_Big">
+        <Variant_Of_Existing_Type>DeepSpace2</Variant_Of_Existing_Type>
+        <Galactic_Position>-20.0, -570.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="DeepSpace3_Big">
+        <Variant_Of_Existing_Type>DeepSpace3</Variant_Of_Existing_Type>
+        <Galactic_Position>60.0, -280.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="DeepSpace4_Big">
+        <Variant_Of_Existing_Type>DeepSpace4</Variant_Of_Existing_Type>
+        <Galactic_Position>480.0, -180.0, 10.0</Galactic_Position>
+    </Planet>
+    <Planet Name="DeepSpace5_Big">
+        <Variant_Of_Existing_Type>DeepSpace5</Variant_Of_Existing_Type>
+        <Galactic_Position>-430.0, 270.0, 10.0</Galactic_Position>
+    </Planet>
+    <!-- CS PLANETS BIG -->
+    <Planet Name="Bracca_Big">
+        <Variant_Of_Existing_Type>Bracca</Variant_Of_Existing_Type>
+        <Galactic_Position>180.0, 210.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Atollon_Big">
+        <Variant_Of_Existing_Type>Atollon</Variant_Of_Existing_Type>
+        <Galactic_Position>610.0, 345.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="New_Alderaan_Big">
+        <Variant_Of_Existing_Type>New_Alderaan</Variant_Of_Existing_Type>
+        <Galactic_Position>525.0, 415.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Mykapo_Big">
+        <Variant_Of_Existing_Type>Mykapo</Variant_Of_Existing_Type>
+        <Galactic_Position>485.0, 380.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Iego_Big">
+        <Variant_Of_Existing_Type>Iego</Variant_Of_Existing_Type>
+        <Galactic_Position>530.0, 325.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Atravis_Big">
+        <Variant_Of_Existing_Type>Atravis</Variant_Of_Existing_Type>
+        <Galactic_Position>-100.0, -659.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Terminus_Big">
+        <Variant_Of_Existing_Type>Terminus</Variant_Of_Existing_Type>
+        <Galactic_Position>-200.0, -853.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Manpha_Big">
+        <Variant_Of_Existing_Type>Manpha</Variant_Of_Existing_Type>
+        <Galactic_Position>-240.0, -721.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Pantora_Big">
+        <Variant_Of_Existing_Type>Pantora</Variant_Of_Existing_Type>
+        <Galactic_Position>195.0, -725.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Mako_Ta_Big">
+        <Variant_Of_Existing_Type>Mako_Ta</Variant_Of_Existing_Type>
+        <Galactic_Position>-40.0, 389.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Cymoon_Big">
+        <Variant_Of_Existing_Type>Cymoon</Variant_Of_Existing_Type>
+        <Galactic_Position>-150.0, -320.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Vulpinus_Nebula_Big">
+        <Variant_Of_Existing_Type>Vulpinus_Nebula</Variant_Of_Existing_Type>
+        <Galactic_Position>-279.0, -375.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Castilon_Big">
+        <Variant_Of_Existing_Type>Castilon</Variant_Of_Existing_Type>
+        <Galactic_Position>-398.0, -422.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Boonta_Big">
+        <Variant_Of_Existing_Type>Boonta</Variant_Of_Existing_Type>
+        <Galactic_Position>433.0, 270.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Toshara_Big">
+        <Variant_Of_Existing_Type>Toshara</Variant_Of_Existing_Type>
+        <Galactic_Position>510.0, 285.0, 10.0</Galactic_Position>
+    </Planet>
+</Planets>

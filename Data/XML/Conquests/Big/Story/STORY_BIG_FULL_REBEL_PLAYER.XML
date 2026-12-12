@@ -1,0 +1,211 @@
+<?xml version="1.0"?>
+<Story>
+	<!--***************************************************-->
+	<!-- Rebel Intro Start -->
+	<Event Name="Pause_For_Movies">
+		<Event_Type>STORY_ELAPSED</Event_Type>
+		<Reward_Type>PAUSE_GALACTIC</Reward_Type>
+	</Event>	
+	<Event Name="Movie_Rebel_Intro1">
+		<Event_Type>STORY_ELAPSED</Event_Type>
+		<Reward_Type>START_MOVIE</Reward_Type>
+		<Reward_Param1>Star_Wars_Intro</Reward_Param1>
+	</Event>
+
+	<Event Name="Movie_Rebel_Intro2">
+		<Event_Type>STORY_MOVIE_DONE</Event_Type>
+		<Reward_Type>START_MOVIE</Reward_Type>
+		<Reward_Param1>Star_Wars_Intro_AOTR_Rebel</Reward_Param1>
+		<Prereq>Movie_Rebel_Intro1</Prereq>
+	</Event>
+	
+	<Event Name="Wait_for_Movies">
+		<Event_Type>STORY_ELAPSED</Event_Type>
+		<Prereq>Movie_Rebel_Intro2</Prereq>
+	</Event>
+	<Event Name="Movie_Rebel_Intro3">
+		<Event_Type>STORY_MOVIE_DONE</Event_Type>
+		<Reward_Type>START_MOVIE</Reward_Type>
+		<Reward_Param1>Rogue_One_Yavin</Reward_Param1>
+		<Prereq>Wait_for_Movies</Prereq>
+	</Event>
+	<Event Name="Wait_for_Movies2">
+		<Event_Type>STORY_ELAPSED</Event_Type>
+		<Prereq>Movie_Rebel_Intro3</Prereq>
+	</Event>
+	<Event Name="Movie_Rebel_Intro_End">
+		<Event_Type>STORY_MOVIE_DONE</Event_Type>
+		<Reward_Type>UNPAUSE_GALACTIC</Reward_Type>
+		<Prereq>Wait_for_Movies2</Prereq>
+	</Event>
+	<!-- Rebel Intro Ende-->
+	<!--***************************************************-->
+	<Event Name="Universal_Story_Start">
+        <!-- This event is linked to a StoryModeEvent definition in the lua file for the player -->
+		<Event_Type>STORY_ELAPSED</Event_Type>
+		<Event_Param1>0</Event_Param1>
+		<Story_Dialog>DIALOG_GC_INTROS_FULL</Story_Dialog>
+		<Story_Chapter>2</Story_Chapter>
+		<Story_Tag>Intro_Tag</Story_Tag>
+		<Prereq>Movie_Rebel_Intro_End</Prereq>
+	</Event>
+	<Event Name="Reveal_Planets">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>REVEAL_ALL_PLANETS</Reward_Type>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	
+    <Event Name="Turn_Off_Advisor">
+        <Event_Type>STORY_TRIGGER</Event_Type>
+        <Reward_Type>SET_ADVISOR</Reward_Type>
+        <Reward_Param1>0</Reward_Param1>
+        <Prereq>Universal_Story_Start</Prereq>
+    </Event>
+	
+	<!--***************************************************-->
+	<!--***** Unit Locks Start *****-->
+	<!--***************************************************-->
+	<!--***************************************************-->
+	<!-- Hero Spawns by Techlevels Start -->
+	<Event Name="Rebels_Enter_Tech_01">
+		<!--***** Helden Tech 1 *****-->
+		<Event_Type>STORY_TECH_LEVEL</Event_Type>
+		<Event_Param1>1</Event_Param1>
+	</Event>
+	<Event Name="Rebels_Enter_Tech_02">
+		<!--***** Helden Tech 3 *****-->
+		<Event_Type>STORY_TECH_LEVEL</Event_Type>
+		<Event_Param1>2</Event_Param1>
+	</Event>
+	<Event Name="Rebels_Enter_Tech_03">
+		<!--***** Helden Tech 4 *****-->
+		<Event_Type>STORY_TECH_LEVEL</Event_Type>
+		<Event_Param1>3</Event_Param1>
+	</Event>
+	
+	<Event Name="LOCK_UNIT_Rebel_One">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>Rebel_One</Reward_Param1>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+    <Event Name="Spawn_Rebel_One">
+        <Event_Type>STORY_TRIGGER</Event_Type>
+        <Reward_Type>UNIQUE_UNIT</Reward_Type>
+        <Reward_Param1>Rebel_One</Reward_Param1>
+        <Reward_Param2>Muunilinst_Big</Reward_Param2>
+        <Prereq>Rebels_Enter_Tech_01</Prereq>
+    </Event>
+	<Event Name="Spawn_Mon_Mothma">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>SPAWN_HERO</Reward_Type>
+		<Reward_Param1>Mon_Mothma_Team</Reward_Param1>
+		<Reward_Param2>Hoth_Big</Reward_Param2>
+		<Prereq>Rebels_Enter_Tech_01</Prereq>
+	</Event>
+	<Event Name="Spawn_Droids">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>SPAWN_HERO</Reward_Type>
+		<Reward_Param1>Droids_Team</Reward_Param1>
+		<Reward_Param2>Hoth_Big</Reward_Param2>
+		<Prereq>Rebels_Enter_Tech_01</Prereq>
+	</Event>
+	 <Event Name="LOCK_UNIT_Han_Solo">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>Han_Solo_Team</Reward_Param1>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	<Event Name="Spawn_Han_Solo">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>SPAWN_HERO</Reward_Type>
+		<Reward_Param1>Han_Solo_Team</Reward_Param1>
+		<Reward_Param2>Hoth_Big</Reward_Param2>
+		<Prereq>Rebels_Enter_Tech_01</Prereq>
+	</Event>
+	<Event Name="LOCK_UNIT_Rieekan">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>Carlist_Rieekan_Team</Reward_Param1>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	<Event Name="Spawn_Rieekan">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>UNIQUE_UNIT</Reward_Type>
+		<Reward_Param1>Carlist_Rieekan_Team</Reward_Param1>
+		<Reward_Param2>Hoth_Big</Reward_Param2>
+		<Prereq>Rebels_Enter_Tech_01</Prereq>
+	</Event>
+
+	<Event Name="LOCK_UNIT_Leia">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>Leia_Organa_Team</Reward_Param1>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	<Event Name="Spawn_Leia">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>SPAWN_HERO</Reward_Type>
+		<Reward_Param1>Leia_Organa_Team</Reward_Param1>
+		<Reward_Param2>Hoth_Big</Reward_Param2>
+		<Prereq>Rebels_Enter_Tech_01</Prereq>
+	</Event>
+	<Event Name="LOCK_UNIT_Luke_Jedi">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>Luke_Skywalker_Jedi_Team</Reward_Param1>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	<Event Name="LOCK_UNIT_Luke_Jedi_Master">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>Luke_Skywalker_Jedi_Master_Team</Reward_Param1>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+    <Event Name="Spawn_Luke">
+        <Event_Type>STORY_TRIGGER</Event_Type>
+        <Reward_Type>SPAWN_HERO</Reward_Type>
+        <Reward_Param1>Luke_Skywalker_Jedi_Team</Reward_Param1>
+        <Reward_Param2>Hoth_Big</Reward_Param2>
+        <Prereq>Rebels_Enter_Tech_01</Prereq>
+    </Event>
+    <Event Name="LOCK_UNIT_Dodonna">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>Jan_Dodonna_Frigate</Reward_Param1>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	<Event Name="Spawn_Dodonna">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>UNIQUE_UNIT</Reward_Type>
+		<Reward_Param1>Jan_Dodonna_Frigate</Reward_Param1>
+		<Reward_Param2>Muunilinst_Big</Reward_Param2>
+		<Prereq>Rebels_Enter_Tech_01</Prereq>
+	</Event>
+	<Event Name="LOCK_UNIT_Rogue_Squadron">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>LOCK_UNIT</Reward_Type>
+		<Reward_Param1>Rogue_Squadron_Land</Reward_Param1>
+		<Prereq>Universal_Story_Start</Prereq>
+	</Event>
+	<Event Name="Spawn_Rogue_Squadron">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>UNIQUE_UNIT</Reward_Type>
+		<Reward_Param1>Rogue_Squadron_Land</Reward_Param1>
+		<Reward_Param2>Hoth_Big</Reward_Param2>
+		<Prereq>Rebels_Enter_Tech_01</Prereq>
+	</Event>
+	<Event Name="LOCK_UNIT_BelIblis">
+        <Event_Type>STORY_TRIGGER</Event_Type>
+        <Reward_Type>LOCK_UNIT</Reward_Type>
+        <Reward_Param1>Garm_Bel_Iblis_Team</Reward_Param1>
+        <Prereq>Universal_Story_Start</Prereq>
+    </Event>
+    <Event Name="Spawn_BelIblis">
+        <Event_Type>STORY_TRIGGER</Event_Type>
+        <Reward_Type>SPAWN_HERO</Reward_Type>
+        <Reward_Param1>Garm_Bel_Iblis_Team</Reward_Param1>
+        <Reward_Param2>Commenor_Big</Reward_Param2>
+        <Prereq>Rebels_Enter_Tech_01</Prereq>
+    </Event>
+</Story>

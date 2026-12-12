@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SpaceUnitsCapital>
+    <SpaceUnit Name="Commander_Zahra_ISD">
+        <Variant_Of_Existing_Type>E_Imperial_Star_Destroyer_1</Variant_Of_Existing_Type>
+
+        <Text_ID>TEXT_AOTR_EMPIRE_COMMANDER_ZAHRA_UNIT_ID</Text_ID>
+        <Encyclopedia_Text>
+            AOTR_COMMANDS_ISD1_TARKINS_WILL
+            AOTR_COMMANDER_CAPITAL_L1_TOOL
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_CLASS_CAPITAL
+            AOTR_SPACE_ROLE_SHIP_OF_THE_LINE
+            AOTR_MANUFACTURER_KDY
+            AOTR_TEXT_EMPTY
+            TEXT_AOTR_EMPIRE_COMMANDER_ZAHRA_TOOLTIP
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_BALANCED_SLOW_16000
+            AOTR_SPACE_HULL_HEAVY_20000
+            AOTR_SPACE_MOVEMENT_LOW_ACC_VLOW_TURN_250
+            AOTR_SPACE_SENSOR_5000
+            AOTR_SPACE_RANGE_4000_2500
+            AOTR_SPACE_WEAPONS_ISD1
+            AOTR_COMPLEMENT_ISD1
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_FIRE_BEAM_TURBO
+            AOTR_SPACE_CAPABILITIES_BOMBARDMENT_BOMBING_RUN
+        </Encyclopedia_Text>
+        <Icon_Name>I_BUTTON_ZAHRA.TGA</Icon_Name>
+        
+        <Tech_Level>0</Tech_Level>
+        <Required_Timeline>0</Required_Timeline>
+        <Required_Ground_Base_Level>0</Required_Ground_Base_Level>
+        <Required_Star_Base_Level>1</Required_Star_Base_Level>
+        <Required_Special_Structures>Moffs_Palace</Required_Special_Structures>
+
+        <Is_Generic_Hero>Yes</Is_Generic_Hero>
+        <IS_Named_Hero>No</IS_Named_Hero>
+        <Show_Hero_Head>Yes</Show_Hero_Head>
+        <Is_Sellable>Sellable_Always</Is_Sellable>
+        <CategoryMask> Capital | SpaceHero </CategoryMask>
+        <Affiliation>Empire</Affiliation>
+        <Build_Tab_Heroes>Yes</Build_Tab_Heroes>
+        <Build_Initially_Locked>No</Build_Initially_Locked>
+        <Build_Limit_Lifetime_Per_Player>1</Build_Limit_Lifetime_Per_Player>
+        <Build_Limit_Current_Per_Player>1</Build_Limit_Current_Per_Player>
+        <Build_Limit_Current_For_All_Allies>1</Build_Limit_Current_For_All_Allies>
+
+        <Starting_Spawned_Units_Tech_0>E_TIE_Fighter_S, 3</Starting_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>E_TIE_Fighter_S, 3</Reserve_Spawned_Units_Tech_0>
+
+        <!-- Temporal -->
+        <Build_Cost_Credits>1</Build_Cost_Credits>
+        <Build_Time_Seconds>1</Build_Time_Seconds>
+    </SpaceUnit>
+</SpaceUnitsCapital>

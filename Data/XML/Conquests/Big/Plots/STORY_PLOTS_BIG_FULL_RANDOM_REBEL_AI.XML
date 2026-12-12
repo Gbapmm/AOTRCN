@@ -1,0 +1,20 @@
+<?xml version="1.0" ?>
+
+
+<Story_Mode_Plots>
+    <Active_Plot>Conquests\Big\Story\STORY_BIG_FULL_RANDOM_REBEL_AI.XML</Active_Plot>
+
+    <Lua_Script>Global_Tech_Rebel</Lua_Script>
+	<Active_Plot>GLOBAL_SPACE_TECH_REBEL.XML</Active_Plot>
+
+    <Lua_Script>Respawn_Hero_AI_Rebel</Lua_Script>
+    <Active_Plot>Story_Missions_Rebel\Respawn_Hero_AI_Rebel.XML</Active_Plot>
+	
+	<Lua_Script>Story_Mission_NR_Generic</Lua_Script>
+    <Active_Plot>Story_Missions_Rebel\Story_Mission_Rebel_NR_AI.XML</Active_Plot>
+
+    <Lua_Script>Story_Build_Units_Rebel</Lua_Script>
+    <Active_Plot>Story_Missions_Generic\Story_Build_Units_Rebel.XML</Active_Plot>
+
+    <Active_Plot>Story_Missions_Generic\Story_Lock_AI_Units.XML</Active_Plot>
+</Story_Mode_Plots>

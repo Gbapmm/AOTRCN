@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FighterUnits>
+    <!-- Ported 2026-12-11 from Awakening of the New Republic; canon names, CN_ assets and hardpoints. -->
+    <SpaceUnit Name="R_T70_X_Wing">
+        <Variant_Of_Existing_Type>SpaceUnit_Starfighter_Shielded_Template</Variant_Of_Existing_Type>
+        <Text_ID>CN_T70_X_WING</Text_ID>
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_FIGHTER
+            AOTR_SPACE_ROLE_STRIKE_FIGHTER
+            AOTR_MANUFACTURER_INCOM
+            AOTR_TEXT_EMPTY
+            CN_T70_X_WING_TOOLTIP
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_ANTILASER_FAST_30
+            AOTR_SPACE_HULL_FIGHTER_25
+            AOTR_SPACE_MOVEMENT_HIGH_TURN_475
+            AOTR_SPACE_SENSOR_1500
+            AOTR_SPACE_RANGE_750_750
+            AOTR_SPACE_WEAPONS_X_WING
+            AOTR_TEXT_EMPTY
+            CN_SPACE_ABILITIES_SFOILS_FLIGHT_SHIELD_BURST
+            AOTR_SPACE_PASSIVES_ASTROMECH
+        </Encyclopedia_Text>
+        <Icon_Name>I_BUTTON_CN_T70_X_WING.TGA</Icon_Name>
+        <Space_Model_Name>CN_T70_X_Wing.alo</Space_Model_Name>
+        <Scale_Factor>0.5</Scale_Factor>
+		
+        <Max_Speed>4.75</Max_Speed>
+        <Min_Speed>2.375</Min_Speed>
+        <Max_Rate_Of_Turn>1.9</Max_Rate_Of_Turn>
+        <Max_Lift>1.9</Max_Lift>
+        <Max_Thrust>1.0</Max_Thrust>
+        <Max_Rate_Of_Roll>1.9</Max_Rate_Of_Roll>
+        <Bank_Turn_Angle>90</Bank_Turn_Angle>
+        <Hyperspace>Yes</Hyperspace>
+
+        <Affiliation>Rebel</Affiliation>
+
+        <AI_Combat_Power>80.0</AI_Combat_Power>
+        <Autoresolve_Health>32</Autoresolve_Health>
+
+        <Shield_Points>30</Shield_Points>
+        <Tactical_Health>25</Tactical_Health>
+        <Shield_Refresh_Rate>0.3</Shield_Refresh_Rate>
+        <Armor_Type>Armor_Space_Fighter</Armor_Type>
+        <Shield_Armor_Type>Shield_Space_AntiLaser_Fighter</Shield_Armor_Type>
+
+        <HardPoints>
+            HP_X_WING_LASERS_TOP, HP_X_WING_LASERS_BOTTOM, CN_HP_T70_Torpedo
+        </HardPoints>
+
+        <Death_Explosions>Fighter_Explosion_Space</Death_Explosions>
+        <Death_SFXEvent_Start_Die>Unit_X_Wing_Death_SFX</Death_SFXEvent_Start_Die>
+        <Asteroid_Damage_Hit_Particles>Small_Damage_Space</Asteroid_Damage_Hit_Particles>
+
+        <SFXEvent_Fire>Unit_X_Wing_Fire</SFXEvent_Fire>
+        <SFXEvent_Select>Unit_Select_X_Wing</SFXEvent_Select>
+        <SFXEvent_Move>Unit_Move_X_Wing</SFXEvent_Move>
+        <SFXEvent_Fleet_Move>Unit_Fleet_Move_X_Wing</SFXEvent_Fleet_Move>
+        <SFXEvent_Attack>Unit_Attack_X_Wing</SFXEvent_Attack>
+        <SFXEvent_Guard>Unit_Guard_X_Wing</SFXEvent_Guard>
+        <SFXEvent_Assist_Move>Unit_Assist_Move_X_Wing</SFXEvent_Assist_Move>
+        <SFXEvent_Assist_Attack>Unit_Assist_Attack_X_Wing</SFXEvent_Assist_Attack>
+        <SFXEvent_Move_Into_Asteroid_Field>Unit_Asteroids_X_Wing</SFXEvent_Move_Into_Asteroid_Field>
+        <SFXEvent_Move_Into_Nebula>Unit_Nebula_X_Wing</SFXEvent_Move_Into_Nebula>
+
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_LASER, Unit_HP_LASER_X_Wing</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_MISSILE, Unit_HP_MISSILE_X_Wing</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_TORPEDO, Unit_HP_TORP_X_Wing</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_ION_CANNON, Unit_HP_ION_X_Wing</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_SHIELD_GENERATOR, Unit_HP_SHIELDS_X_Wing</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_ENGINE, Unit_HP_ENGINES_X_Wing</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_GRAVITY_WELL, Unit_HP_GRAV_X_Wing</SFXEvent_Attack_Hardpoint>
+
+        <SFXEvent_Health_Low_Warning>Unit_Health_Low_X_Wing</SFXEvent_Health_Low_Warning>
+        <SFXEvent_Health_Critical_Warning>Unit_Health_Critical_X_Wing</SFXEvent_Health_Critical_Warning>
+        <SFXEvent_Enemy_Damaged_Health_Low_Warning>Unit_Enemy_Health_Low_X_Wing</SFXEvent_Enemy_Damaged_Health_Low_Warning>
+        <SFXEvent_Enemy_Damaged_Health_Critical_Warning>Unit_Enemy_Health_Critical_X_Wing</SFXEvent_Enemy_Damaged_Health_Critical_Warning>
+        <SFXEvent_Ambient_Moving>XWing_Fly_By</SFXEvent_Ambient_Moving>
+        <SFXEvent_Ambient_Moving_Min_Delay_Seconds>5</SFXEvent_Ambient_Moving_Min_Delay_Seconds>
+        <SFXEvent_Ambient_Moving_Max_Delay_Seconds>10</SFXEvent_Ambient_Moving_Max_Delay_Seconds>
+        <SFXEvent_Engine_Cinematic_Focus_Loop>XWing_Eng_Idle_Loop</SFXEvent_Engine_Cinematic_Focus_Loop>
+
+        <CategoryMask>Fighter | AntiLight</CategoryMask>
+        <Targeting_Priority_Set>Space_Fighter_AntiLight</Targeting_Priority_Set>
+
+        <Unit_Abilities_Data SubObjectList="Yes">
+            <Unit_Ability>
+                <Type>SPOILER_LOCK</Type>
+                <Mod_Multiplier>SHIELD_REGEN_INTERVAL_MULTIPLIER, 1.0f</Mod_Multiplier>
+                <Mod_Multiplier>SPEED_MULTIPLIER, 1.75f</Mod_Multiplier>
+                <Mod_Flag>WEAPONS_ENABLED_FLAG, false</Mod_Flag>
+                <SFXEvent_GUI_Unit_Ability_Activated>Unit_Ability_On_X_Wing</SFXEvent_GUI_Unit_Ability_Activated>
+                <SFXEvent_GUI_Unit_Ability_Deactivated>Unit_Ability_Off_X_Wing</SFXEvent_GUI_Unit_Ability_Deactivated>
+                <Supports_Autofire>True</Supports_Autofire>
+            </Unit_Ability>
+            <Unit_Ability>
+                <Type>LURE</Type>
+                <Mod_Multiplier>WEAPON_DELAY_MULTIPLIER,	4.0f</Mod_Multiplier>
+                <Mod_Multiplier>SHIELD_REGEN_MULTIPLIER,	2.0f</Mod_Multiplier>
+                <Mod_Multiplier>SHIELD_REGEN_INTERVAL_MULTIPLIER,	0.0625f</Mod_Multiplier>
+                <Mod_Multiplier>ENERGY_REGEN_INTERVAL_MULTIPLIER,	0.25f</Mod_Multiplier>
+                <Mod_Multiplier>ENERGY_REGEN_MULTIPLIER,	1.0f</Mod_Multiplier>
+                <Mod_Multiplier>SPEED_MULTIPLIER,		0.5f</Mod_Multiplier>
+                <Recharge_Seconds>30</Recharge_Seconds>
+                <Expiration_Seconds>2</Expiration_Seconds>
+                <SFXEvent_GUI_Unit_Ability_Activated>Unit_Guard_X_Wing</SFXEvent_GUI_Unit_Ability_Activated>
+                <Alternate_Icon_Name>I_SA_CN_SHIELD_BURST.TGA</Alternate_Icon_Name>
+                <Alternate_Name_Text>CN_ABILITY_SHIELD_BURST_NAME</Alternate_Name_Text>
+                <Alternate_Description_Text>CN_ABILITY_SHIELD_BURST_DESC</Alternate_Description_Text>
+                <Supports_Autofire>True</Supports_Autofire>
+            </Unit_Ability>
+        </Unit_Abilities_Data>
+
+        <Abilities SubObjectList="Yes">
+            <Force_Healing_Ability Name="Repair_Fighter_Light">
+                <Activation_Style>Space_Automatic</Activation_Style>
+                <Heal_Range>0.0</Heal_Range>
+                <Heal_Percent>0.01</Heal_Percent>
+                <Heal_Amount>0.0</Heal_Amount>
+                <Heal_Interval_In_Secs>3.0</Heal_Interval_In_Secs>
+                <Single_Target_Heal>No</Single_Target_Heal>
+                <Applicable_Unit_Categories/>
+                <Applicable_Unit_Types/>
+                <SFXEvent_Target_Affected/>
+                <Owner_Particle_Bone_Name>ROOT</Owner_Particle_Bone_Name>
+                <Owner_Light_Effect_Type/>
+                <Owner_Light_Effect_Color/>
+                <Owner_Light_Effect_Color2/>
+                <Owner_Light_Effect_Duration/>
+                <Owner_Light_Effect_Pulse_Count/>
+            </Force_Healing_Ability>
+        </Abilities>
+
+        <Spin_Away_On_Death_Explosion>Fighter_Explosion_Space</Spin_Away_On_Death_Explosion>
+        <Spin_Away_On_Death_SFXEvent_Start_Die>Unit_X_Wing_Spinning_By</Spin_Away_On_Death_SFXEvent_Start_Die>
+    </SpaceUnit>
+
+    <Squadron Name="R_T70_X_Wing_S">
+        <Text_ID>CN_T70_X_WING_SQUAD</Text_ID>
+        <Encyclopedia_Text>
+                AOTR_SPACE_CLASS_FIGHTER
+                AOTR_SPACE_ROLE_STRIKE_FIGHTER
+                AOTR_MANUFACTURER_INCOM
+                AOTR_TEXT_EMPTY
+                CN_T70_X_WING_TOOLTIP
+                AOTR_TEXT_EMPTY
+                AOTR_SPACE_SHIELD_ANTILASER_FAST_30
+                AOTR_SPACE_HULL_FIGHTER_25
+                AOTR_SPACE_MOVEMENT_HIGH_TURN_475
+                AOTR_SPACE_SENSOR_1500
+                AOTR_SPACE_RANGE_750_750
+                AOTR_SPACE_WEAPONS_X_WING
+                AOTR_SPACE_SQUADRON_SIZE_6
+                AOTR_TEXT_EMPTY
+                CN_SPACE_ABILITIES_SFOILS_FLIGHT_SHIELD_BURST
+                AOTR_SPACE_PASSIVES_ASTROMECH
+                AOTR_TEXT_EMPTY
+                AOTR_TECH_SPACE_R_SMALL_4
+        </Encyclopedia_Text>
+        <Encyclopedia_Good_Against/>
+        <Encyclopedia_Vulnerable_To/>
+        <GUI_Row>0</GUI_Row>
+        <Is_Dummy>Yes</Is_Dummy>
+        <Formation_Priority>1</Formation_Priority>
+        <Is_Escort>Yes</Is_Escort>
+        <Is_Bomber>no</Is_Bomber>
+        <Damage>384</Damage>
+        <Affiliation>Rebel</Affiliation>
+        <Political_Control>0</Political_Control>
+        <AI_Combat_Power>480.0</AI_Combat_Power>
+        <Autoresolve_Health>192</Autoresolve_Health>
+        <Build_Cost_Credits>980</Build_Cost_Credits>
+        <Piracy_Value_Credits>25</Piracy_Value_Credits>
+        <Build_Time_Seconds>35</Build_Time_Seconds>
+        <Tactical_Bribe_Cost>64</Tactical_Bribe_Cost>
+        <Score_Cost_Credits>64</Score_Cost_Credits>
+        <Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
+        <Build_Initially_Locked>No</Build_Initially_Locked>
+        <Build_Can_Be_Unlocked_By_Slicer>No</Build_Can_Be_Unlocked_By_Slicer>
+        <Tech_Level>3</Tech_Level>
+        <Required_Timeline/>
+        <Required_Star_Base_Level>1</Required_Star_Base_Level>
+        <Required_Special_Structures>Rebel_Fighter_Shipyard</Required_Special_Structures>
+        <Build_Time_Reduced_By_Multiple_Factories>Yes</Build_Time_Reduced_By_Multiple_Factories>
+        <Behavior>DUMMY_SPACE_FIGHTER_SQUADRON</Behavior>
+        <SpaceBehavior>ABILITY_COUNTDOWN</SpaceBehavior>
+        <Squadron_Units>R_T70_X_Wing, R_T70_X_Wing</Squadron_Units>
+        <Squadron_Units>R_T70_X_Wing, R_T70_X_Wing</Squadron_Units>
+        <Squadron_Units>R_T70_X_Wing, R_T70_X_Wing</Squadron_Units>
+        <Max_Squad_Size>6</Max_Squad_Size>
+        
+        <Squadron_Offsets>60.0,0.0,0.0</Squadron_Offsets>
+        <Squadron_Offsets>0.0,-45.0,30.0</Squadron_Offsets>
+        <Squadron_Offsets>0.0,45.0,30.0</Squadron_Offsets>
+        <Squadron_Offsets>-60.0,-90.0,60.0</Squadron_Offsets>
+        <Squadron_Offsets>-60.0,90.0,60.0</Squadron_Offsets>
+        <Squadron_Offsets>-120.0,0.0,0.0</Squadron_Offsets>
+        <Icon_Name>I_BUTTON_CN_T70_X_WING.TGA</Icon_Name>
+        <GUI_Model_Name>CN_T70_X_Wing.alo</GUI_Model_Name>
+        <GUI_Distance>95</GUI_Distance>
+        <GUI_Offset>0 0 0</GUI_Offset>
+        <GUI_Velocity>45</GUI_Velocity>
+        <SFXEvent_Build_Started>RHD_Build_Unit</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>RHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+        <SFXEvent_Build_Complete>Unit_Complete_X_Wing</SFXEvent_Build_Complete>
+        <FormationOrder>2</FormationOrder>
+        <Squadron_Formation_Error_Tolerance>100.0</Squadron_Formation_Error_Tolerance>
+        <Space_FOW_Reveal_Range>1000.0</Space_FOW_Reveal_Range>
+        <Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
+        <Guard_Chase_Range>200.0</Guard_Chase_Range>
+        <Idle_Chase_Range>1000.0</Idle_Chase_Range>
+        <Attack_Move_Response_Range>300.0</Attack_Move_Response_Range>
+        <Property_Flags>SmallShip</Property_Flags>
+        <Movie_Object>false</Movie_Object>
+        <Autonomous_Move_Extension_Vs_Attacker>500.0</Autonomous_Move_Extension_Vs_Attacker>
+
+        <Unit_Abilities_Data SubObjectList="Yes">
+            
+            <Unit_Ability>
+                <Type>SPOILER_LOCK</Type>
+                <Mod_Multiplier>SHIELD_REGEN_INTERVAL_MULTIPLIER, 1.0f</Mod_Multiplier>
+                <Mod_Multiplier>SPEED_MULTIPLIER, 1.75f</Mod_Multiplier>
+                <Mod_Flag>WEAPONS_ENABLED_FLAG, false</Mod_Flag>
+            </Unit_Ability>
+            <Unit_Ability>
+                <Type>LURE</Type>
+                <Mod_Multiplier>WEAPON_DELAY_MULTIPLIER,	4.0f</Mod_Multiplier>
+                <Mod_Multiplier>SHIELD_REGEN_MULTIPLIER,	2.0f</Mod_Multiplier>
+                <Mod_Multiplier>SHIELD_REGEN_INTERVAL_MULTIPLIER,	0.0625f</Mod_Multiplier>
+                <Mod_Multiplier>ENERGY_REGEN_INTERVAL_MULTIPLIER,	0.25f</Mod_Multiplier>
+                <Mod_Multiplier>ENERGY_REGEN_MULTIPLIER,	1.0f</Mod_Multiplier>
+                <Mod_Multiplier>SPEED_MULTIPLIER,		0.5f</Mod_Multiplier>
+                <Recharge_Seconds>30</Recharge_Seconds>
+                <Expiration_Seconds>2</Expiration_Seconds>
+                <SFXEvent_GUI_Unit_Ability_Activated>Unit_Guard_X_Wing</SFXEvent_GUI_Unit_Ability_Activated>
+                <Alternate_Icon_Name>I_SA_CN_SHIELD_BURST.TGA</Alternate_Icon_Name>
+                <Alternate_Name_Text>CN_ABILITY_SHIELD_BURST_NAME</Alternate_Name_Text>
+                <Alternate_Description_Text>CN_ABILITY_SHIELD_BURST_DESC</Alternate_Description_Text>
+                <Supports_Autofire>True</Supports_Autofire>
+            </Unit_Ability>
+        </Unit_Abilities_Data>
+        
+        <Tactical_Build_Cost_Multiplayer>560</Tactical_Build_Cost_Multiplayer>
+        <Tactical_Build_Time_Seconds>10</Tactical_Build_Time_Seconds>
+        <Tactical_Build_Prerequisites/>
+        <Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+        
+        
+        
+        <Population_Value>1</Population_Value>
+        <Space_Override_Population_Value>5</Space_Override_Population_Value>
+        <Encyclopedia_Unit_Class>AOTR_TACTICAL_POP_REQ_5</Encyclopedia_Unit_Class>
+    </Squadron>
+
+</FighterUnits>
