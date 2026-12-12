@@ -2350,7 +2350,7 @@
             AOTR_SPACE_SENSOR_5000
             AOTR_SPACE_RANGE_3250_2500
             AOTR_SPACE_WEAPONS_MC80_INDEPENDENCE
-            AOTR_COMPLEMENT_HERO_HOME_ONE
+            CN_COMPLEMENT_MC80_INDEPENDENCE
             AOTR_TEXT_EMPTY
             AOTR_SPACE_ABILITIES_POWER_TO_SHIELDS
             AOTR_SPACE_CAPABILITIES_BOMBARDMENT_BOMBING_RUN
@@ -2427,16 +2427,13 @@
         </HardPoints>
 
 
+        <!-- AOTRCN 2026-12-12: canon MC80A standard, 10 squadrons (120 starfighters); no U-wing or B-wing on the line ship. -->
         <Starting_Spawned_Units_Tech_0>R_X_Wing_S, 1</Starting_Spawned_Units_Tech_0>
         <Starting_Spawned_Units_Tech_0>R_Y_Wing_S, 1</Starting_Spawned_Units_Tech_0>
         <Starting_Spawned_Units_Tech_0>R_A_Wing_S, 1</Starting_Spawned_Units_Tech_0>
-        <Starting_Spawned_Units_Tech_0>R_B_Wing_S, 1</Starting_Spawned_Units_Tech_0>
-        <Starting_Spawned_Units_Tech_0>R_U_Wing_S, 1</Starting_Spawned_Units_Tech_0>
-        <Reserve_Spawned_Units_Tech_0>R_X_Wing_S, 2</Reserve_Spawned_Units_Tech_0>
-        <Reserve_Spawned_Units_Tech_0>R_Y_Wing_S, 2</Reserve_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>R_X_Wing_S, 3</Reserve_Spawned_Units_Tech_0>
         <Reserve_Spawned_Units_Tech_0>R_A_Wing_S, 2</Reserve_Spawned_Units_Tech_0>
-        <Reserve_Spawned_Units_Tech_0>R_B_Wing_S, 2</Reserve_Spawned_Units_Tech_0>
-        <Reserve_Spawned_Units_Tech_0>R_U_Wing_S, 1</Reserve_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>R_Y_Wing_S, 2</Reserve_Spawned_Units_Tech_0>
         <Spawned_Squadron_Delay_Seconds>15</Spawned_Squadron_Delay_Seconds>
 
         <SFXEvent_Build_Started>RHD_Build_Unit</SFXEvent_Build_Started>

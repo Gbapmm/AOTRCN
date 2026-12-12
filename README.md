@@ -31,7 +31,10 @@ Currently the mod only supports Empire vs Rebellion skirmish, with planned galac
 | Pelta-class assault ship | Frigate | New |
 | MC85 Star Cruiser | Capital ship | New |
 | Defender-class cruiser | Capital ship | New |
+| Starhawk-class battleship | Capital ship | New |
 | Commander Jun Sato (*Phoenix Home*) | Hero | New |
+| Commodore Kyrsta Agate (*Concord*) | Hero | New |
+| General Jan Dodonna (*Republic*) | Hero | New |
 | MC80 star ship (civilian) | Capital ship | Planned (galactic conquest event) |
 
 ### Galactic Empire / Imperial remnants

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SpaceUnitsCapital>
+    <!-- 2026-12-12: General Jan Dodonna aboard the Republic (canon: MC80A Home One Type Heavy Star Cruiser,
+         his flagship and the Alliance Fleet flagship after the Mon Cala mutiny; Marvel Star Wars (2015) 50-55).
+         Skirmish tier-3 Rebel hero (Skirmish_Rebel_Star_Base_3). Hull = AotR's Home One-type R_MC80_Independence. -->
+    <SpaceUnit Name="R_Jan_Dodonna_Republic">
+        <Variant_Of_Existing_Type>R_MC80_Independence</Variant_Of_Existing_Type>
+        <Text_ID>CN_JAN_DODONNA</Text_ID>
+        <Encyclopedia_Text>
+            CN_COMMANDS_REPUBLIC
+            AOTR_ADMIRAL_L2_TOOL
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_CLASS_DREADNOUGHT
+            AOTR_SPACE_ROLE_COMMANDSHIP
+            AOTR_MANUFACTURER_MONCAL
+            AOTR_TEXT_EMPTY
+            CN_JAN_DODONNA_TOOLTIP
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_BALANCED_FAST_40000
+            AOTR_SPACE_HULL_MEDIUM_30000
+            AOTR_SPACE_MOVEMENT_REG_ACC_HIGH_TURN_175
+            AOTR_SPACE_SENSOR_5000
+            AOTR_SPACE_RANGE_3250_2500
+            AOTR_SPACE_WEAPONS_MC80_INDEPENDENCE
+            CN_COMPLEMENT_JAN_DODONNA
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_POWER_TO_SHIELDS
+            AOTR_SPACE_CAPABILITIES_BOMBARDMENT_BOMBING_RUN
+        </Encyclopedia_Text>
+        <Icon_Name>I_BUTTON_CN_JAN_DODONNA.TGA</Icon_Name>
+
+        <Affiliation>Rebel</Affiliation>
+        <Tech_Level>0</Tech_Level>
+        <Is_Named_Hero>Yes</Is_Named_Hero>
+        <Show_Hero_Head>Yes</Show_Hero_Head>
+        <CategoryMask>Capital | SpaceHero</CategoryMask>
+        <Build_Tab_Heroes>Yes</Build_Tab_Heroes>
+        <Build_Initially_Locked>No</Build_Initially_Locked>
+        <Build_Limit_Lifetime_Per_Player>1</Build_Limit_Lifetime_Per_Player>
+        <Build_Limit_Current_Per_Player>1</Build_Limit_Current_Per_Player>
+        <Build_Limit_Current_For_All_Allies>1</Build_Limit_Current_For_All_Allies>
+
+        <!-- Canon: 10 squadrons, mostly X-wings (no U-wings in canon). -->
+        <Starting_Spawned_Units_Tech_0>R_X_Wing_S, 3</Starting_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>R_Y_Wing_S, 1</Starting_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>R_A_Wing_S, 1</Starting_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>R_X_Wing_S, 3</Reserve_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>R_Y_Wing_S, 1</Reserve_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>R_A_Wing_S, 1</Reserve_Spawned_Units_Tech_0>
+
+        <Abilities SubObjectList="Yes">
+            <Combat_Bonus_Ability Name="Admiral_L2_Bonus">
+                <Activation_Style>Space_Automatic</Activation_Style>
+                <Unit_Strength_Category>SpaceUnit</Unit_Strength_Category>
+                <Applicable_Unit_Categories>SpaceUnit</Applicable_Unit_Categories>
+                <Health_Bonus_Percentage>0.1</Health_Bonus_Percentage>
+                <Damage_Bonus_Percentage>0.1</Damage_Bonus_Percentage>
+                <Energy_Pool_Bonus_Percentage>0.1</Energy_Pool_Bonus_Percentage>
+                <Shield_Bonus_Percentage>0.1</Shield_Bonus_Percentage>
+                <Defense_Bonus_Percentage>0.1</Defense_Bonus_Percentage>
+                <Movement_Speed_Bonus_Percentage>0.1</Movement_Speed_Bonus_Percentage>
+                <Stacking_Category>0</Stacking_Category>
+            </Combat_Bonus_Ability>
+            <Force_Healing_Ability Name="Repair_Capital_Medium">
+                <Activation_Style>Space_Automatic</Activation_Style>
+                <Heal_Range>0.0</Heal_Range>
+                <Heal_Percent>0.0075</Heal_Percent>
+                <Heal_Amount>0.0</Heal_Amount>
+                <Heal_Interval_In_Secs>10.0</Heal_Interval_In_Secs>
+                <Single_Target_Heal>No</Single_Target_Heal>
+                <Applicable_Unit_Categories/>
+                <Applicable_Unit_Types/>
+                <SFXEvent_Target_Affected/>
+                <Owner_Particle_Bone_Name>ROOT</Owner_Particle_Bone_Name>
+            </Force_Healing_Ability>
+        </Abilities>
+
+        <Tactical_Build_Cost_Multiplayer>27000</Tactical_Build_Cost_Multiplayer>
+        <Tactical_Build_Time_Seconds>186</Tactical_Build_Time_Seconds>
+        <Tactical_Build_Prerequisites/>
+        <Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+    </SpaceUnit>
+</SpaceUnitsCapital>

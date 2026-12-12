@@ -1,0 +1,1741 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Hardpoints>
+	<!-- 2026-12-12: Starhawk-class battleship hardpoints (model CN_Starhawk.alo). -->
+
+  <HardPoint Name="CN_HP_Starhawk_Shields_01">
+    <Type>HARD_POINT_SHIELD_GENERATOR</Type>
+    <Is_Targetable>Yes</Is_Targetable>
+    <Is_Destroyable>Yes</Is_Destroyable>
+    <Tooltip_Text>TEXT_SHIELD_GENERATOR_HARDPOINT</Tooltip_Text>
+    <Health>1500.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Shields_Death</Death_Explosion_SFXEvent>
+    <Attachment_Bone>Shield_00</Attachment_Bone>
+    <Collision_Mesh>Shield_00</Collision_Mesh>
+    <Damage_Particles>Shield_00_FIRE</Damage_Particles>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_Shields_02">
+    <Type>HARD_POINT_SHIELD_GENERATOR</Type>
+    <Is_Targetable>Yes</Is_Targetable>
+    <Is_Destroyable>Yes</Is_Destroyable>
+    <Tooltip_Text>TEXT_SHIELD_GENERATOR_HARDPOINT</Tooltip_Text>
+    <Health>1500.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Shields_Death</Death_Explosion_SFXEvent>
+    <Attachment_Bone>Shield_01</Attachment_Bone>
+    <Collision_Mesh>Shield_01</Collision_Mesh>
+    <Damage_Particles>Shield_01_FIRE</Damage_Particles>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_Shields_03">
+    <Type>HARD_POINT_SHIELD_GENERATOR</Type>
+    <Is_Targetable>Yes</Is_Targetable>
+    <Is_Destroyable>Yes</Is_Destroyable>
+    <Tooltip_Text>TEXT_SHIELD_GENERATOR_HARDPOINT</Tooltip_Text>
+    <Health>1500.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Shields_Death</Death_Explosion_SFXEvent>
+    <Attachment_Bone>Shield_02</Attachment_Bone>
+    <Collision_Mesh>Shield_02</Collision_Mesh>
+    <Damage_Particles>Shield_02_FIRE</Damage_Particles>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_Shields_04">
+    <Type>HARD_POINT_SHIELD_GENERATOR</Type>
+    <Is_Targetable>Yes</Is_Targetable>
+    <Is_Destroyable>Yes</Is_Destroyable>
+    <Tooltip_Text>TEXT_SHIELD_GENERATOR_HARDPOINT</Tooltip_Text>
+    <Health>1500.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Shields_Death</Death_Explosion_SFXEvent>
+    <Attachment_Bone>Shield_03</Attachment_Bone>
+    <Collision_Mesh>Shield_03</Collision_Mesh>
+    <Damage_Particles>Shield_03_FIRE</Damage_Particles>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_Engines_01">
+    <Type>HARD_POINT_ENGINE</Type>
+    <Is_Targetable>Yes</Is_Targetable>
+    <Is_Destroyable>Yes</Is_Destroyable>
+    <Tooltip_Text>TEXT_ENGINE_HARDPOINT</Tooltip_Text>
+    <Health>2000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Engines_Death</Death_Explosion_SFXEvent>
+    <Attachment_Bone>Engines_02</Attachment_Bone>
+    <Collision_Mesh>Engines_02</Collision_Mesh>
+    <Damage_Particles>Engines_02_FIRE</Damage_Particles>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_Engines_02">
+    <Type>HARD_POINT_ENGINE</Type>
+    <Is_Targetable>Yes</Is_Targetable>
+    <Is_Destroyable>Yes</Is_Destroyable>
+    <Tooltip_Text>TEXT_ENGINE_HARDPOINT</Tooltip_Text>
+    <Health>2000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Engines_Death</Death_Explosion_SFXEvent>
+    <Attachment_Bone>Engines_01</Attachment_Bone>
+    <Collision_Mesh>Engines_01</Collision_Mesh>
+    <Damage_Particles>Engines_01_FIRE</Damage_Particles>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_Engines_03">
+    <Type>HARD_POINT_ENGINE</Type>
+    <Is_Targetable>Yes</Is_Targetable>
+    <Is_Destroyable>Yes</Is_Destroyable>
+    <Tooltip_Text>TEXT_ENGINE_HARDPOINT</Tooltip_Text>
+    <Health>2000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Engines_Death</Death_Explosion_SFXEvent>
+    <Attachment_Bone>Engines_00</Attachment_Bone>
+    <Collision_Mesh>Engines_00</Collision_Mesh>
+    <Damage_Particles>Engines_00_FIRE</Damage_Particles>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_Hangar_01">
+    <Type>HARD_POINT_FIGHTER_BAY</Type>
+    <Is_Targetable>Yes</Is_Targetable>
+    <Is_Destroyable>Yes</Is_Destroyable>
+    <Attachment_Bone>Hangar_00</Attachment_Bone>
+    <Collision_Mesh>Hangar_00</Collision_Mesh>
+    <Damage_Particles>Hangar_00_FIRE</Damage_Particles>
+    <Tooltip_Text>TEXT_FIGHTER_BAY_HARDPOINT</Tooltip_Text>
+    <Health>1500.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Bay_Death</Death_Explosion_SFXEvent>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_Hangar_02">
+    <Type>HARD_POINT_FIGHTER_BAY</Type>
+    <Is_Targetable>Yes</Is_Targetable>
+    <Is_Destroyable>Yes</Is_Destroyable>
+    <Attachment_Bone>Hangar_01</Attachment_Bone>
+    <Collision_Mesh>Hangar_01</Collision_Mesh>
+    <Damage_Particles>Hangar_01_FIRE</Damage_Particles>
+    <Tooltip_Text>TEXT_FIGHTER_BAY_HARDPOINT</Tooltip_Text>
+    <Health>1500.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Bay_Death</Death_Explosion_SFXEvent>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_Hangar_03">
+    <Type>HARD_POINT_FIGHTER_BAY</Type>
+    <Is_Targetable>Yes</Is_Targetable>
+    <Is_Destroyable>Yes</Is_Destroyable>
+    <Attachment_Bone>Hangar_02</Attachment_Bone>
+    <Collision_Mesh>Hangar_02</Collision_Mesh>
+    <Damage_Particles>Hangar_02_FIRE</Damage_Particles>
+    <Tooltip_Text>TEXT_FIGHTER_BAY_HARDPOINT</Tooltip_Text>
+    <Health>1500.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Bay_Death</Death_Explosion_SFXEvent>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_Tractor_Beam">
+    <Type>HARD_POINT_TRACTOR_BEAM</Type>
+    <Tooltip_Text>TEXT_TRACTOR_BEAM_HARDPOINT</Tooltip_Text>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Health>1500.0</Health>
+    <Attachment_Bone>Tractor_Beam</Attachment_Bone>
+    <Collision_Mesh>Tractor_Beam</Collision_Mesh>
+    <Damage_Particles>Tractor_Beam_FIRE</Damage_Particles>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Bay_Death</Death_Explosion_SFXEvent>
+  </HardPoint>
+
+  <HardPoint Name="CN_HP_Starhawk_Hull">
+    <Type>HARD_POINT_DUMMY_ART</Type>
+    <Tooltip_Text>TEXT_HULL_HARDPOINT</Tooltip_Text>
+    <Is_Targetable>Yes</Is_Targetable>
+    <Is_Destroyable>Yes</Is_Destroyable>
+    <Health>7000.0</Health>
+    <Attachment_Bone>ROOT</Attachment_Bone>
+    <Collision_Mesh>ROOT</Collision_Mesh>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_Hull_Dummy">
+    <Type>HARD_POINT_DUMMY_ART</Type>
+    <Tooltip_Text>TEXT_HULL_HARDPOINT</Tooltip_Text>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Health>0.0</Health>
+    <Attachment_Bone>ROOT</Attachment_Bone>
+    <Collision_Mesh>ROOT</Collision_Mesh>
+  </HardPoint>
+
+  <HardPoint Name="CN_HP_Starhawk_Weapon_Turret_01">
+    <Type>HARD_POINT_WEAPON_LASER</Type>
+    <Is_Targetable>Yes</Is_Targetable>
+    <Is_Destroyable>Yes</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_TURBOLASER_HEAVY_LR_DUAL</Tooltip_Text>
+    <Health>750.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Model_To_Attach>CN_Starhawk_Turret_00.ALO</Model_To_Attach>
+    <Attachment_Bone>OTLT_00</Attachment_Bone>
+    <Collision_Mesh>OTLT_00</Collision_Mesh>
+    
+    <Damage_Particles>OTLT_00_FIRE</Damage_Particles>
+    <Fire_Bone_A>MuzzleA_00</Fire_Bone_A>
+    <Fire_Bone_B>MuzzleA_00</Fire_Bone_B>
+    <Turret_Bone_Name>TURRET</Turret_Bone_Name>
+    <Barrel_Bone_Name>BARREL</Barrel_Bone_Name>
+    <Randomize_Between_Fire_Bones>No</Randomize_Between_Fire_Bones>
+    <Fire_Cone_Width>100.0</Fire_Cone_Width>
+    <Fire_Cone_Height>80.0</Fire_Cone_Height>
+    <Allow_Opportunity_Fire_When_Targeting>True</Allow_Opportunity_Fire_When_Targeting>
+    <Allow_Opportunity_Fire_When_Idle>True</Allow_Opportunity_Fire_When_Idle>
+    <Is_Turret>Yes</Is_Turret>
+    <Turret_Rest_Angle>0.0, 0.0, 0.0</Turret_Rest_Angle>
+    <Turret_Rotation_Offset>0.0, 0.0, 0.0</Turret_Rotation_Offset>
+    <Turret_Rotate_Speed>1.0</Turret_Rotate_Speed>
+    <!--    <Projectile_Appearance_Delay_Frames>40</Projectile_Appearance_Delay_Frames>-->
+    <Turret_Rotate_Extent_Degrees>100.0</Turret_Rotate_Extent_Degrees>
+    <Turret_Elevate_Extent_Degrees>80.0</Turret_Elevate_Extent_Degrees>
+    <Fire_Projectile_Type>Proj_Space_TL_Heavy_LR_Dual_Red</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds Editor_Mod_Multiplication="1.33">24.5</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds Editor_Mod_Multiplication="1.33">25.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count Editor_Ignore="Yes">4</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds Editor_Mod_Multiplication="0.05">0.317</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>4500.0</Fire_Range_Distance>
+    <Fire_SFXEvent Editor_Ignore="yes">Empire_Turbolaser_Original_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,80.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,80.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,70.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,50.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,25.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,70.0</Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+    <Fire_When_In_Power_To_Weapons_Mode>Yes</Fire_When_In_Power_To_Weapons_Mode>
+    <Power_To_Weapons_Mode_Weapon_Delay_Multiplier>0.33</Power_To_Weapons_Mode_Weapon_Delay_Multiplier>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_Weapon_Turret_02">
+    <Type>HARD_POINT_WEAPON_LASER</Type>
+    <Is_Targetable>Yes</Is_Targetable>
+    <Is_Destroyable>Yes</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_TURBOLASER_HEAVY_LR_DUAL</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Model_To_Attach>CN_Starhawk_Turret_01.ALO</Model_To_Attach>
+    <Attachment_Bone>OTLT_01</Attachment_Bone>
+    <Collision_Mesh>OTLT_01</Collision_Mesh>
+    <Damage_Particles>OTLT_01_FIRE</Damage_Particles>
+    <Fire_Bone_A>MuzzleA_00</Fire_Bone_A>
+    <Fire_Bone_B>MuzzleA_00</Fire_Bone_B>
+    <Turret_Bone_Name>TURRET</Turret_Bone_Name>
+    <Barrel_Bone_Name>BARREL</Barrel_Bone_Name>
+    <Randomize_Between_Fire_Bones>No</Randomize_Between_Fire_Bones>
+    <Fire_Cone_Width>100.0</Fire_Cone_Width>
+    <Fire_Cone_Height>80.0</Fire_Cone_Height>
+    <Allow_Opportunity_Fire_When_Targeting>True</Allow_Opportunity_Fire_When_Targeting>
+    <Allow_Opportunity_Fire_When_Idle>True</Allow_Opportunity_Fire_When_Idle>
+    <Is_Turret>Yes</Is_Turret>
+    <Turret_Rest_Angle>0.0, 0.0, 0.0</Turret_Rest_Angle>
+    <Turret_Rotation_Offset>0.0, 0.0, 0.0</Turret_Rotation_Offset>
+    <Turret_Rotate_Speed>1.0</Turret_Rotate_Speed>
+    <!--    <Projectile_Appearance_Delay_Frames>40</Projectile_Appearance_Delay_Frames>-->
+    <Turret_Rotate_Extent_Degrees>100.0</Turret_Rotate_Extent_Degrees>
+    <Turret_Elevate_Extent_Degrees>80.0</Turret_Elevate_Extent_Degrees>
+    <Fire_Projectile_Type>Proj_Space_TL_Heavy_LR_Dual_Red</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds Editor_Mod_Multiplication="1.33">24.5</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds Editor_Mod_Multiplication="1.33">25.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count Editor_Ignore="Yes">4</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds Editor_Mod_Multiplication="0.05">0.317</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>4500.0</Fire_Range_Distance>
+    <Fire_SFXEvent Editor_Ignore="yes">Empire_Turbolaser_Original_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,80.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,80.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,70.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,50.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,25.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,70.0</Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+    <Fire_When_In_Power_To_Weapons_Mode>Yes</Fire_When_In_Power_To_Weapons_Mode>
+    <Power_To_Weapons_Mode_Weapon_Delay_Multiplier>0.33</Power_To_Weapons_Mode_Weapon_Delay_Multiplier>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_Weapon_Turret_03">
+    <Type>HARD_POINT_WEAPON_LASER</Type>
+    <Is_Targetable>Yes</Is_Targetable>
+    <Is_Destroyable>Yes</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_TURBOLASER_HEAVY_LR_DUAL</Tooltip_Text>
+    <Health>750.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Model_To_Attach>CN_Starhawk_Turret_02.ALO</Model_To_Attach>
+    <Attachment_Bone>OTLT_02</Attachment_Bone>
+    <Collision_Mesh>OTLT_02</Collision_Mesh>
+    <Damage_Particles>OTLT_02_FIRE</Damage_Particles>
+    <Fire_Bone_A>MuzzleA_00</Fire_Bone_A>
+    <Fire_Bone_B>MuzzleA_00</Fire_Bone_B>
+    <Turret_Bone_Name>TURRET</Turret_Bone_Name>
+    <Barrel_Bone_Name>BARREL</Barrel_Bone_Name>
+    <Randomize_Between_Fire_Bones>No</Randomize_Between_Fire_Bones>
+    <Fire_Cone_Width>100.0</Fire_Cone_Width>
+    <Fire_Cone_Height>80.0</Fire_Cone_Height>
+    <Allow_Opportunity_Fire_When_Targeting>True</Allow_Opportunity_Fire_When_Targeting>
+    <Allow_Opportunity_Fire_When_Idle>True</Allow_Opportunity_Fire_When_Idle>
+    <Is_Turret>Yes</Is_Turret>
+    <Turret_Rest_Angle>0.0, 0.0, 0.0</Turret_Rest_Angle>
+    <Turret_Rotation_Offset>0.0, 0.0, 0.0</Turret_Rotation_Offset>
+    <Turret_Rotate_Speed>1.0</Turret_Rotate_Speed>
+    <!--    <Projectile_Appearance_Delay_Frames>40</Projectile_Appearance_Delay_Frames>-->
+    <Turret_Rotate_Extent_Degrees>100.0</Turret_Rotate_Extent_Degrees>
+    <Turret_Elevate_Extent_Degrees>80.0</Turret_Elevate_Extent_Degrees>
+    <Fire_Projectile_Type>Proj_Space_TL_Heavy_LR_Dual_Red</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds Editor_Mod_Multiplication="1.33">24.5</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds Editor_Mod_Multiplication="1.33">25.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count Editor_Ignore="Yes">4</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds Editor_Mod_Multiplication="0.05">0.317</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>4500.0</Fire_Range_Distance>
+    <Fire_SFXEvent Editor_Ignore="yes">Empire_Turbolaser_Original_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,80.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,80.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,70.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,50.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,25.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,70.0</Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+    <Fire_When_In_Power_To_Weapons_Mode>Yes</Fire_When_In_Power_To_Weapons_Mode>
+    <Power_To_Weapons_Mode_Weapon_Delay_Multiplier>0.33</Power_To_Weapons_Mode_Weapon_Delay_Multiplier>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_Weapon_Turret_04">
+    <Type>HARD_POINT_WEAPON_LASER</Type>
+    <Is_Targetable>Yes</Is_Targetable>
+    <Is_Destroyable>Yes</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_TURBOLASER_HEAVY_LR_DUAL</Tooltip_Text>
+    <Health>750.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Model_To_Attach>CN_Starhawk_Turret_03.ALO</Model_To_Attach>
+    <Attachment_Bone>OTLT_03</Attachment_Bone>
+    <Collision_Mesh>OTLT_03</Collision_Mesh>
+    <Damage_Particles>OTLT_03_FIRE</Damage_Particles>
+    <Fire_Bone_A>MuzzleA_00</Fire_Bone_A>
+    <Fire_Bone_B>MuzzleA_00</Fire_Bone_B>
+    <Turret_Bone_Name>TURRET</Turret_Bone_Name>
+    <Barrel_Bone_Name>BARREL</Barrel_Bone_Name>
+    <Randomize_Between_Fire_Bones>No</Randomize_Between_Fire_Bones>
+    <Fire_Cone_Width>100.0</Fire_Cone_Width>
+    <Fire_Cone_Height>80.0</Fire_Cone_Height>
+    <Allow_Opportunity_Fire_When_Targeting>True</Allow_Opportunity_Fire_When_Targeting>
+    <Allow_Opportunity_Fire_When_Idle>True</Allow_Opportunity_Fire_When_Idle>
+    <Is_Turret>Yes</Is_Turret>
+    <Turret_Rest_Angle>0.0, 0.0, 0.0</Turret_Rest_Angle>
+    <Turret_Rotation_Offset>0.0, 0.0, 0.0</Turret_Rotation_Offset>
+    <Turret_Rotate_Speed>1.0</Turret_Rotate_Speed>
+    <!--    <Projectile_Appearance_Delay_Frames>40</Projectile_Appearance_Delay_Frames>-->
+    <Turret_Rotate_Extent_Degrees>100.0</Turret_Rotate_Extent_Degrees>
+    <Turret_Elevate_Extent_Degrees>80.0</Turret_Elevate_Extent_Degrees>
+    <Fire_Projectile_Type>Proj_Space_TL_Heavy_LR_Dual_Red</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds Editor_Mod_Multiplication="1.33">24.5</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds Editor_Mod_Multiplication="1.33">25.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count Editor_Ignore="Yes">4</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds Editor_Mod_Multiplication="0.05">0.317</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>4500.0</Fire_Range_Distance>
+    <Fire_SFXEvent Editor_Ignore="yes">Empire_Turbolaser_Original_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance> Fighter, 80.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Bomber, 80.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Gunship, 70.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Corvette, 50.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Frigate, 25.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Cruiser, 15.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Capital, 10.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> SpaceStructure, 10.0 </Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+    <Fire_When_In_Power_To_Weapons_Mode>Yes</Fire_When_In_Power_To_Weapons_Mode>
+    <Power_To_Weapons_Mode_Weapon_Delay_Multiplier>0.33</Power_To_Weapons_Mode_Weapon_Delay_Multiplier>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_Weapon_Turret_05">
+    <Type>HARD_POINT_WEAPON_LASER</Type>
+    <Is_Targetable>Yes</Is_Targetable>
+    <Is_Destroyable>Yes</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_TURBOLASER_HEAVY_LR_DUAL</Tooltip_Text>
+    <Health>750.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Model_To_Attach>CN_Starhawk_Turret_04.ALO</Model_To_Attach>
+    <Attachment_Bone>OTLT_04</Attachment_Bone>
+    <Collision_Mesh>OTLT_04</Collision_Mesh>
+    <Damage_Particles>OTLT_04_FIRE</Damage_Particles>
+    <Fire_Bone_A>MuzzleA_00</Fire_Bone_A>
+    <Fire_Bone_B>MuzzleA_00</Fire_Bone_B>
+    <Turret_Bone_Name>TURRET</Turret_Bone_Name>
+    <Barrel_Bone_Name>BARREL</Barrel_Bone_Name>
+    <Randomize_Between_Fire_Bones>No</Randomize_Between_Fire_Bones>
+    <Fire_Cone_Width>100.0</Fire_Cone_Width>
+    <Fire_Cone_Height>80.0</Fire_Cone_Height>
+    <Allow_Opportunity_Fire_When_Targeting>True</Allow_Opportunity_Fire_When_Targeting>
+    <Allow_Opportunity_Fire_When_Idle>True</Allow_Opportunity_Fire_When_Idle>
+    <Is_Turret>Yes</Is_Turret>
+    <Turret_Rest_Angle>0.0, 0.0, 0.0</Turret_Rest_Angle>
+    <Turret_Rotation_Offset>0.0, 0.0, 0.0</Turret_Rotation_Offset>
+    <Turret_Rotate_Speed>1.0</Turret_Rotate_Speed>
+    <!--    <Projectile_Appearance_Delay_Frames>40</Projectile_Appearance_Delay_Frames>-->
+    <Turret_Rotate_Extent_Degrees>100.0</Turret_Rotate_Extent_Degrees>
+    <Turret_Elevate_Extent_Degrees>80.0</Turret_Elevate_Extent_Degrees>
+    <Fire_Projectile_Type>Proj_Space_TL_Heavy_LR_Dual_Red</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds Editor_Mod_Multiplication="1.33">24.5</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds Editor_Mod_Multiplication="1.33">25.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count Editor_Ignore="Yes">4</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds Editor_Mod_Multiplication="0.05">0.317</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>4500.0</Fire_Range_Distance>
+    <Fire_SFXEvent Editor_Ignore="yes">Empire_Turbolaser_Original_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance> Fighter, 80.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Bomber, 80.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Gunship, 70.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Corvette, 50.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Frigate, 25.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Cruiser, 15.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Capital, 10.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> SpaceStructure, 10.0 </Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+    <Fire_When_In_Power_To_Weapons_Mode>Yes</Fire_When_In_Power_To_Weapons_Mode>
+    <Power_To_Weapons_Mode_Weapon_Delay_Multiplier>0.33</Power_To_Weapons_Mode_Weapon_Delay_Multiplier>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_Weapon_Turret_06">
+    <Type>HARD_POINT_WEAPON_LASER</Type>
+    <Is_Targetable>Yes</Is_Targetable>
+    <Is_Destroyable>Yes</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_TURBOLASER_HEAVY_LR_DUAL</Tooltip_Text>
+    <Health>750.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Model_To_Attach>CN_Starhawk_Turret_05.ALO</Model_To_Attach>
+    <Attachment_Bone>OTLT_05</Attachment_Bone>
+    <Collision_Mesh>OTLT_05</Collision_Mesh>
+    <Damage_Particles>OTLT_05_FIRE</Damage_Particles>
+    <Fire_Bone_A>MuzzleA_00</Fire_Bone_A>
+    <Fire_Bone_B>MuzzleA_00</Fire_Bone_B>
+    <Turret_Bone_Name>TURRET</Turret_Bone_Name>
+    <Barrel_Bone_Name>BARREL</Barrel_Bone_Name>
+    <Randomize_Between_Fire_Bones>No</Randomize_Between_Fire_Bones>
+    <Fire_Cone_Width>100.0</Fire_Cone_Width>
+    <Fire_Cone_Height>80.0</Fire_Cone_Height>
+    <Allow_Opportunity_Fire_When_Targeting>True</Allow_Opportunity_Fire_When_Targeting>
+    <Allow_Opportunity_Fire_When_Idle>True</Allow_Opportunity_Fire_When_Idle>
+    <Is_Turret>Yes</Is_Turret>
+    <Turret_Rest_Angle>0.0, 0.0, 0.0</Turret_Rest_Angle>
+    <Turret_Rotation_Offset>0.0, 0.0, 0.0</Turret_Rotation_Offset>
+    <Turret_Rotate_Speed>1.0</Turret_Rotate_Speed>
+    <!--    <Projectile_Appearance_Delay_Frames>40</Projectile_Appearance_Delay_Frames>-->
+    <Turret_Rotate_Extent_Degrees>100.0</Turret_Rotate_Extent_Degrees>
+    <Turret_Elevate_Extent_Degrees>80.0</Turret_Elevate_Extent_Degrees>
+    <Fire_Projectile_Type>Proj_Space_TL_Heavy_LR_Dual_Red</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds Editor_Mod_Multiplication="1.33">24.5</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds Editor_Mod_Multiplication="1.33">25.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count Editor_Ignore="Yes">4</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds Editor_Mod_Multiplication="0.05">0.317</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>4500.0</Fire_Range_Distance>
+    <Fire_SFXEvent Editor_Ignore="yes">Empire_Turbolaser_Original_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance> Fighter, 80.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Bomber, 80.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Gunship, 70.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Corvette, 50.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Frigate, 25.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Cruiser, 15.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Capital, 10.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> SpaceStructure, 10.0 </Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+    <Fire_When_In_Power_To_Weapons_Mode>Yes</Fire_When_In_Power_To_Weapons_Mode>
+    <Power_To_Weapons_Mode_Weapon_Delay_Multiplier>0.33</Power_To_Weapons_Mode_Weapon_Delay_Multiplier>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_Weapon_Turret_07">
+    <Type>HARD_POINT_WEAPON_LASER</Type>
+    <Is_Targetable>Yes</Is_Targetable>
+    <Is_Destroyable>Yes</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_TURBOLASER_HEAVY_LR_DUAL</Tooltip_Text>
+    <Health>750.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Model_To_Attach>CN_Starhawk_Turret_06.ALO</Model_To_Attach>
+    <Attachment_Bone>OTLT_06</Attachment_Bone>
+    <Collision_Mesh>OTLT_06</Collision_Mesh>
+    <Damage_Particles>OTLT_06_FIRE</Damage_Particles>
+    <Fire_Bone_A>MuzzleA_00</Fire_Bone_A>
+    <Fire_Bone_B>MuzzleA_00</Fire_Bone_B>
+    <Turret_Bone_Name>TURRET</Turret_Bone_Name>
+    <Barrel_Bone_Name>BARREL</Barrel_Bone_Name>
+    <Randomize_Between_Fire_Bones>No</Randomize_Between_Fire_Bones>
+    <Fire_Cone_Width>100.0</Fire_Cone_Width>
+    <Fire_Cone_Height>80.0</Fire_Cone_Height>
+    <Allow_Opportunity_Fire_When_Targeting>True</Allow_Opportunity_Fire_When_Targeting>
+    <Allow_Opportunity_Fire_When_Idle>True</Allow_Opportunity_Fire_When_Idle>
+    <Is_Turret>Yes</Is_Turret>
+    <Turret_Rest_Angle>0.0, 0.0, 0.0</Turret_Rest_Angle>
+    <Turret_Rotation_Offset>0.0, 0.0, 0.0</Turret_Rotation_Offset>
+    <Turret_Rotate_Speed>1.0</Turret_Rotate_Speed>
+    <!--    <Projectile_Appearance_Delay_Frames>40</Projectile_Appearance_Delay_Frames>-->
+    <Turret_Rotate_Extent_Degrees>100.0</Turret_Rotate_Extent_Degrees>
+    <Turret_Elevate_Extent_Degrees>80.0</Turret_Elevate_Extent_Degrees>
+    <Fire_Projectile_Type>Proj_Space_TL_Heavy_LR_Dual_Red</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds Editor_Mod_Multiplication="1.33">24.5</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds Editor_Mod_Multiplication="1.33">25.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count Editor_Ignore="Yes">4</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds Editor_Mod_Multiplication="0.05">0.317</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>4500.0</Fire_Range_Distance>
+    <Fire_SFXEvent Editor_Ignore="yes">Empire_Turbolaser_Original_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance> Fighter, 80.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Bomber, 80.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Gunship, 70.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Corvette, 50.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Frigate, 25.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Cruiser, 15.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Capital, 10.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> SpaceStructure, 10.0 </Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+    <Fire_When_In_Power_To_Weapons_Mode>Yes</Fire_When_In_Power_To_Weapons_Mode>
+    <Power_To_Weapons_Mode_Weapon_Delay_Multiplier>0.33</Power_To_Weapons_Mode_Weapon_Delay_Multiplier>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_Weapon_Turret_08">
+    <Type>HARD_POINT_WEAPON_LASER</Type>
+    <Is_Targetable>Yes</Is_Targetable>
+    <Is_Destroyable>Yes</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_TURBOLASER_HEAVY_LR_DUAL</Tooltip_Text>
+    <Health>750.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Model_To_Attach>CN_Starhawk_Turret_07.ALO</Model_To_Attach>
+    <Attachment_Bone>OTLT_07</Attachment_Bone>
+    <Collision_Mesh>OTLT_07</Collision_Mesh>
+    <Damage_Particles>OTLT_07_FIRE</Damage_Particles>
+    <Fire_Bone_A>MuzzleA_00</Fire_Bone_A>
+    <Fire_Bone_B>MuzzleA_00</Fire_Bone_B>
+    <Turret_Bone_Name>TURRET</Turret_Bone_Name>
+    <Barrel_Bone_Name>BARREL</Barrel_Bone_Name>
+    <Randomize_Between_Fire_Bones>No</Randomize_Between_Fire_Bones>
+    <Fire_Cone_Width>100.0</Fire_Cone_Width>
+    <Fire_Cone_Height>80.0</Fire_Cone_Height>
+    <Allow_Opportunity_Fire_When_Targeting>True</Allow_Opportunity_Fire_When_Targeting>
+    <Allow_Opportunity_Fire_When_Idle>True</Allow_Opportunity_Fire_When_Idle>
+    <Is_Turret>Yes</Is_Turret>
+    <Turret_Rest_Angle>0.0, 0.0, 0.0</Turret_Rest_Angle>
+    <Turret_Rotation_Offset>0.0, 0.0, 0.0</Turret_Rotation_Offset>
+    <Turret_Rotate_Speed>1.0</Turret_Rotate_Speed>
+    <!--    <Projectile_Appearance_Delay_Frames>40</Projectile_Appearance_Delay_Frames>-->
+    <Turret_Rotate_Extent_Degrees>100.0</Turret_Rotate_Extent_Degrees>
+    <Turret_Elevate_Extent_Degrees>80.0</Turret_Elevate_Extent_Degrees>
+    <Fire_Projectile_Type>Proj_Space_TL_Heavy_LR_Dual_Red</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds Editor_Mod_Multiplication="1.33">24.5</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds Editor_Mod_Multiplication="1.33">25.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count Editor_Ignore="Yes">4</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds Editor_Mod_Multiplication="0.05">0.317</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>4500.0</Fire_Range_Distance>
+    <Fire_SFXEvent Editor_Ignore="yes">Empire_Turbolaser_Original_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance> Fighter, 80.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Bomber, 80.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Gunship, 70.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Corvette, 50.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Frigate, 25.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Cruiser, 15.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Capital, 10.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> SpaceStructure, 10.0 </Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+    <Fire_When_In_Power_To_Weapons_Mode>Yes</Fire_When_In_Power_To_Weapons_Mode>
+    <Power_To_Weapons_Mode_Weapon_Delay_Multiplier>0.33</Power_To_Weapons_Mode_Weapon_Delay_Multiplier>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_Weapon_Turret_09">
+    <Type>HARD_POINT_WEAPON_LASER</Type>
+    <Is_Targetable>Yes</Is_Targetable>
+    <Is_Destroyable>Yes</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_TURBOLASER_HEAVY_LR_DUAL</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Model_To_Attach>CN_Starhawk_Turret_08.ALO</Model_To_Attach>
+    <Attachment_Bone>OTLT_08</Attachment_Bone>
+    <Collision_Mesh>OTLT_08</Collision_Mesh>
+    <Damage_Particles>OTLT_08_FIRE</Damage_Particles>
+    <Fire_Bone_A>MuzzleA_00</Fire_Bone_A>
+    <Fire_Bone_B>MuzzleA_00</Fire_Bone_B>
+    <Turret_Bone_Name>TURRET</Turret_Bone_Name>
+    <Barrel_Bone_Name>BARREL</Barrel_Bone_Name>
+    <Randomize_Between_Fire_Bones>No</Randomize_Between_Fire_Bones>
+    <Fire_Cone_Width>100.0</Fire_Cone_Width>
+    <Fire_Cone_Height>80.0</Fire_Cone_Height>
+    <Allow_Opportunity_Fire_When_Targeting>True</Allow_Opportunity_Fire_When_Targeting>
+    <Allow_Opportunity_Fire_When_Idle>True</Allow_Opportunity_Fire_When_Idle>
+    <Is_Turret>Yes</Is_Turret>
+    <Turret_Rest_Angle>0.0, 0.0, 0.0</Turret_Rest_Angle>
+    <Turret_Rotation_Offset>0.0, 0.0, 0.0</Turret_Rotation_Offset>
+    <Turret_Rotate_Speed>1.0</Turret_Rotate_Speed>
+    <!--    <Projectile_Appearance_Delay_Frames>40</Projectile_Appearance_Delay_Frames>-->
+    <Turret_Rotate_Extent_Degrees>100.0</Turret_Rotate_Extent_Degrees>
+    <Turret_Elevate_Extent_Degrees>80.0</Turret_Elevate_Extent_Degrees>
+    <Fire_Projectile_Type>Proj_Space_TL_Heavy_LR_Dual_Red</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds Editor_Mod_Multiplication="1.33">24.5</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds Editor_Mod_Multiplication="1.33">25.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count Editor_Ignore="Yes">4</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds Editor_Mod_Multiplication="0.05">0.317</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>4500.0</Fire_Range_Distance>
+    <Fire_SFXEvent Editor_Ignore="yes">Empire_Turbolaser_Original_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance> Fighter, 80.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Bomber, 80.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Gunship, 70.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Corvette, 50.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Frigate, 25.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Cruiser, 15.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Capital, 10.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> SpaceStructure, 10.0 </Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+    <Fire_When_In_Power_To_Weapons_Mode>Yes</Fire_When_In_Power_To_Weapons_Mode>
+    <Power_To_Weapons_Mode_Weapon_Delay_Multiplier>0.33</Power_To_Weapons_Mode_Weapon_Delay_Multiplier>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_Weapon_Turret_10">
+    <Type>HARD_POINT_WEAPON_LASER</Type>
+    <Is_Targetable>Yes</Is_Targetable>
+    <Is_Destroyable>Yes</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_TURBOLASER_HEAVY_LR_DUAL</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Model_To_Attach>CN_Starhawk_Turret_09.ALO</Model_To_Attach>
+    <Attachment_Bone>OTLT_09</Attachment_Bone>
+    <Collision_Mesh>OTLT_09</Collision_Mesh>
+    <Damage_Particles>OTLT_09_FIRE</Damage_Particles>
+    <Fire_Bone_A>MuzzleA_00</Fire_Bone_A>
+    <Fire_Bone_B>MuzzleA_00</Fire_Bone_B>
+    <Turret_Bone_Name>TURRET</Turret_Bone_Name>
+    <Barrel_Bone_Name>BARREL</Barrel_Bone_Name>
+    <Randomize_Between_Fire_Bones>No</Randomize_Between_Fire_Bones>
+    <Fire_Cone_Width>100.0</Fire_Cone_Width>
+    <Fire_Cone_Height>80.0</Fire_Cone_Height>
+    <Allow_Opportunity_Fire_When_Targeting>True</Allow_Opportunity_Fire_When_Targeting>
+    <Allow_Opportunity_Fire_When_Idle>True</Allow_Opportunity_Fire_When_Idle>
+    <Is_Turret>Yes</Is_Turret>
+    <Turret_Rest_Angle>0.0, 0.0, 0.0</Turret_Rest_Angle>
+    <Turret_Rotation_Offset>0.0, 0.0, 0.0</Turret_Rotation_Offset>
+    <Turret_Rotate_Speed>1.0</Turret_Rotate_Speed>
+    <!--    <Projectile_Appearance_Delay_Frames>40</Projectile_Appearance_Delay_Frames>-->
+    <Turret_Rotate_Extent_Degrees>100.0</Turret_Rotate_Extent_Degrees>
+    <Turret_Elevate_Extent_Degrees>80.0</Turret_Elevate_Extent_Degrees>
+    <Fire_Projectile_Type>Proj_Space_TL_Heavy_LR_Dual_Red</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds Editor_Mod_Multiplication="1.33">24.5</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds Editor_Mod_Multiplication="1.33">25.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count Editor_Ignore="Yes">4</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds Editor_Mod_Multiplication="0.05">0.317</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>4500.0</Fire_Range_Distance>
+    <Fire_SFXEvent Editor_Ignore="yes">Empire_Turbolaser_Original_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance> Fighter, 80.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Bomber, 80.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Gunship, 70.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Corvette, 50.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Frigate, 25.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Cruiser, 15.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Capital, 10.0 </Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> SpaceStructure, 10.0 </Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+    <Fire_When_In_Power_To_Weapons_Mode>Yes</Fire_When_In_Power_To_Weapons_Mode>
+    <Power_To_Weapons_Mode_Weapon_Delay_Multiplier>0.33</Power_To_Weapons_Mode_Weapon_Delay_Multiplier>
+  </HardPoint>
+
+  <HardPoint Name="CN_HP_Starhawk_Ion_01">
+    <Type>HARD_POINT_WEAPON_ION_CANNON</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_STUNION_HEAVY_DUAL</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+    <Attachment_Bone>Ion_00</Attachment_Bone>
+    <Collision_Mesh>Ion_00</Collision_Mesh>
+    <Fire_Bone_A>Ion_00</Fire_Bone_A>
+    <Fire_Bone_B>Ion_00</Fire_Bone_B>
+    <Fire_Cone_Width>160.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_IonCannon_Stun_Heavy_Dual</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>21.5</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>22.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>2</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>3250.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Ion_Cannon_Long_Range_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,90.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,35.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Gunship, 130.0 </Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_Ion_02">
+    <Type>HARD_POINT_WEAPON_ION_CANNON</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_STUNION_HEAVY_DUAL</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+    <Attachment_Bone>Ion_01</Attachment_Bone>
+    <Collision_Mesh>Ion_01</Collision_Mesh>
+    <Fire_Bone_A>Ion_01</Fire_Bone_A>
+    <Fire_Bone_B>Ion_01</Fire_Bone_B>
+    <Fire_Cone_Width>160.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_IonCannon_Stun_Heavy_Dual</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>21.5</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>22.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>2</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>3250.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Ion_Cannon_Long_Range_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,90.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,35.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Gunship, 130.0 </Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_Ion_03">
+    <Type>HARD_POINT_WEAPON_ION_CANNON</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_STUNION_HEAVY_DUAL</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+    <Attachment_Bone>Ion_02</Attachment_Bone>
+    <Collision_Mesh>Ion_02</Collision_Mesh>
+    <Fire_Bone_A>Ion_02</Fire_Bone_A>
+    <Fire_Bone_B>Ion_02</Fire_Bone_B>
+    <Fire_Cone_Width>160.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_IonCannon_Stun_Heavy_Dual</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>21.5</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>22.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>2</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>3250.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Ion_Cannon_Long_Range_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,90.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,35.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Gunship, 130.0 </Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_Ion_04">
+    <Type>HARD_POINT_WEAPON_ION_CANNON</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_STUNION_HEAVY_DUAL</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+    <Attachment_Bone>Ion_03</Attachment_Bone>
+    <Collision_Mesh>Ion_03</Collision_Mesh>
+    <Fire_Bone_A>Ion_03</Fire_Bone_A>
+    <Fire_Bone_B>Ion_03</Fire_Bone_B>
+    <Fire_Cone_Width>160.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_IonCannon_Stun_Heavy_Dual</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>21.5</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>22.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>2</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>3250.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Ion_Cannon_Long_Range_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,90.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,35.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Gunship, 130.0 </Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_Ion_05">
+    <Type>HARD_POINT_WEAPON_ION_CANNON</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_IONCANNON_HEAVY_SHIELD_DUAL</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Model_To_Attach />
+    <Attachment_Bone>Ion_04</Attachment_Bone>
+    <Collision_Mesh>Ion_04</Collision_Mesh>
+    <Fire_Bone_A>Ion_04</Fire_Bone_A>
+    <Fire_Bone_B>Ion_04</Fire_Bone_B>
+    <Fire_Cone_Width>160.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_IonCannon_Shield_Heavy_Dual</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>21.5</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>22.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>2</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>3250.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Ion_Cannon_Long_Range_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,90.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,35.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Gunship, 130.0 </Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_Ion_06">
+    <Type>HARD_POINT_WEAPON_ION_CANNON</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_IONCANNON_HEAVY_SHIELD_DUAL</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Model_To_Attach />
+    <Attachment_Bone>Ion_05</Attachment_Bone>
+    <Collision_Mesh>Ion_05</Collision_Mesh>
+    <Fire_Bone_A>Ion_05</Fire_Bone_A>
+    <Fire_Bone_B>Ion_05</Fire_Bone_B>
+    <Fire_Cone_Width>160.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_IonCannon_Shield_Heavy_Dual</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>21.5</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>22.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>2</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>3250.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Ion_Cannon_Long_Range_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,90.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,35.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Gunship, 130.0 </Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_Ion_07">
+    <Type>HARD_POINT_WEAPON_ION_CANNON</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_IONCANNON_HEAVY_SHIELD_DUAL</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Model_To_Attach />
+    <Attachment_Bone>Ion_06</Attachment_Bone>
+    <Collision_Mesh>Ion_06</Collision_Mesh>
+    <Fire_Bone_A>Ion_06</Fire_Bone_A>
+    <Fire_Bone_B>Ion_06</Fire_Bone_B>
+    <Fire_Cone_Width>160.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_IonCannon_Shield_Heavy_Dual</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>21.5</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>22.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>2</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>3250.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Ion_Cannon_Long_Range_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,90.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,35.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Gunship, 130.0 </Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_Ion_08">
+    <Type>HARD_POINT_WEAPON_ION_CANNON</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_IONCANNON_HEAVY_SHIELD_DUAL</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Model_To_Attach />
+    <Attachment_Bone>Ion_07</Attachment_Bone>
+    <Collision_Mesh>Ion_07</Collision_Mesh>
+    <Fire_Bone_A>Ion_06</Fire_Bone_A>
+    <Fire_Bone_B>Ion_06</Fire_Bone_B>
+    <Fire_Cone_Width>160.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_IonCannon_Shield_Heavy_Dual</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>21.5</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>22.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>2</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>3250.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Ion_Cannon_Long_Range_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,90.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,35.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Gunship, 130.0 </Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_Ion_09">
+    <Type>HARD_POINT_WEAPON_ION_CANNON</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_STUNION_HEAVY_DUAL</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Model_To_Attach />
+    <Attachment_Bone>Ion_08</Attachment_Bone>
+    <Collision_Mesh>Ion_08</Collision_Mesh>
+    <Fire_Bone_A>Ion_08</Fire_Bone_A>
+    <Fire_Bone_B>Ion_08</Fire_Bone_B>
+    <Fire_Cone_Width>160.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_IonCannon_Stun_Heavy_Dual</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>21.5</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>22.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>2</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>3250.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Ion_Cannon_Long_Range_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,90.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,35.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Gunship, 130.0 </Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_Ion_10">
+    <Type>HARD_POINT_WEAPON_ION_CANNON</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_STUNION_HEAVY_DUAL</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Model_To_Attach />
+    <Attachment_Bone>Ion_09</Attachment_Bone>
+    <Collision_Mesh>Ion_09</Collision_Mesh>
+    <Fire_Bone_A>Ion_09</Fire_Bone_A>
+    <Fire_Bone_B>Ion_09</Fire_Bone_B>
+    <Fire_Cone_Width>160.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_IonCannon_Stun_Heavy_Dual</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>21.5</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>22.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>2</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>3250.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Ion_Cannon_Long_Range_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,90.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,35.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Gunship, 130.0 </Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+  </HardPoint>
+
+  <HardPoint Name="CN_HP_Starhawk_TL_01">
+    <Type>HARD_POINT_WEAPON_MASS_DRIVER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_TURBOLASER_HEAVY_DUAL</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Model_To_Attach />
+    <Attachment_Bone>Turbolaser_00</Attachment_Bone>
+    <Collision_Mesh>Turbolaser_00</Collision_Mesh>
+    <Fire_Bone_A>Turbolaser_00</Fire_Bone_A>
+    <Fire_Bone_B>Turbolaser_00</Fire_Bone_B>
+    <Fire_Cone_Width>160.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_TL_Heavy_Dual_Red</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>21.5</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>22.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count Editor_Ignore="Yes">2</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>3000.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Rebel_Heavy_Turbolaser_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,90.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,35.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Gunship, 120.0 </Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_TL_02">
+    <Type>HARD_POINT_WEAPON_MASS_DRIVER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_TURBOLASER_HEAVY_DUAL</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Model_To_Attach />
+    <Attachment_Bone>Turbolaser_01</Attachment_Bone>
+    <Collision_Mesh>Turbolaser_01</Collision_Mesh>
+    <Fire_Bone_A>Turbolaser_01</Fire_Bone_A>
+    <Fire_Bone_B>Turbolaser_01</Fire_Bone_B>
+    <Fire_Cone_Width>160.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_TL_Heavy_Dual_Red</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>21.5</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>22.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count Editor_Ignore="Yes">2</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>3000.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Rebel_Heavy_Turbolaser_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,90.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,35.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Gunship, 120.0 </Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_TL_03">
+    <Type>HARD_POINT_WEAPON_MASS_DRIVER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_TURBOLASER_HEAVY_DUAL</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Model_To_Attach />
+    <Attachment_Bone>Turbolaser_02</Attachment_Bone>
+    <Collision_Mesh>Turbolaser_02</Collision_Mesh>
+    <Fire_Bone_A>Turbolaser_02</Fire_Bone_A>
+    <Fire_Bone_B>Turbolaser_02</Fire_Bone_B>
+    <Fire_Cone_Width>160.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_TL_Heavy_Dual_Red</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>21.5</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>22.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count Editor_Ignore="Yes">2</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>3000.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Rebel_Heavy_Turbolaser_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,90.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,35.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Gunship, 120.0 </Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_TL_04">
+    <Type>HARD_POINT_WEAPON_MASS_DRIVER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_TURBOLASER_HEAVY_DUAL</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Model_To_Attach />
+    <Attachment_Bone>Turbolaser_03</Attachment_Bone>
+    <Collision_Mesh>Turbolaser_03</Collision_Mesh>
+    <Fire_Bone_A>Turbolaser_03</Fire_Bone_A>
+    <Fire_Bone_B>Turbolaser_03</Fire_Bone_B>
+    <Fire_Cone_Width>160.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_TL_Heavy_Dual_Red</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>21.5</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>22.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count Editor_Ignore="Yes">2</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>3000.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Rebel_Heavy_Turbolaser_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,90.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,35.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Gunship, 120.0 </Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_TL_05">
+    <Type>HARD_POINT_WEAPON_MASS_DRIVER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_TURBOLASER_HEAVY_DUAL</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Model_To_Attach />
+    <Attachment_Bone>Turbolaser_04</Attachment_Bone>
+    <Collision_Mesh>Turbolaser_04</Collision_Mesh>
+    <Fire_Bone_A>Turbolaser_04</Fire_Bone_A>
+    <Fire_Bone_B>Turbolaser_04</Fire_Bone_B>
+    <Fire_Cone_Width>160.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_TL_Heavy_Dual_Red</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>21.5</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>22.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count Editor_Ignore="Yes">2</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>3000.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Rebel_Heavy_Turbolaser_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,90.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,35.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Gunship, 120.0 </Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_TL_06">
+    <Type>HARD_POINT_WEAPON_MASS_DRIVER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_TURBOLASER_HEAVY_DUAL</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Model_To_Attach />
+    <Attachment_Bone>Turbolaser_05</Attachment_Bone>
+    <Collision_Mesh>Turbolaser_05</Collision_Mesh>
+    <Fire_Bone_A>Turbolaser_05</Fire_Bone_A>
+    <Fire_Bone_B>Turbolaser_05</Fire_Bone_B>
+    <Fire_Cone_Width>160.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_TL_Heavy_Dual_Red</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>21.5</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>22.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count Editor_Ignore="Yes">2</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>3000.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Rebel_Heavy_Turbolaser_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,90.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,35.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Gunship, 120.0 </Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_TL_07">
+    <Type>HARD_POINT_WEAPON_MASS_DRIVER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_TURBOLASER_HEAVY_DUAL</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Model_To_Attach />
+    <Attachment_Bone>Turbolaser_06</Attachment_Bone>
+    <Collision_Mesh>Turbolaser_06</Collision_Mesh>
+    <Fire_Bone_A>Turbolaser_06</Fire_Bone_A>
+    <Fire_Bone_B>Turbolaser_06</Fire_Bone_B>
+    <Fire_Cone_Width>160.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_TL_Heavy_Dual_Red</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>21.5</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>22.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count Editor_Ignore="Yes">2</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>3000.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Rebel_Heavy_Turbolaser_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,90.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,35.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Gunship, 120.0 </Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_TL_08">
+    <Type>HARD_POINT_WEAPON_MASS_DRIVER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_TURBOLASER_HEAVY_DUAL</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Model_To_Attach />
+    <Attachment_Bone>Turbolaser_07</Attachment_Bone>
+    <Collision_Mesh>Turbolaser_07</Collision_Mesh>
+    <Fire_Bone_A>Turbolaser_07</Fire_Bone_A>
+    <Fire_Bone_B>Turbolaser_07</Fire_Bone_B>
+    <Fire_Cone_Width>160.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_TL_Heavy_Dual_Red</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>21.5</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>22.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count Editor_Ignore="Yes">2</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>3000.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Rebel_Heavy_Turbolaser_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,120.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,90.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,35.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Gunship, 120.0 </Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+  </HardPoint>
+
+  <HardPoint Name="CN_HP_Starhawk_Assault_MSL_01">
+    <Type>HARD_POINT_WEAPON_MISSILE</Type>
+    <Is_Targetable>Yes</Is_Targetable>
+    <Is_Destroyable>Yes</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_CONCUSSIONMISSILE</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+    <Attachment_Bone>ConMil_00</Attachment_Bone>
+    <Collision_Mesh>ConMil_00</Collision_Mesh>
+    <Fire_Bone_A>ConMil_00</Fire_Bone_A>
+    <Fire_Bone_B>ConMil_00</Fire_Bone_B>
+    <Damage_Particles>ConMil_00_FIRE</Damage_Particles>
+    <Randomize_Between_Fire_Bones>No</Randomize_Between_Fire_Bones>
+    <Fire_Cone_Width>200.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Allow_Opportunity_Fire_When_Targeting>False</Allow_Opportunity_Fire_When_Targeting>
+    <Allow_Opportunity_Fire_When_Idle>True</Allow_Opportunity_Fire_When_Idle>
+    <Fire_Projectile_Type>Proj_Ship_Assault_Missile</Fire_Projectile_Type>
+    <Fire_Range_Distance>2500.0</Fire_Range_Distance>
+    <Fire_Min_Recharge_Seconds>15.0</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>15.0</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>6</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1.0</Fire_Pulse_Delay_Seconds>
+    <Fire_SFXEvent>Assault_Missile_Launch</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,12.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,7.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,2.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>250.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber</Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_Assault_MSL_02">
+    <Type>HARD_POINT_WEAPON_MISSILE</Type>
+    <Is_Targetable>Yes</Is_Targetable>
+    <Is_Destroyable>Yes</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_CONCUSSIONMISSILE</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+    <Attachment_Bone>ConMil_01</Attachment_Bone>
+    <Collision_Mesh>ConMil_01</Collision_Mesh>
+    <Fire_Bone_A>ConMil_01</Fire_Bone_A>
+    <Fire_Bone_B>ConMil_01</Fire_Bone_B>
+    <Damage_Particles>ConMil_01_FIRE</Damage_Particles>
+    <Randomize_Between_Fire_Bones>No</Randomize_Between_Fire_Bones>
+    <Fire_Cone_Width>200.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Allow_Opportunity_Fire_When_Targeting>False</Allow_Opportunity_Fire_When_Targeting>
+    <Allow_Opportunity_Fire_When_Idle>True</Allow_Opportunity_Fire_When_Idle>
+    <Fire_Projectile_Type>Proj_Ship_Assault_Missile</Fire_Projectile_Type>
+    <Fire_Range_Distance>2500.0</Fire_Range_Distance>
+    <Fire_Min_Recharge_Seconds>15.0</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>15.0</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>6</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1.0</Fire_Pulse_Delay_Seconds>
+    <Fire_SFXEvent>Assault_Missile_Launch</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,12.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,7.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,2.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>250.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber</Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_Assault_MSL_03"><!-- 2026-12-12: converted to an ion torpedo launcher (canon Mark I carries ion torpedoes). -->
+    <Type>HARD_POINT_WEAPON_TORPEDO</Type>
+    <Is_Targetable>Yes</Is_Targetable>
+    <Is_Destroyable>Yes</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_TORPEDOES_ION_LARGE_MEDIUM</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+    <Attachment_Bone>ConMil_02</Attachment_Bone>
+    <Collision_Mesh>ConMil_02</Collision_Mesh>
+    <Fire_Bone_A>ConMil_02</Fire_Bone_A>
+    <Fire_Bone_B>ConMil_02</Fire_Bone_B>
+    <Damage_Particles>ConMil_02_FIRE</Damage_Particles>
+    <Randomize_Between_Fire_Bones>No</Randomize_Between_Fire_Bones>
+    <Fire_Cone_Width>160</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Allow_Opportunity_Fire_When_Targeting>False</Allow_Opportunity_Fire_When_Targeting>
+    <Allow_Opportunity_Fire_When_Idle>True</Allow_Opportunity_Fire_When_Idle>
+    <Fire_Projectile_Type>Proj_Ship_Ion_Torpedo_Large_Medium</Fire_Projectile_Type>
+    <Fire_Range_Distance>1500.0</Fire_Range_Distance>
+    <Fire_Min_Recharge_Seconds>15.0</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>15.0</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>1</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>7.5</Fire_Pulse_Delay_Seconds>
+    <Fire_SFXEvent>Unit_Torpedo_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,60.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,60.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,60.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,60.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,2.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,2.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,2.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,60.0</Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_Assault_MSL_04"><!-- 2026-12-12: converted to an ion torpedo launcher (canon Mark I carries ion torpedoes). -->
+    <Type>HARD_POINT_WEAPON_TORPEDO</Type>
+    <Is_Targetable>Yes</Is_Targetable>
+    <Is_Destroyable>Yes</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_TORPEDOES_ION_LARGE_MEDIUM</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+    <Attachment_Bone>ConMil_03</Attachment_Bone>
+    <Collision_Mesh>ConMil_03</Collision_Mesh>
+    <Fire_Bone_A>ConMil_03</Fire_Bone_A>
+    <Fire_Bone_B>ConMil_03</Fire_Bone_B>
+    <Damage_Particles>ConMil_03_FIRE</Damage_Particles>
+    <Randomize_Between_Fire_Bones>No</Randomize_Between_Fire_Bones>
+    <Fire_Cone_Width>160</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Allow_Opportunity_Fire_When_Targeting>False</Allow_Opportunity_Fire_When_Targeting>
+    <Allow_Opportunity_Fire_When_Idle>True</Allow_Opportunity_Fire_When_Idle>
+    <Fire_Projectile_Type>Proj_Ship_Ion_Torpedo_Large_Medium</Fire_Projectile_Type>
+    <Fire_Range_Distance>1500.0</Fire_Range_Distance>
+    <Fire_Min_Recharge_Seconds>15.0</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>15.0</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>1</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>7.5</Fire_Pulse_Delay_Seconds>
+    <Fire_SFXEvent>Unit_Torpedo_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,60.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,60.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,60.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,60.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,2.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,2.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,2.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,60.0</Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+  </HardPoint>
+
+  <HardPoint Name="CN_HP_Starhawk_PD_01">
+    <Type>HARD_POINT_WEAPON_MASS_DRIVER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_LASER_CANNON_HEAVY</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+    <Attachment_Bone>Laser_00</Attachment_Bone>
+    <Collision_Mesh>Laser_00</Collision_Mesh>
+    <Fire_Bone_A>Laser_00</Fire_Bone_A>
+    <Fire_Bone_B>Laser_00</Fire_Bone_B>
+    <Fire_Cone_Width>180.0</Fire_Cone_Width>
+    <Fire_Cone_Height>180.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_LC_Heavy_Red</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>2.0</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>2.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>1</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1.0</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>2000.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Rebel_Heavy_Laser_Cannon_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,2.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,20.0</Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>200.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions></Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_PD_02">
+    <Type>HARD_POINT_WEAPON_MASS_DRIVER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_LASER_CANNON_HEAVY</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+    <Attachment_Bone>Laser_01</Attachment_Bone>
+    <Collision_Mesh>Laser_01</Collision_Mesh>
+    <Fire_Bone_A>Laser_01</Fire_Bone_A>
+    <Fire_Bone_B>Laser_01</Fire_Bone_B>
+    <Fire_Cone_Width>180.0</Fire_Cone_Width>
+    <Fire_Cone_Height>180.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_LC_Heavy_Red</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>2.0</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>2.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>1</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1.0</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>2000.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Rebel_Heavy_Laser_Cannon_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,2.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,20.0</Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>200.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions></Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_PD_03">
+    <Type>HARD_POINT_WEAPON_MASS_DRIVER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_LASER_CANNON_HEAVY</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+    <Attachment_Bone>Laser_02</Attachment_Bone>
+    <Collision_Mesh>Laser_02</Collision_Mesh>
+    <Fire_Bone_A>Laser_02</Fire_Bone_A>
+    <Fire_Bone_B>Laser_02</Fire_Bone_B>
+    <Fire_Cone_Width>180.0</Fire_Cone_Width>
+    <Fire_Cone_Height>180.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_LC_Heavy_Red</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>2.0</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>2.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>1</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1.0</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>2000.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Rebel_Heavy_Laser_Cannon_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,2.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,20.0</Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>200.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions></Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_PD_04">
+    <Type>HARD_POINT_WEAPON_MASS_DRIVER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_LASER_CANNON_HEAVY</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+    <Attachment_Bone>Laser_03</Attachment_Bone>
+    <Collision_Mesh>Laser_03</Collision_Mesh>
+    <Fire_Bone_A>Laser_03</Fire_Bone_A>
+    <Fire_Bone_B>Laser_03</Fire_Bone_B>
+    <Fire_Cone_Width>180.0</Fire_Cone_Width>
+    <Fire_Cone_Height>180.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_LC_Heavy_Red</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>2.0</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>2.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>1</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1.0</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>2000.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Rebel_Heavy_Laser_Cannon_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,2.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,20.0</Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>200.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions></Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_PD_05">
+    <Type>HARD_POINT_WEAPON_MASS_DRIVER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_LASER_CANNON_HEAVY</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+    <Attachment_Bone>Laser_04</Attachment_Bone>
+    <Collision_Mesh>Laser_04</Collision_Mesh>
+    <Fire_Bone_A>Laser_04</Fire_Bone_A>
+    <Fire_Bone_B>Laser_04</Fire_Bone_B>
+    <Fire_Cone_Width>180.0</Fire_Cone_Width>
+    <Fire_Cone_Height>180.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_LC_Heavy_Red</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>2.0</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>2.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>1</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1.0</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>2000.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Rebel_Heavy_Laser_Cannon_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,2.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,20.0</Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>200.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions></Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_PD_06">
+    <Type>HARD_POINT_WEAPON_MASS_DRIVER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_LASER_CANNON_HEAVY</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+    <Attachment_Bone>Laser_05</Attachment_Bone>
+    <Collision_Mesh>Laser_05</Collision_Mesh>
+    <Fire_Bone_A>Laser_05</Fire_Bone_A>
+    <Fire_Bone_B>Laser_05</Fire_Bone_B>
+    <Fire_Cone_Width>180.0</Fire_Cone_Width>
+    <Fire_Cone_Height>180.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_LC_Heavy_Red</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>2.0</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>2.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>1</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1.0</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>2000.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Rebel_Heavy_Laser_Cannon_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,2.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,20.0</Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>200.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions></Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_PD_07">
+    <Type>HARD_POINT_WEAPON_MASS_DRIVER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_LASER_CANNON_HEAVY</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+    <Attachment_Bone>Laser_06</Attachment_Bone>
+    <Collision_Mesh>Laser_06</Collision_Mesh>
+    <Fire_Bone_A>Laser_06</Fire_Bone_A>
+    <Fire_Bone_B>Laser_06</Fire_Bone_B>
+    <Fire_Cone_Width>180.0</Fire_Cone_Width>
+    <Fire_Cone_Height>180.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_LC_Heavy_Red</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>2.0</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>2.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>1</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1.0</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>2000.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Rebel_Heavy_Laser_Cannon_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,2.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,20.0</Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>200.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions></Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_PD_08">
+    <Type>HARD_POINT_WEAPON_MASS_DRIVER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_LASER_CANNON_HEAVY</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+    <Attachment_Bone>Laser_07</Attachment_Bone>
+    <Collision_Mesh>Laser_07</Collision_Mesh>
+    <Fire_Bone_A>Laser_07</Fire_Bone_A>
+    <Fire_Bone_B>Laser_07</Fire_Bone_B>
+    <Fire_Cone_Width>180.0</Fire_Cone_Width>
+    <Fire_Cone_Height>180.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_LC_Heavy_Red</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>2.0</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>2.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>1</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1.0</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>2000.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Rebel_Heavy_Laser_Cannon_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,2.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,20.0</Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>200.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions></Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_PD_09">
+		<!-- Model has no Laser_08 bone; uses the otherwise unused laser_10. -->
+    <Type>HARD_POINT_WEAPON_MASS_DRIVER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_LASER_CANNON_HEAVY</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+    <Attachment_Bone>Laser_10</Attachment_Bone>
+    <Collision_Mesh>Laser_10</Collision_Mesh>
+    <Fire_Bone_A>Laser_10</Fire_Bone_A>
+    <Fire_Bone_B>Laser_10</Fire_Bone_B>
+    <Fire_Cone_Width>180.0</Fire_Cone_Width>
+    <Fire_Cone_Height>180.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_LC_Heavy_Red</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>2.0</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>2.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>1</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1.0</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>2000.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Rebel_Heavy_Laser_Cannon_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,2.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,20.0</Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>200.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions></Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Starhawk_PD_10">
+    <Type>HARD_POINT_WEAPON_MASS_DRIVER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_LASER_CANNON_HEAVY</Tooltip_Text>
+    <Health>1000.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+    <Attachment_Bone>Laser_09</Attachment_Bone>
+    <Collision_Mesh>Laser_09</Collision_Mesh>
+    <Fire_Bone_A>Laser_09</Fire_Bone_A>
+    <Fire_Bone_B>Laser_09</Fire_Bone_B>
+    <Fire_Cone_Width>180.0</Fire_Cone_Width>
+    <Fire_Cone_Height>180.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_LC_Heavy_Red</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>2.0</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>2.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>1</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1.0</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>2000.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Rebel_Heavy_Laser_Cannon_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,2.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,20.0</Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>200.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions></Fire_Category_Restrictions>
+  </HardPoint>
+
+</Hardpoints>

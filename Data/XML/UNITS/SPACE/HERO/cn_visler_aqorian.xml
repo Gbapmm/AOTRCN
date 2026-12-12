@@ -51,7 +51,7 @@
         <Build_Cost_Credits>4200</Build_Cost_Credits>
         <Build_Time_Seconds>35</Build_Time_Seconds>
         
-    <Tactical_Build_Cost_Multiplayer>4000</Tactical_Build_Cost_Multiplayer>
+    <Tactical_Build_Cost_Multiplayer>4500</Tactical_Build_Cost_Multiplayer>
     <Tactical_Build_Time_Seconds>28</Tactical_Build_Time_Seconds>
       </SpaceUnit>
 </SpaceUnitsCruisers>

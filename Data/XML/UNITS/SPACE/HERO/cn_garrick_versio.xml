@@ -53,5 +53,8 @@
         <!-- Temporal -->
         <Build_Cost_Credits>1</Build_Cost_Credits>
         <Build_Time_Seconds>1</Build_Time_Seconds>
+
+        <!-- AOTRCN 2026-12-12: hero price = ISD II + 1000 for his loadout. -->
+        <Tactical_Build_Cost_Multiplayer>16000</Tactical_Build_Cost_Multiplayer>
     </SpaceUnit>
 </SpaceUnitsCapital>

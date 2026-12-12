@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SpaceUnitsCapital>
+    <!-- 2026-12-12: Commodore Kyrsta Agate aboard the Starhawk Concord (canon, Aftermath: Life Debt / Empire's End).
+         Hero version of R_Starhawk_Battleship (cn_starhawk.xml); needs CN_R_Project_Starhawk_Upgrade, sold at XQ_REBEL_Research. -->
+    <SpaceUnit Name="R_Commodore_Agate">
+        <Variant_Of_Existing_Type>T_Starhawk_Battleship</Variant_Of_Existing_Type>
+        <Text_ID>CN_COMMODORE_AGATE</Text_ID>
+        <Encyclopedia_Text>
+            CN_COMMANDS_CONCORD
+            AOTR_COMMANDER_CAPITAL_L1_TOOL
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_CLASS_DREADNOUGHT
+            AOTR_SPACE_ROLE_BATTLESHIP
+            CN_MANUFACTURER_NADIRI
+            AOTR_TEXT_EMPTY
+            CN_COMMODORE_AGATE_TOOLTIP
+            AOTR_TEXT_EMPTY
+            CN_SPACE_SHIELD_ANTITURBO_REG_36000
+            AOTR_SPACE_HULL_HEAVY_35000
+            AOTR_SPACE_MOVEMENT_LOW_ACC_LOW_TURN_250
+            AOTR_SPACE_SENSOR_5000
+            AOTR_SPACE_RANGE_2000_1500
+            CN_SPACE_WEAPONS_STARHAWK
+            CN_COMPLEMENT_COMMODORE_AGATE
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_PURSUIT_TRACTOR_BEAM
+            AOTR_SPACE_CAPABILITIES_BOMBARDMENT_BOMBING_RUN
+        </Encyclopedia_Text>
+        <Icon_Name>I_BUTTON_CN_COMMODORE_AGATE.TGA</Icon_Name>
+
+        <Affiliation>Rebel</Affiliation>
+        <Tech_Level>0</Tech_Level>
+        <Is_Named_Hero>Yes</Is_Named_Hero>
+        <Show_Hero_Head>Yes</Show_Hero_Head>
+        <CategoryMask>Capital | SpaceHero | AntiHeavy</CategoryMask>
+        <Build_Tab_Heroes>Yes</Build_Tab_Heroes>
+        <Build_Initially_Locked>No</Build_Initially_Locked>
+        <Build_Limit_Lifetime_Per_Player>1</Build_Limit_Lifetime_Per_Player>
+        <Build_Limit_Current_Per_Player>1</Build_Limit_Current_Per_Player>
+        <Build_Limit_Current_For_All_Allies>1</Build_Limit_Current_For_All_Allies>
+        <Starting_Spawned_Units_Tech_0>R_X_Wing_S, 2</Starting_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>R_A_Wing_S, 1</Starting_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>R_B_Wing_S, 1</Starting_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>R_X_Wing_S, 1</Reserve_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>R_B_Wing_S, 1</Reserve_Spawned_Units_Tech_0>
+
+        <Abilities SubObjectList="Yes">
+            <Tractor_Beam_Attack_Ability Name="Super_Tractor_Beam">
+                <Activation_Style>User_Input</Activation_Style>
+                <Applicable_Unit_Categories>Transport | Corvette | Frigate | Cruiser | Capital | Gunship</Applicable_Unit_Categories>
+                <Applicable_Unit_Types>Millennium_Falcon, IG-2000, Slave_I, Houndstooth, Ravens_Claw, R_Dornean_Gunship,
+                    E_IPV1, U_CROC_Gozanti_Cruiser</Applicable_Unit_Types>
+                <Activation_Min_Range>0</Activation_Min_Range>
+                <Activation_Max_Range>1500</Activation_Max_Range>
+                <!-- Modifiers. If 0 - no modifier is applied, 1 - "100% increase or decrease" -->
+                <Target_Speed_Decrease_Percent>0.45</Target_Speed_Decrease_Percent>
+                <Stacking_Category>2</Stacking_Category>
+            </Tractor_Beam_Attack_Ability>
+            <Force_Healing_Ability Name="Repair_Capital_Heavy">
+                <Activation_Style>Space_Automatic</Activation_Style>
+                <Heal_Range>0.0</Heal_Range>
+                <Heal_Percent>0.005</Heal_Percent>
+                <Heal_Amount>0.0</Heal_Amount>
+                <Heal_Interval_In_Secs>10.0</Heal_Interval_In_Secs>
+                <Single_Target_Heal>No</Single_Target_Heal>
+                <Applicable_Unit_Categories/>
+                <Applicable_Unit_Types/>
+                <SFXEvent_Target_Affected/>
+                <Owner_Particle_Bone_Name>ROOT</Owner_Particle_Bone_Name>
+                <Owner_Light_Effect_Type/>
+                <Owner_Light_Effect_Color/>
+                <Owner_Light_Effect_Color2/>
+                <Owner_Light_Effect_Duration/>
+                <Owner_Light_Effect_Pulse_Count/>
+            </Force_Healing_Ability>
+            <Combat_Bonus_Ability Name="Commander_Capital_L1_Bonus">
+                <Activation_Style>Space_Automatic</Activation_Style>
+                <Unit_Strength_Category>Capital</Unit_Strength_Category>
+                <Applicable_Unit_Categories>Capital</Applicable_Unit_Categories>
+                <Applicable_Unit_Types/>
+                <Health_Bonus_Percentage>0.1</Health_Bonus_Percentage>
+                <Damage_Bonus_Percentage>0.1</Damage_Bonus_Percentage>
+                <Energy_Pool_Bonus_Percentage>0.1</Energy_Pool_Bonus_Percentage>
+                <Shield_Bonus_Percentage>0.1</Shield_Bonus_Percentage>
+                <Defense_Bonus_Percentage>0.1</Defense_Bonus_Percentage>
+                <Movement_Speed_Bonus_Percentage>0.1</Movement_Speed_Bonus_Percentage>
+                <Stacking_Category>1</Stacking_Category>
+            </Combat_Bonus_Ability>
+        </Abilities>
+
+        <Tactical_Build_Cost_Multiplayer>60000</Tactical_Build_Cost_Multiplayer>
+        <Tactical_Build_Time_Seconds>100</Tactical_Build_Time_Seconds>
+        <Tactical_Build_Prerequisites>CN_R_Project_Starhawk_Upgrade</Tactical_Build_Prerequisites>
+        <Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+    </SpaceUnit>
+</SpaceUnitsCapital>

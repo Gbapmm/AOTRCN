@@ -628,7 +628,7 @@
 
 		<Landing_Transport_Variant>Gallofree_Transport_Landing</Landing_Transport_Variant>
 
-		<Tactical_Build_Cost_Multiplayer>11450</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>7500</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>103</Tactical_Build_Time_Seconds>
 
 		<Build_Limit_Current_Per_Player>1</Build_Limit_Current_Per_Player>

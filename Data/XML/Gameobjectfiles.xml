@@ -70,6 +70,7 @@
 
 	<File>UpgradeObjects.xml</File>
 	<File>UpgradeObjects_Underworld.XML</File>
+<File>cn_special_projects.xml</File>
 
 
 	<!-- PROPS -->
@@ -282,6 +283,9 @@
 	<File>UNITS\SPACE\CAPITAL\cn_defender_cruiser.xml</File>
 	<File>UNITS\SPACE\CAPITAL\cn_mc85_star_cruiser.xml</File>
 	<File>UNITS\SPACE\CAPITAL\cn_mc80_civilian.xml</File>
+<File>UNITS\SPACE\CAPITAL\cn_starhawk.xml</File>
+<File>UNITS\SPACE\HERO\cn_commodore_agate.xml</File>
+<File>UNITS\SPACE\HERO\cn_jan_dodonna.xml</File>
 
 	<!-- BROKEN TODO -->
 	<File>UNITS\SPACE\CORVETTE\cn_igv_55.xml</File>

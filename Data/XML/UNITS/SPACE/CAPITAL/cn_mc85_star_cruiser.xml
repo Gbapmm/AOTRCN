@@ -207,6 +207,8 @@
         </Abilities>
 
         <Tactical_Build_Cost_Multiplayer>19600</Tactical_Build_Cost_Multiplayer>
+
+        <Tactical_Build_Prerequisites>CN_R_Modernisation_Initiative_Upgrade</Tactical_Build_Prerequisites>
         <Tactical_Build_Time_Seconds>130</Tactical_Build_Time_Seconds>
 
         <Population_Value>12</Population_Value>

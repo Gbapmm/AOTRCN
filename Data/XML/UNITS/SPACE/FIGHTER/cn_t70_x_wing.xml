@@ -243,7 +243,7 @@
         
         <Tactical_Build_Cost_Multiplayer>560</Tactical_Build_Cost_Multiplayer>
         <Tactical_Build_Time_Seconds>10</Tactical_Build_Time_Seconds>
-        <Tactical_Build_Prerequisites/>
+        <Tactical_Build_Prerequisites>CN_R_Modernisation_Initiative_Upgrade</Tactical_Build_Prerequisites>
         <Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
         
         

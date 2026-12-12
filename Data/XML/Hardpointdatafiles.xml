@@ -25,5 +25,6 @@
 	<!-- CN Star Destroyer models (ISD I/II, Tector, Victory I/II, Venator, Secutor) -->
 	<File>cn_hardpoints_star_destroyers.xml</File>
 	<File>cn_hardpoints_new_republic.xml</File>
+<File>cn_hardpoints_starhawk.xml</File>
 
 </Hard_Point_Files>

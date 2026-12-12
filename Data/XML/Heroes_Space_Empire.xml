@@ -1814,7 +1814,7 @@
 
 
         <!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-        <Tactical_Build_Cost_Multiplayer>16900</Tactical_Build_Cost_Multiplayer>
+        <Tactical_Build_Cost_Multiplayer>19000</Tactical_Build_Cost_Multiplayer>
         <Tactical_Build_Time_Seconds>135</Tactical_Build_Time_Seconds>
         <Tactical_Build_Prerequisites />
         <Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
@@ -2730,7 +2730,7 @@
         <Reserve_Spawned_Units_Tech_0>E_XG1_Star_Wing_S, 0</Reserve_Spawned_Units_Tech_0>
 
         <!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-        <Tactical_Build_Cost_Multiplayer>10100</Tactical_Build_Cost_Multiplayer>
+        <Tactical_Build_Cost_Multiplayer>7500</Tactical_Build_Cost_Multiplayer>
         <Tactical_Build_Time_Seconds>59</Tactical_Build_Time_Seconds>
         <Tactical_Build_Prerequisites />
         <Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>

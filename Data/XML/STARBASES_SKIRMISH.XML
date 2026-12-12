@@ -633,6 +633,7 @@
 
 				Han_Solo_Team_Space_MP,
 				Jun_Sato_Phoenix_Home,
+				R_Jan_Dodonna_Republic,
 		</Tactical_Buildable_Objects_Multiplayer>
 		<Visible_To_Enemies_When_Empty>True</Visible_To_Enemies_When_Empty>
 		<!-- Data to prevent this from being buildable in galactic mode -->
@@ -1510,11 +1511,14 @@
 				RS_More_Garrisons_L2_Upgrade,
 				RS_More_Garrisons_L3_Upgrade,
 				RL_Moral_Bonus,
+				CN_R_Modernisation_Initiative_Upgrade,
+				CN_R_Project_Starhawk_Upgrade,
 				Rogue_Squadron_Space,
 				Garm_Bel_Iblis_Dreadnaught,
 				Crix_Madine_MC40,
 				R_Imperial_Star_Destroyer_1,
 				Home_One,
+				R_Commodore_Agate,
 		</Tactical_Buildable_Objects_Multiplayer>
 
 		<!-- Comm array and supply dock should be replaced by dummy hard points -->
@@ -2240,6 +2244,7 @@
 				R_MC80_Independence,
 				R_Defender_Cruiser,
 				R_MC85_Star_Cruiser,
+				R_Starhawk_Battleship,
 				
 		</Tactical_Buildable_Objects_Multiplayer>
 		
