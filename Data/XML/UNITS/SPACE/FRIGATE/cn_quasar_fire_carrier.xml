@@ -224,6 +224,7 @@
 
         <Tactical_Build_Cost_Multiplayer>8500</Tactical_Build_Cost_Multiplayer>
         <Tactical_Build_Time_Seconds>55</Tactical_Build_Time_Seconds>
+        <Tactical_Build_Prerequisites>CN_E_Shadow_Council_Upgrade</Tactical_Build_Prerequisites>
 
         <Population_Value>7</Population_Value>
         <Space_Override_Population_Value>20</Space_Override_Population_Value>

@@ -30,9 +30,9 @@
         <AI_Combat_Power>2000.0</AI_Combat_Power>
         <Tactical_Health>1500</Tactical_Health>
         <Shield_Points>1500</Shield_Points>
-        <Shield_Refresh_Rate>3.75</Shield_Refresh_Rate>
+        <Shield_Refresh_Rate>7.5</Shield_Refresh_Rate>
         <Energy_Capacity>1500</Energy_Capacity>
-        <Energy_Refresh_Rate>3.75</Energy_Refresh_Rate>
+        <Energy_Refresh_Rate>7.5</Energy_Refresh_Rate>
         <Build_Cost_Credits>4000</Build_Cost_Credits>
         <Build_Time_Seconds>70</Build_Time_Seconds>
 

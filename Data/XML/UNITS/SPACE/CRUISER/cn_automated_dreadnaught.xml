@@ -31,5 +31,6 @@
 
     <Tactical_Build_Cost_Multiplayer>3800</Tactical_Build_Cost_Multiplayer>
     <Tactical_Build_Time_Seconds>30</Tactical_Build_Time_Seconds>
+    <Tactical_Build_Prerequisites>CN_E_Shadow_Council_Upgrade</Tactical_Build_Prerequisites>
     </SpaceUnit>
 </SpaceUnitsCruisers>

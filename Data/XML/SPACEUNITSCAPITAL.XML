@@ -1341,6 +1341,7 @@
 
         <Tactical_Build_Cost_Multiplayer>14500</Tactical_Build_Cost_Multiplayer>
         <Tactical_Build_Time_Seconds>106</Tactical_Build_Time_Seconds>
+        <Tactical_Build_Prerequisites>CN_E_Experimental_Weaponry_Upgrade</Tactical_Build_Prerequisites>
 
         <Population_Value>8</Population_Value>
         <Space_Override_Population_Value>34</Space_Override_Population_Value>

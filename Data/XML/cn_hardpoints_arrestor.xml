@@ -1,0 +1,929 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Hardpoints>
+	<!-- 2026-12-13: Cantwell-class Arrestor Cruiser hardpoints (model CN_Arrestor_Cruiser.ALO, ion turrets CN_Arrestor_Ion_01-03.ALO). -->
+
+  <HardPoint Name="CN_HP_Arrestor_Ion_01">
+    <Type>HARD_POINT_WEAPON_ION_CANNON</Type>
+    <Is_Targetable>Yes</Is_Targetable>
+    <Is_Destroyable>Yes</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_STUNION_HEAVY_DUAL</Tooltip_Text>
+    <Health>750.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Model_To_Attach>CN_Arrestor_Ion_01.ALO</Model_To_Attach>
+    <Attachment_Bone>ION_01</Attachment_Bone>
+    <Collision_Mesh>ION_01</Collision_Mesh>
+    <Death_Breakoff_Prop />
+    <Fire_Bone_A>MUZZLEA_00</Fire_Bone_A>
+    <Fire_Bone_B>MUZZLEA_00</Fire_Bone_B>
+    <Turret_Bone_Name>TURRET</Turret_Bone_Name>
+    <Barrel_Bone_Name>BARREL</Barrel_Bone_Name>
+    <Fire_Cone_Width>180.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Allow_Opportunity_Fire_When_Targeting>True</Allow_Opportunity_Fire_When_Targeting>
+    <Allow_Opportunity_Fire_When_Idle>True</Allow_Opportunity_Fire_When_Idle>
+    <Is_Turret>Yes</Is_Turret>
+    <Turret_Rest_Angle>0.0, 0.0, 0.0</Turret_Rest_Angle>
+    <Turret_Rotation_Offset>0.0, 0.0, 0.0</Turret_Rotation_Offset>
+    <Turret_Rotate_Speed>2.0</Turret_Rotate_Speed>
+    <!--    <Projectile_Appearance_Delay_Frames>20</Projectile_Appearance_Delay_Frames>-->
+    <Turret_Rotate_Extent_Degrees>110.0</Turret_Rotate_Extent_Degrees>
+    <Turret_Elevate_Extent_Degrees>80.0</Turret_Elevate_Extent_Degrees>
+    <Fire_Projectile_Type>Proj_Space_IonCannon_Stun_Heavy_Dual</Fire_Projectile_Type>
+    <Fire_Range_Distance>1500.0</Fire_Range_Distance>
+    <Fire_Min_Recharge_Seconds>13.33</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>13.83</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>1</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>6.66</Fire_Pulse_Delay_Seconds>
+    <Fire_SFXEvent>Ion_Cannon_Heavy_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,125.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,95.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,40.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Arrestor_Ion_02">
+    <Type>HARD_POINT_WEAPON_ION_CANNON</Type>
+    <Is_Targetable>Yes</Is_Targetable>
+    <Is_Destroyable>Yes</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_STUNION_HEAVY_DUAL</Tooltip_Text>
+    <Health>750.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Model_To_Attach>CN_Arrestor_Ion_02.ALO</Model_To_Attach>
+    <Attachment_Bone>ION_02</Attachment_Bone>
+    <Collision_Mesh>ION_02</Collision_Mesh>
+    <Death_Breakoff_Prop />
+    <Fire_Bone_A>MUZZLEA_00</Fire_Bone_A>
+    <Fire_Bone_B>MUZZLEA_00</Fire_Bone_B>
+    <Turret_Bone_Name>TURRET</Turret_Bone_Name>
+    <Barrel_Bone_Name>BARREL</Barrel_Bone_Name>
+    <Fire_Cone_Width>180.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Allow_Opportunity_Fire_When_Targeting>True</Allow_Opportunity_Fire_When_Targeting>
+    <Allow_Opportunity_Fire_When_Idle>True</Allow_Opportunity_Fire_When_Idle>
+    <Is_Turret>Yes</Is_Turret>
+    <Turret_Rest_Angle>0.0, 0.0, 0.0</Turret_Rest_Angle>
+    <Turret_Rotation_Offset>0.0, 0.0, 0.0</Turret_Rotation_Offset>
+    <Turret_Rotate_Speed>2.0</Turret_Rotate_Speed>
+    <!--    <Projectile_Appearance_Delay_Frames>20</Projectile_Appearance_Delay_Frames>-->
+    <Turret_Rotate_Extent_Degrees>110.0</Turret_Rotate_Extent_Degrees>
+    <Turret_Elevate_Extent_Degrees>80.0</Turret_Elevate_Extent_Degrees>
+    <Fire_Projectile_Type>Proj_Space_IonCannon_Stun_Heavy_Dual</Fire_Projectile_Type>
+    <Fire_Range_Distance>1500.0</Fire_Range_Distance>
+    <Fire_Min_Recharge_Seconds>13.33</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>13.83</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>1</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>6.66</Fire_Pulse_Delay_Seconds>
+    <Fire_SFXEvent>Ion_Cannon_Heavy_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,125.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,95.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,40.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Arrestor_Ion_03">
+    <Type>HARD_POINT_WEAPON_ION_CANNON</Type>
+    <Is_Targetable>Yes</Is_Targetable>
+    <Is_Destroyable>Yes</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_STUNION_HEAVY_DUAL</Tooltip_Text>
+    <Health>750.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Model_To_Attach>CN_Arrestor_Ion_03.ALO</Model_To_Attach>
+    <Attachment_Bone>ION_03</Attachment_Bone>
+    <Collision_Mesh>ION_03</Collision_Mesh>
+    <Death_Breakoff_Prop />
+    <Fire_Bone_A>MUZZLEA_00</Fire_Bone_A>
+    <Fire_Bone_B>MUZZLEA_00</Fire_Bone_B>
+    <Turret_Bone_Name>TURRET</Turret_Bone_Name>
+    <Barrel_Bone_Name>BARREL</Barrel_Bone_Name>
+    <Fire_Cone_Width>180.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Allow_Opportunity_Fire_When_Targeting>True</Allow_Opportunity_Fire_When_Targeting>
+    <Allow_Opportunity_Fire_When_Idle>True</Allow_Opportunity_Fire_When_Idle>
+    <Is_Turret>Yes</Is_Turret>
+    <Turret_Rest_Angle>0.0, 0.0, 0.0</Turret_Rest_Angle>
+    <Turret_Rotation_Offset>0.0, 0.0, 0.0</Turret_Rotation_Offset>
+    <Turret_Rotate_Speed>2.0</Turret_Rotate_Speed>
+    <!--    <Projectile_Appearance_Delay_Frames>20</Projectile_Appearance_Delay_Frames>-->
+    <Turret_Rotate_Extent_Degrees>110.0</Turret_Rotate_Extent_Degrees>
+    <Turret_Elevate_Extent_Degrees>80.0</Turret_Elevate_Extent_Degrees>
+    <Fire_Projectile_Type>Proj_Space_IonCannon_Stun_Heavy_Dual</Fire_Projectile_Type>
+    <Fire_Range_Distance>1500.0</Fire_Range_Distance>
+    <Fire_Min_Recharge_Seconds>13.33</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>13.83</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>1</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>6.66</Fire_Pulse_Delay_Seconds>
+    <Fire_SFXEvent>Ion_Cannon_Heavy_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,125.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,95.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,40.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,130.0</Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Arrestor_Dual_Turbolaser_01">
+    <Type>HARD_POINT_WEAPON_LASER</Type>
+    <Tooltip_Text>TEXT_WEAPON_TURBOLASER_LIGHT_DUAL</Tooltip_Text>
+    <Is_Targetable>Yes</Is_Targetable>
+    <Is_Destroyable>Yes</Is_Destroyable>
+    <Health>750.0</Health>
+    <Death_Explosion_SFXEvent>Hardpoint_Turret_Explosion</Death_Explosion_SFXEvent>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Model_To_Attach>RV_CC7700_Turret_1.ALO</Model_To_Attach>
+    <Attachment_Bone>DTL_07</Attachment_Bone>
+    <Collision_Mesh>DTL_07</Collision_Mesh>
+    <Fire_Bone_B>MuzzleA_00</Fire_Bone_B>
+    <Fire_Bone_A>MuzzleA_00</Fire_Bone_A>
+    <Randomize_Between_Fire_Bones>No</Randomize_Between_Fire_Bones>
+    <Allow_Opportunity_Fire_When_Targeting>True</Allow_Opportunity_Fire_When_Targeting>
+    <Allow_Opportunity_Fire_When_Idle>True</Allow_Opportunity_Fire_When_Idle>
+    <Is_Turret>Yes</Is_Turret>
+    <Turret_Rest_Angle>0.0, 0.0, 0.0</Turret_Rest_Angle>
+    <Turret_Rotation_Offset>0.0, 0.0, 0.0</Turret_Rotation_Offset>
+    <Turret_Rotate_Speed>3.0</Turret_Rotate_Speed>
+    <!--<Projectile_Appearance_Delay_Frames>10</Projectile_Appearance_Delay_Frames>-->
+    <Turret_Rotate_Extent_Degrees>100.0</Turret_Rotate_Extent_Degrees>
+    <Turret_Elevate_Extent_Degrees>80.0</Turret_Elevate_Extent_Degrees>
+    <Turret_Bone_Name>Turret_00</Turret_Bone_Name>
+    <Barrel_Bone_Name>Barrel_00</Barrel_Bone_Name>
+    <Fire_Cone_Width>100.0</Fire_Cone_Width>
+    <Fire_Cone_Height>80.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_TL_Light_Dual_Green</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>6.66</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>7.16</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>1</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>3.33</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>2500.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Empire_Light_Turbolaser_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,80.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,80.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,80.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,60.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,30.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,20.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Gunship, 80.0 </Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Arrestor_Dual_Turbolaser_02">
+    <Type>HARD_POINT_WEAPON_LASER</Type>
+    <Tooltip_Text>TEXT_WEAPON_TURBOLASER_LIGHT_DUAL</Tooltip_Text>
+    <Is_Targetable>Yes</Is_Targetable>
+    <Is_Destroyable>Yes</Is_Destroyable>
+    <Health>750.0</Health>
+    <Death_Explosion_SFXEvent>Hardpoint_Turret_Explosion</Death_Explosion_SFXEvent>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Model_To_Attach>RV_CC7700_Turret_2.ALO</Model_To_Attach>
+    <Attachment_Bone>DTL_08</Attachment_Bone>
+    <Collision_Mesh>DTL_08</Collision_Mesh>
+    <Fire_Bone_B>MuzzleA_00</Fire_Bone_B>
+    <Fire_Bone_A>MuzzleA_00</Fire_Bone_A>
+    <Randomize_Between_Fire_Bones>No</Randomize_Between_Fire_Bones>
+    <Allow_Opportunity_Fire_When_Targeting>True</Allow_Opportunity_Fire_When_Targeting>
+    <Allow_Opportunity_Fire_When_Idle>True</Allow_Opportunity_Fire_When_Idle>
+    <Is_Turret>Yes</Is_Turret>
+    <Turret_Rest_Angle>0.0, 0.0, 0.0</Turret_Rest_Angle>
+    <Turret_Rotation_Offset>0.0, 0.0, 0.0</Turret_Rotation_Offset>
+    <Turret_Rotate_Speed>3.0</Turret_Rotate_Speed>
+    <!--<Projectile_Appearance_Delay_Frames>10</Projectile_Appearance_Delay_Frames>-->
+    <Turret_Rotate_Extent_Degrees>100.0</Turret_Rotate_Extent_Degrees>
+    <Turret_Elevate_Extent_Degrees>80.0</Turret_Elevate_Extent_Degrees>
+    <Turret_Bone_Name>Turret_00</Turret_Bone_Name>
+    <Barrel_Bone_Name>Barrel_00</Barrel_Bone_Name>
+    <Fire_Cone_Width>100.0</Fire_Cone_Width>
+    <Fire_Cone_Height>80.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_TL_Light_Dual_Green</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>6.66</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>7.16</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>1</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>3.33</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>2500.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Empire_Light_Turbolaser_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,80.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,80.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,80.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,60.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,30.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,20.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Gunship, 80.0 </Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Arrestor_Turbolaser_01">
+    <Type>HARD_POINT_WEAPON_LASER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_TURBOLASER_LIGHT</Tooltip_Text>
+    <Health>750.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Fire_Bone_A>TL_05</Fire_Bone_A>
+    <Fire_Bone_B>TL_05</Fire_Bone_B>
+    <Fire_Cone_Width>160.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_TL_Light_Green</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>5.0</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>5.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>1</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>2.5</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>2500.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Empire_Light_Turbolaser_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,80.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,80.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,80.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,60.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,30.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,20.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Gunship, 80.0 </Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Arrestor_Turbolaser_02">
+    <Type>HARD_POINT_WEAPON_LASER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_TURBOLASER_LIGHT</Tooltip_Text>
+    <Health>750.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Fire_Bone_A>TL_06</Fire_Bone_A>
+    <Fire_Bone_B>TL_06</Fire_Bone_B>
+    <Fire_Cone_Width>160.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_TL_Light_Green</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>5.0</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>5.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>1</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>2.5</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>2500.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Empire_Light_Turbolaser_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,80.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,80.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,80.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,60.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,30.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,20.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Gunship, 80.0 </Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Arrestor_Turbolaser_03">
+    <Type>HARD_POINT_WEAPON_LASER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_TURBOLASER_LIGHT</Tooltip_Text>
+    <Health>750.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Fire_Bone_A>TL_01</Fire_Bone_A>
+    <Fire_Bone_B>TL_01</Fire_Bone_B>
+    <Fire_Cone_Width>160.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_TL_Light_Green</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>5.0</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>5.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>1</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>2.5</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>2500.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Empire_Light_Turbolaser_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,80.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,80.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,80.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,60.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,30.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,20.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Gunship, 80.0 </Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Arrestor_Turbolaser_04">
+    <Type>HARD_POINT_WEAPON_LASER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_TURBOLASER_LIGHT</Tooltip_Text>
+    <Health>750.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Fire_Bone_A>TL_02</Fire_Bone_A>
+    <Fire_Bone_B>TL_02</Fire_Bone_B>
+    <Fire_Cone_Width>160.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_TL_Light_Green</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>5.0</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>5.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>1</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>2.5</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>2500.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Empire_Light_Turbolaser_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,80.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,80.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,80.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,60.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,30.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,20.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance> Gunship, 80.0 </Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>0.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions>Fighter,Bomber,Gunship</Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Arrestor_HLC_01">
+    <Type>HARD_POINT_WEAPON_MASS_DRIVER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_LASER_CANNON_HEAVY_DUAL</Tooltip_Text>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Health>250.0</Health>
+    <Model_To_Attach>T_Quad_Medium_01.ALO</Model_To_Attach>
+    <Attachment_Bone>TURRET_01</Attachment_Bone>
+    <Collision_Mesh>TURRET_01</Collision_Mesh>
+    <Death_Breakoff_Prop />
+    <Fire_Bone_A>MUZZLEA_00</Fire_Bone_A>
+    <Fire_Bone_B>MUZZLEA_01</Fire_Bone_B>
+    <Randomize_Between_Fire_Bones>No</Randomize_Between_Fire_Bones>
+    <Fire_Cone_Width>179.0</Fire_Cone_Width>
+    <Fire_Cone_Height>80.0</Fire_Cone_Height>
+    <Allow_Opportunity_Fire_When_Targeting>True</Allow_Opportunity_Fire_When_Targeting>
+    <Allow_Opportunity_Fire_When_Idle>True</Allow_Opportunity_Fire_When_Idle>
+    <Is_Turret>Yes</Is_Turret>
+    <Turret_Rest_Angle>0.0, 0.0, 0.0</Turret_Rest_Angle>
+    <Turret_Rotation_Offset>0.0, 0.0, 0.0</Turret_Rotation_Offset>
+    <Turret_Rotate_Speed>4.0</Turret_Rotate_Speed>
+    <Turret_Rotate_Extent_Degrees>179.0</Turret_Rotate_Extent_Degrees>
+    <Turret_Elevate_Extent_Degrees>80.0</Turret_Elevate_Extent_Degrees>
+    <Turret_Bone_Name>TURRET_ROTATION</Turret_Bone_Name>
+    <Barrel_Bone_Name>TURRET_ELEVATION</Barrel_Bone_Name>
+    <Fire_Projectile_Type>Proj_Space_LC_Heavy_Dual_Green</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>2.66</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>3.16</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>1</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1.33</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>2000.0</Fire_Range_Distance>
+    <Fire_SFXEvent Editor_Ignore="Yes">Empire_TIE_Advanced_Laser_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,2.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,20.0</Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>200.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions></Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Arrestor_HLC_02">
+    <Type>HARD_POINT_WEAPON_MASS_DRIVER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_LASER_CANNON_HEAVY_DUAL</Tooltip_Text>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Health>250.0</Health>
+    <Model_To_Attach>T_Quad_Medium_02.ALO</Model_To_Attach>
+    <Attachment_Bone>TURRET_02</Attachment_Bone>
+    <Collision_Mesh>TURRET_02</Collision_Mesh>
+    <Death_Breakoff_Prop />
+    <Fire_Bone_A>MUZZLEA_00</Fire_Bone_A>
+    <Fire_Bone_B>MUZZLEA_01</Fire_Bone_B>
+    <Randomize_Between_Fire_Bones>No</Randomize_Between_Fire_Bones>
+    <Fire_Cone_Width>179.0</Fire_Cone_Width>
+    <Fire_Cone_Height>80.0</Fire_Cone_Height>
+    <Allow_Opportunity_Fire_When_Targeting>True</Allow_Opportunity_Fire_When_Targeting>
+    <Allow_Opportunity_Fire_When_Idle>True</Allow_Opportunity_Fire_When_Idle>
+    <Is_Turret>Yes</Is_Turret>
+    <Turret_Rest_Angle>0.0, 0.0, 0.0</Turret_Rest_Angle>
+    <Turret_Rotation_Offset>0.0, 0.0, 0.0</Turret_Rotation_Offset>
+    <Turret_Rotate_Speed>4.0</Turret_Rotate_Speed>
+    <Turret_Rotate_Extent_Degrees>179.0</Turret_Rotate_Extent_Degrees>
+    <Turret_Elevate_Extent_Degrees>80.0</Turret_Elevate_Extent_Degrees>
+    <Turret_Bone_Name>TURRET_ROTATION</Turret_Bone_Name>
+    <Barrel_Bone_Name>TURRET_ELEVATION</Barrel_Bone_Name>
+    <Fire_Projectile_Type>Proj_Space_LC_Heavy_Dual_Green</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>2.66</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>3.16</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>1</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1.33</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>2000.0</Fire_Range_Distance>
+    <Fire_SFXEvent Editor_Ignore="Yes">Empire_TIE_Advanced_Laser_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,2.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,20.0</Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>200.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions></Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Arrestor_HLC_03">
+    <Type>HARD_POINT_WEAPON_MASS_DRIVER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_LASER_CANNON_HEAVY_DUAL</Tooltip_Text>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Health>250.0</Health>
+    <Model_To_Attach>T_Quad_Medium_03.ALO</Model_To_Attach>
+    <Attachment_Bone>TURRET_03</Attachment_Bone>
+    <Collision_Mesh>TURRET_03</Collision_Mesh>
+    <Death_Breakoff_Prop />
+    <Fire_Bone_A>MUZZLEA_00</Fire_Bone_A>
+    <Fire_Bone_B>MUZZLEA_01</Fire_Bone_B>
+    <Randomize_Between_Fire_Bones>No</Randomize_Between_Fire_Bones>
+    <Fire_Cone_Width>179.0</Fire_Cone_Width>
+    <Fire_Cone_Height>80.0</Fire_Cone_Height>
+    <Allow_Opportunity_Fire_When_Targeting>True</Allow_Opportunity_Fire_When_Targeting>
+    <Allow_Opportunity_Fire_When_Idle>True</Allow_Opportunity_Fire_When_Idle>
+    <Is_Turret>Yes</Is_Turret>
+    <Turret_Rest_Angle>0.0, 0.0, 0.0</Turret_Rest_Angle>
+    <Turret_Rotation_Offset>0.0, 0.0, 0.0</Turret_Rotation_Offset>
+    <Turret_Rotate_Speed>4.0</Turret_Rotate_Speed>
+    <Turret_Rotate_Extent_Degrees>179.0</Turret_Rotate_Extent_Degrees>
+    <Turret_Elevate_Extent_Degrees>80.0</Turret_Elevate_Extent_Degrees>
+    <Turret_Bone_Name>TURRET_ROTATION</Turret_Bone_Name>
+    <Barrel_Bone_Name>TURRET_ELEVATION</Barrel_Bone_Name>
+    <Fire_Projectile_Type>Proj_Space_LC_Heavy_Dual_Green</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>2.66</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>3.16</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>1</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1.33</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>2000.0</Fire_Range_Distance>
+    <Fire_SFXEvent Editor_Ignore="Yes">Empire_TIE_Advanced_Laser_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,2.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,20.0</Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>200.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions></Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Arrestor_HLC_04">
+    <Type>HARD_POINT_WEAPON_MASS_DRIVER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_LASER_CANNON_HEAVY_DUAL</Tooltip_Text>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Health>250.0</Health>
+    <Model_To_Attach>T_Quad_Medium_04.ALO</Model_To_Attach>
+    <Attachment_Bone>TURRET_04</Attachment_Bone>
+    <Collision_Mesh>TURRET_04</Collision_Mesh>
+    <Death_Breakoff_Prop />
+    <Fire_Bone_A>MUZZLEA_00</Fire_Bone_A>
+    <Fire_Bone_B>MUZZLEA_01</Fire_Bone_B>
+    <Randomize_Between_Fire_Bones>No</Randomize_Between_Fire_Bones>
+    <Fire_Cone_Width>179.0</Fire_Cone_Width>
+    <Fire_Cone_Height>80.0</Fire_Cone_Height>
+    <Allow_Opportunity_Fire_When_Targeting>True</Allow_Opportunity_Fire_When_Targeting>
+    <Allow_Opportunity_Fire_When_Idle>True</Allow_Opportunity_Fire_When_Idle>
+    <Is_Turret>Yes</Is_Turret>
+    <Turret_Rest_Angle>0.0, 0.0, 0.0</Turret_Rest_Angle>
+    <Turret_Rotation_Offset>0.0, 0.0, 0.0</Turret_Rotation_Offset>
+    <Turret_Rotate_Speed>4.0</Turret_Rotate_Speed>
+    <Turret_Rotate_Extent_Degrees>179.0</Turret_Rotate_Extent_Degrees>
+    <Turret_Elevate_Extent_Degrees>80.0</Turret_Elevate_Extent_Degrees>
+    <Turret_Bone_Name>TURRET_ROTATION</Turret_Bone_Name>
+    <Barrel_Bone_Name>TURRET_ELEVATION</Barrel_Bone_Name>
+    <Fire_Projectile_Type>Proj_Space_LC_Heavy_Dual_Green</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>2.66</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>3.16</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>1</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1.33</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>2000.0</Fire_Range_Distance>
+    <Fire_SFXEvent Editor_Ignore="Yes">Empire_TIE_Advanced_Laser_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,2.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,20.0</Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>200.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions></Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Arrestor_HLC_05">
+    <Type>HARD_POINT_WEAPON_MASS_DRIVER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_LASER_CANNON_HEAVY_DUAL</Tooltip_Text>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Health>250.0</Health>
+    <Model_To_Attach>T_Quad_Medium_05.ALO</Model_To_Attach>
+    <Attachment_Bone>TURRET_05</Attachment_Bone>
+    <Collision_Mesh>TURRET_05</Collision_Mesh>
+    <Death_Breakoff_Prop />
+    <Fire_Bone_A>MUZZLEA_00</Fire_Bone_A>
+    <Fire_Bone_B>MUZZLEA_01</Fire_Bone_B>
+    <Randomize_Between_Fire_Bones>No</Randomize_Between_Fire_Bones>
+    <Fire_Cone_Width>179.0</Fire_Cone_Width>
+    <Fire_Cone_Height>80.0</Fire_Cone_Height>
+    <Allow_Opportunity_Fire_When_Targeting>True</Allow_Opportunity_Fire_When_Targeting>
+    <Allow_Opportunity_Fire_When_Idle>True</Allow_Opportunity_Fire_When_Idle>
+    <Is_Turret>Yes</Is_Turret>
+    <Turret_Rest_Angle>0.0, 0.0, 0.0</Turret_Rest_Angle>
+    <Turret_Rotation_Offset>0.0, 0.0, 0.0</Turret_Rotation_Offset>
+    <Turret_Rotate_Speed>4.0</Turret_Rotate_Speed>
+    <Turret_Rotate_Extent_Degrees>179.0</Turret_Rotate_Extent_Degrees>
+    <Turret_Elevate_Extent_Degrees>80.0</Turret_Elevate_Extent_Degrees>
+    <Turret_Bone_Name>TURRET_ROTATION</Turret_Bone_Name>
+    <Barrel_Bone_Name>TURRET_ELEVATION</Barrel_Bone_Name>
+    <Fire_Projectile_Type>Proj_Space_LC_Heavy_Dual_Green</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>2.66</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>3.16</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>1</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1.33</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>2000.0</Fire_Range_Distance>
+    <Fire_SFXEvent Editor_Ignore="Yes">Empire_TIE_Advanced_Laser_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,2.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,20.0</Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>200.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions></Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Arrestor_HLC_06">
+    <Type>HARD_POINT_WEAPON_MASS_DRIVER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Tooltip_Text>TEXT_WEAPON_LASER_CANNON_HEAVY_DUAL</Tooltip_Text>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+    <Health>250.0</Health>
+    <Model_To_Attach>T_Quad_Medium_06.ALO</Model_To_Attach>
+    <Attachment_Bone>TURRET_06</Attachment_Bone>
+    <Collision_Mesh>TURRET_06</Collision_Mesh>
+    <Death_Breakoff_Prop />
+    <Fire_Bone_A>MUZZLEA_00</Fire_Bone_A>
+    <Fire_Bone_B>MUZZLEA_01</Fire_Bone_B>
+    <Randomize_Between_Fire_Bones>No</Randomize_Between_Fire_Bones>
+    <Fire_Cone_Width>179.0</Fire_Cone_Width>
+    <Fire_Cone_Height>80.0</Fire_Cone_Height>
+    <Allow_Opportunity_Fire_When_Targeting>True</Allow_Opportunity_Fire_When_Targeting>
+    <Allow_Opportunity_Fire_When_Idle>True</Allow_Opportunity_Fire_When_Idle>
+    <Is_Turret>Yes</Is_Turret>
+    <Turret_Rest_Angle>0.0, 0.0, 0.0</Turret_Rest_Angle>
+    <Turret_Rotation_Offset>0.0, 0.0, 0.0</Turret_Rotation_Offset>
+    <Turret_Rotate_Speed>4.0</Turret_Rotate_Speed>
+    <Turret_Rotate_Extent_Degrees>179.0</Turret_Rotate_Extent_Degrees>
+    <Turret_Elevate_Extent_Degrees>80.0</Turret_Elevate_Extent_Degrees>
+    <Turret_Bone_Name>TURRET_ROTATION</Turret_Bone_Name>
+    <Barrel_Bone_Name>TURRET_ELEVATION</Barrel_Bone_Name>
+    <Fire_Projectile_Type>Proj_Space_LC_Heavy_Dual_Green</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>2.66</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>3.16</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count>1</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>1.33</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>2000.0</Fire_Range_Distance>
+    <Fire_SFXEvent Editor_Ignore="Yes">Empire_TIE_Advanced_Laser_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,15.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,2.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,20.0</Fire_Inaccuracy_Distance>
+    <Fire_Min_Range_Distance>200.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions></Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Arrestor_Laser_01">
+    <Type>HARD_POINT_WEAPON_MASS_DRIVER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Fire_Bone_A>TL_03</Fire_Bone_A>
+    <Fire_Bone_B>TL_03</Fire_Bone_B>
+    <Fire_Cone_Width>240.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_LC_Green</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>1.0</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>1.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count Editor_Ignore="yes">2</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>0.5</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>1600.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Empire_Laser_Cannon_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,7.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,6.0</Fire_Inaccuracy_Distance>
+    <Allow_Opportunity_Fire_When_Targeting>False</Allow_Opportunity_Fire_When_Targeting>
+    <Tooltip_Text>TEXT_WEAPON_LASER_CANNON_ANTIFIGHTER</Tooltip_Text>
+    <Fire_Min_Range_Distance>150.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions></Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Arrestor_Laser_02">
+    <Type>HARD_POINT_WEAPON_MASS_DRIVER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Fire_Bone_A>TL_04</Fire_Bone_A>
+    <Fire_Bone_B>TL_04</Fire_Bone_B>
+    <Fire_Cone_Width>240.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_LC_Green</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>1.0</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>1.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count Editor_Ignore="yes">2</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>0.5</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>1600.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Empire_Laser_Cannon_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,7.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,6.0</Fire_Inaccuracy_Distance>
+    <Allow_Opportunity_Fire_When_Targeting>False</Allow_Opportunity_Fire_When_Targeting>
+    <Tooltip_Text>TEXT_WEAPON_LASER_CANNON_ANTIFIGHTER</Tooltip_Text>
+    <Fire_Min_Range_Distance>150.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions></Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Arrestor_Laser_03">
+    <Type>HARD_POINT_WEAPON_MASS_DRIVER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Fire_Bone_A>TL_11</Fire_Bone_A>
+    <Fire_Bone_B>TL_11</Fire_Bone_B>
+    <Fire_Cone_Width>240.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_LC_Green</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>1.0</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>1.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count Editor_Ignore="yes">2</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>0.5</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>1600.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Empire_Laser_Cannon_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,7.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,6.0</Fire_Inaccuracy_Distance>
+    <Allow_Opportunity_Fire_When_Targeting>False</Allow_Opportunity_Fire_When_Targeting>
+    <Tooltip_Text>TEXT_WEAPON_LASER_CANNON_ANTIFIGHTER</Tooltip_Text>
+    <Fire_Min_Range_Distance>150.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions></Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Arrestor_Laser_04">
+    <Type>HARD_POINT_WEAPON_MASS_DRIVER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Fire_Bone_A>TL_12</Fire_Bone_A>
+    <Fire_Bone_B>TL_12</Fire_Bone_B>
+    <Fire_Cone_Width>240.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_LC_Green</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>1.0</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>1.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count Editor_Ignore="yes">2</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>0.5</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>1600.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Empire_Laser_Cannon_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,7.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,6.0</Fire_Inaccuracy_Distance>
+    <Allow_Opportunity_Fire_When_Targeting>False</Allow_Opportunity_Fire_When_Targeting>
+    <Tooltip_Text>TEXT_WEAPON_LASER_CANNON_ANTIFIGHTER</Tooltip_Text>
+    <Fire_Min_Range_Distance>150.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions></Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Arrestor_Laser_05">
+    <Type>HARD_POINT_WEAPON_MASS_DRIVER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Fire_Bone_A>TL_10</Fire_Bone_A>
+    <Fire_Bone_B>TL_10</Fire_Bone_B>
+    <Fire_Cone_Width>240.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_LC_Green</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>1.0</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>1.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count Editor_Ignore="yes">2</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>0.5</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>1600.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Empire_Laser_Cannon_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,7.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,6.0</Fire_Inaccuracy_Distance>
+    <Allow_Opportunity_Fire_When_Targeting>False</Allow_Opportunity_Fire_When_Targeting>
+    <Tooltip_Text>TEXT_WEAPON_LASER_CANNON_ANTIFIGHTER</Tooltip_Text>
+    <Fire_Min_Range_Distance>150.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions></Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Arrestor_Laser_06">
+    <Type>HARD_POINT_WEAPON_MASS_DRIVER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Fire_Bone_A>TL_07</Fire_Bone_A>
+    <Fire_Bone_B>TL_07</Fire_Bone_B>
+    <Fire_Cone_Width>240.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_LC_Green</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>1.0</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>1.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count Editor_Ignore="yes">2</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>0.5</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>1600.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Empire_Laser_Cannon_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,7.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,6.0</Fire_Inaccuracy_Distance>
+    <Allow_Opportunity_Fire_When_Targeting>False</Allow_Opportunity_Fire_When_Targeting>
+    <Tooltip_Text>TEXT_WEAPON_LASER_CANNON_ANTIFIGHTER</Tooltip_Text>
+    <Fire_Min_Range_Distance>150.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions></Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Arrestor_Laser_07">
+    <Type>HARD_POINT_WEAPON_MASS_DRIVER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Fire_Bone_A>TL_09</Fire_Bone_A>
+    <Fire_Bone_B>TL_09</Fire_Bone_B>
+    <Fire_Cone_Width>240.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_LC_Green</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>1.0</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>1.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count Editor_Ignore="yes">2</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>0.5</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>1600.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Empire_Laser_Cannon_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,7.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,6.0</Fire_Inaccuracy_Distance>
+    <Allow_Opportunity_Fire_When_Targeting>False</Allow_Opportunity_Fire_When_Targeting>
+    <Tooltip_Text>TEXT_WEAPON_LASER_CANNON_ANTIFIGHTER</Tooltip_Text>
+    <Fire_Min_Range_Distance>150.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions></Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Arrestor_Laser_08">
+    <Type>HARD_POINT_WEAPON_MASS_DRIVER</Type>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Fire_Bone_A>TL_08</Fire_Bone_A>
+    <Fire_Bone_B>TL_08</Fire_Bone_B>
+    <Fire_Cone_Width>240.0</Fire_Cone_Width>
+    <Fire_Cone_Height>160.0</Fire_Cone_Height>
+    <Fire_Projectile_Type>Proj_Space_LC_Green</Fire_Projectile_Type>
+    <Fire_Min_Recharge_Seconds>1.0</Fire_Min_Recharge_Seconds>
+    <Fire_Max_Recharge_Seconds>1.5</Fire_Max_Recharge_Seconds>
+    <Fire_Pulse_Count Editor_Ignore="yes">2</Fire_Pulse_Count>
+    <Fire_Pulse_Delay_Seconds>0.5</Fire_Pulse_Delay_Seconds>
+    <Fire_Range_Distance>1600.0</Fire_Range_Distance>
+    <Fire_SFXEvent>Empire_Laser_Cannon_Fire</Fire_SFXEvent>
+    <Fire_Inaccuracy_Distance>Fighter,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Bomber,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Transport,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Corvette,5.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Frigate,7.5</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Capital,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Cruiser,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>SpaceStructure,10.0</Fire_Inaccuracy_Distance>
+    <Fire_Inaccuracy_Distance>Gunship,6.0</Fire_Inaccuracy_Distance>
+    <Allow_Opportunity_Fire_When_Targeting>False</Allow_Opportunity_Fire_When_Targeting>
+    <Tooltip_Text>TEXT_WEAPON_LASER_CANNON_ANTIFIGHTER</Tooltip_Text>
+    <Fire_Min_Range_Distance>150.0</Fire_Min_Range_Distance>
+    <Fire_Category_Restrictions></Fire_Category_Restrictions>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Arrestor_Engines">
+    <Type>HARD_POINT_ENGINE</Type>
+    <Is_Targetable>Yes</Is_Targetable>
+    <Is_Destroyable>Yes</Is_Destroyable>
+    <Tooltip_Text>TEXT_ENGINE_HARDPOINT</Tooltip_Text>
+    <Health>750.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Engines_Death</Death_Explosion_SFXEvent>
+    <Attachment_Bone>ENGINES_01</Attachment_Bone>
+    <Collision_Mesh>ENGINES_01</Collision_Mesh>
+    <!--<Damage_Particles>HP_E_BONE_EMITDAMAGE</Damage_Particles>
+    <Engine_Particles>HP_E_BONE_ENG</Engine_Particles>-->
+  </HardPoint>
+  <HardPoint Name="CN_HP_Arrestor_Shields">
+    <Type>HARD_POINT_SHIELD_GENERATOR</Type>
+    <Is_Targetable>Yes</Is_Targetable>
+    <Is_Destroyable>Yes</Is_Destroyable>
+    <Tooltip_Text>TEXT_SHIELD_GENERATOR_HARDPOINT</Tooltip_Text>
+    <Health>750.0</Health>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Shields_Death</Death_Explosion_SFXEvent>
+    <Attachment_Bone>SHIELD_01</Attachment_Bone>
+    <Collision_Mesh>SHIELD_01</Collision_Mesh>
+    <!--<Damage_Particles>HP_S_BONE_EMITDAMAGE</Damage_Particles>-->
+  </HardPoint>
+  <HardPoint Name="CN_HP_Arrestor_Tractor_Beam">
+    <Type>HARD_POINT_TRACTOR_BEAM</Type>
+    <Tooltip_Text>TEXT_TRACTOR_BEAM_HARDPOINT</Tooltip_Text>
+    <Is_Targetable>No</Is_Targetable>
+    <Is_Destroyable>No</Is_Destroyable>
+    <Health>500.0</Health>
+    <Attachment_Bone>TRACTOR_03</Attachment_Bone>
+    <Collision_Mesh>TRACTOR_03</Collision_Mesh>
+    <Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
+    <Death_Explosion_SFXEvent>Unit_Hardpoint_Bay_Death</Death_Explosion_SFXEvent>
+  </HardPoint>
+  <HardPoint Name="CN_HP_Arrestor_Facing_Dummy">
+        <Type>HARD_POINT_WEAPON_LASER</Type>
+        <Is_Targetable>No</Is_Targetable>
+        <Is_Destroyable>No</Is_Destroyable>
+        <Attachment_Bone>CUBE</Attachment_Bone>
+        <Fire_Bone_A>CUBE</Fire_Bone_A> <!-- Any Forward Facing Bone, as in the red line facing forward-->
+        <Fire_Bone_B>CUBE</Fire_Bone_B> <!-- Any Forward Facing Bone, as in the red line facing forward-->
+        <Fire_Cone_Width>10.0</Fire_Cone_Width>
+        <Fire_Cone_Height>10.0</Fire_Cone_Height>
+        <Fire_Projectile_Type>Proj_DUMMY_BONE</Fire_Projectile_Type>
+        <Fire_Min_Recharge_Seconds>2</Fire_Min_Recharge_Seconds>
+        <Fire_Max_Recharge_Seconds>2</Fire_Max_Recharge_Seconds>
+        <Fire_Pulse_Count>1</Fire_Pulse_Count>
+        <Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+        <Fire_Range_Distance>5000.0</Fire_Range_Distance>
+        <Fire_SFXEvent/>
+        <Fire_Inaccuracy_Distance>Fighter, 1.0</Fire_Inaccuracy_Distance>
+        <Fire_Inaccuracy_Distance>Bomber, 1.0</Fire_Inaccuracy_Distance>
+        <Fire_Inaccuracy_Distance>Transport, 1.0</Fire_Inaccuracy_Distance>
+        <Fire_Inaccuracy_Distance>Corvette, 1.0</Fire_Inaccuracy_Distance>
+        <Fire_Inaccuracy_Distance>Frigate, 1.0</Fire_Inaccuracy_Distance>
+        <Fire_Inaccuracy_Distance>Cruiser, 1.0</Fire_Inaccuracy_Distance>
+        <Fire_Inaccuracy_Distance>Capital, 1.0</Fire_Inaccuracy_Distance>
+  </HardPoint>
+
+</Hardpoints>

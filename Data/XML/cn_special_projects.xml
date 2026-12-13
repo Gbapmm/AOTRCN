@@ -63,4 +63,64 @@
         <CategoryMask>Upgrade</CategoryMask>
     </UpgradeObject>
 
+    <!-- 2026-12-13: Experimental Weaponry Research (Empire). Unlocks E_Interdictor_Cruiser (medium shipyard),
+         E_Dominator_Star_Destroyer and E_Arrestor_Cruiser (heavy shipyard). -->
+    <UpgradeObject Name="CN_E_Experimental_Weaponry_Upgrade">
+        <Behavior>DUMMY_UPGRADE</Behavior>
+        <Affiliation>Empire</Affiliation>
+        <Tactical_Build_Cost_Multiplayer>10000</Tactical_Build_Cost_Multiplayer>
+        <Tactical_Build_Cost_Campaign>10000</Tactical_Build_Cost_Campaign>
+        <Tactical_Build_Time_Seconds>60</Tactical_Build_Time_Seconds>
+        <Tactical_Build_Prerequisites/>
+        <Tactical_Production_Queue>Tactical_Upgrades</Tactical_Production_Queue>
+        <Build_Limit_Current_Per_Player>1</Build_Limit_Current_Per_Player>
+        <Build_Limit_Lifetime_Per_Player>1</Build_Limit_Lifetime_Per_Player>
+        <Previous_Upgrade_Level_Type/>
+        <Next_Upgrade_Level_Type/>
+        <Show_In_Sidebar_While_Building>Yes</Show_In_Sidebar_While_Building>
+        <Show_In_Sidebar_When_Complete>Yes</Show_In_Sidebar_When_Complete>
+        <Icon_Name>I_BUTTON_CN_IMPERIAL_PROJECT.TGA</Icon_Name>
+        <Encyclopedia_Text>
+            CN_ENC_UPGRADE_EXPERIMENTAL_WEAPONRY
+            AOTR_TEXT_EMPTY
+            CN_ENC_UPGRADE_EXPERIMENTAL_WEAPONRY_VALUE
+        </Encyclopedia_Text>
+        <Encyclopedia_Unit_Class>AOTR_TEXT_ENCYCLOPEDIA_CLASS_UPGRADE</Encyclopedia_Unit_Class>
+        <Text_ID>CN_UPGRADE_EXPERIMENTAL_WEAPONRY</Text_ID>
+        <SFXEvent_Build_Started>EHD_Upgrade_Progress</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>EHD_Upgrade_Canceled</SFXEvent_Build_Cancelled>
+        <SFXEvent_Build_Complete>EHD_Upgrade_Complete</SFXEvent_Build_Complete>
+        <CategoryMask>Upgrade</CategoryMask>
+    </UpgradeObject>
+
+    <!-- 2026-12-13: Establish the Shadow Council (Empire / Imperial remnants). Unlocks Korda's Auto-fighter ships
+         E_Quasar_Fire_Carrier_Auto and E_Dreadnaught_Cruiser_Auto (XQ_Empire_Submod). -->
+    <UpgradeObject Name="CN_E_Shadow_Council_Upgrade">
+        <Behavior>DUMMY_UPGRADE</Behavior>
+        <Affiliation>Empire</Affiliation>
+        <Tactical_Build_Cost_Multiplayer>8000</Tactical_Build_Cost_Multiplayer>
+        <Tactical_Build_Cost_Campaign>8000</Tactical_Build_Cost_Campaign>
+        <Tactical_Build_Time_Seconds>60</Tactical_Build_Time_Seconds>
+        <Tactical_Build_Prerequisites/>
+        <Tactical_Production_Queue>Tactical_Upgrades</Tactical_Production_Queue>
+        <Build_Limit_Current_Per_Player>1</Build_Limit_Current_Per_Player>
+        <Build_Limit_Lifetime_Per_Player>1</Build_Limit_Lifetime_Per_Player>
+        <Previous_Upgrade_Level_Type/>
+        <Next_Upgrade_Level_Type/>
+        <Show_In_Sidebar_While_Building>Yes</Show_In_Sidebar_While_Building>
+        <Show_In_Sidebar_When_Complete>Yes</Show_In_Sidebar_When_Complete>
+        <Icon_Name>I_BUTTON_CN_IMPERIAL_PROJECT.TGA</Icon_Name>
+        <Encyclopedia_Text>
+            CN_ENC_UPGRADE_SHADOW_COUNCIL
+            AOTR_TEXT_EMPTY
+            CN_ENC_UPGRADE_SHADOW_COUNCIL_VALUE
+        </Encyclopedia_Text>
+        <Encyclopedia_Unit_Class>AOTR_TEXT_ENCYCLOPEDIA_CLASS_UPGRADE</Encyclopedia_Unit_Class>
+        <Text_ID>CN_UPGRADE_SHADOW_COUNCIL</Text_ID>
+        <SFXEvent_Build_Started>EHD_Upgrade_Progress</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>EHD_Upgrade_Canceled</SFXEvent_Build_Cancelled>
+        <SFXEvent_Build_Complete>EHD_Upgrade_Complete</SFXEvent_Build_Complete>
+        <CategoryMask>Upgrade</CategoryMask>
+    </UpgradeObject>
+
 </UpgradeObjects>
