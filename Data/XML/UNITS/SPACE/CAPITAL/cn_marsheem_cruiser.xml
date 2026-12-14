@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SpaceUnitsCapital>
+
+    <!-- Marsheem-class heavy cruiser, Rebel (canon class: https://starwars.fandom.com/wiki/Marsheem-class_heavy_cruiser)
+         Canon counterpart of the Legends Dauntless-class heavy cruiser (Wookieepedia links the two). Ishi Tib fleet of
+         Tibrin, allied with the Rebel Alliance; three of them destroyed the Star Destroyer Stormbringer.
+         Created 2026-12-14 as a variant of AotR's T_Dauntless_Cruiser (model, stats, weapons, missile jammer unchanged;
+         the template stays as it is because AotR's hero General_Snunb also uses it). Replaces AotR's Legends
+         R_Dauntless_Cruiser: canon name and text, no Sullust tech line, and the Legends Cutlass-9 fighters (removed from
+         AOTRCN) replaced by Y-wings. Skirmish price as AotR's Dauntless (14350). -->
+
+    <SpaceUnit Name="R_Marsheem_Heavy_Cruiser">
+        <Variant_Of_Existing_Type>T_Dauntless_Cruiser</Variant_Of_Existing_Type>
+        <Text_ID>CN_TEXT_UNIT_MARSHEEM</Text_ID>
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_CAPITAL
+            AOTR_SPACE_ROLE_BRAWLER
+            CN_MANUFACTURER_ISHI_TIB
+            AOTR_TEXT_EMPTY
+            CN_TEXT_TOOLTIP_MARSHEEM
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_ANTITURBO_SLOW_18000
+            AOTR_SPACE_HULL_HEAVY_22000
+            AOTR_SPACE_MOVEMENT_REG_ACC_REG_TURN_175
+            AOTR_SPACE_SENSOR_5000
+            AOTR_SPACE_RANGE_3250_2500
+            AOTR_SPACE_WEAPONS_DAUNTLESS
+            CN_COMPLEMENT_MARSHEEM
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_MISSILE_JAM
+            AOTR_SPACE_CAPABILITIES_BOMBARDMENT
+        </Encyclopedia_Text>
+        <Affiliation>Rebel</Affiliation>
+        <Required_Special_Structures>Rebel_Capital_Shipyard</Required_Special_Structures>
+        <Piracy_Value_Credits>1</Piracy_Value_Credits>
+        <Tactical_Bribe_Cost>1435</Tactical_Bribe_Cost>
+        <Score_Cost_Credits>1435</Score_Cost_Credits>
+
+        <Starting_Spawned_Units_Tech_0>R_X_Wing_S, 1</Starting_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>R_Y_Wing_S, 1</Starting_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>R_X_Wing_S, 2</Reserve_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>R_Y_Wing_S, 1</Reserve_Spawned_Units_Tech_0>
+
+        <Tactical_Build_Cost_Multiplayer>14350</Tactical_Build_Cost_Multiplayer>
+        <Tactical_Build_Time_Seconds>96</Tactical_Build_Time_Seconds>
+    </SpaceUnit>
+
+</SpaceUnitsCapital>

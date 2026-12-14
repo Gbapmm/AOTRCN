@@ -262,6 +262,9 @@
 	<File>UNITS\SPACE\FIGHTER\cn_tie_reaper.xml</File>
 	<File>UNITS\SPACE\FIGHTER\cn_t70_x_wing.xml</File>
 	<File>UNITS\SPACE\FIGHTER\cn_btanr2_y_wing.xml</File>
+	<File>UNITS\SPACE\FIGHTER\cn_h60_tempest.xml</File>
+	<File>UNITS\SPACE\FIGHTER\cn_scurrg_rebel.xml</File>
+	<File>UNITS\SPACE\FIGHTER\cn_xg1_star_wing_rebel.xml</File>
 
 	<File>UNITS\SPACE\FRIGATE\cn_imperial_nebulon_b.xml</File>
 	<File>UNITS\SPACE\FRIGATE\cn_pelta_assault.xml</File>
@@ -287,6 +290,7 @@
 <File>UNITS\SPACE\HERO\cn_commodore_agate.xml</File>
 <File>UNITS\SPACE\HERO\cn_jan_dodonna.xml</File>
 	<File>UNITS\SPACE\CAPITAL\cn_arrestor_cruiser.xml</File>
+	<File>UNITS\SPACE\CAPITAL\cn_marsheem_cruiser.xml</File>
 
 	<!-- BROKEN TODO -->
 	<File>UNITS\SPACE\CORVETTE\cn_igv_55.xml</File>
@@ -294,6 +298,9 @@
 	<File>UNITS\SPACE\CORVETTE\cn_imperial_dp20.xml</File>
 	<File>UNITS\SPACE\CORVETTE\cn_gr75_combat_retrofit.xml</File>
 	<File>UNITS\SPACE\CORVETTE\cn_bunkerbuster.xml</File>
+	<File>UNITS\SPACE\CORVETTE\cn_cr70_corvette.xml</File>
+	<File>UNITS\SPACE\CORVETTE\cn_consular_cruiser.xml</File>
+	<File>UNITS\SPACE\HERO\cn_ektol_traz.xml</File>
 
 	<!-- <File>Unit_Land_Neutral_Unit_Template.xml</File> -->
 	<!-- <File>Unit_Space_Neutral_Unit_Template.xml</File> -->

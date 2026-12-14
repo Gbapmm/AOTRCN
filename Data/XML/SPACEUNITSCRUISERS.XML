@@ -2431,24 +2431,27 @@
     <Death_Persistence_Duration>0</Death_Persistence_Duration>
   </SpaceUnit>
   <SpaceUnit Name="E_Interdictor_Cruiser">
+    <!-- 2026-12-14: was the Immobilizer 418; the model (DT Empire_Immobilizer_418.alo) is the canon Interdictor-class heavy cruiser
+         (Star Wars Rebels), so the unit now represents that class: canon name/text, 20 quad laser cannons (see the
+         HP_Immobilizer_* hardpoints), no tractor beam (none in canon), TIE/ln + TIE/sa complement unchanged. Unit name kept. -->
     <Variant_Of_Existing_Type>SpaceUnit_Cruiser_Template</Variant_Of_Existing_Type>
-    <Text_ID>TEXT_UNIT_INTERDICTOR_CRUISER</Text_ID>
+    <Text_ID>CN_TEXT_UNIT_INTERDICTOR_HEAVY_CRUISER</Text_ID>
     <Encyclopedia_Text>
         AOTR_SPACE_CLASS_CRUISER
         AOTR_SPACE_ROLE_INTERDICTOR
         AOTR_MANUFACTURER_SIENAR
         AOTR_TEXT_EMPTY
-        AOTR_TEXT_TOOLTIP_INTERDICTOR
+        CN_TEXT_TOOLTIP_INTERDICTOR_HEAVY_CRUISER
         AOTR_TEXT_EMPTY
         AOTR_SPACE_SHIELD_4000_BALANCED_REG
         AOTR_SPACE_HULL_MEDIUM_4500
         AOTR_SPACE_MOVEMENT_200_HIGH_ACC_HIGH_TURN
         AOTR_SPACE_SENSOR_4000
-        AOTR_SPACE_RANGE_4000_4000
-        AOTR_SPACE_WEAPONS_IMMOBILIZER
-        AOTR_COMPLEMENT_IMMOBILIZER
+        AOTR_SPACE_RANGE_2000_1600
+        CN_SPACE_WEAPONS_INTERDICTOR_HEAVY_CRUISER
+        CN_COMPLEMENT_INTERDICTOR_HEAVY_CRUISER
         AOTR_TEXT_EMPTY
-        AOTR_SPACE_ABILITIES_INTERDICT_TRACTOR_BEAM
+        AOTR_SPACE_ABILITIES_INTERDICT
         AOTR_TEXT_EMPTY
         AOTR_TECH_SPACE_E_MEDIUM_3
     </Encyclopedia_Text>
@@ -2491,7 +2494,7 @@
 
     <Death_Clone>Damage_Normal, Interdictor_Death_Clone</Death_Clone>
     <Space_FOW_Reveal_Range>4000.0</Space_FOW_Reveal_Range>
-    <Targeting_Max_Attack_Distance>3800.0</Targeting_Max_Attack_Distance>
+    <Targeting_Max_Attack_Distance>1900.0</Targeting_Max_Attack_Distance>
     <HardPoints>
         HP_Immobilizer_QTL_01,
         HP_Immobilizer_QTL_02,
@@ -2503,7 +2506,6 @@
         HP_Immobilizer_Shields_01,
         HP_Immobilizer_Engines_01,
         HP_Immobilizer_Hangar_01,
-        HP_Immobilizer_Tractor_Beam_01,
         CN_DUMMY_FACING_VINDI_IMMOBI,
         Immobilizer_HP_DUMMY,
         HP_Immobilizer_Hull_Dummy,
@@ -2578,28 +2580,9 @@
         <SFXEvent_GUI_Unit_Ability_Activated>Unit_Interdictor_Interdictor</SFXEvent_GUI_Unit_Ability_Activated>
         <SFXEvent_GUI_Unit_Ability_Deactivated/>
       </Unit_Ability>
-      <Unit_Ability>
-        <Type>TRACTOR_BEAM</Type>
-        <Mod_Multiplier>SPEED_MULTIPLIER, 0.6f</Mod_Multiplier>
-        <GUI_Activated_Ability_Name>Capital_Tractor_Beam</GUI_Activated_Ability_Name>
-        <Recharge_Seconds>5</Recharge_Seconds>
-        <SFXEvent_Target_Ability>Unit_Tractor_Beam_Star_Destroyer</SFXEvent_Target_Ability>
-        <SFXEvent_Special_Ability_Loop> Unit_Star_Destroyer_Tractor_Beam </SFXEvent_Special_Ability_Loop>
-      </Unit_Ability>
     </Unit_Abilities_Data>
 
     <Abilities SubObjectList="Yes">
-      <Tractor_Beam_Attack_Ability Name="Capital_Tractor_Beam">
-        <Activation_Style>User_Input</Activation_Style>
-        <Applicable_Unit_Categories>Transport | Corvette | Frigate | Cruiser | Capital | Gunship</Applicable_Unit_Categories>
-        <Applicable_Unit_Types>Millennium_Falcon, IG-2000, Slave_I, Houndstooth, Ravens_Claw, R_Dornean_Gunship,
-                 U_CROC_Gozanti_Cruiser</Applicable_Unit_Types>
-        <Activation_Min_Range>0</Activation_Min_Range>
-        <Activation_Max_Range>2500</Activation_Max_Range>
-        <!-- Modifiers. If 0 - no modifier is applied, 1 - "100% increase or decrease" -->
-        <Target_Speed_Decrease_Percent>0.45</Target_Speed_Decrease_Percent>
-        <Stacking_Category>2</Stacking_Category>
-      </Tractor_Beam_Attack_Ability>
       <Force_Healing_Ability Name="Repair_Cruiser_Medium">
         <Activation_Style>Space_Automatic</Activation_Style>
         <Heal_Range>0.0</Heal_Range>
@@ -2628,7 +2611,7 @@
     <Encyclopedia_Unit_Class>AOTR_TACTICAL_POP_REQ_11</Encyclopedia_Unit_Class>
   </SpaceUnit>
   <SpaceUnit Name="Interdictor_Death_Clone">
-    <Text_ID>TEXT_UNIT_INTERDICTOR_CRUISER</Text_ID>
+    <Text_ID>CN_TEXT_UNIT_INTERDICTOR_HEAVY_CRUISER</Text_ID>
     <Space_Model_Name>EV_IMMOBILIZER_Death.ALO</Space_Model_Name>
     <xxxSpace_Model_Name>Empire_Immobilizer_418.ALO</xxxSpace_Model_Name>
     <Death_SFXEvent_Start_Die>Unit_Cruiser_Dying_SFX</Death_SFXEvent_Start_Die>

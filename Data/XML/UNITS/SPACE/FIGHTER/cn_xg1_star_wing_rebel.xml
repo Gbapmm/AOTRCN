@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FighterUnits>
+
+    <!-- Alpha-class Xg-1 Star Wing, Rebel (canon class: https://starwars.fandom.com/wiki/Alpha-class_Xg-1_Star_Wing)
+         The Alliance flew stolen Imperial Star Wings (The Rebel Files: one lost in the skirmish in the Recluse's Nebula).
+         Created 2026-12-14 as a variant of AotR's E_XG1_Star_Wing / E_XG1_Star_Wing_S: same model, stats, missiles and
+         abilities. Differences: Rebel affiliation, red heavy lasers (CN_HP_XG1_Rebel_Laser in Hardpoints_Submod.xml),
+         Rebel pilot voices (X-wing), Rebel build sounds and text. -->
+
+    <SpaceUnit Name="R_XG1_Star_Wing">
+        <Variant_Of_Existing_Type>E_XG1_Star_Wing</Variant_Of_Existing_Type>
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_FIGHTER
+            AOTR_SPACE_ROLE_SCOUT_HEAVY_FIGHTER
+            AOTR_MANUFACTURER_CYGNUS
+            AOTR_TEXT_EMPTY
+            CN_TEXT_TOOLTIP_XG1_STAR_WING_REBEL
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_ANTILC_REG_30
+            AOTR_SPACE_HULL_FIGHTER_35
+            AOTR_SPACE_MOVEMENT_REG_TURN_400
+            AOTR_SPACE_SENSOR_3000
+            AOTR_SPACE_RANGE_2000_1000
+            AOTR_SPACE_WEAPONS_XG1
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_DEFENSIVE_FORMATION
+        </Encyclopedia_Text>
+        <Affiliation>Rebel</Affiliation>
+        <HardPoints>
+            CN_HP_XG1_Rebel_Laser,
+            HP_Gunboat_Ion,
+            HP_Gunboat_Missle,
+            HP_Gunboat_Cluster_Rockets
+        </HardPoints>
+        <Death_Explosions>Fighter_Explosion_Space</Death_Explosions>
+        <Spin_Away_On_Death_Explosion>Fighter_Explosion_Space</Spin_Away_On_Death_Explosion>
+
+        <SFXEvent_Fire>Unit_X_Wing_Fire</SFXEvent_Fire>
+        <SFXEvent_Select>Unit_Select_X_Wing</SFXEvent_Select>
+        <SFXEvent_Build_Complete>Unit_Complete_X_Wing</SFXEvent_Build_Complete>
+        <SFXEvent_Move>Unit_Move_X_Wing</SFXEvent_Move>
+        <SFXEvent_Fleet_Move>Unit_Fleet_Move_X_Wing</SFXEvent_Fleet_Move>
+        <SFXEvent_Attack>Unit_Attack_X_Wing</SFXEvent_Attack>
+        <SFXEvent_Guard>Unit_Guard_X_Wing</SFXEvent_Guard>
+        <SFXEvent_Move_Into_Asteroid_Field>Unit_Asteroids_X_Wing</SFXEvent_Move_Into_Asteroid_Field>
+        <SFXEvent_Move_Into_Nebula>Unit_Nebula_X_Wing</SFXEvent_Move_Into_Nebula>
+        <SFXEvent_Health_Low_Warning>Unit_Health_Low_X_Wing</SFXEvent_Health_Low_Warning>
+        <SFXEvent_Health_Critical_Warning>Unit_Health_Critical_X_Wing</SFXEvent_Health_Critical_Warning>
+        <SFXEvent_Enemy_Damaged_Health_Low_Warning>Unit_Enemy_Health_Low_X_Wing</SFXEvent_Enemy_Damaged_Health_Low_Warning>
+        <SFXEvent_Enemy_Damaged_Health_Critical_Warning>Unit_Enemy_Health_Critical_X_Wing</SFXEvent_Enemy_Damaged_Health_Critical_Warning>
+    </SpaceUnit>
+
+    <Squadron Name="R_XG1_Star_Wing_S">
+        <Variant_Of_Existing_Type>E_XG1_Star_Wing_S</Variant_Of_Existing_Type>
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_FIGHTER
+            AOTR_SPACE_ROLE_SCOUT_HEAVY_FIGHTER
+            AOTR_MANUFACTURER_CYGNUS
+            AOTR_TEXT_EMPTY
+            CN_TEXT_TOOLTIP_XG1_STAR_WING_REBEL
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_ANTILC_REG_30
+            AOTR_SPACE_HULL_FIGHTER_35
+            AOTR_SPACE_MOVEMENT_REG_TURN_400
+            AOTR_SPACE_SENSOR_3000
+            AOTR_SPACE_RANGE_2000_1000
+            AOTR_SPACE_WEAPONS_XG1
+            AOTR_SPACE_SQUADRON_SIZE_6
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_DEFENSIVE_FORMATION
+        </Encyclopedia_Text>
+        <Affiliation>Rebel</Affiliation>
+        <Required_Special_Structures>Rebel_Fighter_Shipyard</Required_Special_Structures>
+        <Squadron_Units>R_XG1_Star_Wing, R_XG1_Star_Wing</Squadron_Units>
+        <Squadron_Units>R_XG1_Star_Wing, R_XG1_Star_Wing</Squadron_Units>
+        <Squadron_Units>R_XG1_Star_Wing, R_XG1_Star_Wing</Squadron_Units>
+        <SFXEvent_Build_Started>RHD_Build_Unit</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>RHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+        <SFXEvent_Build_Complete>Unit_Complete_X_Wing</SFXEvent_Build_Complete>
+        <Tactical_Build_Cost_Multiplayer>800</Tactical_Build_Cost_Multiplayer>
+    </Squadron>
+
+</FighterUnits>

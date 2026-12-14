@@ -17,9 +17,9 @@
             AOTR_SPACE_HULL_MEDIUM_4500
             AOTR_SPACE_MOVEMENT_200_HIGH_ACC_HIGH_TURN
             AOTR_SPACE_SENSOR_4000
-            AOTR_SPACE_RANGE_4000_4000
-            AOTR_SPACE_WEAPONS_IMMOBILIZER
-            AOTR_COMPLEMENT_IMMOBILIZER
+            AOTR_SPACE_RANGE_2000_1600
+            CN_SPACE_WEAPONS_INTERDICTOR_HEAVY_CRUISER
+            CN_COMPLEMENT_INTERDICTOR_HEAVY_CRUISER
             AOTR_TEXT_EMPTY
             AOTR_SPACE_ABILITIES_INTERDICT_TRACTOR_BEAM
             AOTR_TEXT_EMPTY
@@ -49,6 +49,30 @@
         <Energy_Refresh_Rate>8.89</Energy_Refresh_Rate>
         <Build_Cost_Credits>1</Build_Cost_Credits>
         <Build_Time_Seconds>1</Build_Time_Seconds>
+
+        <!-- 2026-12-14: E_Interdictor_Cruiser dropped its tractor beam (not canon); this hero keeps it, so it lists its own hardpoints. -->
+        <HardPoints>
+            HP_Immobilizer_QTL_01,
+            HP_Immobilizer_QTL_02,
+            HP_Immobilizer_LC_01,
+            HP_Immobilizer_LC_02,
+            HP_Immobilizer_LC_03,
+            HP_Immobilizer_LC_04,
+            HP_Immobilizer_GravWell_01,
+            HP_Immobilizer_Shields_01,
+            HP_Immobilizer_Engines_01,
+            HP_Immobilizer_Hangar_01,
+            HP_Immobilizer_Tractor_Beam_01,
+            CN_DUMMY_FACING_VINDI_IMMOBI,
+            Immobilizer_HP_DUMMY,
+            HP_Immobilizer_Hull_Dummy,
+            HP_Immobilizer_Hull
+        </HardPoints>
+
+        <!-- 2026-12-14: skirmish hero at XQ_Empire_Research (like Screed/Fel); clears the Experimental Weaponry lock inherited from E_Interdictor_Cruiser. -->
+        <Tactical_Build_Cost_Multiplayer>6000</Tactical_Build_Cost_Multiplayer>
+        <Tactical_Build_Time_Seconds>50</Tactical_Build_Time_Seconds>
+        <Tactical_Build_Prerequisites></Tactical_Build_Prerequisites>
 
         
         <Unit_Abilities_Data SubObjectList="Yes">

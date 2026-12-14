@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SpaceCorvettes>
+
+    <!-- Consular-class cruiser, Rebel (canon classes: https://starwars.fandom.com/wiki/Consular-class_light_cruiser
+         and https://starwars.fandom.com/wiki/Consular-class_cruiser_(Charger_c70_retrofit)).
+         Canon: the Alliance Navy flew Consular cruisers (Star Wars (2020) 33). No unarmed Consular model exists in any
+         installed mod, so this uses the armed Charger c70 retrofit model.
+         Ported 2026-12-14 from Dark Times' Rep_Charger_Corvette (replaces the unregistered DT copy
+         Units_Space_Corvette_Charger.XML, which also held an Imperial Charger, not ported). Model CN_Consular.alo (DT
+         Rep_Charger.ALO, red Republic diplomatic livery) with turrets CN_Consular_Turret_00-04, textures
+         CN_Consular(_B).dds; hardpoints CN_HP_Consular_* in cn_hardpoints_cr70_consular.xml (bolts changed to red);
+         icons I_BUTTON_CN_CONSULAR / BIG_I_BUTTON_CN_CONSULAR (DT's I_BUTTON_CHARGER).
+         Stats and Pursuit ability as DT; clone voices replaced by corvette voices; skirmish price 1600
+         (DT 2100; the tougher DP20 costs 1460). -->
+
+    <SpaceUnit Name="R_Consular_Cruiser">
+        <Variant_Of_Existing_Type>SpaceUnit_Corvette_Template</Variant_Of_Existing_Type>
+        <Text_ID>CN_TEXT_UNIT_CONSULAR_CRUISER</Text_ID>
+        <Encyclopedia_Text>
+            AOTR_SPACE_CLASS_CORVETTE
+            AOTR_SPACE_ROLE_HUNTER
+            AOTR_MANUFACTURER_CEC
+            AOTR_TEXT_EMPTY
+            CN_TEXT_TOOLTIP_CONSULAR_CRUISER
+            AOTR_TEXT_EMPTY
+            CN_SPACE_SHIELD_ANTILC_FAST_400
+            AOTR_SPACE_HULL_LIGHT_350
+            AOTR_SPACE_MOVEMENT_HIGH_ACC_VHIGH_TURN_350
+            AOTR_SPACE_SENSOR_2000
+            AOTR_SPACE_RANGE_2000_1600
+            CN_SPACE_WEAPONS_CONSULAR_CRUISER
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_ABILITIES_PURSUIT
+        </Encyclopedia_Text>
+        <Icon_Name>I_BUTTON_CN_CONSULAR.TGA</Icon_Name>
+
+        <Space_Model_Name>CN_Consular.alo</Space_Model_Name>
+        <Select_Box_Scale>200</Select_Box_Scale>
+        <Scale_Factor>1.0</Scale_Factor>
+
+        <Max_Speed>3.5</Max_Speed>
+        <Max_Rate_Of_Turn>1.166</Max_Rate_Of_Turn>
+        <Stopped_Rate_Of_Turn>0.583</Stopped_Rate_Of_Turn>
+        <Max_Rate_Of_Roll>0.045</Max_Rate_Of_Roll>
+        <Bank_Turn_Angle>45</Bank_Turn_Angle>
+        <Max_Thrust>2.3</Max_Thrust>
+        <OverrideAcceleration>0.116</OverrideAcceleration>
+        <OverrideDeceleration>0.116</OverrideDeceleration>
+
+        <Armor_Type>Armor_Space_Light</Armor_Type>
+        <Shield_Armor_Type>Shield_Space_AntiLC_Corvette</Shield_Armor_Type>
+
+        <Death_Clone>Damage_Normal, Small_Explosion_Death_Clone</Death_Clone>
+        <Affiliation>Rebel</Affiliation>
+
+        <Tech_Level>1</Tech_Level>
+        <Required_Ground_Base_Level>0</Required_Ground_Base_Level>
+        <Required_Star_Base_Level>1</Required_Star_Base_Level>
+
+        <AI_Combat_Power>1050</AI_Combat_Power>
+        <Tactical_Health>350</Tactical_Health>
+        <Shield_Points>400</Shield_Points>
+        <Shield_Refresh_Rate>4</Shield_Refresh_Rate>
+        <Energy_Capacity>400</Energy_Capacity>
+        <Energy_Refresh_Rate>4</Energy_Refresh_Rate>
+
+        <Build_Cost_Credits>2100</Build_Cost_Credits>
+        <Build_Time_Seconds>42</Build_Time_Seconds>
+
+        <Space_FOW_Reveal_Range>2000.0</Space_FOW_Reveal_Range>
+        <Targeting_Max_Attack_Distance>1900.0</Targeting_Max_Attack_Distance>
+
+        <CategoryMask>Corvette</CategoryMask>
+        <Targeting_Priority_Set>Space_Corvette</Targeting_Priority_Set>
+        <Death_Explosions>Medium_Explosion_Space</Death_Explosions>
+
+        <Hardpoints>
+            CN_HP_Consular_HLC_01,
+            CN_HP_Consular_HLC_02,
+            CN_HP_Consular_HLC_03,
+            CN_HP_Consular_HLC_04,
+            CN_HP_Consular_HLC_05,
+            CN_HP_Consular_LC_01,
+            DUMMY_FACING_HARDPOINT
+        </Hardpoints>
+
+        <SFXEvent_Build_Started>RHD_Build_Unit</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>RHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+        <SFXEvent_Build_Complete>Unit_Complete_Corvette</SFXEvent_Build_Complete>
+        <SFXEvent_Ambient_Loop>Unit_Corvette_Moving_Engine_Loop</SFXEvent_Ambient_Loop>
+        <SFXEvent_Select>Unit_Select_Corvette</SFXEvent_Select>
+        <SFXEvent_Move>Unit_Move_Corvette</SFXEvent_Move>
+        <SFXEvent_Fleet_Move>Unit_Fleet_Move_Corvette</SFXEvent_Fleet_Move>
+        <SFXEvent_Attack>Unit_Attack_Corvette</SFXEvent_Attack>
+        <SFXEvent_Guard>Unit_Guard_Corvette</SFXEvent_Guard>
+        <SFXEvent_Stop>Unit_Stop_Corvette</SFXEvent_Stop>
+        <SFXEvent_Barrage>Unit_Barrage_Corvette</SFXEvent_Barrage>
+        <SFXEvent_Move_Into_Nebula>Unit_Nebula_Corvette</SFXEvent_Move_Into_Nebula>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_LASER, Unit_HP_LASER_Corvette</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_MISSILE, Unit_HP_MISSILE_Corvette</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_TORPEDO, Unit_HP_TORP_Corvette</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_ION_CANNON, Unit_HP_ION_Corvette</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_SHIELD_GENERATOR, Unit_HP_SHIELDS_Corvette</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_ENGINE, Unit_HP_ENGINES_Corvette</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_GRAVITY_WELL, Unit_HP_GRAV_Corvette</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Engine_Idle_Loop>Unit_Corvette_Idle_Engine_Loop</SFXEvent_Engine_Idle_Loop>
+        <SFXEvent_Engine_Moving_Loop>Unit_Corvette_Moving_Engine_Loop</SFXEvent_Engine_Moving_Loop>
+        <SFXEvent_Engine_Cinematic_Focus_Loop>Unit_Corvette_Cinematic_Engine_Loop</SFXEvent_Engine_Cinematic_Focus_Loop>
+        <Death_SFXEvent_Start_Die>Unit_Corvette_Death_SFX</Death_SFXEvent_Start_Die>
+
+        <Land_Damage_Thresholds>1, 0.5, 0.25</Land_Damage_Thresholds>
+        <Land_Damage_Alternates>0, 1, 2</Land_Damage_Alternates>
+        <Land_Damage_SFX>null,Unit_Hardpoint_Ion_Death, Unit_Hardpoint_Ion_Death</Land_Damage_SFX>
+
+        <Property_Flags>Kiter | Destroyer</Property_Flags>
+        <!-- Added 5 to X and Y to stop corvettes stuck on each other -->
+        <Custom_Hard_XExtent> 47.0 </Custom_Hard_XExtent>
+        <Custom_Hard_YExtent> 19.0 </Custom_Hard_YExtent>
+
+        <Unit_Abilities_Data SubObjectList="Yes">
+            <Unit_Ability>
+                <Type>TURBO</Type>
+                <Mod_Multiplier>WEAPON_DELAY_MULTIPLIER,    0.75</Mod_Multiplier>
+                <Mod_Multiplier>SPEED_MULTIPLIER,       2.5</Mod_Multiplier>
+                <Mod_Multiplier>TAKE_DAMAGE_MULTIPLIER,    1.5f</Mod_Multiplier>
+                <Recharge_Seconds>60</Recharge_Seconds>
+                <Expiration_Seconds>15</Expiration_Seconds>
+                <Alternate_Name_Text>TEXT_TOOLTIP_ABILITY_PURSUIT_NAME</Alternate_Name_Text>
+                <Alternate_Description_Text>TEXT_TOOLTIP_ABILITY_PURSUIT_DESCRIPTION</Alternate_Description_Text>
+                <Alternate_Icon_Name>i_sa_pursuit.tga</Alternate_Icon_Name>
+                <SFXEvent_GUI_Unit_Ability_Activated>Unit_Speed_Corvette</SFXEvent_GUI_Unit_Ability_Activated>
+            </Unit_Ability>
+        </Unit_Abilities_Data>
+
+        <Abilities SubObjectList="Yes">
+            <Force_Healing_Ability Name="Repair_Corvette_Light">
+                <Activation_Style>Space_Automatic</Activation_Style>
+                <Heal_Range>0.0</Heal_Range>
+                <Heal_Percent>0.01</Heal_Percent>
+                <Heal_Amount>0.0</Heal_Amount>
+                <Heal_Interval_In_Secs>4.0</Heal_Interval_In_Secs>
+                <Single_Target_Heal>No</Single_Target_Heal>
+                <Applicable_Unit_Categories/>
+                <Applicable_Unit_Types/>
+                <SFXEvent_Target_Affected/>
+                <Owner_Particle_Bone_Name>ROOT</Owner_Particle_Bone_Name>
+                <Owner_Light_Effect_Type/>
+                <Owner_Light_Effect_Color/>
+                <Owner_Light_Effect_Color2/>
+                <Owner_Light_Effect_Duration/>
+                <Owner_Light_Effect_Pulse_Count/>
+            </Force_Healing_Ability>
+        </Abilities>
+
+        <Tactical_Build_Cost_Multiplayer>1600</Tactical_Build_Cost_Multiplayer>
+        <Tactical_Build_Time_Seconds>15</Tactical_Build_Time_Seconds>
+
+        <Population_Value>2</Population_Value>
+        <Space_Override_Population_Value>8</Space_Override_Population_Value>
+        <Encyclopedia_Unit_Class>AOTR_TACTICAL_POP_REQ_8</Encyclopedia_Unit_Class>
+    </SpaceUnit>
+
+</SpaceCorvettes>

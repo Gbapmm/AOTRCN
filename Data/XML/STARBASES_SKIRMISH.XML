@@ -467,6 +467,7 @@
 				R_Z95_Headhunter_S,
 				R_Dornean_Gunship_S,
 				R_Corellian_Corvette,
+				R_CR70_Corvette,
 				Gallofree_Fleet_Tender,
 				R_Hammerhead_Corvette,
 				R_Nebulon_B_Frigate,
@@ -541,6 +542,7 @@
 				R_X_Wing_S,
                 R_Dornean_Gunship_S,
                 R_Corellian_Corvette,
+                R_CR70_Corvette,
                 Gallofree_Fleet_Tender,
                 R_Hammerhead_Corvette, 
 				
@@ -622,6 +624,7 @@
 				R_Y_Wing_S,
 				R_Dornean_Gunship_S,
 				R_Corellian_Corvette,
+				R_CR70_Corvette,
 				Gallofree_Fleet_Tender,
 				R_Hammerhead_Corvette,
 				
@@ -1404,6 +1407,7 @@
 				CN_E_Shadow_Council_Upgrade,
 				Soontir_Fel_Carrier,
 				Commander_Screed_Loronar,
+				Ektol_Traz,
 				Chimaera_Star_Destroyer,
 				ISD_Devastator
 		</Tactical_Buildable_Objects_Multiplayer>
@@ -2056,6 +2060,10 @@
 				R_A_Wing_S,
 				R_T70_X_Wing_S,
 				R_BTANR2_Y_Wing_S,
+				R_XG1_Star_Wing_S,
+				R_Scurrg_S,
+				R_H60_Tempest_Bomber_S,
+				R_Consular_Cruiser,
 				R_Corellian_Gunship,
 				R_GR75_Combat_Retrofit,
 				R_Bunkerbuster,
@@ -2246,6 +2254,7 @@
 				R_MC80_Independence,
 				R_Defender_Cruiser,
 				R_MC85_Star_Cruiser,
+				R_Marsheem_Heavy_Cruiser,
 				R_Starhawk_Battleship,
 				
 		</Tactical_Buildable_Objects_Multiplayer>
