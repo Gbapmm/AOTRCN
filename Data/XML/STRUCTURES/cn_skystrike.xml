@@ -1,6 +1,145 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<SpecialStructures>
-    <SpecialStructure Name="Skystrike_Academy">
+<SpaceUnits>
+    <!-- Skystrike Academy: canon Imperial flight academy (Montross). Movable mobile station.
+         Model: CN_Skystrike_Academy.ALO (Dark Times Imperial_Skystrike_Station, lights map rebuilt,
+         death-model explosion fixed). Galactic conquest: planned as a special movable structure;
+         Build_Initially_Locked until that is set up. Skirmish: Empire Starbase 1 for testing. -->
+    <SpaceUnit Name="E_Skystrike_Academy">
+        <Variant_Of_Existing_Type>SpaceUnit_Capital_Template</Variant_Of_Existing_Type>
+        <Text_ID>CN_TEXT_UNIT_SKYSTRIKE_ACADEMY</Text_ID>
+        <Encyclopedia_Text>
+            CN_TRAIT_FLIGHT_SCHOOL
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_CLASS_MOBILE_STATION
+            AOTR_SPACE_ROLE_CARRIER
+            AOTR_TEXT_EMPTY
+            CN_TEXT_TOOLTIP_SKYSTRIKE_ACADEMY
+            AOTR_TEXT_EMPTY
+            AOTR_SPACE_SHIELD_BALANCED_SLOW_10000
+            AOTR_SPACE_HULL_HEAVY_25000
+            AOTR_SPACE_MOVEMENT_VLOW_ACC_LOW_TURN_175
+            AOTR_SPACE_SENSOR_4000
+            AOTR_SPACE_RANGE_4000_2500
+            CN_SPACE_WEAPONS_SKYSTRIKE_ACADEMY
+            CN_COMPLEMENT_SKYSTRIKE_ACADEMY
+        </Encyclopedia_Text>
+        <Encyclopedia_Unit_Class>AOTR_TACTICAL_POP_REQ_30</Encyclopedia_Unit_Class>
+        <Icon_Name>I_BUTTON_SKYSTRIKE_ACADEMY.TGA</Icon_Name>
 
-    </SpecialStructure>
-</SpecialStructures>
+        <Space_Model_Name>CN_Skystrike_Academy.ALO</Space_Model_Name>
+        <Scale_Factor>1.0</Scale_Factor>
+        <Select_Box_Scale>700</Select_Box_Scale>
+        <Layer_Z_Adjust>-200.0</Layer_Z_Adjust>
+
+        <Affiliation>Empire</Affiliation>
+        <Tech_Level>0</Tech_Level>
+        <Required_Ground_Base_Level>0</Required_Ground_Base_Level>
+        <Required_Star_Base_Level>1</Required_Star_Base_Level>
+        <Build_Initially_Locked>Yes</Build_Initially_Locked>
+        <Build_Can_Be_Unlocked_By_Slicer>No</Build_Can_Be_Unlocked_By_Slicer>
+        <Build_Limit_Current_Per_Player>1</Build_Limit_Current_Per_Player>
+
+        <Build_Cost_Credits>6000</Build_Cost_Credits>
+        <Build_Time_Seconds>90</Build_Time_Seconds>
+        <Tactical_Build_Cost_Multiplayer>7000</Tactical_Build_Cost_Multiplayer>
+        <Tactical_Build_Time_Seconds>60</Tactical_Build_Time_Seconds>
+        <Population_Value>4</Population_Value>
+        <Space_Override_Population_Value>30</Space_Override_Population_Value>
+        <AI_Combat_Power>9000</AI_Combat_Power>
+
+        <Armor_Type>Armor_Space_Heavy</Armor_Type>
+        <Shield_Armor_Type>Shield_Space_Balanced_Capital</Shield_Armor_Type>
+        <Tactical_Health>25000</Tactical_Health>
+        <Shield_Points>10000</Shield_Points>
+        <Shield_Refresh_Rate>10.0</Shield_Refresh_Rate>
+        <Energy_Capacity>10000</Energy_Capacity>
+        <Energy_Refresh_Rate>10.0</Energy_Refresh_Rate>
+
+        <Max_Speed>1.75</Max_Speed>
+        <Max_Rate_Of_Turn>0.07</Max_Rate_Of_Turn>
+        <Stopped_Rate_Of_Turn>0.012</Stopped_Rate_Of_Turn>
+        <Max_Rate_Of_Roll>0.01</Max_Rate_Of_Roll>
+        <Bank_Turn_Angle>5</Bank_Turn_Angle>
+        <Max_Thrust>0.02</Max_Thrust>
+        <OverrideAcceleration>0.0015</OverrideAcceleration>
+        <OverrideDeceleration>0.0015</OverrideDeceleration>
+
+        <Space_FOW_Reveal_Range>4000.0</Space_FOW_Reveal_Range>
+        <Targeting_Max_Attack_Distance>4000.0</Targeting_Max_Attack_Distance>
+
+        <HardPoints>
+            CN_HP_Skystrike_TBL_01, CN_HP_Skystrike_TBL_02,
+            CN_HP_Skystrike_Shield_01, CN_HP_Skystrike_Shield_02,
+            CN_HP_Skystrike_PD_01, CN_HP_Skystrike_PD_02, CN_HP_Skystrike_PD_03, CN_HP_Skystrike_PD_04,
+            CN_HP_Skystrike_PD_05, CN_HP_Skystrike_PD_06, CN_HP_Skystrike_PD_07, CN_HP_Skystrike_PD_10,
+            CN_HP_Skystrike_TL_12, CN_HP_Skystrike_TL_16, CN_HP_Skystrike_TL_19,
+            CN_HP_Skystrike_TL_21, CN_HP_Skystrike_TL_23, CN_HP_Skystrike_TL_26, CN_HP_Skystrike_TL_30,
+            CN_HP_Skystrike_Hangar,
+        </HardPoints>
+
+        <Starting_Spawned_Units_Tech_0>E_TIE_Fighter_S, 2</Starting_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>E_TIE_Fighter_S, 4</Reserve_Spawned_Units_Tech_0>
+        <Spawned_Squadron_Delay_Seconds>3.0</Spawned_Squadron_Delay_Seconds>
+
+        <SFXEvent_Select>Unit_Select_Star_Destroyer</SFXEvent_Select>
+        <SFXEvent_Move>Unit_Move_Star_Destroyer</SFXEvent_Move>
+        <SFXEvent_Fleet_Move>Unit_Fleet_Move_Star_Destroyer</SFXEvent_Fleet_Move>
+        <SFXEvent_Attack>Unit_Attack_Star_Destroyer</SFXEvent_Attack>
+        <SFXEvent_Guard>Unit_Guard_Star_Destroyer</SFXEvent_Guard>
+        <SFXEvent_Stop>Unit_Stop_Star_Destroyer</SFXEvent_Stop>
+        <SFXEvent_Build_Started>EHD_Build_Vehicle</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>EHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+        <SFXEvent_Build_Complete>Unit_Complete_Star_Destroyer</SFXEvent_Build_Complete>
+        <SFXEvent_Engine_Idle_Loop>Unit_Star_Destroyer_Idle_Engine_Loop</SFXEvent_Engine_Idle_Loop>
+        <SFXEvent_Engine_Moving_Loop>Unit_Star_Destroyer_Moving_Engine_Loop</SFXEvent_Engine_Moving_Loop>
+        <SFXEvent_Engine_Cinematic_Focus_Loop>Unit_Star_Destroyer_Cinematic_Engine_Loop</SFXEvent_Engine_Cinematic_Focus_Loop>
+        <Death_SFXEvent_Start_Die>Unit_Space_Station_Death_SFX</Death_SFXEvent_Start_Die>
+
+        <Death_Clone>Damage_Normal, CN_Skystrike_Academy_Death_Clone</Death_Clone>
+
+        <Abilities SubObjectList="Yes">
+            <Combat_Bonus_Ability Name="Command_Trait_Flight_School">
+                <Activation_Style>Space_Automatic</Activation_Style>
+                <Unit_Strength_Category>Fighter | Bomber</Unit_Strength_Category>
+                <Applicable_Unit_Categories>Fighter | Bomber</Applicable_Unit_Categories>
+                <Applicable_Unit_Types />
+                <Health_Bonus_Percentage>0.1</Health_Bonus_Percentage>
+                <Damage_Bonus_Percentage>0.1</Damage_Bonus_Percentage>
+                <Energy_Pool_Bonus_Percentage>0.1</Energy_Pool_Bonus_Percentage>
+                <Shield_Bonus_Percentage>0.1</Shield_Bonus_Percentage>
+                <Defense_Bonus_Percentage>0.1</Defense_Bonus_Percentage>
+                <Movement_Speed_Bonus_Percentage>0.1</Movement_Speed_Bonus_Percentage>
+                <Stacking_Category>1</Stacking_Category>
+            </Combat_Bonus_Ability>
+            <Force_Healing_Ability Name="Orbital_Structure_Self_Repair">
+                <Activation_Style>Space_Automatic</Activation_Style>
+                <Heal_Range>0.0</Heal_Range>
+                <Heal_Percent>0.0075</Heal_Percent>
+                <Heal_Amount>0.0</Heal_Amount>
+                <Heal_Interval_In_Secs>10.0</Heal_Interval_In_Secs>
+                <Single_Target_Heal>No</Single_Target_Heal>
+                <Applicable_Unit_Categories/>
+                <Applicable_Unit_Types/>
+                <SFXEvent_Target_Affected/>
+                <Owner_Particle_Bone_Name>ROOT</Owner_Particle_Bone_Name>
+                <Owner_Light_Effect_Type/>
+                <Owner_Light_Effect_Color/>
+                <Owner_Light_Effect_Color2/>
+                <Owner_Light_Effect_Duration/>
+                <Owner_Light_Effect_Pulse_Count/>
+            </Force_Healing_Ability>
+        </Abilities>
+    </SpaceUnit>
+
+    <SpaceUnit Name="CN_Skystrike_Academy_Death_Clone">
+        <Text_ID>CN_TEXT_UNIT_SKYSTRIKE_ACADEMY</Text_ID>
+        <Space_Model_Name>CN_Skystrike_Academy_D.ALO</Space_Model_Name>
+        <Specific_Death_Anim_Type>DIE</Specific_Death_Anim_Type>
+        <Death_SFXEvent_Start_Die>Unit_Star_Destroyer_Death_Crack_SFX</Death_SFXEvent_Start_Die>
+        <Scale_Factor>1.0</Scale_Factor>
+        <Layer_Z_Adjust>-200.0</Layer_Z_Adjust>
+        <Affiliation>Neutral</Affiliation>
+        <Remove_Upon_Death>true</Remove_Upon_Death>
+        <Death_Persistence_Duration>0</Death_Persistence_Duration>
+    </SpaceUnit>
+</SpaceUnits>

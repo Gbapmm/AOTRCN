@@ -35,6 +35,7 @@ Currently the mod only supports Empire vs Rebellion skirmish, with planned galac
 | Commander Jun Sato (*Phoenix Home*) | Hero | New |
 | Commodore Kyrsta Agate (*Concord*) | Hero | New |
 | General Jan Dodonna (*Republic*) | Hero | New |
+| *Lucrehulk Prime* (flight school) | Hero | New (galactic conquest only) |
 | MC80 star ship (civilian) | Capital ship | Planned (galactic conquest event) |
 
 ### Galactic Empire / Imperial remnants
@@ -44,6 +45,7 @@ Currently the mod only supports Empire vs Rebellion skirmish, with planned galac
 | TIE Advanced x1 | Fighter | New |
 | TIE Advanced v1 | Fighter | New |
 | TIE/ag Aggressor | Fighter | New |
+| ARC-200 Wing Cutter | Fighter | New (sold at capturable space docks) |
 | Snub fighter | Fighter | New |
 | TIE/rp Reaper | Transport | New |
 | IGV-55 surveillance vessel | Support craft | New |
@@ -54,6 +56,7 @@ Currently the mod only supports Empire vs Rebellion skirmish, with planned galac
 | Dreadnought cruiser (1 variant added) | Cruiser | New |
 | Venator Star Destroyer (1 variant added) | Capital ship | New |
 | Secutor-class Star Destroyer | Capital ship | New |
+| Skystrike Academy | Mobile station | New (in testing) |
 | Admiral Garrick Versio (ISD) | Hero | New |
 | Visler Korda (Dreadnought) | Hero | New |
 | Grand Admiral Thrawn (*Chimaera*) | Hero | New |
@@ -65,10 +68,10 @@ Requires *Star Wars: Empire at War – Gold Pack* (Steam) and [Awakening of the 
 1. Subscribe to Awakening of the Rebellion on the Steam Workshop.
 2. Download AOTRCN from its GitHub page: *(link coming soon)*
 3. Place the AOTRCN folder next to AotR in `steamapps/workshop/content/32470/`.
-4. Launch Forces of Corruption with AOTRCN loaded before AotR, for example:
+4. In Steam, add these launch options to Star Wars: Empire at War (Properties > General > Launch Options) and start Forces of Corruption. AOTRCN must come before AotR:
 
    ```
-   StarWarsG.exe STEAMMOD=<AOTRCN folder> STEAMMOD=1397421866
+   STEAMMOD=AOTRCN STEAMMOD=1397421866
    ```
 
 ## Credits

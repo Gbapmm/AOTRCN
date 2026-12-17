@@ -4,7 +4,7 @@
         <Variant_Of_Existing_Type>T_Lucrehulk_Battleship</Variant_Of_Existing_Type>
         <Text_ID>CN_TEXT_UNIT_LUCREHULK_PRIME</Text_ID>
         <Encyclopedia_Text>
-            AOTR_TRAIT_FLIGHT_SCHOOL
+            CN_TRAIT_FLIGHT_SCHOOL
             AOTR_TEXT_EMPTY
             AOTR_SPACE_CLASS_DREADNOUGHT
             AOTR_SPACE_ROLE_BATTLE_CARRIER
@@ -25,7 +25,7 @@
             CN_TEXT_PRODUCTION_LUCREHULK_PRIME
         </Encyclopedia_Text>
         <Icon_Name>I_BUTTON_LUCREHULK_PRIME.TGA</Icon_Name>
-		<Space_Model_Name>CN_Lucrehulk_Droid_Control.alo</Space_Model_Name>
+		<Space_Model_Name>CN_Lucrehulk_Prime.ALO</Space_Model_Name>
 
         <Affiliation>Rebel</Affiliation>
 
@@ -83,32 +83,31 @@
         <Starting_Spawned_Units_Tech_0>R_X_Wing_S, 4</Starting_Spawned_Units_Tech_0>
         <Reserve_Spawned_Units_Tech_0>R_X_Wing_S, 12</Reserve_Spawned_Units_Tech_0>
 		
-        <SFXEvent_Select>Lucrehulk_Select</SFXEvent_Select>
-        <SFXEvent_Move>Lucrehulk_Move</SFXEvent_Move>
-        <SFXEvent_Fleet_Move>Lucrehulk_Fleet_Move</SFXEvent_Fleet_Move>
-        <SFXEvent_Attack>Lucrehulk_Attack</SFXEvent_Attack>
-        <SFXEvent_Guard>Lucrehulk_Guard</SFXEvent_Guard>
-        <SFXEvent_Stop>Lucrehulk_Move</SFXEvent_Stop>
-        <SFXEvent_Move_Into_Asteroid_Field>Lucrehulk_Move_Into_Astroids</SFXEvent_Move_Into_Asteroid_Field>
-        <SFXEvent_Move_Into_Nebula>Lucrehulk_Move_Into_Nebula</SFXEvent_Move_Into_Nebula>
+        <!-- Rebel crew voice lines, same as the CR90 (R_Corellian_Corvette) -->
+        <SFXEvent_Select>Unit_Select_Corvette</SFXEvent_Select>
+        <SFXEvent_Move>Unit_Move_Corvette</SFXEvent_Move>
+        <SFXEvent_Fleet_Move>Unit_Fleet_Move_Corvette</SFXEvent_Fleet_Move>
+        <SFXEvent_Attack>Unit_Attack_Corvette</SFXEvent_Attack>
+        <SFXEvent_Guard>Unit_Guard_Corvette</SFXEvent_Guard>
+        <SFXEvent_Stop>Unit_Stop_Corvette</SFXEvent_Stop>
+        <SFXEvent_Barrage>Unit_Barrage_Corvette</SFXEvent_Barrage>
+        <SFXEvent_Move_Into_Nebula>Unit_Nebula_Corvette</SFXEvent_Move_Into_Nebula>
         <SFXEvent_Damaged_By_Asteroid>SFX_Asteroid_Detonation</SFXEvent_Damaged_By_Asteroid>
-    
-        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_LASER, Lucrehulk_Attack_Hardpoint_Lasers</SFXEvent_Attack_Hardpoint>
-        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_MISSILE, Lucrehulk_Attack_Hardpoint_Missiles</SFXEvent_Attack_Hardpoint>
-        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_TORPEDO, Lucrehulk_Attack_Hardpoint_Torpedos</SFXEvent_Attack_Hardpoint>
-        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_ION_CANNON, Lucrehulk_Attack_Hardpoint_Ion_Cannons</SFXEvent_Attack_Hardpoint>
-        <SFXEvent_Attack_Hardpoint>HARD_POINT_SHIELD_GENERATOR, Lucrehulk_Attack_Hardpoint_Shields</SFXEvent_Attack_Hardpoint>
-        <SFXEvent_Attack_Hardpoint>HARD_POINT_ENGINE, Droid_Control_Ship_Lucrehulk_Space_Attack</SFXEvent_Attack_Hardpoint>
-        <SFXEvent_Attack_Hardpoint>HARD_POINT_GRAVITY_WELL, Lucrehulk_Attack_Hardpoint_Grav_Well</SFXEvent_Attack_Hardpoint>
-        <SFXEvent_Attack_Hardpoint>HARD_POINT_TRACTOR_BEAM, Lucrehulk_Attack_Hardpoint_Tractor_Beam</SFXEvent_Attack_Hardpoint>
-        <SFXEvent_Attack_Hardpoint>HARD_POINT_FIGHTER_BAY, Lucrehulk_Attack_Hardpoint_Fighter_Bay</SFXEvent_Attack_Hardpoint>
+
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_LASER, Unit_HP_LASER_Corvette</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_MISSILE, Unit_HP_MISSILE_Corvette</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_TORPEDO, Unit_HP_TORP_Corvette</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_ION_CANNON, Unit_HP_ION_Corvette</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_SHIELD_GENERATOR, Unit_HP_SHIELDS_Corvette</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_ENGINE, Unit_HP_ENGINES_Corvette</SFXEvent_Attack_Hardpoint>
+        <SFXEvent_Attack_Hardpoint>HARD_POINT_GRAVITY_WELL, Unit_HP_GRAV_Corvette</SFXEvent_Attack_Hardpoint>
     
         
-        <Death_Clone>Damage_Normal, Lucrehulk_Droid_Control_Death_Clone</Death_Clone>
+        <Death_Clone>Damage_Normal, CN_Lucrehulk_Prime_Death_Clone</Death_Clone>
 
-        <SFXEvent_Build_Started>UHD_Build_Unit</SFXEvent_Build_Started>
-        <SFXEvent_Build_Cancelled>UHD_Unit_Canceled</SFXEvent_Build_Cancelled>
-        <SFXEvent_Build_Complete>Lucrehulk_Build_Complete</SFXEvent_Build_Complete>
+        <SFXEvent_Build_Started>RHD_Build_Unit</SFXEvent_Build_Started>
+        <SFXEvent_Build_Cancelled>RHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+        <SFXEvent_Build_Complete>Unit_Complete_Corvette</SFXEvent_Build_Complete>
         <SFXEvent_Engine_Idle_Loop>Unit_Star_Destroyer_Idle_Engine_Loop</SFXEvent_Engine_Idle_Loop>
         <SFXEvent_Engine_Moving_Loop>Unit_Star_Destroyer_Moving_Engine_Loop</SFXEvent_Engine_Moving_Loop>
         <SFXEvent_Engine_Cinematic_Focus_Loop>Unit_Star_Destroyer_Cinematic_Engine_Loop</SFXEvent_Engine_Cinematic_Focus_Loop>
@@ -186,5 +185,22 @@
         <Population_Value>20</Population_Value>
         <Space_Override_Population_Value>80</Space_Override_Population_Value>
 		<Encyclopedia_Unit_Class>AOTR_TACTICAL_POP_REQ_80</Encyclopedia_Unit_Class>
+    </SpaceUnit>
+
+    <!-- Dying hull: AOTRCN droid-control Lucrehulk death model with grey textures -->
+    <SpaceUnit Name="CN_Lucrehulk_Prime_Death_Clone">
+        <Text_ID>CN_TEXT_UNIT_LUCREHULK_PRIME</Text_ID>
+        <Space_Model_Name>CN_Lucrehulk_Prime_DC.ALO</Space_Model_Name>
+        <Death_SFXEvent_Start_Die>Unit_Star_Destroyer_Death_SFX</Death_SFXEvent_Start_Die>
+        <Scale_Factor>1.05</Scale_Factor>
+        <Layer_Z_Adjust>-100.0</Layer_Z_Adjust>
+        <Max_Speed>0.25</Max_Speed>
+        <Max_Rate_Of_Turn>0.4</Max_Rate_Of_Turn>
+        <Max_Rate_Of_Roll>0.02</Max_Rate_Of_Roll>
+        <Bank_Turn_Angle>45</Bank_Turn_Angle>
+        <Affiliation>Neutral</Affiliation>
+        <Ship_Class>capital</Ship_Class>
+        <Remove_Upon_Death>true</Remove_Upon_Death>
+        <Death_Persistence_Duration>0</Death_Persistence_Duration>
     </SpaceUnit>
 </SpaceUnitsCapital>

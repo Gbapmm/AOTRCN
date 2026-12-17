@@ -1581,6 +1581,7 @@
 		<Tactical_Buildable_Objects_Multiplayer>			Empire,
 				E_Corellian_Corvette,
 				E_Corellian_Gunship,
+				E_ARC_200_S,
 				E_Venator_Star_Destroyer,
 			Rebel,
 				R_Z95_Headhunter_S,

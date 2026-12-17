@@ -1771,7 +1771,7 @@
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
 		<Health>750.0</Health>
-		<Model_To_Attach>T_ACCQTL_02.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_02.ALO</Model_To_Attach>
 		<Attachment_Bone>QTL_32</Attachment_Bone>
 		<Collision_Mesh>QTL_32</Collision_Mesh>
 		<Death_Breakoff_Prop />
@@ -1817,7 +1817,7 @@
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
 		<Health>750.0</Health>
-		<Model_To_Attach>T_ACCQTL_03.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_03.ALO</Model_To_Attach>
 		<Attachment_Bone>QTL_27</Attachment_Bone>
 		<Collision_Mesh>QTL_27</Collision_Mesh>
 		<Death_Breakoff_Prop />
@@ -1863,7 +1863,7 @@
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
 		<Health>750.0</Health>
-		<Model_To_Attach>T_ACCQTL_04.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_04.ALO</Model_To_Attach>
 		<Attachment_Bone>QTL_28</Attachment_Bone>
 		<Collision_Mesh>QTL_28</Collision_Mesh>
 		<Death_Breakoff_Prop />
@@ -1909,7 +1909,7 @@
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
 		<Health>750.0</Health>
-		<Model_To_Attach>T_ACCQTL_05.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_05.ALO</Model_To_Attach>
 		<Attachment_Bone>QTL_31</Attachment_Bone>
 		<Collision_Mesh>QTL_31</Collision_Mesh>
 		<Death_Breakoff_Prop />
@@ -1955,7 +1955,7 @@
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
 		<Health>750.0</Health>
-		<Model_To_Attach>T_ACCQTL_06.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_06.ALO</Model_To_Attach>
 		<Attachment_Bone>QTL_32</Attachment_Bone>
 		<Collision_Mesh>QTL_32</Collision_Mesh>
 		<Death_Breakoff_Prop />
@@ -2001,7 +2001,7 @@
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
 		<Health>750.0</Health>
-		<Model_To_Attach>T_ACCQTL_07.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_07.ALO</Model_To_Attach>
 		<Attachment_Bone>QTL_03</Attachment_Bone>
 		<Collision_Mesh>QTL_03</Collision_Mesh>
 		<Death_Breakoff_Prop />
@@ -2047,7 +2047,7 @@
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
 		<Health>750.0</Health>
-		<Model_To_Attach>T_ACCQTL_08.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_08.ALO</Model_To_Attach>
 		<Attachment_Bone>QTL_04</Attachment_Bone>
 		<Collision_Mesh>QTL_04</Collision_Mesh>
 		<Death_Breakoff_Prop />
@@ -2093,7 +2093,7 @@
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
 		<Health>750.0</Health>
-		<Model_To_Attach>T_ACCQTL_09.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_09.ALO</Model_To_Attach>
 		<Attachment_Bone>QTL_01</Attachment_Bone>
 		<Collision_Mesh>QTL_01</Collision_Mesh>
 		<Death_Breakoff_Prop />
@@ -2139,7 +2139,7 @@
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
 		<Health>750.0</Health>
-		<Model_To_Attach>T_ACCQTL_10.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_10.ALO</Model_To_Attach>
 		<Attachment_Bone>QTL_02</Attachment_Bone>
 		<Collision_Mesh>QTL_02</Collision_Mesh>
 		<Death_Breakoff_Prop />
@@ -2185,7 +2185,7 @@
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
 		<Health>750.0</Health>
-		<Model_To_Attach>T_ACCQTL_11.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_11.ALO</Model_To_Attach>
 		<Attachment_Bone>QTL_07</Attachment_Bone>
 		<Collision_Mesh>QTL_07</Collision_Mesh>
 		<Death_Breakoff_Prop />
@@ -2231,7 +2231,7 @@
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
 		<Health>750.0</Health>
-		<Model_To_Attach>T_ACCQTL_12.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_12.ALO</Model_To_Attach>
 		<Attachment_Bone>QTL_08</Attachment_Bone>
 		<Collision_Mesh>QTL_08</Collision_Mesh>
 		<Death_Breakoff_Prop />
@@ -2277,7 +2277,7 @@
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
 		<Health>750.0</Health>
-		<Model_To_Attach>T_ACCQTL_13.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_13.ALO</Model_To_Attach>
 		<Attachment_Bone>QTL_13</Attachment_Bone>
 		<Collision_Mesh>QTL_13</Collision_Mesh>
 		<Death_Breakoff_Prop />
@@ -2323,7 +2323,7 @@
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
 		<Health>750.0</Health>
-		<Model_To_Attach>T_ACCQTL_14.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_14.ALO</Model_To_Attach>
 		<Attachment_Bone>QTL_14</Attachment_Bone>
 		<Collision_Mesh>QTL_14</Collision_Mesh>
 		<Death_Breakoff_Prop />
@@ -2369,7 +2369,7 @@
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
 		<Health>750.0</Health>
-		<Model_To_Attach>T_ACCQTL_15.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_15.ALO</Model_To_Attach>
 		<Attachment_Bone>QTL_07</Attachment_Bone>
 		<Collision_Mesh>QTL_07</Collision_Mesh>
 		<Death_Breakoff_Prop />
@@ -2415,7 +2415,7 @@
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
 		<Health>750.0</Health>
-		<Model_To_Attach>T_ACCQTL_16.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_16.ALO</Model_To_Attach>
 		<Attachment_Bone>QTL_08</Attachment_Bone>
 		<Collision_Mesh>QTL_08</Collision_Mesh>
 		<Death_Breakoff_Prop />
@@ -2507,7 +2507,7 @@
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Laser_Death</Death_Explosion_SFXEvent>
 		<Health>750.0</Health>
-		<Model_To_Attach>T_ACCQTL_02.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_02.ALO</Model_To_Attach>
 		<Attachment_Bone>QTL_22</Attachment_Bone>
 		<Collision_Mesh>QTL_22</Collision_Mesh>
 		<Death_Breakoff_Prop />
@@ -2553,7 +2553,7 @@
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Laser_Death</Death_Explosion_SFXEvent>
 		<Health>750.0</Health>
-		<Model_To_Attach>T_ACCQTL_03.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_03.ALO</Model_To_Attach>
 		<Attachment_Bone>QTL_27</Attachment_Bone>
 		<Collision_Mesh>QTL_27</Collision_Mesh>
 		<Death_Breakoff_Prop />
@@ -2599,7 +2599,7 @@
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Laser_Death</Death_Explosion_SFXEvent>
 		<Health>750.0</Health>
-		<Model_To_Attach>T_ACCQTL_04.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_04.ALO</Model_To_Attach>
 		<Attachment_Bone>QTL_28</Attachment_Bone>
 		<Collision_Mesh>QTL_28</Collision_Mesh>
 		<Death_Breakoff_Prop />
@@ -2645,7 +2645,7 @@
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Laser_Death</Death_Explosion_SFXEvent>
 		<Health>750.0</Health>
-		<Model_To_Attach>T_ACCQTL_05.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_05.ALO</Model_To_Attach>
 		<Attachment_Bone>QTL_31</Attachment_Bone>
 		<Collision_Mesh>QTL_31</Collision_Mesh>
 		<Death_Breakoff_Prop />
@@ -2691,7 +2691,7 @@
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Laser_Death</Death_Explosion_SFXEvent>
 		<Health>750.0</Health>
-		<Model_To_Attach>T_ACCQTL_06.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_06.ALO</Model_To_Attach>
 		<Attachment_Bone>QTL_32</Attachment_Bone>
 		<Collision_Mesh>QTL_32</Collision_Mesh>
 		<Death_Breakoff_Prop />
@@ -2737,7 +2737,7 @@
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Laser_Death</Death_Explosion_SFXEvent>
 		<Health>750.0</Health>
-		<Model_To_Attach>T_ACCQTL_07.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_07.ALO</Model_To_Attach>
 		<Attachment_Bone>QTL_03</Attachment_Bone>
 		<Collision_Mesh>QTL_03</Collision_Mesh>
 		<Death_Breakoff_Prop />
@@ -2783,7 +2783,7 @@
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Laser_Death</Death_Explosion_SFXEvent>
 		<Health>750.0</Health>
-		<Model_To_Attach>T_ACCQTL_08.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_08.ALO</Model_To_Attach>
 		<Attachment_Bone>QTL_04</Attachment_Bone>
 		<Collision_Mesh>QTL_04</Collision_Mesh>
 		<Death_Breakoff_Prop />
@@ -2829,7 +2829,7 @@
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Laser_Death</Death_Explosion_SFXEvent>
 		<Health>750.0</Health>
-		<Model_To_Attach>T_ACCQTL_09.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_09.ALO</Model_To_Attach>
 		<Attachment_Bone>QTL_01</Attachment_Bone>
 		<Collision_Mesh>QTL_01</Collision_Mesh>
 		<Death_Breakoff_Prop />
@@ -2875,7 +2875,7 @@
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Laser_Death</Death_Explosion_SFXEvent>
 		<Health>750.0</Health>
-		<Model_To_Attach>T_ACCQTL_10.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_10.ALO</Model_To_Attach>
 		<Attachment_Bone>QTL_02</Attachment_Bone>
 		<Collision_Mesh>QTL_02</Collision_Mesh>
 		<Death_Breakoff_Prop />
@@ -2921,7 +2921,7 @@
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Laser_Death</Death_Explosion_SFXEvent>
 		<Health>750.0</Health>
-		<Model_To_Attach>T_ACCQTL_11.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_11.ALO</Model_To_Attach>
 		<Attachment_Bone>QTL_07</Attachment_Bone>
 		<Collision_Mesh>QTL_07</Collision_Mesh>
 		<Death_Breakoff_Prop />
@@ -2967,7 +2967,7 @@
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Laser_Death</Death_Explosion_SFXEvent>
 		<Health>750.0</Health>
-		<Model_To_Attach>T_ACCQTL_12.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_12.ALO</Model_To_Attach>
 		<Attachment_Bone>QTL_08</Attachment_Bone>
 		<Collision_Mesh>QTL_08</Collision_Mesh>
 		<Death_Breakoff_Prop />
@@ -3013,7 +3013,7 @@
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Laser_Death</Death_Explosion_SFXEvent>
 		<Health>750.0</Health>
-		<Model_To_Attach>T_ACCQTL_13.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_13.ALO</Model_To_Attach>
 		<Attachment_Bone>QTL_13</Attachment_Bone>
 		<Collision_Mesh>QTL_13</Collision_Mesh>
 		<Death_Breakoff_Prop />
@@ -3059,7 +3059,7 @@
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Laser_Death</Death_Explosion_SFXEvent>
 		<Health>750.0</Health>
-		<Model_To_Attach>T_ACCQTL_14.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_14.ALO</Model_To_Attach>
 		<Attachment_Bone>QTL_14</Attachment_Bone>
 		<Collision_Mesh>QTL_14</Collision_Mesh>
 		<Death_Breakoff_Prop />
@@ -3105,7 +3105,7 @@
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Laser_Death</Death_Explosion_SFXEvent>
 		<Health>750.0</Health>
-		<Model_To_Attach>T_ACCQTL_15.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_15.ALO</Model_To_Attach>
 		<Attachment_Bone>QTL_17</Attachment_Bone>
 		<Collision_Mesh>QTL_17</Collision_Mesh>
 		<Death_Breakoff_Prop />
@@ -3151,7 +3151,7 @@
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Laser_Death</Death_Explosion_SFXEvent>
 		<Health>750.0</Health>
-		<Model_To_Attach>T_ACCQTL_16.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_16.ALO</Model_To_Attach>
 		<Attachment_Bone>QTL_18</Attachment_Bone>
 		<Collision_Mesh>QTL_18</Collision_Mesh>
 		<Death_Breakoff_Prop />
@@ -4912,7 +4912,7 @@
 		<Health>300</Health>
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent Editor_Ignore="yes">Unit_Hardpoint_Turbo_Laser_Death_Republic</Death_Explosion_SFXEvent>
-		<Model_To_Attach>T_ACCQTL_02.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_02.ALO</Model_To_Attach>
 		<Attachment_Bone>ACCQTL_02</Attachment_Bone>
 		<Collision_Mesh>ACCQTL_02</Collision_Mesh>
 		<Fire_Bone_A>MuzzleA_00</Fire_Bone_A>
@@ -4959,7 +4959,7 @@
 		<Health>300</Health>
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent Editor_Ignore="yes">Unit_Hardpoint_Turbo_Laser_Death_Republic</Death_Explosion_SFXEvent>
-		<Model_To_Attach>T_ACCQTL_03.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_03.ALO</Model_To_Attach>
 		<Attachment_Bone>ACCQTL_03</Attachment_Bone>
 		<Collision_Mesh>ACCQTL_03</Collision_Mesh>
 		<Fire_Bone_A>MuzzleA_00</Fire_Bone_A>
@@ -5006,7 +5006,7 @@
 		<Health>300</Health>
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent Editor_Ignore="yes">Unit_Hardpoint_Turbo_Laser_Death_Republic</Death_Explosion_SFXEvent>
-		<Model_To_Attach>T_ACCQTL_04.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_04.ALO</Model_To_Attach>
 		<Attachment_Bone>ACCQTL_04</Attachment_Bone>
 		<Collision_Mesh>ACCQTL_04</Collision_Mesh>
 		<Fire_Bone_A>MuzzleA_00</Fire_Bone_A>
@@ -5053,7 +5053,7 @@
 		<Health>300</Health>
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent Editor_Ignore="yes">Unit_Hardpoint_Turbo_Laser_Death_Republic</Death_Explosion_SFXEvent>
-		<Model_To_Attach>T_ACCQTL_05.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_05.ALO</Model_To_Attach>
 		<Attachment_Bone>ACCQTL_05</Attachment_Bone>
 		<Collision_Mesh>ACCQTL_05</Collision_Mesh>
 		<Fire_Bone_A>MuzzleA_00</Fire_Bone_A>
@@ -5100,7 +5100,7 @@
 		<Health>300</Health>
 		<Death_Explosion_Particles>Hardpoint_Explosion_Space</Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent Editor_Ignore="yes">Unit_Hardpoint_Turbo_Laser_Death_Republic</Death_Explosion_SFXEvent>
-		<Model_To_Attach>T_ACCQTL_06.ALO</Model_To_Attach>
+		<Model_To_Attach>CN_ACCQTL_06.ALO</Model_To_Attach>
 		<Attachment_Bone>ACCQTL_06</Attachment_Bone>
 		<Collision_Mesh>ACCQTL_06</Collision_Mesh>
 		<Fire_Bone_A>MuzzleA_00</Fire_Bone_A>

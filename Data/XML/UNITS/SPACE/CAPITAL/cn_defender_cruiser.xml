@@ -19,7 +19,7 @@
             CN_SPACE_WEAPONS_DEFENDER_CRUISER
             CN_COMPLEMENT_DEFENDER_CRUISER
             AOTR_TEXT_EMPTY
-            AOTR_SPACE_ABILITIES_PROJECT_SHIELD
+            AOTR_SPACE_ABILITIES_DEFENSIVE_SHIELD
             AOTR_SPACE_CAPABILITIES_BOMBARDMENT_BOMBING_RUN
             AOTR_TEXT_EMPTY
             AOTR_TECH_SPACE_R_LARGE_4
@@ -170,26 +170,23 @@
         <Custom_Hard_YExtent> 26 </Custom_Hard_YExtent>
         <Custom_Hard_XExtent_Offset> -8 </Custom_Hard_XExtent_Offset>
 		
-        <Lua_Script>ObjectScript_ProjectShield</Lua_Script>
-
+        <!-- Defensive Shield, same as the wingless MC80A (R_MC80_Freedom) -->
         <Unit_Abilities_Data SubObjectList="Yes">
-            
             <Unit_Ability>
-                
                 <Type>DEFEND</Type>
-                <Mod_Multiplier>WEAPON_DELAY_MULTIPLIER, 2.0f</Mod_Multiplier>
-                <Mod_Multiplier>SHIELD_REGEN_MULTIPLIER, -3.33f</Mod_Multiplier>
-                <Mod_Multiplier>SHIELD_REGEN_INTERVAL_MULTIPLIER, 1.0f</Mod_Multiplier>
-                <Mod_Multiplier>ENERGY_REGEN_INTERVAL_MULTIPLIER, 1.0f</Mod_Multiplier>
-                <Mod_Multiplier>ENERGY_REGEN_MULTIPLIER, -3.33f</Mod_Multiplier>
-                <Mod_Multiplier>SPEED_MULTIPLIER, 0.5f</Mod_Multiplier>
-                <Mod_Multiplier>TAKE_DAMAGE_MULTIPLIER, 1.0f</Mod_Multiplier>
-                <Recharge_Seconds>120</Recharge_Seconds>
+                <Mod_Multiplier>WEAPON_DELAY_MULTIPLIER, 1.0f</Mod_Multiplier>
+                <Mod_Multiplier>SHIELD_REGEN_MULTIPLIER, 0.0f</Mod_Multiplier>
+                <Mod_Multiplier>SHIELD_REGEN_INTERVAL_MULTIPLIER, 0.5f</Mod_Multiplier>
+                <Mod_Multiplier>ENERGY_REGEN_INTERVAL_MULTIPLIER, 0.5f</Mod_Multiplier>
+                <Mod_Multiplier>ENERGY_REGEN_MULTIPLIER, 0.0f</Mod_Multiplier>
+                <Mod_Multiplier>SPEED_MULTIPLIER, 0.25f</Mod_Multiplier>
+                <Mod_Multiplier>TAKE_DAMAGE_MULTIPLIER, 0.25f</Mod_Multiplier>
+                <Recharge_Seconds>60</Recharge_Seconds>
                 <Expiration_Seconds>30</Expiration_Seconds>
-                <Alternate_Name_Text>TEXT_TOOLTIP_ABILITY_PROJECT_SHIELD_NAME</Alternate_Name_Text>
-                <Alternate_Description_Text>TEXT_TOOLTIP_ABILITY_PROJECT_SHIELD_DESC</Alternate_Description_Text>
-                <Alternate_Icon_Name>I_SA_SHIELD_FLARE.tga</Alternate_Icon_Name>
                 <SFXEvent_GUI_Unit_Ability_Activated>Unit_Defend_Calamari</SFXEvent_GUI_Unit_Ability_Activated>
+                <Alternate_Icon_Name>I_SA_Defensive_Shield.tga</Alternate_Icon_Name>
+                <Alternate_Name_Text>TEXT_TOOLTIP_ABILITY_DEFENSIVE_SHIELD_NAME</Alternate_Name_Text>
+                <Alternate_Description_Text>TEXT_TOOLTIP_ABILITY_DEFENSIVE_SHIELD_DESC</Alternate_Description_Text>
                 <Supports_Autofire>True</Supports_Autofire>
             </Unit_Ability>
         </Unit_Abilities_Data>

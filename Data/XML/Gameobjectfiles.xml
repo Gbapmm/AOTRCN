@@ -249,6 +249,7 @@
 	<File>STRUCTURES\cn_militia_markers.xml</File>
 	<File>STRUCTURES\cn_experimental_fighter_factory.xml</File>
 	<File>STRUCTURES\cn_empire_pirate_base.xml</File>
+	<File>STRUCTURES\cn_skystrike.xml</File>
 
 
 	<File>UNITS\SPACE\CRUISER\cn_automated_dreadnaught.xml</File>
@@ -280,7 +281,6 @@
 	<File>UNITS\SPACE\HERO\cn_visler_aqorian.xml</File>
 	<File>UNITS\SPACE\HERO\cn_jun_sato.xml</File>
 
-	<File>UNITS\SPACE\SUPER\cn_lucrehulk_battleship.xml</File>
 	<File>UNITS\SPACE\CAPITAL\cn_star_destroyers.xml</File>
 	<File>UNITS\SPACE\CAPITAL\cn_venator_command.xml</File>
 	<File>UNITS\SPACE\CAPITAL\cn_defender_cruiser.xml</File>
