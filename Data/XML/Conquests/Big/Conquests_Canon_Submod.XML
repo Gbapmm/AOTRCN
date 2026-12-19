@@ -12,7 +12,7 @@
 		<Camera_Shift_X> 90.0 </Camera_Shift_X>
 		<Camera_Shift_Y> 0.0 </Camera_Shift_Y>
 		<Camera_Distance> 1200.0 </Camera_Distance>
-		<Locations>
+        <Locations>
             Galaxy_Core_Art_Model_Big,
             <!--Main Traderoute Planets-->
             Coruscant_Big, Corellia_Big, Denon_Big, Druckenwell_Big, Mon_Gazza_Big, Christophsis_Big, Ryloth_Big,
@@ -21,13 +21,13 @@
             Anaxes_Big, Corulag_Big, Chandrila_Big, Taanab_Big, Lantillies_Big, RocheAsteroids_Big, TheWheel_Big, Lianna_Big,
             Abregado_Rae_Big, Ghorman_Big, Thyferra_Big, Sullust_Big, Sluis_Van_Big, Chardaan_Big,
             <!--Already Existing Planets-->
-            Iridonia_Big, Polus_Big, Fondor_Big, Taris_Big, Endor_Big, Jabiim_Big, Mandalore_Big, Ilum_Big, AetenII_Big,
+            Iridonia_Big, Akiva_Big, Fondor_Big, Taris_Big, Endor_Big, Jabiim_Big, Mandalore_Big, Ilum_Big, AetenII_Big,
             Bastion_Big, Dathomir_Big, Dantooine_Big, Manaan_Big, Yaga_Minor_Big, Muunilinst_Big, Felucia_Big, Saleucami_Big,
-            Myrkr_Big, Korriban_Big, Yavin_Big, The_Maw_Big, Kessel_Big, Kashyyyk_Big, MonCalimari_Big,
+            Krownest_Big, Korriban_Big, Yavin_Big, The_Maw_Big, Kessel_Big, Kashyyyk_Big, MonCalimari_Big,
             Kamino_Big, NalHutta_Big, Utapau_Big, Honoghr_Big, Mustafar_Big, Onderon_Big, Hypori_Big, Tatooine_Big, Geonosis_Big,
             Allyen_Big, Anoat_Big, Hoth_Big, Atzerri_Big, Bothawui_Big, Byss_Big, Carida_Big, Fresia_Big, Kuat_Big,
             Naboo_Big, Aargau_Big, Bilbringi_Big, Borleias_Big, Ylesia_Big, Zhar_Big, Bakura_Big, OrdIbanna_Big,
-            Kalee_Big, Lok_Big, Mygeeto_Big, Trandosha_Big, EttiIV_Big, Ession_Big, OrdMantell_Big, Gamorr_Big,
+            Kalee_Big, Lok_Big, Mygeeto_Big, Trandosha_Big, EttiIV_Big, Farana_Big, OrdMantell_Big, Gamorr_Big,
             Umbara_Big, Ithor_Big, 
             Adumar_Big, Scipio_Big, Rhen_Var_Big, Raxus_Prime_Big, Rothana_Big, Rodia_Big, Orto_Plutonia_Big,
             Rattatak_Big, Concord_Dawn_Big, Rendili_Big, Cato_Neimodia_Big, Devaron_Big,
@@ -48,7 +48,8 @@
             Generis_Big, Kinyen_Big, Oba_Diah_Big, Axxila_Big, Charros_Big, Toprawa_Big, Ubrikkia_Big,
             <!-- CANON SUBMOD -->
              Bracca_Big, Atollon_Big, New_Alderaan_Big, Mykapo_Big, Iego_Big, Atravis_Big, Terminus_Big, Manpha_Big, Mako_Ta_Big, Pantora_Big, 
-             Cymoon_Big, Vulpinus_Nebula_Big, Castilon_Big
+             Cymoon_Big,  Vulpinus_Nebula_Big, Castilon_Big, Boonta_Big, Toshara_Big,
+             Wayland_Big, Loronar_Big, Serolonis_Big, Belsavis_Big, Shu_Torun_Big, Glee_Anselm_Big
 		</Locations>
         <Trade_Routes>
             <!--Main Traderoutes-->
@@ -79,17 +80,17 @@
             Fondor_Thyferra_Big, Fondor_Bestine_Big, Kalist_Abregado_Rae_Big, Kalist_Byss_Big, Foerost_Byss_Big, Foerost_Coruscant_Big,
             Fresia_Coruscant_Big, Fresia_Jedha_Big, Vardos_Anaxes_Big, Vardos_Champala_Big, Bogden_OrdMantell_Big, Corsin_Obroa_Skai_Big,
             Contruum_Obroa_Skai_Big, Contruum_Lantillies_Big, Telos_Mirial_Big, Zygerria_Mirial_Big, Zygerria_Cantonica_Big,
-            Bonadan_Cantonica_Big, Ession_Cantonica_Big, Bonadan_EttiIV_Big, Ession_EttiIV_Big, Mandalore_Bandomeer_Big,
-            Mandalore_Zanbar_Big, Mandalore_Concord_Dawn_Big, Myrkr_Concord_Dawn_Big, Contruum_Concord_Dawn_Big,
-            Obroa_Skai_Myrkr_Big, Yavin_Toprawa_Big, Yavin_Polus_Big, Yavin_Korriban_Big, Brentaal_IV_Tepasi_Big, Alderaan_Tepasi_Big,
+            Bonadan_Cantonica_Big, Farana_Bonadan_Big, Bonadan_EttiIV_Big, Farana_EttiIV_Big, Mandalore_Bandomeer_Big,
+            Mandalore_Zanbar_Big, Mandalore_Concord_Dawn_Big, Krownest_Mandalore_Big, Contruum_Concord_Dawn_Big,
+            Krownest_Zanbar_Big, Yavin_Toprawa_Big, Akiva_Dathomir_Big, Yavin_Korriban_Big, Brentaal_IV_Tepasi_Big, Alderaan_Tepasi_Big,
             Alderaan_Kuat_Big, Balmorra_Kuat_Big, Commenor_Kuat_Big, Commenor_Cato_Neimodia_Big, Quellor_Cato_Neimodia_Big,
             Rendili_Cato_Neimodia_Big, Rendili_Corellia_Big, Antar_Manaan_Big, Zeltros_Manaan_Big,
             Zeltros_Onderon_Big, Uyter_Onderon_Big,
             Uyter_Kashyyyk_Big, Carida_Ralltiir_Big, Carida_Alderaan_Big, Coruscant_Aargau_Big, Skako_Aargau_Big, Skako_Vulpter_Big,
-            Foerost_Vulpter_Big, Rendili_Vulpter_Big, Polus_Zanbar_Big, Lianna_Zygerria_Big, Lianna_Felucia_Big, Felucia_Rhen_Var_Big,
+            Foerost_Vulpter_Big, Rendili_Vulpter_Big, Akiva_Axxila_Big, Lianna_Zygerria_Big, Lianna_Felucia_Big, Felucia_Rhen_Var_Big,
             Felucia_Florrum_Big, Korriban_Florrum_Big, Centares_Rhen_Var_Big, Quermia_Raxus_Prime_Big, MonCalimari_Raxus_Prime_Big,
-            Centares_Sy_Myrth_Big, TheWheel_Sy_Myrth_Big, Jabiim_Sy_Myrth_Big, Jabiim_Saleucami_Big,
-            Sriluur_Saleucami_Big, Sriluur_Klatooine_Big, Sleheyron_Klatooine_Big, Sleheyron_NalHutta_Big, Sleheyron_Nimban_Big,
+            Centares_Sy_Myrth_Big, TheWheel_Sy_Myrth_Big, Jabiim_Sy_Myrth_Big, Sriluur_Klatooine_Big, Sleheyron_Klatooine_Big, 
+            Sleheyron_NalHutta_Big, Sleheyron_Nimban_Big,
             Charros_Boz_Pity_Big, Charros_Trandosha_Big, Trandosha_Kashyyyk_Big, Ubrikkia_Kashyyyk_Big, Ubrikkia_Nimban_Big,
             Sriluur_Oba_Diah_Big, Oba_Diah_Eadu_Big, Oba_Diah_Kessel_Big, Kessel_The_Maw_Big, Kessel_Honoghr_Big,
             Teth_Eadu_Big, Teth_Gamorr_Big, Sleheyron_Kessel_Big, Bestine_Devaron_Big, Atzerri_Devaron_Big,
@@ -100,7 +101,7 @@
             NalHutta_Ylesia_Big, Teth_Ylesia_Big, Trandosha_RocheAsteroids_Big, Sluis_Van_Utapau_Big, Orto_Plutonia_Utapau_Big,
             Orto_Plutonia_Smugglers_Run_Big, Malastare_Crait_Big, Malastare_Naboo_Big, DQar_Naboo_Big, Zhar_Naboo_Big, Zhar_Mon_Gazza_Big,
             Zhar_Lok_Big, Christophsis_Lok_Big, VergessoAsteroids_Ryloth_Big, VergessoAsteroids_Orto_Plutonia_Big, VergessoAsteroids_Lok_Big,
-            VergessoAsteroids_DQar_Big, DQar_Crait_Big, Sullust_OrdIbanna_Big, Gerrenthum_OrdIbanna_Big, Nevarro_Mustafar_Big,
+            VergessoAsteroids_DQar_Big, DQar_Crait_Big, Sullust_OrdIbanna_Big, Gerrenthum_OrdIbanna_Big, Belsavis_Allyen_Big, Belsavis_OrdIbanna_Big, Nevarro_Mustafar_Big,
             Nevarro_Polis_Massa_Big, Bespin_Anoat_Big, Bespin_Hoth_Big,
             Allyen_Hoth_Big, Allyen_Gerrenthum_Big, Allyen_Mustafar_Big, Nimban_Boz_Pity_Big, Klatooine_Boz_Pity_Big, Saleucami_Boz_Pity_Big,
             Mandalore_Garos_Big, Garos_TheWheel_Big, Garos_RocheAsteroids_Big, Mirial_Korriban_Big,
@@ -113,8 +114,11 @@
             <!-- CS TRADEROUTES -->
             Bracca_Uyter, Bracca_Lantillies, Lothal_Atollon, New_Alderaan_Mykapo, MonCalamari_New_Alderaan, MonCalamari_Atollon, Jabiim_Iego, 
             Jabiim_Mykapo, Iego_Mykapo, Iego_Atollon, Terminus_Polis_Massa, Manpha_Nevarro, Allyen_Mustafar, Atravis_Terminus, Eriadu_Atravis,
-            Terminus_Manpha, Mustafar_Nevarro, Mustafar_Atravis, Gerrenthum_Manpha, Mako_Ta_Taris, Mako_Ta_Ithor, Pantora_Orto_Plutonia, 
-            Cymoon_Yag_Dhul_Big, Cymoon_Kinyen_Big, Vulpinus_Kinyen_Big, Vulpinus_Takodana_Big, Cerea_Castilon_Big, Catilon_Takodana_Big
+            Terminus_Manpha, Mustafar_Nevarro, Mustafar_Atravis, Gerrenthum_Manpha, Mako_Ta_Taris, Mako_Ta_Ithor, Pantora_Orto_Plutonia,
+            Cymoon_Yag_Dhul_Big, Cymoon_Kinyen_Big, Vulpinus_Kinyen_Big, Vulpinus_Takodana_Big, Cerea_Castilon_Big, Castilon_Takodana_Big,
+            Boonta_Saleucami_Big, Boonta_Boz_Pity_Big, Sriluur_Boonta_Big, Jabiim_Boonta_Big, Boonta_Toshara_Big, Sriluur_Toshara_Big,
+            Wayland_Bandomeer_Big, Wayland_Corsin_Big, Loronar_Hosnian_Prime_Big, Loronar_Duro_Big, Serolonis_Anoat_Big, Serolonis_Gerrenthum_Big,
+            Shu_Torun_Iridonia_Big, Shu_Torun_Dorin_Big, Glee_Anselm_Kril_Dor_Big, Glee_Anselm_Ansion_Big
         </Trade_Routes>
 		<Home_Location> Rebel, MonCalimari_Big </Home_Location>
 		<Home_Location> Empire, Coruscant_Big </Home_Location>
@@ -192,6 +196,12 @@
         <Starting_Forces> Rebel, Lothal_Big, Rebel_Heavy_Soldier_Platoon </Starting_Forces>
         <Starting_Forces> Rebel, Lothal_Big, R_ULAV_Company </Starting_Forces>
 
+        <Starting_Forces> Rebel, Atollon_Big, Rebel_Star_Base_1 </Starting_Forces>
+
+        <Starting_Forces> Rebel, Atollon_Big, R_Ground_Barracks </Starting_Forces>
+        <Starting_Forces> Rebel, Atollon_Big, Rebel_Heavy_Soldier_Platoon </Starting_Forces>
+        <Starting_Forces> Rebel, Atollon_Big, Rebel_Trooper_Platoon </Starting_Forces>
+
 
         <Starting_Forces> Rebel, Raxus_Prime_Big, Rebel_Star_Base_2 </Starting_Forces>
         <Starting_Forces> Rebel, Raxus_Prime_Big, R_Bulk_Cruiser </Starting_Forces>
@@ -230,13 +240,13 @@
         <Starting_Forces> Rebel, Yavin_Big, Rebel_Heavy_Soldier_Platoon </Starting_Forces>
 
 
-        <Starting_Forces> Rebel, Polus_Big, Rebel_Star_Base_1 </Starting_Forces>
-        <Starting_Forces> Rebel, Polus_Big, R_Nebulon_B_Frigate </Starting_Forces>
-        <Starting_Forces> Rebel, Polus_Big, R_Z95_Headhunter_S </Starting_Forces>
+        <Starting_Forces> Rebel, Akiva_Big, Rebel_Star_Base_1 </Starting_Forces>
+        <Starting_Forces> Rebel, Akiva_Big, R_Nebulon_B_Frigate </Starting_Forces>
+        <Starting_Forces> Rebel, Akiva_Big, R_Z95_Headhunter_S </Starting_Forces>
 
-        <Starting_Forces> Rebel, Polus_Big, R_Ground_Barracks </Starting_Forces>
-        <Starting_Forces> Rebel, Polus_Big, Rebel_Manufacturing_Base </Starting_Forces>
-        <Starting_Forces> Rebel, Polus_Big, Rebel_Soldier_Platoon </Starting_Forces>
+        <Starting_Forces> Rebel, Akiva_Big, R_Ground_Barracks </Starting_Forces>
+        <Starting_Forces> Rebel, Akiva_Big, Rebel_Manufacturing_Base </Starting_Forces>
+        <Starting_Forces> Rebel, Akiva_Big, Rebel_Soldier_Platoon </Starting_Forces>
 
 
         <Starting_Forces> Rebel, Toprawa_Big, Rebel_Star_Base_1 </Starting_Forces>
@@ -1074,6 +1084,7 @@
         <Starting_Forces> Empire, Jakku_Big, Imperial_ArmyTrooper_Platoon </Starting_Forces>
 
         <Starting_Forces> Empire, Cymoon_Big, Empire_Star_Base_2 </Starting_Forces>
+        <Starting_Forces> Empire, Cymoon_Big, E_Carrack_Cruiser </Starting_Forces>
         <Starting_Forces> Empire, Cymoon_Big, E_Quasar_Fire_Carrier </Starting_Forces>
 
         <Starting_Forces> Empire, Cymoon_Big, Empire_Stronghold_Small </Starting_Forces>
@@ -1087,6 +1098,13 @@
         <Starting_Forces> Empire, Bracca_Big, Empire_Stronghold_Small </Starting_Forces>
         <Starting_Forces> Empire, Bracca_Big, Empire_At_Dp </Starting_Forces>
         <Starting_Forces> Empire, Bracca_Big, Imperial_ArmyTrooper_Platoon </Starting_Forces>
+
+        <Starting_Forces> Empire, Toshara_Big, Empire_Star_Base_2 </Starting_Forces>
+        <Starting_Forces> Empire, Toshara_Big, E_Pirate_Base </Starting_Forces>
+
+        <Starting_Forces> Empire, Toshara_Big, Empire_Stronghold_Small </Starting_Forces>
+        <Starting_Forces> Empire, Toshara_Big, Empire_At_Dp </Starting_Forces>
+        <Starting_Forces> Empire, Toshara_Big, Imperial_ArmyTrooper_Platoon </Starting_Forces>
 
          <!-- Underworld Starting Forces -->
         <!-- 35 Planets -->
@@ -1583,6 +1601,16 @@
         <Starting_Forces> Hutts, Nimban_Big, H_StarHopper_Land_Squadron </Starting_Forces>
         <Starting_Forces> Hutts, Nimban_Big, Hutt_PirateSoldier_AntiArmor_Platoon </Starting_Forces>
         <Starting_Forces> Hutts, Nimban_Big, Hutt_PirateSoldier_Platoon </Starting_Forces>
+        
+        <Starting_Forces> Hutts, Boonta_Big, Hutts_Star_Base_1 </Starting_Forces>
+        <Starting_Forces> Hutts, Boonta_Big, Hutts_Customs_Combat_1 </Starting_Forces>
+        <Starting_Forces> Hutts, Boonta_Big, H_Terrada_Frigate </Starting_Forces>
+        <Starting_Forces> Hutts, Boonta_Big, N_Krayt_Gunship_S </Starting_Forces>
+
+        <Starting_Forces> Hutts, Boonta_Big, Hutts_Main_Building </Starting_Forces>
+        <Starting_Forces> Hutts, Boonta_Big, H_StarHopper_Land_Squadron </Starting_Forces>
+        <Starting_Forces> Hutts, Boonta_Big, Hutt_PirateSoldier_AntiArmor_Platoon </Starting_Forces>
+        <Starting_Forces> Hutts, Boonta_Big, Hutt_PirateSoldier_Platoon </Starting_Forces>
 
         <!-- Corporate Sector Starting Forces -->
         <Starting_Credits> CSA,  10000 </Starting_Credits>
@@ -1618,15 +1646,15 @@
         <Starting_Forces> CSA, Bonadan_Big, CSA_Espo_Platoon </Starting_Forces>
 
 
-        <Starting_Forces> CSA, Ession_Big, CSA_Star_Base_2 </Starting_Forces>
-        <Starting_Forces> CSA, Ession_Big, CSA_FireStar_2 </Starting_Forces>
-        <Starting_Forces> CSA, Ession_Big, CSA_Venator_Star_Destroyer </Starting_Forces>
-        <Starting_Forces> CSA, Ession_Big, CSA_Dimel_Gunship_S </Starting_Forces>
+        <Starting_Forces> CSA, Farana_Big, CSA_Star_Base_2 </Starting_Forces>
+        <Starting_Forces> CSA, Farana_Big, CSA_FireStar_2 </Starting_Forces>
+        <Starting_Forces> CSA, Farana_Big, CSA_Venator_Star_Destroyer </Starting_Forces>
+        <Starting_Forces> CSA, Farana_Big, CSA_Dimel_Gunship_S </Starting_Forces>
 
-        <Starting_Forces> CSA, Ession_Big, Minor_Factory_CSA </Starting_Forces>
-        <Starting_Forces> CSA, Ession_Big, CSA_Espo_Heavy_Platoon </Starting_Forces>
-        <Starting_Forces> CSA, Ession_Big, IRD_Land_Squadron </Starting_Forces>
-        <Starting_Forces> CSA, Ession_Big, CSA_Espo_Platoon </Starting_Forces>
+        <Starting_Forces> CSA, Farana_Big, Minor_Factory_CSA </Starting_Forces>
+        <Starting_Forces> CSA, Farana_Big, CSA_Espo_Heavy_Platoon </Starting_Forces>
+        <Starting_Forces> CSA, Farana_Big, IRD_Land_Squadron </Starting_Forces>
+        <Starting_Forces> CSA, Farana_Big, CSA_Espo_Platoon </Starting_Forces>
 
 
         <Starting_Forces> CSA, Cantonica_Big, CSA_Star_Base_1 </Starting_Forces>
@@ -1845,21 +1873,12 @@
         <Starting_Forces> Independent, Garos_Big, Independent_Main_Building </Starting_Forces>
 
         <!-- Pirate Themed Forces Start -->
-        <!-- Planets: 25 -->
+        <!-- Planets: 24 -->
         <Starting_Credits> Pirates,  100000000 </Starting_Credits>
         <Starting_Tech_Level> Pirates, 3 </Starting_Tech_Level>
         <Max_Tech_Level> Pirates, 3 </Max_Tech_Level>
        
-        <Starting_Forces> Pirates, Pako_Ramoon_Big, Dummy_GC_No_Random </Starting_Forces>
-        <Starting_Forces> Pirates, Pako_Ramoon_Big, U_Lictor_Dungeon_Ship </Starting_Forces>
-        <Starting_Forces> Pirates, Pako_Ramoon_Big, N_Rihkxyrk_S </Starting_Forces>
-        <Starting_Forces> Pirates, Pako_Ramoon_Big, N_Rihkxyrk_S </Starting_Forces>
-        <Starting_Forces> Pirates, Pako_Ramoon_Big, N_Kihraxz_S </Starting_Forces>
-        <Starting_Forces> Pirates, Pako_Ramoon_Big, N_Kihraxz_S </Starting_Forces>
         
-        <Starting_Forces> Pirates, Pako_Ramoon_Big, Hutt_PirateSoldier_Platoon </Starting_Forces>
-        <Starting_Forces> Pirates, Pako_Ramoon_Big, Hutt_PirateSoldier_Platoon </Starting_Forces>
-        <Starting_Forces> Pirates, Pako_Ramoon_Big, Underworld_Land_Squadron_1 </Starting_Forces>
 
         <Starting_Forces> Pirates, AetenII_Big, N_Kiltrin_Frigate </Starting_Forces>
         <Starting_Forces> Pirates, AetenII_Big, Minor_Ground_Mining_Facility </Starting_Forces>
@@ -1915,9 +1934,9 @@
         <Starting_Forces> Pirates, Rhen_Var_Big, B2_Super_Battle_Droid_Platoon </Starting_Forces>
         <Starting_Forces> Pirates, Rhen_Var_Big, B2_Super_Battle_Droid_Platoon </Starting_Forces>
 
-        <Starting_Forces> Pirates, Myrkr_Big, Dummy_GC_No_Random </Starting_Forces>
-        <Starting_Forces> Pirates, Myrkr_Big, U_Beast_Master_AntiInfantry </Starting_Forces>
-        <Starting_Forces> Pirates, Myrkr_Big, U_Beast_Master_AntiVehicle </Starting_Forces>
+        <Starting_Forces> Pirates, Krownest_Big, Dummy_GC_No_Random </Starting_Forces>
+        <Starting_Forces> Pirates, Krownest_Big, U_Beast_Master_AntiInfantry </Starting_Forces>
+        <Starting_Forces> Pirates, Krownest_Big, U_Beast_Master_AntiVehicle </Starting_Forces>
 
         <Starting_Forces> Pirates, Scipio_Big, CSA_Recusant_Light_Destroyer </Starting_Forces>
         <Starting_Forces> Pirates, Scipio_Big, U_Munificient_Light_Destroyer </Starting_Forces>
@@ -1986,13 +2005,13 @@
             Anaxes_Big, Corulag_Big, Chandrila_Big, Taanab_Big, Lantillies_Big, RocheAsteroids_Big, TheWheel_Big, Lianna_Big,
             Abregado_Rae_Big, Ghorman_Big, Thyferra_Big, Sullust_Big, Sluis_Van_Big, Chardaan_Big,
             <!--Already Existing Planets-->
-            Iridonia_Big, Polus_Big, Fondor_Big, Taris_Big, Endor_Big, Jabiim_Big, Mandalore_Big, Ilum_Big, AetenII_Big,
+            Iridonia_Big, Akiva_Big, Fondor_Big, Taris_Big, Endor_Big, Jabiim_Big, Mandalore_Big, Ilum_Big, AetenII_Big,
             Bastion_Big, Dathomir_Big, Dantooine_Big, Manaan_Big, Yaga_Minor_Big, Muunilinst_Big, Felucia_Big, Saleucami_Big,
-            Myrkr_Big, Korriban_Big, Yavin_Big, The_Maw_Big, Kessel_Big, Kashyyyk_Big, MonCalimari_Big,
+            Krownest_Big, Korriban_Big, Yavin_Big, The_Maw_Big, Kessel_Big, Kashyyyk_Big, MonCalimari_Big,
             Kamino_Big, NalHutta_Big, Utapau_Big, Honoghr_Big, Mustafar_Big, Onderon_Big, Hypori_Big, Tatooine_Big, Geonosis_Big,
             Allyen_Big, Anoat_Big, Hoth_Big, Atzerri_Big, Bothawui_Big, Byss_Big, Carida_Big, Fresia_Big, Kuat_Big,
             Naboo_Big, Aargau_Big, Bilbringi_Big, Borleias_Big, Ylesia_Big, Zhar_Big, Bakura_Big, OrdIbanna_Big,
-            Kalee_Big, Lok_Big, Mygeeto_Big, Trandosha_Big, EttiIV_Big, Ession_Big, OrdMantell_Big, Gamorr_Big,
+            Kalee_Big, Lok_Big, Mygeeto_Big, Trandosha_Big, EttiIV_Big, Farana_Big, OrdMantell_Big, Gamorr_Big,
             Umbara_Big, Ithor_Big, 
             Adumar_Big, Scipio_Big, Rhen_Var_Big, Raxus_Prime_Big, Rothana_Big, Rodia_Big, Orto_Plutonia_Big,
             Rattatak_Big, Concord_Dawn_Big, Rendili_Big, Cato_Neimodia_Big, Devaron_Big,
@@ -2013,7 +2032,8 @@
             Generis_Big, Kinyen_Big, Oba_Diah_Big, Axxila_Big, Charros_Big, Toprawa_Big, Ubrikkia_Big,
             <!-- CANON SUBMOD -->
              Bracca_Big, Atollon_Big, New_Alderaan_Big, Mykapo_Big, Iego_Big, Atravis_Big, Terminus_Big, Manpha_Big, Mako_Ta_Big, Pantora_Big, 
-             Cymoon_Big,  Vulpinus_Nebula_Big, Castilon_Big, Boonta_Big, Toshara_Big
+             Cymoon_Big,  Vulpinus_Nebula_Big, Castilon_Big, Boonta_Big, Toshara_Big,
+             Wayland_Big, Loronar_Big, Serolonis_Big, Belsavis_Big, Shu_Torun_Big, Glee_Anselm_Big
 		</Locations>
         <Trade_Routes>
             <!--Main Traderoutes-->
@@ -2044,14 +2064,14 @@
             Fondor_Thyferra_Big, Fondor_Bestine_Big, Kalist_Abregado_Rae_Big, Kalist_Byss_Big, Foerost_Byss_Big, Foerost_Coruscant_Big,
             Fresia_Coruscant_Big, Fresia_Jedha_Big, Vardos_Anaxes_Big, Vardos_Champala_Big, Bogden_OrdMantell_Big, Corsin_Obroa_Skai_Big,
             Contruum_Obroa_Skai_Big, Contruum_Lantillies_Big, Telos_Mirial_Big, Zygerria_Mirial_Big, Zygerria_Cantonica_Big,
-            Bonadan_Cantonica_Big, Ession_Cantonica_Big, Bonadan_EttiIV_Big, Ession_EttiIV_Big, Mandalore_Bandomeer_Big,
-            Mandalore_Zanbar_Big, Mandalore_Concord_Dawn_Big, Myrkr_Concord_Dawn_Big, Contruum_Concord_Dawn_Big,
-            Obroa_Skai_Myrkr_Big, Yavin_Toprawa_Big, Yavin_Polus_Big, Yavin_Korriban_Big, Brentaal_IV_Tepasi_Big, Alderaan_Tepasi_Big,
+            Bonadan_Cantonica_Big, Farana_Bonadan_Big, Bonadan_EttiIV_Big, Farana_EttiIV_Big, Mandalore_Bandomeer_Big,
+            Mandalore_Zanbar_Big, Mandalore_Concord_Dawn_Big, Krownest_Mandalore_Big, Contruum_Concord_Dawn_Big,
+            Krownest_Zanbar_Big, Yavin_Toprawa_Big, Akiva_Dathomir_Big, Yavin_Korriban_Big, Brentaal_IV_Tepasi_Big, Alderaan_Tepasi_Big,
             Alderaan_Kuat_Big, Balmorra_Kuat_Big, Commenor_Kuat_Big, Commenor_Cato_Neimodia_Big, Quellor_Cato_Neimodia_Big,
             Rendili_Cato_Neimodia_Big, Rendili_Corellia_Big, Antar_Manaan_Big, Zeltros_Manaan_Big,
             Zeltros_Onderon_Big, Uyter_Onderon_Big,
             Uyter_Kashyyyk_Big, Carida_Ralltiir_Big, Carida_Alderaan_Big, Coruscant_Aargau_Big, Skako_Aargau_Big, Skako_Vulpter_Big,
-            Foerost_Vulpter_Big, Rendili_Vulpter_Big, Polus_Zanbar_Big, Lianna_Zygerria_Big, Lianna_Felucia_Big, Felucia_Rhen_Var_Big,
+            Foerost_Vulpter_Big, Rendili_Vulpter_Big, Akiva_Axxila_Big, Lianna_Zygerria_Big, Lianna_Felucia_Big, Felucia_Rhen_Var_Big,
             Felucia_Florrum_Big, Korriban_Florrum_Big, Centares_Rhen_Var_Big, Quermia_Raxus_Prime_Big, MonCalimari_Raxus_Prime_Big,
             Centares_Sy_Myrth_Big, TheWheel_Sy_Myrth_Big, Jabiim_Sy_Myrth_Big, Sriluur_Klatooine_Big, Sleheyron_Klatooine_Big, 
             Sleheyron_NalHutta_Big, Sleheyron_Nimban_Big,
@@ -2065,7 +2085,7 @@
             NalHutta_Ylesia_Big, Teth_Ylesia_Big, Trandosha_RocheAsteroids_Big, Sluis_Van_Utapau_Big, Orto_Plutonia_Utapau_Big,
             Orto_Plutonia_Smugglers_Run_Big, Malastare_Crait_Big, Malastare_Naboo_Big, DQar_Naboo_Big, Zhar_Naboo_Big, Zhar_Mon_Gazza_Big,
             Zhar_Lok_Big, Christophsis_Lok_Big, VergessoAsteroids_Ryloth_Big, VergessoAsteroids_Orto_Plutonia_Big, VergessoAsteroids_Lok_Big,
-            VergessoAsteroids_DQar_Big, DQar_Crait_Big, Sullust_OrdIbanna_Big, Gerrenthum_OrdIbanna_Big, Nevarro_Mustafar_Big,
+            VergessoAsteroids_DQar_Big, DQar_Crait_Big, Sullust_OrdIbanna_Big, Gerrenthum_OrdIbanna_Big, Belsavis_Allyen_Big, Belsavis_OrdIbanna_Big, Nevarro_Mustafar_Big,
             Nevarro_Polis_Massa_Big, Bespin_Anoat_Big, Bespin_Hoth_Big,
             Allyen_Hoth_Big, Allyen_Gerrenthum_Big, Allyen_Mustafar_Big, Nimban_Boz_Pity_Big, Klatooine_Boz_Pity_Big, Saleucami_Boz_Pity_Big,
             Mandalore_Garos_Big, Garos_TheWheel_Big, Garos_RocheAsteroids_Big, Mirial_Korriban_Big,
@@ -2080,7 +2100,9 @@
             Jabiim_Mykapo, Iego_Mykapo, Iego_Atollon, Terminus_Polis_Massa, Manpha_Nevarro, Allyen_Mustafar, Atravis_Terminus, Eriadu_Atravis,
             Terminus_Manpha, Mustafar_Nevarro, Mustafar_Atravis, Gerrenthum_Manpha, Mako_Ta_Taris, Mako_Ta_Ithor, Pantora_Orto_Plutonia,
             Cymoon_Yag_Dhul_Big, Cymoon_Kinyen_Big, Vulpinus_Kinyen_Big, Vulpinus_Takodana_Big, Cerea_Castilon_Big, Castilon_Takodana_Big,
-            Boonta_Saleucami_Big, Boonta_Boz_Pity_Big, Sriluur_Boonta_Big, Jabiim_Boonta_Big, Boonta_Toshara_Big, Sriluur_Toshara_Big
+            Boonta_Saleucami_Big, Boonta_Boz_Pity_Big, Sriluur_Boonta_Big, Jabiim_Boonta_Big, Boonta_Toshara_Big, Sriluur_Toshara_Big,
+            Wayland_Bandomeer_Big, Wayland_Corsin_Big, Loronar_Hosnian_Prime_Big, Loronar_Duro_Big, Serolonis_Anoat_Big, Serolonis_Gerrenthum_Big,
+            Shu_Torun_Iridonia_Big, Shu_Torun_Dorin_Big, Glee_Anselm_Kril_Dor_Big, Glee_Anselm_Ansion_Big
         </Trade_Routes>
 		<Home_Location> Rebel, MonCalimari_Big </Home_Location>
 		<Home_Location> Empire, Coruscant_Big </Home_Location>
@@ -2200,13 +2222,13 @@
         <Starting_Forces> Rebel, Yavin_Big, Rebel_Heavy_Soldier_Platoon </Starting_Forces>
 
 
-        <Starting_Forces> Rebel, Polus_Big, Rebel_Star_Base_1 </Starting_Forces>
-        <Starting_Forces> Rebel, Polus_Big, R_Nebulon_B_Frigate </Starting_Forces>
-        <Starting_Forces> Rebel, Polus_Big, R_Z95_Headhunter_S </Starting_Forces>
+        <Starting_Forces> Rebel, Akiva_Big, Rebel_Star_Base_1 </Starting_Forces>
+        <Starting_Forces> Rebel, Akiva_Big, R_Nebulon_B_Frigate </Starting_Forces>
+        <Starting_Forces> Rebel, Akiva_Big, R_Z95_Headhunter_S </Starting_Forces>
 
-        <Starting_Forces> Rebel, Polus_Big, R_Ground_Barracks </Starting_Forces>
-        <Starting_Forces> Rebel, Polus_Big, Rebel_Manufacturing_Base </Starting_Forces>
-        <Starting_Forces> Rebel, Polus_Big, Rebel_Soldier_Platoon </Starting_Forces>
+        <Starting_Forces> Rebel, Akiva_Big, R_Ground_Barracks </Starting_Forces>
+        <Starting_Forces> Rebel, Akiva_Big, Rebel_Manufacturing_Base </Starting_Forces>
+        <Starting_Forces> Rebel, Akiva_Big, Rebel_Soldier_Platoon </Starting_Forces>
 
 
         <Starting_Forces> Rebel, Toprawa_Big, Rebel_Star_Base_1 </Starting_Forces>
@@ -2376,6 +2398,12 @@
         <Starting_Forces> Rebel, Utapau_Big, Rebel_Supply_Depot </Starting_Forces>
         <Starting_Forces> Rebel, Utapau_Big, R_ULAV_Company </Starting_Forces>
         <Starting_Forces> Rebel, Utapau_Big, Rebel_Soldier_Platoon </Starting_Forces>
+
+
+        <Starting_Forces> Rebel, DeepSpace2_Big, Rebel_Star_Base_1 </Starting_Forces>
+        <Starting_Forces> Rebel, DeepSpace2_Big, R_Hammerhead_Corvette </Starting_Forces>
+        <Starting_Forces> Rebel, DeepSpace2_Big, R_Toscan_Fighter_S </Starting_Forces>
+        <Starting_Forces> Rebel, DeepSpace2_Big, R_Toscan_Fighter_S </Starting_Forces>
 
 
         <Starting_Forces> Rebel, Mako_Ta_Big, Rebel_Star_Base_3 </Starting_Forces>
@@ -3600,15 +3628,15 @@
         <Starting_Forces> CSA, Bonadan_Big, CSA_Espo_Platoon </Starting_Forces>
 
 
-        <Starting_Forces> CSA, Ession_Big, CSA_Star_Base_2 </Starting_Forces>
-        <Starting_Forces> CSA, Ession_Big, CSA_FireStar_2 </Starting_Forces>
-        <Starting_Forces> CSA, Ession_Big, CSA_Venator_Star_Destroyer </Starting_Forces>
-        <Starting_Forces> CSA, Ession_Big, CSA_Dimel_Gunship_S </Starting_Forces>
+        <Starting_Forces> CSA, Farana_Big, CSA_Star_Base_2 </Starting_Forces>
+        <Starting_Forces> CSA, Farana_Big, CSA_FireStar_2 </Starting_Forces>
+        <Starting_Forces> CSA, Farana_Big, CSA_Venator_Star_Destroyer </Starting_Forces>
+        <Starting_Forces> CSA, Farana_Big, CSA_Dimel_Gunship_S </Starting_Forces>
 
-        <Starting_Forces> CSA, Ession_Big, Minor_Factory_CSA </Starting_Forces>
-        <Starting_Forces> CSA, Ession_Big, CSA_Espo_Heavy_Platoon </Starting_Forces>
-        <Starting_Forces> CSA, Ession_Big, IRD_Land_Squadron </Starting_Forces>
-        <Starting_Forces> CSA, Ession_Big, CSA_Espo_Platoon </Starting_Forces>
+        <Starting_Forces> CSA, Farana_Big, Minor_Factory_CSA </Starting_Forces>
+        <Starting_Forces> CSA, Farana_Big, CSA_Espo_Heavy_Platoon </Starting_Forces>
+        <Starting_Forces> CSA, Farana_Big, IRD_Land_Squadron </Starting_Forces>
+        <Starting_Forces> CSA, Farana_Big, CSA_Espo_Platoon </Starting_Forces>
 
 
         <Starting_Forces> CSA, Cantonica_Big, CSA_Star_Base_1 </Starting_Forces>
@@ -3826,21 +3854,12 @@
         <Starting_Forces> Independent, Garos_Big, Independent_Main_Building </Starting_Forces>
 
         <!-- Pirate Themed Forces Start -->
-        <!-- Planets: 25 -->
+        <!-- Planets: 24 -->
         <Starting_Credits> Pirates,  100000000 </Starting_Credits>
         <Starting_Tech_Level> Pirates, 3 </Starting_Tech_Level>
         <Max_Tech_Level> Pirates, 3 </Max_Tech_Level>
        
-        <Starting_Forces> Pirates, Pako_Ramoon_Big, Dummy_GC_No_Random </Starting_Forces>
-        <Starting_Forces> Pirates, Pako_Ramoon_Big, U_Lictor_Dungeon_Ship </Starting_Forces>
-        <Starting_Forces> Pirates, Pako_Ramoon_Big, N_Rihkxyrk_S </Starting_Forces>
-        <Starting_Forces> Pirates, Pako_Ramoon_Big, N_Rihkxyrk_S </Starting_Forces>
-        <Starting_Forces> Pirates, Pako_Ramoon_Big, N_Kihraxz_S </Starting_Forces>
-        <Starting_Forces> Pirates, Pako_Ramoon_Big, N_Kihraxz_S </Starting_Forces>
         
-        <Starting_Forces> Pirates, Pako_Ramoon_Big, Hutt_PirateSoldier_Platoon </Starting_Forces>
-        <Starting_Forces> Pirates, Pako_Ramoon_Big, Hutt_PirateSoldier_Platoon </Starting_Forces>
-        <Starting_Forces> Pirates, Pako_Ramoon_Big, Underworld_Land_Squadron_1 </Starting_Forces>
 
         <Starting_Forces> Pirates, AetenII_Big, N_Kiltrin_Frigate </Starting_Forces>
         <Starting_Forces> Pirates, AetenII_Big, Minor_Ground_Mining_Facility </Starting_Forces>
@@ -3896,9 +3915,9 @@
         <Starting_Forces> Pirates, Rhen_Var_Big, B2_Super_Battle_Droid_Platoon </Starting_Forces>
         <Starting_Forces> Pirates, Rhen_Var_Big, B2_Super_Battle_Droid_Platoon </Starting_Forces>
 
-        <Starting_Forces> Pirates, Myrkr_Big, Dummy_GC_No_Random </Starting_Forces>
-        <Starting_Forces> Pirates, Myrkr_Big, U_Beast_Master_AntiInfantry </Starting_Forces>
-        <Starting_Forces> Pirates, Myrkr_Big, U_Beast_Master_AntiVehicle </Starting_Forces>
+        <Starting_Forces> Pirates, Krownest_Big, Dummy_GC_No_Random </Starting_Forces>
+        <Starting_Forces> Pirates, Krownest_Big, U_Beast_Master_AntiInfantry </Starting_Forces>
+        <Starting_Forces> Pirates, Krownest_Big, U_Beast_Master_AntiVehicle </Starting_Forces>
 
         <Starting_Forces> Pirates, Scipio_Big, CSA_Recusant_Light_Destroyer </Starting_Forces>
         <Starting_Forces> Pirates, Scipio_Big, U_Munificient_Light_Destroyer </Starting_Forces>
@@ -3967,13 +3986,13 @@
             Anaxes_Big, Corulag_Big, Chandrila_Big, Taanab_Big, Lantillies_Big, RocheAsteroids_Big, TheWheel_Big, Lianna_Big,
             Abregado_Rae_Big, Ghorman_Big, Thyferra_Big, Sullust_Big, Sluis_Van_Big, Chardaan_Big,
             <!--Already Existing Planets-->
-            Iridonia_Big, Polus_Big, Fondor_Big, Taris_Big, Endor_Big, Jabiim_Big, Mandalore_Big, Ilum_Big, AetenII_Big,
+            Iridonia_Big, Akiva_Big, Fondor_Big, Taris_Big, Endor_Big, Jabiim_Big, Mandalore_Big, Ilum_Big, AetenII_Big,
             Bastion_Big, Dathomir_Big, Dantooine_Big, Manaan_Big, Yaga_Minor_Big, Muunilinst_Big, Felucia_Big, Saleucami_Big,
-            Myrkr_Big, Korriban_Big, Yavin_Big, The_Maw_Big, Kessel_Big, Kashyyyk_Big, MonCalimari_Big,
+            Krownest_Big, Korriban_Big, Yavin_Big, The_Maw_Big, Kessel_Big, Kashyyyk_Big, MonCalimari_Big,
             Kamino_Big, NalHutta_Big, Utapau_Big, Honoghr_Big, Mustafar_Big, Onderon_Big, Hypori_Big, Tatooine_Big, Geonosis_Big,
             Allyen_Big, Anoat_Big, Hoth_Big, Atzerri_Big, Bothawui_Big, Byss_Big, Carida_Big, Fresia_Big, Kuat_Big,
             Naboo_Big, Aargau_Big, Bilbringi_Big, Borleias_Big, Ylesia_Big, Zhar_Big, Bakura_Big, OrdIbanna_Big,
-            Kalee_Big, Lok_Big, Mygeeto_Big, Trandosha_Big, EttiIV_Big, Ession_Big, OrdMantell_Big, Gamorr_Big,
+            Kalee_Big, Lok_Big, Mygeeto_Big, Trandosha_Big, EttiIV_Big, Farana_Big, OrdMantell_Big, Gamorr_Big,
             Umbara_Big, Ithor_Big, 
             Adumar_Big, Scipio_Big, Rhen_Var_Big, Raxus_Prime_Big, Rothana_Big, Rodia_Big, Orto_Plutonia_Big,
             Rattatak_Big, Concord_Dawn_Big, Rendili_Big, Cato_Neimodia_Big, Devaron_Big,
@@ -3991,7 +4010,7 @@
             Florrum_Big, Lothal_Big, Garos_Big, Kril_Dor_Big,
             Ord_Pardron_Big, Nevarro_Big, Quellor_Big, Antar_Big, Uyter_Big, Raithal_Big,
             Vardos_Big, Cantonica_Big, Mirial_Big, Zanbar_Big, Contruum_Big,
-            Generis_Big, Kinyen_Big, Oba_Diah_Big, Axxila_Big, Pako_Ramoon_Big, Charros_Big, Toprawa_Big, Ubrikkia_Big,
+            Generis_Big, Kinyen_Big, Oba_Diah_Big, Axxila_Big, Charros_Big, Toprawa_Big, Ubrikkia_Big,
 		</Locations>
         <Trade_Routes>
             <!--Main Traderoutes-->
@@ -4022,14 +4041,14 @@
             Fondor_Thyferra_Big, Fondor_Bestine_Big, Kalist_Abregado_Rae_Big, Kalist_Byss_Big, Foerost_Byss_Big, Foerost_Coruscant_Big,
             Fresia_Coruscant_Big, Fresia_Jedha_Big, Vardos_Anaxes_Big, Vardos_Champala_Big, Bogden_OrdMantell_Big, Corsin_Obroa_Skai_Big,
             Contruum_Obroa_Skai_Big, Contruum_Lantillies_Big, Telos_Mirial_Big, Zygerria_Mirial_Big, Zygerria_Cantonica_Big,
-            Bonadan_Cantonica_Big, Ession_Cantonica_Big, Bonadan_EttiIV_Big, Ession_EttiIV_Big, Mandalore_Bandomeer_Big,
-            Mandalore_Zanbar_Big, Mandalore_Concord_Dawn_Big, Myrkr_Concord_Dawn_Big, Contruum_Concord_Dawn_Big,
-            Obroa_Skai_Myrkr_Big, Yavin_Toprawa_Big, Yavin_Polus_Big, Yavin_Korriban_Big, Brentaal_IV_Tepasi_Big, Alderaan_Tepasi_Big,
+            Bonadan_Cantonica_Big, Farana_Bonadan_Big, Bonadan_EttiIV_Big, Farana_EttiIV_Big, Mandalore_Bandomeer_Big,
+            Mandalore_Zanbar_Big, Mandalore_Concord_Dawn_Big, Krownest_Mandalore_Big, Contruum_Concord_Dawn_Big,
+            Krownest_Zanbar_Big, Yavin_Toprawa_Big, Akiva_Dathomir_Big, Yavin_Korriban_Big, Brentaal_IV_Tepasi_Big, Alderaan_Tepasi_Big,
             Alderaan_Kuat_Big, Balmorra_Kuat_Big, Commenor_Kuat_Big, Commenor_Cato_Neimodia_Big, Quellor_Cato_Neimodia_Big,
             Rendili_Cato_Neimodia_Big, Rendili_Corellia_Big, Antar_Manaan_Big, Zeltros_Manaan_Big,
             Zeltros_Onderon_Big, Uyter_Onderon_Big, Uyter_Lantillies_Big,
             Uyter_Kashyyyk_Big, Carida_Ralltiir_Big, Carida_Alderaan_Big, Coruscant_Aargau_Big, Skako_Aargau_Big, Skako_Vulpter_Big,
-            Foerost_Vulpter_Big, Rendili_Vulpter_Big, Polus_Zanbar_Big, Lianna_Zygerria_Big, Lianna_Felucia_Big, Felucia_Rhen_Var_Big,
+            Foerost_Vulpter_Big, Rendili_Vulpter_Big, Akiva_Axxila_Big, Lianna_Zygerria_Big, Lianna_Felucia_Big, Felucia_Rhen_Var_Big,
             Felucia_Florrum_Big, Korriban_Florrum_Big, Centares_Rhen_Var_Big, Quermia_Raxus_Prime_Big, MonCalimari_Raxus_Prime_Big,
             MonCalimari_Lothal_Big, Jabiim_Lothal_Big, Centares_Sy_Myrth_Big, TheWheel_Sy_Myrth_Big, Jabiim_Sy_Myrth_Big, Jabiim_Saleucami_Big,
             Sriluur_Saleucami_Big, Sriluur_Klatooine_Big, Sleheyron_Klatooine_Big, Sleheyron_NalHutta_Big, Sleheyron_Nimban_Big,
@@ -4044,7 +4063,7 @@
             Orto_Plutonia_Smugglers_Run_Big, Malastare_Crait_Big, Malastare_Naboo_Big, DQar_Naboo_Big, Zhar_Naboo_Big, Zhar_Mon_Gazza_Big,
             Zhar_Lok_Big, Christophsis_Lok_Big, VergessoAsteroids_Ryloth_Big, VergessoAsteroids_Orto_Plutonia_Big, VergessoAsteroids_Lok_Big,
             VergessoAsteroids_DQar_Big, DQar_Crait_Big, Sullust_OrdIbanna_Big, Gerrenthum_OrdIbanna_Big, Nevarro_Mustafar_Big,
-            Nevarro_Polis_Massa_Big, Pako_Ramoon_Polis_Massa_Big, Pako_Ramoon_Anoat_Big, Bespin_Anoat_Big, Bespin_Hoth_Big,
+            Nevarro_Polis_Massa_Big, Bespin_Anoat_Big, Bespin_Hoth_Big,
             Allyen_Hoth_Big, Allyen_Gerrenthum_Big, Allyen_Mustafar_Big, Nimban_Boz_Pity_Big, Klatooine_Boz_Pity_Big, Saleucami_Boz_Pity_Big,
             Mandalore_Garos_Big, Garos_TheWheel_Big, Garos_RocheAsteroids_Big, Mirial_Korriban_Big,
             Ubrikkia_Toydaria_Big, Yavin_Rhen_Var_Big, Quermia_Florrum_Big, Utapau_Polis_Massa_Big,
@@ -4163,13 +4182,13 @@
         <Starting_Forces> Rebel, Yavin_Big, Rebel_Heavy_Soldier_Platoon </Starting_Forces>
 
 
-        <Starting_Forces> Rebel, Polus_Big, Rebel_Star_Base_1 </Starting_Forces>
-        <Starting_Forces> Rebel, Polus_Big, R_Nebulon_B_Frigate </Starting_Forces>
-        <Starting_Forces> Rebel, Polus_Big, R_Z95_Headhunter_S </Starting_Forces>
+        <Starting_Forces> Rebel, Akiva_Big, Rebel_Star_Base_1 </Starting_Forces>
+        <Starting_Forces> Rebel, Akiva_Big, R_Nebulon_B_Frigate </Starting_Forces>
+        <Starting_Forces> Rebel, Akiva_Big, R_Z95_Headhunter_S </Starting_Forces>
 
-        <Starting_Forces> Rebel, Polus_Big, R_Ground_Barracks </Starting_Forces>
-        <Starting_Forces> Rebel, Polus_Big, Rebel_Manufacturing_Base </Starting_Forces>
-        <Starting_Forces> Rebel, Polus_Big, Rebel_Soldier_Platoon </Starting_Forces>
+        <Starting_Forces> Rebel, Akiva_Big, R_Ground_Barracks </Starting_Forces>
+        <Starting_Forces> Rebel, Akiva_Big, Rebel_Manufacturing_Base </Starting_Forces>
+        <Starting_Forces> Rebel, Akiva_Big, Rebel_Soldier_Platoon </Starting_Forces>
 
 
         <Starting_Forces> Rebel, Toprawa_Big, Rebel_Star_Base_1 </Starting_Forces>
@@ -5531,15 +5550,15 @@
         <Starting_Forces> CSA, Bonadan_Big, CSA_Espo_Platoon </Starting_Forces>
 
 
-        <Starting_Forces> CSA, Ession_Big, CSA_Star_Base_2 </Starting_Forces>
-        <Starting_Forces> CSA, Ession_Big, CSA_FireStar_2 </Starting_Forces>
-        <Starting_Forces> CSA, Ession_Big, CSA_Venator_Star_Destroyer </Starting_Forces>
-        <Starting_Forces> CSA, Ession_Big, CSA_Dimel_Gunship_S </Starting_Forces>
+        <Starting_Forces> CSA, Farana_Big, CSA_Star_Base_2 </Starting_Forces>
+        <Starting_Forces> CSA, Farana_Big, CSA_FireStar_2 </Starting_Forces>
+        <Starting_Forces> CSA, Farana_Big, CSA_Venator_Star_Destroyer </Starting_Forces>
+        <Starting_Forces> CSA, Farana_Big, CSA_Dimel_Gunship_S </Starting_Forces>
 
-        <Starting_Forces> CSA, Ession_Big, Minor_Factory_CSA </Starting_Forces>
-        <Starting_Forces> CSA, Ession_Big, CSA_Espo_Heavy_Platoon </Starting_Forces>
-        <Starting_Forces> CSA, Ession_Big, IRD_Land_Squadron </Starting_Forces>
-        <Starting_Forces> CSA, Ession_Big, CSA_Espo_Platoon </Starting_Forces>
+        <Starting_Forces> CSA, Farana_Big, Minor_Factory_CSA </Starting_Forces>
+        <Starting_Forces> CSA, Farana_Big, CSA_Espo_Heavy_Platoon </Starting_Forces>
+        <Starting_Forces> CSA, Farana_Big, IRD_Land_Squadron </Starting_Forces>
+        <Starting_Forces> CSA, Farana_Big, CSA_Espo_Platoon </Starting_Forces>
 
 
         <Starting_Forces> CSA, Cantonica_Big, CSA_Star_Base_1 </Starting_Forces>
@@ -5757,21 +5776,12 @@
         <Starting_Forces> Independent, Garos_Big, Independent_Main_Building </Starting_Forces>
 
         <!-- Pirate Themed Forces Start -->
-        <!-- Planets: 25 -->
+        <!-- Planets: 24 -->
         <Starting_Credits> Pirates,  100000000 </Starting_Credits>
         <Starting_Tech_Level> Pirates, 3 </Starting_Tech_Level>
         <Max_Tech_Level> Pirates, 3 </Max_Tech_Level>
        
-        <Starting_Forces> Pirates, Pako_Ramoon_Big, Dummy_GC_No_Random </Starting_Forces>
-        <Starting_Forces> Pirates, Pako_Ramoon_Big, U_Lictor_Dungeon_Ship </Starting_Forces>
-        <Starting_Forces> Pirates, Pako_Ramoon_Big, N_Rihkxyrk_S </Starting_Forces>
-        <Starting_Forces> Pirates, Pako_Ramoon_Big, N_Rihkxyrk_S </Starting_Forces>
-        <Starting_Forces> Pirates, Pako_Ramoon_Big, N_Kihraxz_S </Starting_Forces>
-        <Starting_Forces> Pirates, Pako_Ramoon_Big, N_Kihraxz_S </Starting_Forces>
         
-        <Starting_Forces> Pirates, Pako_Ramoon_Big, Hutt_PirateSoldier_Platoon </Starting_Forces>
-        <Starting_Forces> Pirates, Pako_Ramoon_Big, Hutt_PirateSoldier_Platoon </Starting_Forces>
-        <Starting_Forces> Pirates, Pako_Ramoon_Big, Underworld_Land_Squadron_1 </Starting_Forces>
 
         <Starting_Forces> Pirates, AetenII_Big, N_Kiltrin_Frigate </Starting_Forces>
         <Starting_Forces> Pirates, AetenII_Big, Minor_Ground_Mining_Facility </Starting_Forces>
@@ -5827,9 +5837,9 @@
         <Starting_Forces> Pirates, Rhen_Var_Big, B2_Super_Battle_Droid_Platoon </Starting_Forces>
         <Starting_Forces> Pirates, Rhen_Var_Big, B2_Super_Battle_Droid_Platoon </Starting_Forces>
 
-        <Starting_Forces> Pirates, Myrkr_Big, Dummy_GC_No_Random </Starting_Forces>
-        <Starting_Forces> Pirates, Myrkr_Big, U_Beast_Master_AntiInfantry </Starting_Forces>
-        <Starting_Forces> Pirates, Myrkr_Big, U_Beast_Master_AntiVehicle </Starting_Forces>
+        <Starting_Forces> Pirates, Krownest_Big, Dummy_GC_No_Random </Starting_Forces>
+        <Starting_Forces> Pirates, Krownest_Big, U_Beast_Master_AntiInfantry </Starting_Forces>
+        <Starting_Forces> Pirates, Krownest_Big, U_Beast_Master_AntiVehicle </Starting_Forces>
 
         <Starting_Forces> Pirates, Scipio_Big, CSA_Recusant_Light_Destroyer </Starting_Forces>
         <Starting_Forces> Pirates, Scipio_Big, U_Munificient_Light_Destroyer </Starting_Forces>

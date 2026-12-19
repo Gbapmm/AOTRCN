@@ -13218,4 +13218,461 @@ A tactical battle will be launched if the corruption choice has valid entries fo
 		<Corruption_3_Success_Bink_Hologram_Name>Dummy_Loop</Corruption_3_Success_Bink_Hologram_Name>
 		<Corruption_3_Mission_Briefing>TEXT_CORRUPTION_DEBRIEF_BLACK_MARKET_SHIP_TRADER</Corruption_3_Mission_Briefing>
 	</Planet>
+
+	<!-- Canon GC planets: Akiva, Krownest, Farana replace Polus, Myrkr, Ession; Serolonis, Loronar, Belsavis, Shu-Torun, Glee Anselm added -->
+	<Planet Name="Akiva">
+		<Variant_Of_Existing_Type>Generic_Planet</Variant_Of_Existing_Type>
+		<Zoomed_Terrain_Index>5</Zoomed_Terrain_Index>
+		<Text_ID>CN_TEXT_OBJECT_STAR_SYSTEM_AKIVA</Text_ID>
+		<Galactic_Model_Name>W_planet_Swamp00.alo</Galactic_Model_Name>
+		<GUI_Model_Name>W_planet_Swamp00.alo</GUI_Model_Name>
+		<Scale_Factor>1.0</Scale_Factor>
+		<Terrain>Forest</Terrain>
+		<Planet_Credit_Value>40</Planet_Credit_Value>
+		<Planet_Destroyed_Credit_Value>7</Planet_Destroyed_Credit_Value>
+		<Galactic_Position>0.0, 0.0, 10.0</Galactic_Position>
+		<Special_Structures_Land>4</Special_Structures_Land>
+		<Special_Structures_Space>2</Special_Structures_Space>
+		<Max_Space_Base>2</Max_Space_Base>
+		<Planet_Surface_Accessible>Yes</Planet_Surface_Accessible>
+		<Space_Tactical_Map>_Space_Planet_Jabiim.ted</Space_Tactical_Map>
+		<Land_Tactical_Map>_Land_Planet_Myrkr_01.ted</Land_Tactical_Map>
+		<Planet_Capture_Bonus_Reward>320</Planet_Capture_Bonus_Reward>
+		<Describe_Population>TEXT_PLANET_INFO_POPULATION_HUMAN</Describe_Population>
+		<Describe_Wildlife>AOTR_TEXT_LEER</Describe_Wildlife>
+		<Describe_Terrain>CN_TEXT_PLANET_AKIVA_INFO_TER</Describe_Terrain>
+		<Describe_Weather>TEXT_PLANET_WEATHER_INFO_HUMID</Describe_Weather>
+		<Describe_Tactical>AOTR_TEXT_LEER</Describe_Tactical>
+		<Describe_Advantage>CN_TEXT_PLANET_AKIVA_INFO_BUI</Describe_Advantage>
+		<Describe_History>CN_TEXT_PLANET_AKIVA_INFO_HIS</Describe_History>
+		<Encyclopedia_Text>
+			AOTR_TEXT_PLANET_TOOL_SPACE_STRUCTURE_2
+			AOTR_TEXT_PLANET_TOOL_SPACE_DEFENSE_1
+			AOTR_TEXT_PLANET_TOOL_SPACE_PRODUCTION_2
+		</Encyclopedia_Text>
+		<Encyclopedia_Weather_Icon>i_pa_weather_rain.tga</Encyclopedia_Weather_Icon>
+		<Encyclopedia_Weather_Name>TEXT_WEATHER_NAME_RAIN</Encyclopedia_Weather_Name>
+		<Encyclopedia_Weather_Info>TEXT_TACTICAL_WEATHER_OBJECTIVE_RAIN</Encyclopedia_Weather_Info>
+		<Native_Icon_Name>load_human_regular.tga</Native_Icon_Name>
+		<Additional_Population_Capacity>6</Additional_Population_Capacity>
+
+		<Corruption_1_Type> Corruption_Piracy </Corruption_1_Type>
+		<Corruption_1_Credit_Cost> 1000 </Corruption_1_Credit_Cost>
+		<Corruption_1_Required_Unit_Type>Underworld_Tech_Hutts_1</Corruption_1_Required_Unit_Type>
+		<Corruption_1_Required_Unit_Count> 1 </Corruption_1_Required_Unit_Count>
+		<Corruption_1_Required_Mission_Type> Corruption_Kidnapping </Corruption_1_Required_Mission_Type>
+		<Corruption_1_Required_Mission_Count> 10 </Corruption_1_Required_Mission_Count>
+		<Corruption_1_Success_Speech_Event> SPEECH_CORRUPTION_PIRACY </Corruption_1_Success_Speech_Event>
+		<Corruption_1_Success_Bink_Hologram_Name> Dummy_Loop </Corruption_1_Success_Bink_Hologram_Name>
+		<Corruption_1_Mission_Briefing>TEXT_CORRUPTION_PIRACY_GENERIC</Corruption_1_Mission_Briefing>
+
+		<Corruption_2_Type> Corruption_Intimidation </Corruption_2_Type>
+		<Corruption_2_Credit_Cost> 1000 </Corruption_2_Credit_Cost>
+		<Corruption_2_Required_Unit_Type> Underworld_Tech_IG88_1 </Corruption_2_Required_Unit_Type>
+		<Corruption_2_Required_Unit_Count> 1 </Corruption_2_Required_Unit_Count>
+		<Corruption_2_Required_Mission_Type> Corruption_Kidnapping </Corruption_2_Required_Mission_Type>
+		<Corruption_2_Required_Mission_Count> 10 </Corruption_2_Required_Mission_Count>
+		<Corruption_2_Success_Speech_Event> SPEECH_CORRUPTION_INTIMIDATION </Corruption_2_Success_Speech_Event>
+		<Corruption_2_Success_Bink_Hologram_Name>Dummy_Loop</Corruption_2_Success_Bink_Hologram_Name>
+		<Corruption_2_Mission_Briefing>TEXT_CORRUPTION_INTIMIDATION_GENERIC</Corruption_2_Mission_Briefing>
+	</Planet>
+
+	<Planet Name="Krownest">
+		<Variant_Of_Existing_Type>Generic_Planet</Variant_Of_Existing_Type>
+		<Zoomed_Terrain_Index>4</Zoomed_Terrain_Index>
+		<Text_ID>CN_TEXT_OBJECT_STAR_SYSTEM_KROWNEST</Text_ID>
+		<Galactic_Model_Name>W_PLANET_Polus_GC.ALO</Galactic_Model_Name>
+		<GUI_Model_Name>W_PLANET_Polus_GC.ALO</GUI_Model_Name>
+		<Scale_Factor>1.0</Scale_Factor>
+		<Terrain>Temperate</Terrain>
+		<Planet_Credit_Value>30</Planet_Credit_Value>
+		<Planet_Destroyed_Credit_Value>8</Planet_Destroyed_Credit_Value>
+		<Galactic_Position>0.0, 0.0, 10.0</Galactic_Position>
+		<Special_Structures_Land>4</Special_Structures_Land>
+		<Special_Structures_Space>2</Special_Structures_Space>
+		<Max_Space_Base>2</Max_Space_Base>
+		<Planet_Surface_Accessible>Yes</Planet_Surface_Accessible>
+		<Space_Tactical_Map>_Space_Planet_Polus.ted</Space_Tactical_Map>
+		<Land_Tactical_Map>_Land_Planet_Polus_PR.ted</Land_Tactical_Map>
+		<Planet_Capture_Bonus_Reward>240</Planet_Capture_Bonus_Reward>
+		<Describe_Population>CN_TEXT_PLANET_KROWNEST_INFO_POP</Describe_Population>
+		<Describe_Wildlife>4</Describe_Wildlife>
+		<Describe_Terrain>CN_TEXT_PLANET_KROWNEST_INFO_TER</Describe_Terrain>
+		<Describe_Weather>TEXT_PLANET_WEATHER_INFO_FRIGID</Describe_Weather>
+		<Describe_Tactical>AOTR_TEXT_LEER</Describe_Tactical>
+		<Describe_Advantage>CN_TEXT_PLANET_KROWNEST_INFO_BUI</Describe_Advantage>
+		<Describe_History>CN_TEXT_PLANET_KROWNEST_INFO_HIS</Describe_History>
+		<Encyclopedia_Text>
+			AOTR_TEXT_PLANET_TOOL_SPACE_STRUCTURE_2
+			AOTR_TEXT_PLANET_TOOL_SPACE_DEFENSE_1
+			AOTR_TEXT_PLANET_TOOL_SPACE_PRODUCTION_2
+		</Encyclopedia_Text>
+		<Encyclopedia_Weather_Icon>i_pa_weather_snow.tga</Encyclopedia_Weather_Icon>
+		<Encyclopedia_Weather_Name>TEXT_WEATHER_NAME_SNOW</Encyclopedia_Weather_Name>
+		<Encyclopedia_Weather_Info>TEXT_TACTICAL_WEATHER_OBJECTIVE_SNOW</Encyclopedia_Weather_Info>
+		<Native_Icon_Name>load_human_regular.tga</Native_Icon_Name>
+		<Additional_Population_Capacity>3</Additional_Population_Capacity>
+
+		<Corruption_1_Type> Corruption_Piracy </Corruption_1_Type>
+		<Corruption_1_Credit_Cost> 1000 </Corruption_1_Credit_Cost>
+		<Corruption_1_Required_Unit_Type>Underworld_Tech_Hutts_1</Corruption_1_Required_Unit_Type>
+		<Corruption_1_Required_Unit_Count> 1 </Corruption_1_Required_Unit_Count>
+		<Corruption_1_Required_Mission_Type> Corruption_Kidnapping </Corruption_1_Required_Mission_Type>
+		<Corruption_1_Required_Mission_Count> 10 </Corruption_1_Required_Mission_Count>
+		<Corruption_1_Success_Speech_Event> SPEECH_CORRUPTION_PIRACY </Corruption_1_Success_Speech_Event>
+		<Corruption_1_Success_Bink_Hologram_Name> Dummy_Loop </Corruption_1_Success_Bink_Hologram_Name>
+		<Corruption_1_Mission_Briefing>TEXT_CORRUPTION_PIRACY_GENERIC</Corruption_1_Mission_Briefing>
+
+		<Corruption_2_Type> Corruption_Intimidation </Corruption_2_Type>
+		<Corruption_2_Credit_Cost> 1000 </Corruption_2_Credit_Cost>
+		<Corruption_2_Required_Unit_Type> Underworld_Tech_IG88_1 </Corruption_2_Required_Unit_Type>
+		<Corruption_2_Required_Unit_Count> 1 </Corruption_2_Required_Unit_Count>
+		<Corruption_2_Required_Mission_Type> Corruption_Kidnapping </Corruption_2_Required_Mission_Type>
+		<Corruption_2_Required_Mission_Count> 10 </Corruption_2_Required_Mission_Count>
+		<Corruption_2_Success_Speech_Event> SPEECH_CORRUPTION_INTIMIDATION </Corruption_2_Success_Speech_Event>
+		<Corruption_2_Success_Bink_Hologram_Name>Dummy_Loop</Corruption_2_Success_Bink_Hologram_Name>
+		<Corruption_2_Mission_Briefing>TEXT_CORRUPTION_INTIMIDATION_GENERIC</Corruption_2_Mission_Briefing>
+	</Planet>
+
+	<Planet Name="Farana">
+		<Variant_Of_Existing_Type>Generic_Planet</Variant_Of_Existing_Type>
+		<Zoomed_Terrain_Index>5</Zoomed_Terrain_Index>
+		<Text_ID>CN_TEXT_OBJECT_STAR_SYSTEM_FARANA</Text_ID>
+		<Galactic_Model_Name>W_PLANET_Deltooine_GC.ALO</Galactic_Model_Name>
+		<GUI_Model_Name>W_PLANET_Deltooine_GC.ALO</GUI_Model_Name>
+		<Scale_Factor>1.0</Scale_Factor>
+		<Terrain>Temperate</Terrain>
+		<Planet_Credit_Value>83</Planet_Credit_Value>
+		<Planet_Destroyed_Credit_Value>15</Planet_Destroyed_Credit_Value>
+		<Galactic_Position>0.0, 0.0, 10.0</Galactic_Position>
+		<Special_Structures_Land>4</Special_Structures_Land>
+		<Special_Structures_Space>4</Special_Structures_Space>
+		<Max_Space_Base>3</Max_Space_Base>
+		<Planet_Surface_Accessible>Yes</Planet_Surface_Accessible>
+		<Space_Tactical_Map>_Space_Planet_Kinyen.ted</Space_Tactical_Map>
+		<Land_Tactical_Map>_Land_Planet_OrronIII.ted</Land_Tactical_Map>
+		<Planet_Capture_Bonus_Reward>664</Planet_Capture_Bonus_Reward>
+		<Describe_Population>4</Describe_Population>
+		<Describe_Wildlife>CN_TEXT_PLANET_FARANA_INFO_WL</Describe_Wildlife>
+		<Describe_Terrain>4</Describe_Terrain>
+		<Describe_Weather>4</Describe_Weather>
+		<Describe_Tactical>AOTR_TEXT_LEER</Describe_Tactical>
+		<Describe_Advantage>CN_TEXT_PLANET_FARANA_INFO_BUI</Describe_Advantage>
+		<Describe_History>CN_TEXT_PLANET_FARANA_INFO_HIS</Describe_History>
+		<Encyclopedia_Text>
+			AOTR_TEXT_PLANET_TOOL_SPACE_STRUCTURE_4
+			AOTR_TEXT_PLANET_TOOL_SPACE_DEFENSE_2
+			AOTR_TEXT_PLANET_TOOL_SPACE_PRODUCTION_3
+		</Encyclopedia_Text>
+		<Encyclopedia_Weather_Icon>i_pa_weather_rain.tga</Encyclopedia_Weather_Icon>
+		<Encyclopedia_Weather_Name>TEXT_WEATHER_NAME_RAIN</Encyclopedia_Weather_Name>
+		<Encyclopedia_Weather_Info>TEXT_TACTICAL_WEATHER_OBJECTIVE_RAIN</Encyclopedia_Weather_Info>
+		<Native_Icon_Name>load_human_regular.tga</Native_Icon_Name>
+		<Additional_Population_Capacity>4</Additional_Population_Capacity>
+
+		<Corruption_1_Type> Corruption_Piracy </Corruption_1_Type>
+		<Corruption_1_Credit_Cost> 1000 </Corruption_1_Credit_Cost>
+		<Corruption_1_Required_Unit_Type>Underworld_Tech_Hutts_1</Corruption_1_Required_Unit_Type>
+		<Corruption_1_Required_Unit_Count> 1 </Corruption_1_Required_Unit_Count>
+		<Corruption_1_Required_Mission_Type> Corruption_Kidnapping </Corruption_1_Required_Mission_Type>
+		<Corruption_1_Required_Mission_Count> 10 </Corruption_1_Required_Mission_Count>
+		<Corruption_1_Success_Speech_Event> SPEECH_CORRUPTION_PIRACY </Corruption_1_Success_Speech_Event>
+		<Corruption_1_Success_Bink_Hologram_Name> Dummy_Loop </Corruption_1_Success_Bink_Hologram_Name>
+		<Corruption_1_Mission_Briefing>TEXT_CORRUPTION_PIRACY_GENERIC</Corruption_1_Mission_Briefing>
+
+		<Corruption_2_Type> Corruption_Intimidation </Corruption_2_Type>
+		<Corruption_2_Credit_Cost> 1000 </Corruption_2_Credit_Cost>
+		<Corruption_2_Required_Unit_Type> Underworld_Tech_IG88_1 </Corruption_2_Required_Unit_Type>
+		<Corruption_2_Required_Unit_Count> 1 </Corruption_2_Required_Unit_Count>
+		<Corruption_2_Required_Mission_Type> Corruption_Kidnapping </Corruption_2_Required_Mission_Type>
+		<Corruption_2_Required_Mission_Count> 10 </Corruption_2_Required_Mission_Count>
+		<Corruption_2_Success_Speech_Event> SPEECH_CORRUPTION_INTIMIDATION </Corruption_2_Success_Speech_Event>
+		<Corruption_2_Success_Bink_Hologram_Name>Dummy_Loop</Corruption_2_Success_Bink_Hologram_Name>
+		<Corruption_2_Mission_Briefing>TEXT_CORRUPTION_INTIMIDATION_GENERIC</Corruption_2_Mission_Briefing>
+	</Planet>
+
+	<Planet Name="Serolonis">
+		<Variant_Of_Existing_Type>Generic_Planet</Variant_Of_Existing_Type>
+		<Zoomed_Terrain_Index>1</Zoomed_Terrain_Index>
+		<Text_ID>CN_TEXT_OBJECT_STAR_SYSTEM_SEROLONIS</Text_ID>
+		<Galactic_Model_Name>W_Planet_Temperate_1.alo</Galactic_Model_Name>
+		<GUI_Model_Name>W_Planet_Temperate_1.alo</GUI_Model_Name>
+		<Scale_Factor>1.0</Scale_Factor>
+		<Terrain>Desert</Terrain>
+		<Planet_Credit_Value>42</Planet_Credit_Value>
+		<Planet_Destroyed_Credit_Value>8</Planet_Destroyed_Credit_Value>
+		<Galactic_Position>0.0, 0.0, 10.0</Galactic_Position>
+		<Special_Structures_Land>4</Special_Structures_Land>
+		<Special_Structures_Space>3</Special_Structures_Space>
+		<Max_Space_Base>2</Max_Space_Base>
+		<Planet_Surface_Accessible>Yes</Planet_Surface_Accessible>
+		<Space_Tactical_Map>_space_planet_charros_IV.ted</Space_Tactical_Map>
+		<Land_Tactical_Map>_Land_Planet_RampaII.ted</Land_Tactical_Map>
+		<Planet_Capture_Bonus_Reward>336</Planet_Capture_Bonus_Reward>
+		<Describe_Population>CN_TEXT_PLANET_SEROLONIS_INFO_POP</Describe_Population>
+		<Describe_Wildlife>CN_TEXT_PLANET_SEROLONIS_INFO_WL</Describe_Wildlife>
+		<Describe_Terrain>TEXT_PLANET_INFO_TERRAIN_DESERT</Describe_Terrain>
+		<Describe_Weather>TEXT_PLANET_WEATHER_INFO_DRY</Describe_Weather>
+		<Describe_Tactical>AOTR_TEXT_LEER</Describe_Tactical>
+		<Describe_Advantage>CN_TEXT_PLANET_SEROLONIS_INFO_BUI</Describe_Advantage>
+		<Describe_History>CN_TEXT_PLANET_SEROLONIS_INFO_HIS</Describe_History>
+		<Encyclopedia_Text>
+			AOTR_TEXT_PLANET_TOOL_SPACE_STRUCTURE_3
+			AOTR_TEXT_PLANET_TOOL_SPACE_DEFENSE_2
+			AOTR_TEXT_PLANET_TOOL_SPACE_PRODUCTION_2
+		</Encyclopedia_Text>
+		<Encyclopedia_Weather_Icon>i_pa_weather_wind.tga</Encyclopedia_Weather_Icon>
+		<Encyclopedia_Weather_Name>TEXT_WEATHER_NAME_WIND</Encyclopedia_Weather_Name>
+		<Encyclopedia_Weather_Info>TEXT_TACTICAL_WEATHER_OBJECTIVE_WIND</Encyclopedia_Weather_Info>
+		<Native_Icon_Name></Native_Icon_Name>
+		<Additional_Population_Capacity>4</Additional_Population_Capacity>
+
+		<Corruption_1_Type> Corruption_Piracy </Corruption_1_Type>
+		<Corruption_1_Credit_Cost> 1000 </Corruption_1_Credit_Cost>
+		<Corruption_1_Required_Unit_Type>Underworld_Tech_Hutts_1</Corruption_1_Required_Unit_Type>
+		<Corruption_1_Required_Unit_Count> 1 </Corruption_1_Required_Unit_Count>
+		<Corruption_1_Required_Mission_Type> Corruption_Kidnapping </Corruption_1_Required_Mission_Type>
+		<Corruption_1_Required_Mission_Count> 10 </Corruption_1_Required_Mission_Count>
+		<Corruption_1_Success_Speech_Event> SPEECH_CORRUPTION_PIRACY </Corruption_1_Success_Speech_Event>
+		<Corruption_1_Success_Bink_Hologram_Name> Dummy_Loop </Corruption_1_Success_Bink_Hologram_Name>
+		<Corruption_1_Mission_Briefing>TEXT_CORRUPTION_PIRACY_GENERIC</Corruption_1_Mission_Briefing>
+
+		<Corruption_2_Type> Corruption_Intimidation </Corruption_2_Type>
+		<Corruption_2_Credit_Cost> 1000 </Corruption_2_Credit_Cost>
+		<Corruption_2_Required_Unit_Type> Underworld_Tech_IG88_1 </Corruption_2_Required_Unit_Type>
+		<Corruption_2_Required_Unit_Count> 1 </Corruption_2_Required_Unit_Count>
+		<Corruption_2_Required_Mission_Type> Corruption_Kidnapping </Corruption_2_Required_Mission_Type>
+		<Corruption_2_Required_Mission_Count> 10 </Corruption_2_Required_Mission_Count>
+		<Corruption_2_Success_Speech_Event> SPEECH_CORRUPTION_INTIMIDATION </Corruption_2_Success_Speech_Event>
+		<Corruption_2_Success_Bink_Hologram_Name>Dummy_Loop</Corruption_2_Success_Bink_Hologram_Name>
+		<Corruption_2_Mission_Briefing>TEXT_CORRUPTION_INTIMIDATION_GENERIC</Corruption_2_Mission_Briefing>
+	</Planet>
+
+	<Planet Name="Loronar">
+		<Variant_Of_Existing_Type>Generic_Planet</Variant_Of_Existing_Type>
+		<Zoomed_Terrain_Index>6</Zoomed_Terrain_Index>
+		<Text_ID>CN_TEXT_OBJECT_STAR_SYSTEM_LORONAR</Text_ID>
+		<Galactic_Model_Name>W_PLANET_HAPES_LOW.ALO</Galactic_Model_Name>
+		<GUI_Model_Name>W_planet_Temperate01.alo</GUI_Model_Name>
+		<Scale_Factor>1.0</Scale_Factor>
+		<Terrain>Temperate</Terrain>
+		<Planet_Credit_Value>70</Planet_Credit_Value>
+		<Planet_Destroyed_Credit_Value>8</Planet_Destroyed_Credit_Value>
+		<Galactic_Position>0.0, 0.0, 10.0</Galactic_Position>
+		<Special_Structures_Land>4</Special_Structures_Land>
+		<Special_Structures_Space>3</Special_Structures_Space>
+		<Max_Space_Base>3</Max_Space_Base>
+		<Planet_Surface_Accessible>Yes</Planet_Surface_Accessible>
+		<Space_Tactical_Map>_Space_Planet_Hapes.ted</Space_Tactical_Map>
+		<Land_Tactical_Map>_Land_Planet_Hapes_PR.ted</Land_Tactical_Map>
+		<Planet_Capture_Bonus_Reward>560</Planet_Capture_Bonus_Reward>
+		<Describe_Population>4</Describe_Population>
+		<Describe_Wildlife>4</Describe_Wildlife>
+		<Describe_Terrain>4</Describe_Terrain>
+		<Describe_Weather>4</Describe_Weather>
+		<Describe_Tactical>AOTR_TEXT_LEER</Describe_Tactical>
+		<Describe_Advantage>CN_TEXT_PLANET_LORONAR_INFO_BUI</Describe_Advantage>
+		<Describe_History>CN_TEXT_PLANET_LORONAR_INFO_HIS</Describe_History>
+		<Encyclopedia_Text>
+			AOTR_TEXT_PLANET_TOOL_SPACE_STRUCTURE_3
+			AOTR_TEXT_PLANET_TOOL_SPACE_DEFENSE_2
+			AOTR_TEXT_PLANET_TOOL_SPACE_PRODUCTION_3
+		</Encyclopedia_Text>
+		<Encyclopedia_Weather_Icon>i_pa_weather_sun.tga</Encyclopedia_Weather_Icon>
+		<Encyclopedia_Weather_Name>TEXT_WEATHER_NAME_SUN</Encyclopedia_Weather_Name>
+		<Encyclopedia_Weather_Info>TEXT_TACTICAL_WEATHER_OBJECTIVE_SUN</Encyclopedia_Weather_Info>
+		<Native_Icon_Name>load_human_regular.tga</Native_Icon_Name>
+		<Additional_Population_Capacity>8</Additional_Population_Capacity>
+
+		<Corruption_1_Type> Corruption_Piracy </Corruption_1_Type>
+		<Corruption_1_Credit_Cost> 1000 </Corruption_1_Credit_Cost>
+		<Corruption_1_Required_Unit_Type>Underworld_Tech_Hutts_1</Corruption_1_Required_Unit_Type>
+		<Corruption_1_Required_Unit_Count> 1 </Corruption_1_Required_Unit_Count>
+		<Corruption_1_Required_Mission_Type> Corruption_Kidnapping </Corruption_1_Required_Mission_Type>
+		<Corruption_1_Required_Mission_Count> 10 </Corruption_1_Required_Mission_Count>
+		<Corruption_1_Success_Speech_Event> SPEECH_CORRUPTION_PIRACY </Corruption_1_Success_Speech_Event>
+		<Corruption_1_Success_Bink_Hologram_Name> Dummy_Loop </Corruption_1_Success_Bink_Hologram_Name>
+		<Corruption_1_Mission_Briefing>TEXT_CORRUPTION_PIRACY_GENERIC</Corruption_1_Mission_Briefing>
+
+		<Corruption_2_Type> Corruption_Intimidation </Corruption_2_Type>
+		<Corruption_2_Credit_Cost> 1000 </Corruption_2_Credit_Cost>
+		<Corruption_2_Required_Unit_Type> Underworld_Tech_IG88_1 </Corruption_2_Required_Unit_Type>
+		<Corruption_2_Required_Unit_Count> 1 </Corruption_2_Required_Unit_Count>
+		<Corruption_2_Required_Mission_Type> Corruption_Kidnapping </Corruption_2_Required_Mission_Type>
+		<Corruption_2_Required_Mission_Count> 10 </Corruption_2_Required_Mission_Count>
+		<Corruption_2_Success_Speech_Event> SPEECH_CORRUPTION_INTIMIDATION </Corruption_2_Success_Speech_Event>
+		<Corruption_2_Success_Bink_Hologram_Name>Dummy_Loop</Corruption_2_Success_Bink_Hologram_Name>
+		<Corruption_2_Mission_Briefing>TEXT_CORRUPTION_INTIMIDATION_GENERIC</Corruption_2_Mission_Briefing>
+	</Planet>
+
+	<Planet Name="Belsavis">
+		<Variant_Of_Existing_Type>Generic_Planet</Variant_Of_Existing_Type>
+		<Zoomed_Terrain_Index>7</Zoomed_Terrain_Index>
+		<Text_ID>CN_TEXT_OBJECT_STAR_SYSTEM_BELSAVIS</Text_ID>
+		<Galactic_Model_Name>W_planet_Ocean01.alo</Galactic_Model_Name>
+		<GUI_Model_Name>W_planet_Ocean01.alo</GUI_Model_Name>
+		<Scale_Factor>1.0</Scale_Factor>
+		<Terrain>Temperate</Terrain>
+		<Planet_Credit_Value>35</Planet_Credit_Value>
+		<Planet_Destroyed_Credit_Value>7</Planet_Destroyed_Credit_Value>
+		<Galactic_Position>0.0, 0.0, 10.0</Galactic_Position>
+		<Special_Structures_Land>3</Special_Structures_Land>
+		<Special_Structures_Space>2</Special_Structures_Space>
+		<Max_Space_Base>1</Max_Space_Base>
+		<Planet_Surface_Accessible>Yes</Planet_Surface_Accessible>
+		<Space_Tactical_Map>_Space_Planet_Terephon.ted</Space_Tactical_Map>
+		<Land_Tactical_Map>_Land_Planet_Kothlis_01.ted</Land_Tactical_Map>
+		<Planet_Capture_Bonus_Reward>280</Planet_Capture_Bonus_Reward>
+		<Describe_Population>4</Describe_Population>
+		<Describe_Wildlife>4</Describe_Wildlife>
+		<Describe_Terrain>4</Describe_Terrain>
+		<Describe_Weather>4</Describe_Weather>
+		<Describe_Tactical>AOTR_TEXT_LEER</Describe_Tactical>
+		<Describe_Advantage>CN_TEXT_PLANET_BELSAVIS_INFO_BUI</Describe_Advantage>
+		<Describe_History>CN_TEXT_PLANET_BELSAVIS_INFO_HIS</Describe_History>
+		<Encyclopedia_Text>
+			AOTR_TEXT_PLANET_TOOL_SPACE_STRUCTURE_2
+			AOTR_TEXT_PLANET_TOOL_SPACE_DEFENSE_1
+			AOTR_TEXT_PLANET_TOOL_SPACE_PRODUCTION_1
+		</Encyclopedia_Text>
+		<Encyclopedia_Weather_Icon>i_pa_weather_rain.tga</Encyclopedia_Weather_Icon>
+		<Encyclopedia_Weather_Name>TEXT_WEATHER_NAME_RAIN</Encyclopedia_Weather_Name>
+		<Encyclopedia_Weather_Info>TEXT_TACTICAL_WEATHER_OBJECTIVE_RAIN</Encyclopedia_Weather_Info>
+		<Native_Icon_Name>load_human_regular.tga</Native_Icon_Name>
+		<Additional_Population_Capacity>2</Additional_Population_Capacity>
+
+		<Corruption_1_Type> Corruption_Piracy </Corruption_1_Type>
+		<Corruption_1_Credit_Cost> 1000 </Corruption_1_Credit_Cost>
+		<Corruption_1_Required_Unit_Type>Underworld_Tech_Hutts_1</Corruption_1_Required_Unit_Type>
+		<Corruption_1_Required_Unit_Count> 1 </Corruption_1_Required_Unit_Count>
+		<Corruption_1_Required_Mission_Type> Corruption_Kidnapping </Corruption_1_Required_Mission_Type>
+		<Corruption_1_Required_Mission_Count> 10 </Corruption_1_Required_Mission_Count>
+		<Corruption_1_Success_Speech_Event> SPEECH_CORRUPTION_PIRACY </Corruption_1_Success_Speech_Event>
+		<Corruption_1_Success_Bink_Hologram_Name> Dummy_Loop </Corruption_1_Success_Bink_Hologram_Name>
+		<Corruption_1_Mission_Briefing>TEXT_CORRUPTION_PIRACY_GENERIC</Corruption_1_Mission_Briefing>
+
+		<Corruption_2_Type> Corruption_Intimidation </Corruption_2_Type>
+		<Corruption_2_Credit_Cost> 1000 </Corruption_2_Credit_Cost>
+		<Corruption_2_Required_Unit_Type> Underworld_Tech_IG88_1 </Corruption_2_Required_Unit_Type>
+		<Corruption_2_Required_Unit_Count> 1 </Corruption_2_Required_Unit_Count>
+		<Corruption_2_Required_Mission_Type> Corruption_Kidnapping </Corruption_2_Required_Mission_Type>
+		<Corruption_2_Required_Mission_Count> 10 </Corruption_2_Required_Mission_Count>
+		<Corruption_2_Success_Speech_Event> SPEECH_CORRUPTION_INTIMIDATION </Corruption_2_Success_Speech_Event>
+		<Corruption_2_Success_Bink_Hologram_Name>Dummy_Loop</Corruption_2_Success_Bink_Hologram_Name>
+		<Corruption_2_Mission_Briefing>TEXT_CORRUPTION_INTIMIDATION_GENERIC</Corruption_2_Mission_Briefing>
+	</Planet>
+
+	<Planet Name="Shu_Torun">
+		<Variant_Of_Existing_Type>Generic_Planet</Variant_Of_Existing_Type>
+		<Zoomed_Terrain_Index>3</Zoomed_Terrain_Index>
+		<Text_ID>CN_TEXT_OBJECT_STAR_SYSTEM_SHU_TORUN</Text_ID>
+		<Galactic_Model_Name>W_PLANET_AETEN2_GC.ALO</Galactic_Model_Name>
+		<GUI_Model_Name>W_PLANET_AETEN2_GC.ALO</GUI_Model_Name>
+		<Scale_Factor>1.0</Scale_Factor>
+		<Terrain>Volcanic</Terrain>
+		<Planet_Credit_Value>60</Planet_Credit_Value>
+		<Planet_Destroyed_Credit_Value>5</Planet_Destroyed_Credit_Value>
+		<Galactic_Position>0.0, 0.0, 10.0</Galactic_Position>
+		<Special_Structures_Land>4</Special_Structures_Land>
+		<Special_Structures_Space>2</Special_Structures_Space>
+		<Max_Space_Base>2</Max_Space_Base>
+		<Planet_Surface_Accessible>Yes</Planet_Surface_Accessible>
+		<Space_Tactical_Map>_Space_Planet_Aeten2.ted</Space_Tactical_Map>
+		<Land_Tactical_Map>_Land_Planet_AetenII_02.ted</Land_Tactical_Map>
+		<Planet_Capture_Bonus_Reward>480</Planet_Capture_Bonus_Reward>
+		<Describe_Population>TEXT_PLANET_INFO_POPULATION_HUMAN</Describe_Population>
+		<Describe_Wildlife>CN_TEXT_PLANET_SHU_TORUN_INFO_WL</Describe_Wildlife>
+		<Describe_Terrain>CN_TEXT_PLANET_SHU_TORUN_INFO_TER</Describe_Terrain>
+		<Describe_Weather>TEXT_PLANET_WEATHER_INFO_HOT</Describe_Weather>
+		<Describe_Tactical>AOTR_TEXT_LEER</Describe_Tactical>
+		<Describe_Advantage>CN_TEXT_PLANET_SHU_TORUN_INFO_BUI</Describe_Advantage>
+		<Describe_History>CN_TEXT_PLANET_SHU_TORUN_INFO_HIS</Describe_History>
+		<Encyclopedia_Text>
+			AOTR_TEXT_PLANET_TOOL_SPACE_STRUCTURE_2
+			AOTR_TEXT_PLANET_TOOL_SPACE_DEFENSE_1
+			AOTR_TEXT_PLANET_TOOL_SPACE_PRODUCTION_2
+		</Encyclopedia_Text>
+		<Encyclopedia_Weather_Icon>i_pa_weather_fire.tga</Encyclopedia_Weather_Icon>
+		<Encyclopedia_Weather_Name>TEXT_WEATHER_NAME_ASH</Encyclopedia_Weather_Name>
+		<Encyclopedia_Weather_Info>TEXT_TACTICAL_WEATHER_OBJECTIVE_ASH</Encyclopedia_Weather_Info>
+		<Native_Icon_Name>load_human_regular.tga</Native_Icon_Name>
+		<Additional_Population_Capacity>3</Additional_Population_Capacity>
+
+		<Corruption_1_Type> Corruption_Piracy </Corruption_1_Type>
+		<Corruption_1_Credit_Cost> 1000 </Corruption_1_Credit_Cost>
+		<Corruption_1_Required_Unit_Type>Underworld_Tech_Hutts_1</Corruption_1_Required_Unit_Type>
+		<Corruption_1_Required_Unit_Count> 1 </Corruption_1_Required_Unit_Count>
+		<Corruption_1_Required_Mission_Type> Corruption_Kidnapping </Corruption_1_Required_Mission_Type>
+		<Corruption_1_Required_Mission_Count> 10 </Corruption_1_Required_Mission_Count>
+		<Corruption_1_Success_Speech_Event> SPEECH_CORRUPTION_PIRACY </Corruption_1_Success_Speech_Event>
+		<Corruption_1_Success_Bink_Hologram_Name> Dummy_Loop </Corruption_1_Success_Bink_Hologram_Name>
+		<Corruption_1_Mission_Briefing>TEXT_CORRUPTION_PIRACY_GENERIC</Corruption_1_Mission_Briefing>
+
+		<Corruption_2_Type> Corruption_Intimidation </Corruption_2_Type>
+		<Corruption_2_Credit_Cost> 1000 </Corruption_2_Credit_Cost>
+		<Corruption_2_Required_Unit_Type> Underworld_Tech_IG88_1 </Corruption_2_Required_Unit_Type>
+		<Corruption_2_Required_Unit_Count> 1 </Corruption_2_Required_Unit_Count>
+		<Corruption_2_Required_Mission_Type> Corruption_Kidnapping </Corruption_2_Required_Mission_Type>
+		<Corruption_2_Required_Mission_Count> 10 </Corruption_2_Required_Mission_Count>
+		<Corruption_2_Success_Speech_Event> SPEECH_CORRUPTION_INTIMIDATION </Corruption_2_Success_Speech_Event>
+		<Corruption_2_Success_Bink_Hologram_Name>Dummy_Loop</Corruption_2_Success_Bink_Hologram_Name>
+		<Corruption_2_Mission_Briefing>TEXT_CORRUPTION_INTIMIDATION_GENERIC</Corruption_2_Mission_Briefing>
+	</Planet>
+
+	<Planet Name="Glee_Anselm">
+		<Variant_Of_Existing_Type>Generic_Planet</Variant_Of_Existing_Type>
+		<Zoomed_Terrain_Index>6</Zoomed_Terrain_Index>
+		<Text_ID>CN_TEXT_OBJECT_STAR_SYSTEM_GLEE_ANSELM</Text_ID>
+		<Galactic_Model_Name>W_PLANET_Kamino_GC.ALO</Galactic_Model_Name>
+		<GUI_Model_Name>W_PLANET_Kamino_GC.ALO</GUI_Model_Name>
+		<Scale_Factor>1.0</Scale_Factor>
+		<Terrain>Temperate</Terrain>
+		<Planet_Credit_Value>50</Planet_Credit_Value>
+		<Planet_Destroyed_Credit_Value>9</Planet_Destroyed_Credit_Value>
+		<Galactic_Position>0.0, 0.0, 10.0</Galactic_Position>
+		<Special_Structures_Land>4</Special_Structures_Land>
+		<Special_Structures_Space>2</Special_Structures_Space>
+		<Max_Space_Base>2</Max_Space_Base>
+		<Planet_Surface_Accessible>Yes</Planet_Surface_Accessible>
+		<Space_Tactical_Map>_Space_Planet_Kamino.ted</Space_Tactical_Map>
+		<Land_Tactical_Map>_Land_Planet_Manaan_02.ted</Land_Tactical_Map>
+		<Planet_Capture_Bonus_Reward>400</Planet_Capture_Bonus_Reward>
+		<Describe_Population>CN_TEXT_PLANET_GLEE_ANSELM_INFO_POP</Describe_Population>
+		<Describe_Wildlife>CN_TEXT_PLANET_GLEE_ANSELM_INFO_WL</Describe_Wildlife>
+		<Describe_Terrain>CN_TEXT_PLANET_GLEE_ANSELM_INFO_TER</Describe_Terrain>
+		<Describe_Weather>4</Describe_Weather>
+		<Describe_Tactical>AOTR_TEXT_LEER</Describe_Tactical>
+		<Describe_Advantage>CN_TEXT_PLANET_GLEE_ANSELM_INFO_BUI</Describe_Advantage>
+		<Describe_History>CN_TEXT_PLANET_GLEE_ANSELM_INFO_HIS</Describe_History>
+		<Encyclopedia_Text>
+			AOTR_TEXT_PLANET_TOOL_SPACE_STRUCTURE_2
+			AOTR_TEXT_PLANET_TOOL_SPACE_DEFENSE_1
+			AOTR_TEXT_PLANET_TOOL_SPACE_PRODUCTION_2
+		</Encyclopedia_Text>
+		<Encyclopedia_Weather_Icon>i_pa_weather_rain.tga</Encyclopedia_Weather_Icon>
+		<Encyclopedia_Weather_Name>TEXT_WEATHER_NAME_RAIN</Encyclopedia_Weather_Name>
+		<Encyclopedia_Weather_Info>TEXT_TACTICAL_WEATHER_OBJECTIVE_RAIN</Encyclopedia_Weather_Info>
+		<Native_Icon_Name>load_human_regular.tga</Native_Icon_Name>
+		<Additional_Population_Capacity>12</Additional_Population_Capacity>
+
+		<Corruption_1_Type> Corruption_Piracy </Corruption_1_Type>
+		<Corruption_1_Credit_Cost> 1000 </Corruption_1_Credit_Cost>
+		<Corruption_1_Required_Unit_Type>Underworld_Tech_Hutts_1</Corruption_1_Required_Unit_Type>
+		<Corruption_1_Required_Unit_Count> 1 </Corruption_1_Required_Unit_Count>
+		<Corruption_1_Required_Mission_Type> Corruption_Kidnapping </Corruption_1_Required_Mission_Type>
+		<Corruption_1_Required_Mission_Count> 10 </Corruption_1_Required_Mission_Count>
+		<Corruption_1_Success_Speech_Event> SPEECH_CORRUPTION_PIRACY </Corruption_1_Success_Speech_Event>
+		<Corruption_1_Success_Bink_Hologram_Name> Dummy_Loop </Corruption_1_Success_Bink_Hologram_Name>
+		<Corruption_1_Mission_Briefing>TEXT_CORRUPTION_PIRACY_GENERIC</Corruption_1_Mission_Briefing>
+
+		<Corruption_2_Type> Corruption_Intimidation </Corruption_2_Type>
+		<Corruption_2_Credit_Cost> 1000 </Corruption_2_Credit_Cost>
+		<Corruption_2_Required_Unit_Type> Underworld_Tech_IG88_1 </Corruption_2_Required_Unit_Type>
+		<Corruption_2_Required_Unit_Count> 1 </Corruption_2_Required_Unit_Count>
+		<Corruption_2_Required_Mission_Type> Corruption_Kidnapping </Corruption_2_Required_Mission_Type>
+		<Corruption_2_Required_Mission_Count> 10 </Corruption_2_Required_Mission_Count>
+		<Corruption_2_Success_Speech_Event> SPEECH_CORRUPTION_INTIMIDATION </Corruption_2_Success_Speech_Event>
+		<Corruption_2_Success_Bink_Hologram_Name>Dummy_Loop</Corruption_2_Success_Bink_Hologram_Name>
+		<Corruption_2_Mission_Briefing>TEXT_CORRUPTION_INTIMIDATION_GENERIC</Corruption_2_Mission_Briefing>
+	</Planet>
 </Planets>

@@ -2810,4 +2810,29 @@
         <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
         <Visible_Line_Name>Cluster</Visible_Line_Name>
     </TradeRoute>
+    <!-- Restored: used by the canon GC but missing from this file -->
+    <TradeRoute Name="Eriadu_Nevarro_Big">
+        <Point_A>Eriadu_Big</Point_A>
+        <Point_B>Nevarro_Big</Point_B>
+        <HS_Speed_Factor>2.0</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>1.0</Credit_Gain_Factor>
+        <Visible_Line_Name>Major_Purple</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Allyen_Hoth_Big">
+        <Point_A>Allyen_Big</Point_A>
+        <Point_B>Hoth_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
+    <TradeRoute Name="Allyen_Mustafar_Big">
+        <Point_A>Allyen_Big</Point_A>
+        <Point_B>Mustafar_Big</Point_B>
+        <HS_Speed_Factor>0.5</HS_Speed_Factor>
+        <Political_Control_Gain>0.0</Political_Control_Gain>
+        <Credit_Gain_Factor>0.25</Credit_Gain_Factor>
+        <Visible_Line_Name>Cluster</Visible_Line_Name>
+    </TradeRoute>
 </TradeRoutes>

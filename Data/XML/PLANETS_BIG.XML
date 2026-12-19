@@ -832,7 +832,7 @@
     </Planet>
     <Planet Name="Wayland_Big">
         <Variant_Of_Existing_Type>Wayland</Variant_Of_Existing_Type>
-        <Galactic_Position>68.0, 142.0, 10.0</Galactic_Position>
+        <Galactic_Position>31.0, 362.0, 10.0</Galactic_Position>
     </Planet>
     <Planet Name="Iridonia_Big">
         <Variant_Of_Existing_Type>Iridonia</Variant_Of_Existing_Type>
@@ -934,4 +934,44 @@
         <Variant_Of_Existing_Type>Toshara</Variant_Of_Existing_Type>
         <Galactic_Position>510.0, 285.0, 10.0</Galactic_Position>
     </Planet>
-</Planets>
+
+    <Planet Name="Akiva_Big">
+        <Variant_Of_Existing_Type>Akiva</Variant_Of_Existing_Type>
+        <Galactic_Position>106.0, 459.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Krownest_Big">
+        <Variant_Of_Existing_Type>Krownest</Variant_Of_Existing_Type>
+        <Galactic_Position>154.0, 353.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Farana_Big">
+        <Variant_Of_Existing_Type>Farana</Variant_Of_Existing_Type>
+        <Galactic_Position>425.0, 702.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Serolonis_Big">
+        <Variant_Of_Existing_Type>Serolonis</Variant_Of_Existing_Type>
+        <Galactic_Position>-378.0, -636.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Loronar_Big">
+        <Variant_Of_Existing_Type>Loronar</Variant_Of_Existing_Type>
+        <Galactic_Position>-103.0, -91.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Belsavis_Big">
+        <Variant_Of_Existing_Type>Belsavis</Variant_Of_Existing_Type>
+        <Galactic_Position>-174.0, -622.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Shu_Torun_Big">
+        <Variant_Of_Existing_Type>Shu_Torun</Variant_Of_Existing_Type>
+        <Galactic_Position>-307.0, 337.0, 10.0</Galactic_Position>
+    </Planet>
+
+    <Planet Name="Glee_Anselm_Big">
+        <Variant_Of_Existing_Type>Glee_Anselm</Variant_Of_Existing_Type>
+        <Galactic_Position>-342.0, 357.0, 10.0</Galactic_Position>
+    </Planet>
+</Planets>
